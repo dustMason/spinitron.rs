@@ -64988,7 +64988,7 @@
           "start_time": "2026-11-27T18:00:00-0800",
           "end_time": "2026-11-27T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "38oDR91KOocHoCAJrGms9T",
         "desired_uris": [
@@ -65072,8 +65072,102 @@
           "38": "USPR36708004"
         },
         "listing": {
+          "broadcast_end": "2026-11-27T21:00:00-0800",
+          "broadcast_start": "2026-11-27T18:00:00-0800",
+          "imported_at": "2026-11-28T15:13:27.425117683+00:00",
+          "last_updated": "2026-11-28 15:13 UTC",
           "name": "KPOO - Beats Me - 2026-11-27",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273400cef779a4cd24ebe742e9c",
+              "name": "Love and Happiness"
+            },
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735bba82fc0d047f6f23177767",
+              "name": "Oh, Pretty Woman"
+            },
+            {
+              "artists": [
+                "The Delfonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efb6406966cd010942867387",
+              "name": "Walk Right Up to the Sun"
+            },
+            {
+              "artists": [
+                "Bobby Womack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730005beaf2189c4687ca1e060",
+              "name": "Woman's Gotta Have It"
+            },
+            {
+              "artists": [
+                "Steve Salas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734cc317fa1044f46bcd912a26",
+              "name": "Together"
+            },
+            {
+              "artists": [
+                "Commodores"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e194c059b65584a4e56af034",
+              "name": "Sweet Love"
+            },
+            {
+              "artists": [
+                "Ray Parker Jr.",
+                "Raydio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273841c8f567b42b8b9a1aa54ec",
+              "name": "You Can't Change That"
+            },
+            {
+              "artists": [
+                "Barry White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327117cef5de6fa0676cf79d1",
+              "name": "Playing Your Game, Baby - Single Version"
+            },
+            {
+              "artists": [
+                "The Staple Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365c140ee7ae83785e29ef253",
+              "name": "Let's Do It Again"
+            },
+            {
+              "artists": [
+                "Bill Withers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367c1113f55ab816ef61d3993",
+              "name": "Lovely Day"
+            },
+            {
+              "artists": [
+                "The Stylistics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359def3163987209bdea8818b",
+              "name": "You Make Me Feel Brand New"
+            },
+            {
+              "artists": [
+                "The Dramatics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8825a224be1433195bb78a4",
+              "name": "Be My Girl"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23411132/Beats-Me",
+          "station": "KPOO",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/38oDR91KOocHoCAJrGms9T"
         }
       },
       "needs_reconciliation": false
