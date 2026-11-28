@@ -64538,7 +64538,7 @@
           "start_time": "2026-11-27T12:00:00-0800",
           "end_time": "2026-11-27T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "34pcPR0wJThsFfUPmyd0zA",
         "desired_uris": [
@@ -64560,8 +64560,67 @@
           "7": "USHM80663260"
         },
         "listing": {
+          "broadcast_end": "2026-11-27T15:00:00-0800",
+          "broadcast_start": "2026-11-27T12:00:00-0800",
+          "imported_at": "2026-11-28T15:10:44.835339326+00:00",
+          "last_updated": "2026-11-28 15:10 UTC",
           "name": "KPOO - La Verdad Musical (The Musical Truth) - 2026-11-27",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Frankie Ruiz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ebf7aaf28b1d922cab35d5b",
+              "name": "Tú Con Él"
+            },
+            {
+              "artists": [
+                "Oscar D'León",
+                "La Dimensión Latina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731cf65529bb23eaad3632771c",
+              "name": "Lloraras"
+            },
+            {
+              "artists": [
+                "Christian Alicea"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f6d08136cdd3b812edb1baa",
+              "name": "Sube Tela"
+            },
+            {
+              "artists": [
+                "Héctor Lavoe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273373f51cd425bd2594e8f0c6b",
+              "name": "Ella Mintió"
+            },
+            {
+              "artists": [
+                "Moa Rivera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c26318e38ccf20fe19145199",
+              "name": "Regrésame Mi Corazón"
+            },
+            {
+              "artists": [
+                "Cuban Roots"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328ef2a2cf0cec15aec4180de",
+              "name": "Just Another Guajira"
+            },
+            {
+              "artists": [
+                "Bobby Matos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739eb69c76dad5092932dde5aa",
+              "name": "Kimbisia"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23409842/La-Verdad-Musical-The-Musical-Truth",
+          "station": "KPOO",
+          "track_count": 7,
+          "url": "https://open.spotify.com/playlist/34pcPR0wJThsFfUPmyd0zA"
         }
       },
       "needs_reconciliation": false
