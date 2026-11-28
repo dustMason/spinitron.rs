@@ -23278,7 +23278,7 @@
           "start_time": "2026-11-27T18:00:00-0800",
           "end_time": "2026-11-27T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5eRmnQRbBrNADuK1flWecj",
         "desired_uris": [
@@ -23311,8 +23311,102 @@
           "14": "USHM20714989"
         },
         "listing": {
+          "broadcast_end": "2026-11-27T20:00:00-0800",
+          "broadcast_start": "2026-11-27T18:00:00-0800",
+          "imported_at": "2026-11-28T15:18:13.667983119+00:00",
+          "last_updated": "2026-11-28 15:18 UTC",
           "name": "KALX - FREEFORM - 2026-11-27 6:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Rapoon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323dd1d13c9779f5869ebd797",
+              "name": "Machine Tongue"
+            },
+            {
+              "artists": [
+                "Vanishing Twin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273787772bfe16950fbfe145193",
+              "name": "Sugar Stone"
+            },
+            {
+              "artists": [
+                "Current 93"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318687bb14cfd2f4bb3ccedb8",
+              "name": "A Sadness Song"
+            },
+            {
+              "artists": [
+                "The Only Ones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4cdb55312db6515f4ec81e3",
+              "name": "The Beast"
+            },
+            {
+              "artists": [
+                "The Armstrong Family"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d6a0da1b8d2f78129ca2b89",
+              "name": "How Can I Keep From Singing?"
+            },
+            {
+              "artists": [
+                "Pooja Goswami Pavan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe5b8cabc68ca77bbe588ef8",
+              "name": "First Get Wise, Then Sing"
+            },
+            {
+              "artists": [
+                "Shovel Dance Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730dc9aa89ee62271a4764d33d",
+              "name": "A Hundred Stretches Hence / I Wish There Was No Prisons"
+            },
+            {
+              "artists": [
+                "Julianna Barwick",
+                "Mary Lattimore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734916f2d1d3d33114a2a1edc1",
+              "name": "The Four Sleeping Princesses"
+            },
+            {
+              "artists": [
+                "Fishdoll"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b58be3cb2caedbff622c6a9",
+              "name": "女皇"
+            },
+            {
+              "artists": [
+                "Semiratruth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273266e3ff47090ffec38f2781d",
+              "name": "SEE!"
+            },
+            {
+              "artists": [
+                "White Dune"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b65c92ea9949bb7d1e17b17a",
+              "name": "HOLD THE CENTER"
+            },
+            {
+              "artists": [
+                "Venetian Snares"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cfceb005268da801d408398",
+              "name": "Aaperture"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23357943/FREEFORM",
+          "station": "KALX",
+          "track_count": 14,
+          "url": "https://open.spotify.com/playlist/5eRmnQRbBrNADuK1flWecj"
         }
       },
       "needs_reconciliation": false
