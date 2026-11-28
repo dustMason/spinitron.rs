@@ -38750,7 +38750,7 @@
           "start_time": "2026-11-27T17:00:00-0800",
           "end_time": "2026-11-27T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2v9NsosyebzMjyEioKJ8k1",
         "desired_uris": [
@@ -38786,8 +38786,107 @@
           "14": "GBCEL2500166"
         },
         "listing": {
+          "broadcast_end": "2026-11-27T18:00:00-0800",
+          "broadcast_start": "2026-11-27T17:00:00-0800",
+          "imported_at": "2026-11-28T15:18:54.011462332+00:00",
+          "last_updated": "2026-11-28 15:18 UTC",
           "name": "KALX - Short rave - 2026-11-27",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Jazzloungerz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e5a0b2c3eb779e5e8730d8f",
+              "name": "Obsession"
+            },
+            {
+              "artists": [
+                "Rory Phillips",
+                "L-Vis 1990"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a660d9c5310e193cb7e58444",
+              "name": "Silicon Island"
+            },
+            {
+              "artists": [
+                "Falle Nioke",
+                "Ghost Culture"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738953368248402fa60c9aa2f0",
+              "name": "Leywole"
+            },
+            {
+              "artists": [
+                "Bonobo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd6e0f2e911f3d04f576aba9",
+              "name": "Shokoufeh"
+            },
+            {
+              "artists": [
+                "Parra for Cuva"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3604c1e5405fed2787d03f6",
+              "name": "Selva Selva"
+            },
+            {
+              "artists": [
+                "Jamek Ortega"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c71f6aac9f264b9cf77918a",
+              "name": "Voices"
+            },
+            {
+              "artists": [
+                "Enzo Siffredi",
+                "Malek Mhedhbi",
+                "Chook TN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea7811d91618956143f0b286",
+              "name": "Allez Allez"
+            },
+            {
+              "artists": [
+                "Guedra Guedra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcff023fb128d5dba4b192ec",
+              "name": "Uggug"
+            },
+            {
+              "artists": [
+                "The Halluci Nation",
+                "Northern Voice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ba04a91e77009b87e02d67f",
+              "name": "Sisters"
+            },
+            {
+              "artists": [
+                "Bonobo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b7c6510aa1601ddda073fde",
+              "name": "Me and You"
+            },
+            {
+              "artists": [
+                "MPH",
+                "IRAH"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ad9ef75b57196521f4f775d",
+              "name": "Break Ya Neck"
+            },
+            {
+              "artists": [
+                "Dipha Barus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9149a9b7d049c0068db2a01",
+              "name": "TAKATAKA - Extended Mix"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23410789/Short-rave",
+          "station": "KALX",
+          "track_count": 14,
+          "url": "https://open.spotify.com/playlist/2v9NsosyebzMjyEioKJ8k1"
         }
       },
       "needs_reconciliation": false
