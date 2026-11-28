@@ -38277,7 +38277,7 @@
           "start_time": "2026-11-27T15:00:00-0800",
           "end_time": "2026-11-27T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "19PKDNRUrTtKmD9nbiSkN2",
         "desired_uris": [
@@ -38335,8 +38335,103 @@
           "25": "GBEWA2301539"
         },
         "listing": {
+          "broadcast_end": "2026-11-27T17:00:00-0800",
+          "broadcast_start": "2026-11-27T15:00:00-0800",
+          "imported_at": "2026-11-28T15:16:52.930067470+00:00",
+          "last_updated": "2026-11-28 15:16 UTC",
           "name": "KALX - .signs//wonders.038 - 2026-11-27",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Xingu Hill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd80b2e695b20e0a51005486",
+              "name": "Ziggurat Seven"
+            },
+            {
+              "artists": [
+                "COLA REN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b58be3cb2caedbff622c6a9",
+              "name": "What Remains"
+            },
+            {
+              "artists": [
+                "Flamclap"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ca2dc6e003574e998476965",
+              "name": "In The Pocket"
+            },
+            {
+              "artists": [
+                "Mexican Institute Of Sound",
+                "Meridian Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370ddaea002796dfe4d92e53a",
+              "name": "Danzón 8bits"
+            },
+            {
+              "artists": [
+                "Yello"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731173f40ae7be3816003709af",
+              "name": "The Race"
+            },
+            {
+              "artists": [
+                "Yelle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b0cda2ba2bc2c05d7b97534",
+              "name": "Je veux te voir"
+            },
+            {
+              "artists": [
+                "Amantes del Futuro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f1c8c5b059b92a9caf1c81f",
+              "name": "Hija de Calcuta"
+            },
+            {
+              "artists": [
+                "Buttechno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fccdaf82a9092c2927389ba9",
+              "name": "Yalta Digger"
+            },
+            {
+              "artists": [
+                "Sascha Funke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a30202f94f6df00d967acae7",
+              "name": "Quiet Please"
+            },
+            {
+              "artists": [
+                "Murcof",
+                "Sutekh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b085b0055bf304c2e670d74b",
+              "name": "Memoria (Sutekh's Trisagion Mix)"
+            },
+            {
+              "artists": [
+                "Okkervil River"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390e1ee59be4115aa71bd6fb1",
+              "name": "For Real"
+            },
+            {
+              "artists": [
+                "The Mountain Goats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735eee79fec3fc28ec12c16b19",
+              "name": "Last Gasp at Calama"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23410346/signs-wonders-038",
+          "station": "KALX",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/19PKDNRUrTtKmD9nbiSkN2"
         }
       },
       "needs_reconciliation": false
