@@ -37765,7 +37765,7 @@
           "start_time": "2026-11-27T07:00:00-0800",
           "end_time": "2026-11-27T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4aZav9CSvEMvRZRDjMWXHS",
         "desired_uris": [
@@ -37805,8 +37805,101 @@
           "17": "QT3FC2617359"
         },
         "listing": {
+          "broadcast_end": "2026-11-27T09:00:00-0800",
+          "broadcast_start": "2026-11-27T07:00:00-0800",
+          "imported_at": "2026-11-28T15:14:49.655215503+00:00",
+          "last_updated": "2026-11-28 15:14 UTC",
           "name": "KALX - FREEFORM - 2026-11-27",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Robert Rich"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319080e5f40f45e2338d142ee",
+              "name": "Bioelectric Plasma"
+            },
+            {
+              "artists": [
+                "Afrofuturistics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc250b71b612f2b9308b4669",
+              "name": "One Whole Song"
+            },
+            {
+              "artists": [
+                "Russ Anixter's Hippie Big Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d77629710b840c2aab2d85ce",
+              "name": "Heaven on Their Minds"
+            },
+            {
+              "artists": [
+                "Mary Gauthier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbbbba7922d1f04b74e6610a",
+              "name": "Heaven"
+            },
+            {
+              "artists": [
+                "Hour"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f65bc828123b1282f19bf93b",
+              "name": "Ghost Bridge"
+            },
+            {
+              "artists": [
+                "Red Spirit Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739bed524b3129f91f8ecbf6e1",
+              "name": "Echoes"
+            },
+            {
+              "artists": [
+                "Guy Carawan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273242b4fb7394c9e00d15955b2",
+              "name": "Ain't You Got a Right to the Tree of Life"
+            },
+            {
+              "artists": [
+                "Righteous Boy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7ab602b6f865d616724ffe3",
+              "name": "You Better Do Good"
+            },
+            {
+              "artists": [
+                "Air"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f4dc15877a3c43f611a2709",
+              "name": "Kelly Watch the Stars"
+            },
+            {
+              "artists": [
+                "The Stones Throw Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e67b1eec49b48fc4a210f9d6",
+              "name": "Rain of Earth"
+            },
+            {
+              "artists": [
+                "The Future Sound Of London"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737835bd661c291e80cf85fafc",
+              "name": "The Far Out Son Of Lung And The Ramblings Of A Madman"
+            },
+            {
+              "artists": [
+                "The Black Dog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e329336dea1aacb7058808d9",
+              "name": "The Wind Spirit"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23408583/FREEFORM",
+          "station": "KALX",
+          "track_count": 17,
+          "url": "https://open.spotify.com/playlist/4aZav9CSvEMvRZRDjMWXHS"
         }
       },
       "needs_reconciliation": false
