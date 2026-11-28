@@ -65182,7 +65182,7 @@
           "start_time": "2026-11-27T22:00:00-0800",
           "end_time": "2026-11-28T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7y9mndD6VqRFRMZCSFAvcc",
         "desired_uris": [
@@ -65266,8 +65266,118 @@
           "38": "USRC11200465"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T02:00:00-0800",
+          "broadcast_start": "2026-11-27T22:00:00-0800",
+          "imported_at": "2026-11-28T15:14:09.214996495+00:00",
+          "last_updated": "2026-11-28 15:14 UTC",
           "name": "KPOO - GHETTO GUMBO - 2026-11-27",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "FLY MAN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb4f6a51ffaf2acb6b1e03c8",
+              "name": "Classic Freestyle"
+            },
+            {
+              "artists": [
+                "Coi Leray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a978a5df241c77c3cfeb4b36",
+              "name": "Bops"
+            },
+            {
+              "artists": [
+                "Chen Lo",
+                "Isa Starr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec8b109bd8ae4e37a4c90de3",
+              "name": "Woman’s World"
+            },
+            {
+              "artists": [
+                "Diddy",
+                "City Girls",
+                "Fabolous"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730870f2c30c04cee130961de3",
+              "name": "Act Bad"
+            },
+            {
+              "artists": [
+                "Kendrick Lamar",
+                "Lefty Gunplay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2a0a166493a2bde5480a420",
+              "name": "tv off (feat. lefty gunplay)"
+            },
+            {
+              "artists": [
+                "Rick Ross",
+                "Meek Mill",
+                "DJ Khaled",
+                "Teyana Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273747be4faedb895ccabb01692",
+              "name": "Above The Law"
+            },
+            {
+              "artists": [
+                "Kendrick Lamar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e5e269471fe4a43a42e2f15",
+              "name": "squabble up"
+            },
+            {
+              "artists": [
+                "Tyga",
+                "YG",
+                "Lil Wayne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1215db6c84e3447b5e6d09d",
+              "name": "Brand New"
+            },
+            {
+              "artists": [
+                "David Banner",
+                "T.I.",
+                "Juicy J",
+                "Duke Deuce"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27351b30087705f5a9825dcade4",
+              "name": "Where You From?"
+            },
+            {
+              "artists": [
+                "C.M.L.",
+                "Philthy Rich"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375dba1d15a963885cf8f6672",
+              "name": "Bustdown Touchdown - Remix"
+            },
+            {
+              "artists": [
+                "Dee-1",
+                "Xzibit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edbdb162024cc69eb9926291",
+              "name": "Divine Intervention"
+            },
+            {
+              "artists": [
+                "Big Boi",
+                "George Clinton",
+                "Too $hort",
+                "Sam Chris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7fa3f7d0efb5f4254370aaa",
+              "name": "Fo Yo Sorrows"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23411951/GHETTO-GUMBO",
+          "station": "KPOO",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/7y9mndD6VqRFRMZCSFAvcc"
         }
       },
       "needs_reconciliation": false
