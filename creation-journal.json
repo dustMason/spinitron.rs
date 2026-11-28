@@ -38901,7 +38901,7 @@
           "start_time": "2026-11-27T20:00:00-0800",
           "end_time": "2026-11-27T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "63dHWKUi9MgUbb61cYE2EM",
         "desired_uris": [
@@ -38958,8 +38958,101 @@
           "27": "USRC11100748"
         },
         "listing": {
+          "broadcast_end": "2026-11-27T22:00:00-0800",
+          "broadcast_start": "2026-11-27T20:00:00-0800",
+          "imported_at": "2026-11-28T15:19:34.828516271+00:00",
+          "last_updated": "2026-11-28 15:19 UTC",
           "name": "KALX - Fanfare in the Garden - 2026-11-27",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Spacemoth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273caaa6dd8839deca760d28f43",
+              "name": "Internet Fantasy"
+            },
+            {
+              "artists": [
+                "Soup Activists"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357f7409cfe71fd8170a40d6d",
+              "name": "Chateau Kids"
+            },
+            {
+              "artists": [
+                "The Hollies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfba6d7e501a0f778ac53921",
+              "name": "It's You"
+            },
+            {
+              "artists": [
+                "Personal and the Pizzas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736df2672cce1c860569c18e2e",
+              "name": "I Ain't Takin' You Out"
+            },
+            {
+              "artists": [
+                "Party Time Kids Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b08796c402beb366314a44cc",
+              "name": "Whoomp! There It Is"
+            },
+            {
+              "artists": [
+                "Lau Ro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303257114b4009621243355ad",
+              "name": "Mito do Fim 2"
+            },
+            {
+              "artists": [
+                "Leyla McCalla"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3aba78d5e76d40ca0656113",
+              "name": "Heart of Gold"
+            },
+            {
+              "artists": [
+                "Rose Mercie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b2caed11652a330c983ab32",
+              "name": "La douceur"
+            },
+            {
+              "artists": [
+                "First Day Back"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395be210d3b58d0796e577798",
+              "name": "Us"
+            },
+            {
+              "artists": [
+                "Sarge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e841c4ef0cee4cd76d0a0e66",
+              "name": "Beguiling"
+            },
+            {
+              "artists": [
+                "The Catburgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d381bc7e70b4db753b197f5",
+              "name": "The First Day of Spring"
+            },
+            {
+              "artists": [
+                "Touch Girl Apple Blossom"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397a853e12dc1e00c82e2fe5a",
+              "name": "Dustin's Song"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23411429/Fanfare-in-the-Garden",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/63dHWKUi9MgUbb61cYE2EM"
         }
       },
       "needs_reconciliation": false
