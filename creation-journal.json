@@ -39232,7 +39232,7 @@
           "start_time": "2026-11-28T02:00:00-0800",
           "end_time": "2026-11-28T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4380zBDlVdA1SEmn5x2DCw",
         "desired_uris": [
@@ -39322,8 +39322,101 @@
           "41": "GBHCD0902014"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T06:00:00-0800",
+          "broadcast_start": "2026-11-28T02:00:00-0800",
+          "imported_at": "2026-11-28T15:20:56.591289226+00:00",
+          "last_updated": "2026-11-28 15:20 UTC",
           "name": "KALX - OVERNIGHTS - 2026-11-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Savage Republic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367c5086177a30fdfdb879426",
+              "name": "Snakedance - Live"
+            },
+            {
+              "artists": [
+                "Wire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d4fa4d408fbab67d5a0c9b3",
+              "name": "Practice Makes Perfect"
+            },
+            {
+              "artists": [
+                "Siouxsie and the Banshees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398a9b4da7c5cdf6210c36258",
+              "name": "Belladonna"
+            },
+            {
+              "artists": [
+                "The Glove"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e2c63ba42540e5a0246a784",
+              "name": "Like An Animal - Remastered"
+            },
+            {
+              "artists": [
+                "Suitor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273971a27966cccc12eac0efc7c",
+              "name": "Still Life"
+            },
+            {
+              "artists": [
+                "Red Temple Spirits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331ce1a6a04aa916c6e8d482a",
+              "name": "Exorcism / Waiting for the Sun"
+            },
+            {
+              "artists": [
+                "The Cramps"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317bc369a66a3001838fbf524",
+              "name": "Garbage Man"
+            },
+            {
+              "artists": [
+                "Motörhead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734cfe8e31bdd7186fe41f84db",
+              "name": "Train Kept A-Rollin'"
+            },
+            {
+              "artists": [
+                "The Holy Kiss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7d92cd9458bb4ac54095c16",
+              "name": "Go Head N Count Em"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333fb5db961f7e9e4a6bb919d",
+              "name": "Still Dreaming"
+            },
+            {
+              "artists": [
+                "Fifty Foot Hose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d72919fe4ca7bc4a4b7a8b80",
+              "name": "Bad Trip - Alternative Version"
+            },
+            {
+              "artists": [
+                "Abronia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739af105cf7a549226d9efb25c",
+              "name": "New Imposition"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23412724/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/4380zBDlVdA1SEmn5x2DCw"
         }
       },
       "needs_reconciliation": false
