@@ -64527,6 +64527,43 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23409842": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23409842,
+          "title": "La Verdad Musical (The Musical Truth)",
+          "url": "https://spinitron.com/KPOO/pl/23409842/La-Verdad-Musical-The-Musical-Truth",
+          "start_time": "2026-11-27T12:00:00-0800",
+          "end_time": "2026-11-27T15:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:7q2vmagEGsUphpcOoPSpnQ",
+          "spotify:track:38TXGZ4G7c9jBCBrwV1OrB",
+          "spotify:track:2ZSO65g1JGMNiyftPfXO7w",
+          "spotify:track:4cdqHVp6GhPSxcqJGRVsYZ",
+          "spotify:track:0d2qta4WaYv5x7idIIVxPq",
+          "spotify:track:6piBE5O7GTD3TFCwBxjbP3",
+          "spotify:track:4txomw95FOSeXJxBpsfLD4"
+        ],
+        "source_isrcs": {
+          "1": "USUL19900214",
+          "2": "USUM70605050",
+          "3": "USUYG1464958",
+          "4": "USDBB0607404",
+          "5": "TCAGT2308783",
+          "6": "USCP70304001",
+          "7": "USHM80663260"
+        },
+        "listing": {
+          "name": "KPOO - La Verdad Musical (The Musical Truth) - 2026-11-27",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
