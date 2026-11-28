@@ -39431,7 +39431,7 @@
           "start_time": "2026-11-28T06:00:00-0800",
           "end_time": "2026-11-28T06:15:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "55tyrNTmNTInB57BtHtjJq",
         "desired_uris": [
@@ -39469,8 +39469,103 @@
           "15": "USEE19400159"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T06:15:00-0800",
+          "broadcast_start": "2026-11-28T06:00:00-0800",
+          "imported_at": "2026-11-28T15:21:37.316980564+00:00",
+          "last_updated": "2026-11-28 15:21 UTC",
           "name": "KALX - show 8 - 2026-11-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Bernard Herrmann",
+                "Dave Blume"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ceb10ceef56846ba1282d15",
+              "name": "Theme from Taxi Driver - Reprise"
+            },
+            {
+              "artists": [
+                "Uni Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392d0992f9f8a7e0c990cb04a",
+              "name": "Abra"
+            },
+            {
+              "artists": [
+                "Tricky",
+                "Mitch Sanders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ae113fbf0d01a94511ec4f0",
+              "name": "I'm Yours"
+            },
+            {
+              "artists": [
+                "Puerto Plata"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273096c72776b9903adeca066db",
+              "name": "De que te vale"
+            },
+            {
+              "artists": [
+                "Masayoshi Takanaka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733174a9f789d91a20d3ef14aa",
+              "name": "FUNKEE MAH－CHAN"
+            },
+            {
+              "artists": [
+                "Antibalas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb682f632878f11595ec63f9",
+              "name": "The Rat Catcher"
+            },
+            {
+              "artists": [
+                "SEATBELTS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e90a54d6e31d9ff3f1d566fa",
+              "name": "Rush"
+            },
+            {
+              "artists": [
+                "Visible Cloaks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2d419750ae6691b9a6b7301",
+              "name": "Telescoping"
+            },
+            {
+              "artists": [
+                "Lolina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374ec39c2eb247822c199984f",
+              "name": "Welcome To The Drift Of What's Already Begun"
+            },
+            {
+              "artists": [
+                "UNDERGROUND SPIRITUAL GAME"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370a25ed08c83dc256bfe0b10",
+              "name": "Hella's Room"
+            },
+            {
+              "artists": [
+                "Semiratruth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273266e3ff47090ffec38f2781d",
+              "name": "bitch!"
+            },
+            {
+              "artists": [
+                "Fela Kuti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a59b1e883ba7d1fff096e44f",
+              "name": "Lady"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23413317/show-8",
+          "station": "KALX",
+          "track_count": 15,
+          "url": "https://open.spotify.com/playlist/55tyrNTmNTInB57BtHtjJq"
         }
       },
       "needs_reconciliation": false
