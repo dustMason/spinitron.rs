@@ -38085,7 +38085,7 @@
           "start_time": "2026-11-27T12:00:00-0800",
           "end_time": "2026-11-27T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2JAyHwzAP9zHgtT6JHbsBo",
         "desired_uris": [
@@ -38166,8 +38166,103 @@
           "37": "QM7282600141"
         },
         "listing": {
+          "broadcast_end": "2026-11-27T15:00:00-0800",
+          "broadcast_start": "2026-11-27T12:00:00-0800",
+          "imported_at": "2026-11-28T15:16:12.400146698+00:00",
+          "last_updated": "2026-11-28 15:16 UTC",
           "name": "KALX - Last of The Independents - 2026-11-27",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Bill Orcutt",
+                "Mabe Fratti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378b9a524f5f90f84c5abffbf",
+              "name": "El inicio es cuestión de suerte"
+            },
+            {
+              "artists": [
+                "Squirrel Flower"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389fe56851f5d68e971126056",
+              "name": "Not Me"
+            },
+            {
+              "artists": [
+                "Angela Autumn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b85760c1bed1bea6c5fc6d4",
+              "name": "Mountain Stream"
+            },
+            {
+              "artists": [
+                "Neil Young",
+                "Crazy Horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273adc7646ec2dc90fc12477818",
+              "name": "Cortez the Killer - 2016 Remaster"
+            },
+            {
+              "artists": [
+                "Maya De Vitry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273457027da3e398d1dae28a0ee",
+              "name": "Bread for the Circus"
+            },
+            {
+              "artists": [
+                "Kevin Morby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273470e488aa6f4be979eefc329",
+              "name": "Javelin"
+            },
+            {
+              "artists": [
+                "Eli \"Paperboy\" Reed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f646e6a5119e8e917d269d3",
+              "name": "Every Once in a While"
+            },
+            {
+              "artists": [
+                "Clarence Carter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e064d2667b354bd56691389",
+              "name": "Patches"
+            },
+            {
+              "artists": [
+                "Spooky Tooth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c2729e178250c2e35a30f42",
+              "name": "Love Is Real"
+            },
+            {
+              "artists": [
+                "Larkin Poe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a28bdd21d8c534f76f312ecb",
+              "name": "Nowhere Fast"
+            },
+            {
+              "artists": [
+                "The Linda Lindas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310fb1010838a88051010df10",
+              "name": "Helado de Limón"
+            },
+            {
+              "artists": [
+                "The Animeros"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320691f284c83eb2510348784",
+              "name": "El Caminante"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23409730/Last-of-The-Independents",
+          "station": "KALX",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/2JAyHwzAP9zHgtT6JHbsBo"
         }
       },
       "needs_reconciliation": false
