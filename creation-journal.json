@@ -63657,7 +63657,7 @@
           "start_time": "2026-11-27T09:00:00-0800",
           "end_time": "2026-11-27T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0U0Lz2jk9UnAkKgB1BUBhs",
         "desired_uris": [
@@ -63703,8 +63703,110 @@
           "22": "ES6601401198"
         },
         "listing": {
+          "broadcast_end": "2026-11-27T12:00:00-0800",
+          "broadcast_start": "2026-11-27T09:00:00-0800",
+          "imported_at": "2026-11-28T15:10:04.651628364+00:00",
+          "last_updated": "2026-11-28 15:10 UTC",
           "name": "KPOO - Cuba Canta - 2026-11-27",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Cuarteto Caney",
+                "Rafael Audinot"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273607bedf55f2ec580c07f4b6a",
+              "name": "Los Hijos de Buda"
+            },
+            {
+              "artists": [
+                "Cuarteto Caney",
+                "Panchito"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273607bedf55f2ec580c07f4b6a",
+              "name": "Paran Pan Pin"
+            },
+            {
+              "artists": [
+                "David Santos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f27cfade20964307904a86d3",
+              "name": "Así Es la Humanidad"
+            },
+            {
+              "artists": [
+                "Daniel Santos",
+                "Domingo Vargas",
+                "Alfonsin Quintana",
+                "Conjunto Jóvenes del Cayo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5cf355efbf64fe5c778ee81",
+              "name": "Así Es la Humanidad - Guaracha"
+            },
+            {
+              "artists": [
+                "Chano Pozo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ba3548dd37b31697ae9e984",
+              "name": "Guagüina Yerabo"
+            },
+            {
+              "artists": [
+                "Miguelito Valdés",
+                "Rene Hernandez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b8e7a7ccbb1f75ec1d3c5ad",
+              "name": "Guaguina Yerabo"
+            },
+            {
+              "artists": [
+                "Gary Combs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d354ef03c7396d999813b2cf",
+              "name": "Slinky Steppin'"
+            },
+            {
+              "artists": [
+                "Tito Puente"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308af7ab6ca7e13bed5795445",
+              "name": "Tito On Timbales"
+            },
+            {
+              "artists": [
+                "Cheo Feliciano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ff5660cc51a30dacbcfb41b",
+              "name": "No Vuelvo Más - Remastered 2026"
+            },
+            {
+              "artists": [
+                "Cheo Feliciano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ff5660cc51a30dacbcfb41b",
+              "name": "No Vuelvo Más - Remastered 2026"
+            },
+            {
+              "artists": [
+                "Papo Lucca",
+                "Ismael Quintana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737fdb4ac4cc9ac99eecd21bb4",
+              "name": "Vamos / Háblame Ahora"
+            },
+            {
+              "artists": [
+                "Héctor Lavoe",
+                "Willie Colón",
+                "Yomo Toro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd32181141de9127ef2a781d",
+              "name": "Cantemos"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23406038/Cuba-Canta",
+          "station": "KPOO",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/0U0Lz2jk9UnAkKgB1BUBhs"
         }
       },
       "needs_reconciliation": false
