@@ -37914,7 +37914,7 @@
           "start_time": "2026-11-27T09:00:00-0800",
           "end_time": "2026-11-27T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3fBO3NhjU1nAV5fLsVdTIN",
         "desired_uris": [
@@ -37975,8 +37975,102 @@
           "27": "GBE8H2680001"
         },
         "listing": {
+          "broadcast_end": "2026-11-27T12:00:00-0800",
+          "broadcast_start": "2026-11-27T09:00:00-0800",
+          "imported_at": "2026-11-28T15:15:31.813488605+00:00",
+          "last_updated": "2026-11-28 15:15 UTC",
           "name": "KALX - All Donuts Are Tasty - 2026-11-27",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Rodion G.A."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9c54a972ee7a4935f65cb39",
+              "name": "Cantec Fulger"
+            },
+            {
+              "artists": [
+                "Gulshan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273351a0b37d310e27beb044725",
+              "name": "Hey, Sanam!"
+            },
+            {
+              "artists": [
+                "Ziad Rahbani"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ebd0bec1546dabd86654610f",
+              "name": "Ana Moush Kafer - 2008 Remastered"
+            },
+            {
+              "artists": [
+                "Aziz Balouch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273847554beea9bf55bfce41bfc",
+              "name": "Fandangos"
+            },
+            {
+              "artists": [
+                "Bambino"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273876ad3cd94c148d86953a569",
+              "name": "La Pared - Remasterizado"
+            },
+            {
+              "artists": [
+                "La Niña De La Puebla",
+                "Luis Yance"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d081073f48cbb858290eec5",
+              "name": "Tinieblas (Milonga)"
+            },
+            {
+              "artists": [
+                "Ennio Morricone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9e5f503660bfe643afd7ef6",
+              "name": "La Resa Dei Conti: La Resa"
+            },
+            {
+              "artists": [
+                "Orville Peck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273471d881744ac34ebe4eb7636",
+              "name": "Dead of Night"
+            },
+            {
+              "artists": [
+                "The Highwomen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273403439a0821c1ae961f85878",
+              "name": "Highwomen"
+            },
+            {
+              "artists": [
+                "Richard Thompson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4d507b75e9e2bd01ac1341a",
+              "name": "She Burns It All"
+            },
+            {
+              "artists": [
+                "Allan Bryant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327902849a0135d06b671ab0e",
+              "name": "Whirling Take-Off"
+            },
+            {
+              "artists": [
+                "CAN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d5dc756b56a98096d81550f",
+              "name": "Millionenspiel"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23409191/All-Donuts-Are-Tasty",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/3fBO3NhjU1nAV5fLsVdTIN"
         }
       },
       "needs_reconciliation": false
