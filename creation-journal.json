@@ -64729,7 +64729,7 @@
           "start_time": "2026-11-27T15:00:00-0800",
           "end_time": "2026-11-27T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2qlstEf1ZbYbDJ85SSUN23",
         "desired_uris": [
@@ -64809,8 +64809,102 @@
           "36": "USEM39100219"
         },
         "listing": {
+          "broadcast_end": "2026-11-27T17:30:00-0800",
+          "broadcast_start": "2026-11-27T15:00:00-0800",
+          "imported_at": "2026-11-28T15:12:06.095661195+00:00",
+          "last_updated": "2026-11-28 15:12 UTC",
           "name": "KPOO - Living For the Weekend - 2026-11-27",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Enchanters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317006ffa1b5c768c8910ee6e",
+              "name": "I Wanna Thank You"
+            },
+            {
+              "artists": [
+                "The Flamingos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fba957f526936b65714b0ef6",
+              "name": "I Only Have Eyes for You"
+            },
+            {
+              "artists": [
+                "Doris Day",
+                "The Sentimental Pops Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273826523d938197e07b63a702b",
+              "name": "Just You Just Me"
+            },
+            {
+              "artists": [
+                "The Penguins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392cc902ee2ae8f881c8a7c0e",
+              "name": "Earth Angel"
+            },
+            {
+              "artists": [
+                "The Spaniels"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae880624c89599c6ce6ace35",
+              "name": "Baby, It's You"
+            },
+            {
+              "artists": [
+                "The Bobbettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5e32835fb51879c6e0aaadc",
+              "name": "Mr. Lee"
+            },
+            {
+              "artists": [
+                "Eugene Church"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737282b74cfdf32e0a8458956a",
+              "name": "Pretty Girls Everywhere"
+            },
+            {
+              "artists": [
+                "Sam Cooke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ae06030ae3a8dd0d3cc25ae",
+              "name": "Everybody Loves to Cha Cha Cha"
+            },
+            {
+              "artists": [
+                "Jackie Wilson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738dc547bd19cc9f357f26a086",
+              "name": "Lonely Teardrops"
+            },
+            {
+              "artists": [
+                "The O'Jays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e6c680adf202206ff644ee7",
+              "name": "Livin' for the Weekend"
+            },
+            {
+              "artists": [
+                "The Cadillacs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f876efe407104e58aa031529",
+              "name": "Speedo"
+            },
+            {
+              "artists": [
+                "LaVern Baker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d6b4a5e6e5ebe8981d07b74",
+              "name": "Tweedlee Dee"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23410481/Living-For-the-Weekend",
+          "station": "KPOO",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/2qlstEf1ZbYbDJ85SSUN23"
         }
       },
       "needs_reconciliation": false
