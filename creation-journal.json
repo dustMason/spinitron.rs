@@ -1359,7 +1359,7 @@
           "start_time": "2026-11-28T00:00:00-0800",
           "end_time": "2026-11-28T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0LPFcO9JUEBT40PRlcTVr9",
         "desired_uris": [
@@ -1411,8 +1411,101 @@
           "22": "USA3T0904001"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T02:00:00-0800",
+          "broadcast_start": "2026-11-28T00:00:00-0800",
+          "imported_at": "2026-11-28T15:17:33.501584083+00:00",
+          "last_updated": "2026-11-28 15:17 UTC",
           "name": "KALX - series of dreams - 2026-11-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Traffic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335f303dac15ef3f9d3a48d00",
+              "name": "The Low Spark Of High-Heeled Boys"
+            },
+            {
+              "artists": [
+                "Elanor Moss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d76339289f137c23fd7bb2c8",
+              "name": "Improvisation"
+            },
+            {
+              "artists": [
+                "Agnes Obel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c34bf09fe2f2369180efd46",
+              "name": "Tangerine"
+            },
+            {
+              "artists": [
+                "Mama's Broke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273695c63e04132e57af553b6c1",
+              "name": "Heaven"
+            },
+            {
+              "artists": [
+                "Leonard Cohen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736600bff483d857abea864e19",
+              "name": "If It Be Your Will - Live in Austin, 1988"
+            },
+            {
+              "artists": [
+                "Mavis Staples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306f66604593294e5c831fa9c",
+              "name": "Sad and Beautiful World"
+            },
+            {
+              "artists": [
+                "Patti Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc48bc8cc966f0d0c3298e51",
+              "name": "Grateful"
+            },
+            {
+              "artists": [
+                "Maisy Owen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c086e300d16769752e8e3d17",
+              "name": "Dark on a Sunny Day"
+            },
+            {
+              "artists": [
+                "Sidney Bechet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273709061bdead7ee1b29918f70",
+              "name": "All Of Me"
+            },
+            {
+              "artists": [
+                "Sarah Vaughan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bc42f3bfb5b7cfe28fbee25",
+              "name": "Black Coffee"
+            },
+            {
+              "artists": [
+                "Miles Davis Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7b074cbe12f0390464f742b",
+              "name": "Blue Haze"
+            },
+            {
+              "artists": [
+                "Parchman Prison Prayer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f220be92cdfd030649fb474",
+              "name": "Parchman Prison Blues"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23265826/series-of-dreams",
+          "station": "KALX",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/0LPFcO9JUEBT40PRlcTVr9"
         }
       },
       "needs_reconciliation": false
