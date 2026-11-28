@@ -64635,7 +64635,7 @@
           "start_time": "2026-11-27T12:00:00-0800",
           "end_time": "2026-11-27T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2Qg0zIYrqDS5MWgW1E68TS",
         "desired_uris": [
@@ -64655,8 +64655,66 @@
           "6": "JPS801953891"
         },
         "listing": {
+          "broadcast_end": "2026-11-27T15:00:00-0800",
+          "broadcast_start": "2026-11-27T12:00:00-0800",
+          "imported_at": "2026-11-28T15:11:25.306082632+00:00",
+          "last_updated": "2026-11-28 15:11 UTC",
           "name": "KPOO - La Verdad Musical (The Musical Truth) - 2026-11-27 12:00pm -0800 [KPOO:23409888]",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Jim Pepper",
+                "Amina Claudine Myers",
+                "Anthony Cox",
+                "Leopoldo Fleming"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f80190344dc1303fb569726e",
+              "name": "Witchi Tai To - Live"
+            },
+            {
+              "artists": [
+                "Gordon Lee Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273411ab4a41750214b85b17bab",
+              "name": "3/4 Gemini"
+            },
+            {
+              "artists": [
+                "Jim Pepper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a86ecc2b10cf15db8732e80",
+              "name": "Marchant Le Chemin"
+            },
+            {
+              "artists": [
+                "Peter Walker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad97b9a11643c2ca73ee870a",
+              "name": "Second Song"
+            },
+            {
+              "artists": [
+                "Jim Pepper",
+                "Amina Claudine Myers",
+                "Anthony Cox",
+                "Leopoldo Fleming"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f80190344dc1303fb569726e",
+              "name": "African Blues - Live"
+            },
+            {
+              "artists": [
+                "Marty Cook Group",
+                "Jim Pepper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340484126e4b655bc57ff7dd5",
+              "name": "Comin' to Git You - A Homage to Mr. D.C. - Live"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23409888/La-Verdad-Musical-The-Musical-Truth",
+          "station": "KPOO",
+          "track_count": 6,
+          "url": "https://open.spotify.com/playlist/2Qg0zIYrqDS5MWgW1E68TS"
         }
       },
       "needs_reconciliation": false
