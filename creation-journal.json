@@ -64919,7 +64919,7 @@
           "start_time": "2026-11-27T17:30:00-0800",
           "end_time": "2026-11-27T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6ngeYeXy5N8eo7P4MmrFV5",
         "desired_uris": [
@@ -64935,8 +64935,45 @@
           "4": "US2HK0914203"
         },
         "listing": {
+          "broadcast_end": "2026-11-27T18:00:00-0800",
+          "broadcast_start": "2026-11-27T17:30:00-0800",
+          "imported_at": "2026-11-28T15:12:46.278493746+00:00",
+          "last_updated": "2026-11-28 15:12 UTC",
           "name": "KPOO - KPOO Community News - 2026-11-27",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e51ac1eddb97803c1b4e552f",
+              "name": "(I Know) I'm Losing You"
+            },
+            {
+              "artists": [
+                "Four Tops"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273971b79516ba1b14bfc327ab6",
+              "name": "I'll Turn To Stone - Single Version / Mono"
+            },
+            {
+              "artists": [
+                "Four Tops"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0fa62ae53b2aeae3766f13d",
+              "name": "I Can't Help Myself (Sugar Pie, Honey Bunch)"
+            },
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273400cef779a4cd24ebe742e9c",
+              "name": "I'm Still in Love with You"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23410988/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 4,
+          "url": "https://open.spotify.com/playlist/6ngeYeXy5N8eo7P4MmrFV5"
         }
       },
       "needs_reconciliation": false
