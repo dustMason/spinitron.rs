@@ -68677,7 +68677,7 @@
           "start_time": "2026-11-28T02:00:00-0800",
           "end_time": "2026-11-28T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5NIlhf4oR74jhhju6EPmG8",
         "desired_uris": [
@@ -68822,8 +68822,106 @@
           "69": "USMO10300399"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T08:00:00-0800",
+          "broadcast_start": "2026-11-28T02:00:00-0800",
+          "imported_at": "2026-11-29T15:20:02.034712294+00:00",
+          "last_updated": "2026-11-29 15:20 UTC",
           "name": "KPOO - All Night After Hours Show - 2026-11-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Kid Ink",
+                "Tyga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8d9263f7af76538827b7afd",
+              "name": "Iz U Down (feat. Tyga)"
+            },
+            {
+              "artists": [
+                "K CAMP",
+                "B.o.B"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b11df630caf22c5fa64914da",
+              "name": "Turn Up The Night"
+            },
+            {
+              "artists": [
+                "Ty Dolla $ign",
+                "Trey Songz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397a99e45e0ea74799179aab3",
+              "name": "Know Ya (feat. Trey Songz)"
+            },
+            {
+              "artists": [
+                "Keyshia Cole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7d1cb602d3c5deffb898664",
+              "name": "Brand New"
+            },
+            {
+              "artists": [
+                "Tank"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e515868a8eea5c553373c34d",
+              "name": "Next Breath"
+            },
+            {
+              "artists": [
+                "Tamar Braxton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737486d6cad489c5e3c77a0f67",
+              "name": "One on One Fun"
+            },
+            {
+              "artists": [
+                "THE-DREAM",
+                "Pharrell Williams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd192822c0cb4cfb81396584",
+              "name": "Real"
+            },
+            {
+              "artists": [
+                "Avant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b8168e4517632ab98ca545f",
+              "name": "Special"
+            },
+            {
+              "artists": [
+                "Beyoncé",
+                "Jack White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5fe5b5e90416b67a27031e0",
+              "name": "Don't Hurt Yourself (feat. Jack White)"
+            },
+            {
+              "artists": [
+                "SWV"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5e60c86d0e2ef3050a38395",
+              "name": "What We Gon' Do"
+            },
+            {
+              "artists": [
+                "The Weeknd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273339ae2bad3831721802bbd3e",
+              "name": "The Town"
+            },
+            {
+              "artists": [
+                "Kevin McCall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a77384f075f33cee8bba4f4",
+              "name": "SANG TO HER"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23412662/All-Night-After-Hours-Show",
+          "station": "KPOO",
+          "track_count": 69,
+          "url": "https://open.spotify.com/playlist/5NIlhf4oR74jhhju6EPmG8"
         }
       },
       "needs_reconciliation": false
