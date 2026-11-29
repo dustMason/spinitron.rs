@@ -69666,7 +69666,7 @@
           "start_time": "2026-11-28T19:00:00-0800",
           "end_time": "2026-11-28T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3blOPn2u5OhuyRobCOnPzI",
         "desired_uris": [
@@ -69762,8 +69762,107 @@
           "44": "USUYG1300541"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T22:00:00-0800",
+          "broadcast_start": "2026-11-28T19:00:00-0800",
+          "imported_at": "2026-11-29T15:24:07.429305630+00:00",
+          "last_updated": "2026-11-29 15:24 UTC",
           "name": "KPOO - THE SOUL OF R&B - 2026-11-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Tamika Scott",
+                "Q Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341897c183254245918f0dfe1",
+              "name": "All Of Me"
+            },
+            {
+              "artists": [
+                "Ella Mai"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccdb62638c861d1e7ce30905",
+              "name": "Might Just"
+            },
+            {
+              "artists": [
+                "Kelly Rowland",
+                "Method Man",
+                "Plies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735469b9492b60a78254a8ba5c",
+              "name": "Complicated - From The Original Motion Picture \"Relationship Goals\""
+            },
+            {
+              "artists": [
+                "Shaggy",
+                "Robin Thicke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273440c30555ce84f53dcb198c4",
+              "name": "Looking Lovely (feat. Robin Thicke)"
+            },
+            {
+              "artists": [
+                "Victoria Monét",
+                "Bryson Tiller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349de8c07932e278face3564d",
+              "name": "We Might Even Be Falling In Love (Duet)"
+            },
+            {
+              "artists": [
+                "Lizzen",
+                "4Fargo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff0016c4d2451f53e76be9bc",
+              "name": "I Deserve Better - Remix"
+            },
+            {
+              "artists": [
+                "Asaiowé"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb8db32b6dd558880aa6cf7f",
+              "name": "Feel Good"
+            },
+            {
+              "artists": [
+                "Mario"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377f93d2af43ebdc908cf8849",
+              "name": "Keep Going (Aaaaahhhhh)"
+            },
+            {
+              "artists": [
+                "Kehlani"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378394761781d70751fc8d931",
+              "name": "Gangsta"
+            },
+            {
+              "artists": [
+                "SWV"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c9d733e809545af8f217481",
+              "name": "On & On"
+            },
+            {
+              "artists": [
+                "October London"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273600691de15207e0e42c52837",
+              "name": "Make Me Wanna"
+            },
+            {
+              "artists": [
+                "Keke Palmer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec318f28ba7203d82d5ad228",
+              "name": "Exposed"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23416209/THE-SOUL-OF-R-B",
+          "station": "KPOO",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/3blOPn2u5OhuyRobCOnPzI"
         }
       },
       "needs_reconciliation": false
