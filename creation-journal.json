@@ -40090,7 +40090,7 @@
           "start_time": "2026-11-28T12:00:00-0800",
           "end_time": "2026-11-28T13:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7h2D2cE1buVzW1QW73v4LM",
         "desired_uris": [
@@ -40116,8 +40116,82 @@
           "9": "QMFD42600001"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T13:00:00-0800",
+          "broadcast_start": "2026-11-28T12:00:00-0800",
+          "imported_at": "2026-11-29T15:15:01.426845316+00:00",
+          "last_updated": "2026-11-29 15:15 UTC",
           "name": "KALX - WHUHS - 2026-11-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Felicia Atkinson",
+                "Christina Vantzou"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f47b2cbda0f690a5cc74baac",
+              "name": "Film Still / The Sea"
+            },
+            {
+              "artists": [
+                "Sarah Davachi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273633eec77538dc204a829a0c1",
+              "name": "The Second Tuning"
+            },
+            {
+              "artists": [
+                "Agnes Obel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c34bf09fe2f2369180efd46",
+              "name": "Blood so Red"
+            },
+            {
+              "artists": [
+                "Ane Brun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7382796b4ab3a7991d0c0dc",
+              "name": "Reevaluating You"
+            },
+            {
+              "artists": [
+                "Kristin Hersh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739393ff5495048605ce1daee6",
+              "name": "Samson"
+            },
+            {
+              "artists": [
+                "Allison De Groot",
+                "Rich Ruth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eb0c9068659226f8e9e0fec",
+              "name": "Distance From Then"
+            },
+            {
+              "artists": [
+                "Mary Gauthier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352698f2879a8f4cf52b2a138",
+              "name": "Reckoning"
+            },
+            {
+              "artists": [
+                "Rhiannon Giddens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273761c1892de7bd7c94b987eac",
+              "name": "Angel Fire Rise"
+            },
+            {
+              "artists": [
+                "Biita Houdei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da0deccabc0a88b333f50a70",
+              "name": "The Ground Here"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23414593/WHUHS",
+          "station": "KALX",
+          "track_count": 9,
+          "url": "https://open.spotify.com/playlist/7h2D2cE1buVzW1QW73v4LM"
         }
       },
       "needs_reconciliation": false
