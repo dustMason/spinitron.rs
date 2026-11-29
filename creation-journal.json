@@ -70187,7 +70187,7 @@
           "start_time": "2026-11-29T02:00:00-0800",
           "end_time": "2026-11-29T05:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "01dcDmf5MiWGWixIPgsICG",
         "desired_uris": [
@@ -70217,8 +70217,97 @@
           "11": "USCMG9700059"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T05:00:00-0800",
+          "broadcast_start": "2026-11-29T02:00:00-0800",
+          "imported_at": "2026-11-29T15:26:08.691536723+00:00",
+          "last_updated": "2026-11-29 15:26 UTC",
           "name": "KPOO - BLUES TIL SUNRISE - 2026-11-29",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Mariah Carey",
+                "The Clark Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738923b2fb0074a7a01ce01571",
+              "name": "Jesus I Do (feat. The Clark Sisters)"
+            },
+            {
+              "artists": [
+                "SBTRKT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732db7e04e3e5e89a0cfcf6226",
+              "name": "Heatwave"
+            },
+            {
+              "artists": [
+                "Daryle Chinn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322d4053a4ca4f4a06d89e5f7",
+              "name": "My Summer Love"
+            },
+            {
+              "artists": [
+                "King Curtis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efbcf894a88936f4efa3c25b",
+              "name": "Dynamite at Midnight"
+            },
+            {
+              "artists": [
+                "Irma Thomas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377bdf6b2a1742cee582001b0",
+              "name": "I Needed Somebody - Live At Slim's, San Francisco, CA / 8-30-1990 & 8-31-1990"
+            },
+            {
+              "artists": [
+                "Etta James",
+                "Eddie \"Cleanhead\" Vinson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27330e9bea9524eab1c81f81678",
+              "name": "I Just Wanna Make Love To You - Live At Marla's Memory Lane Supper Club, Los Angeles, CA / May 30-31, 1986"
+            },
+            {
+              "artists": [
+                "Johnnie Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734025cb23cf8790782ca5ed44",
+              "name": "Doing My Own Thing (Pt. 1)"
+            },
+            {
+              "artists": [
+                "Pops Staples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273650ea8de982c95551da4958a",
+              "name": "Tryin' Time"
+            },
+            {
+              "artists": [
+                "Nina Simone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735aed4cd3d8d8e57d63af2d81",
+              "name": "Work Song"
+            },
+            {
+              "artists": [
+                "Lou Rawls",
+                "Les McCann Ltd."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b72c58084acdb7132bd9989",
+              "name": "(They Call It) Stormy Monday"
+            },
+            {
+              "artists": [
+                "B. Chase Williams & Shabach"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319f80d6450b8b7e25214506f",
+              "name": "Give It Up"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23417512/BLUES-TIL-SUNRISE",
+          "station": "KPOO",
+          "track_count": 11,
+          "url": "https://open.spotify.com/playlist/01dcDmf5MiWGWixIPgsICG"
         }
       },
       "needs_reconciliation": false
