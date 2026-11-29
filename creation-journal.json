@@ -40679,7 +40679,7 @@
           "start_time": "2026-11-29T00:00:00-0800",
           "end_time": "2026-11-29T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "48VW1EvY8kb2bsnYlDVAZh",
         "desired_uris": [
@@ -40740,8 +40740,102 @@
           "26": "USSUB2647702"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T02:00:00-0800",
+          "broadcast_start": "2026-11-29T00:00:00-0800",
+          "imported_at": "2026-11-29T15:18:38.545707117+00:00",
+          "last_updated": "2026-11-29 15:18 UTC",
           "name": "KALX - FREEFORM - 2026-11-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Robyn Hitchcock & The Egyptians"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac035c1eae65b9830933bc1e",
+              "name": "Tropical Flesh Mandala"
+            },
+            {
+              "artists": [
+                "Spacemoth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f16deafa49a5f076c6001cd",
+              "name": "Do We Exist?"
+            },
+            {
+              "artists": [
+                "Cornershop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273092dea6868d91438b5e05688",
+              "name": "Sleep on the Left Side"
+            },
+            {
+              "artists": [
+                "Pierre Henry",
+                "Michel Colombier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edabace50a593d5e6711170a",
+              "name": "Messe pour le temps présent: II. Psyché rock"
+            },
+            {
+              "artists": [
+                "Cornelius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273869f7cf031b24df4dbb1f778",
+              "name": "New Music Machine"
+            },
+            {
+              "artists": [
+                "Corridor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d0231ac81ab5dfe5a99097f0",
+              "name": "Agent double"
+            },
+            {
+              "artists": [
+                "Twisted Teens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273598156fd8aad93595aa63a99",
+              "name": "Is It Real?"
+            },
+            {
+              "artists": [
+                "Hitmen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5e84178916a969871284577",
+              "name": "I Want You - Live"
+            },
+            {
+              "artists": [
+                "Hidden Charms"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304d490ba3fa3e2216b764c9d",
+              "name": "Crying Heart"
+            },
+            {
+              "artists": [
+                "Nikki Corvette and the Stingrays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273371c38f97a99fd6d61e7f696",
+              "name": "Lipstick Letters"
+            },
+            {
+              "artists": [
+                "The Tammy Shine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f8c9633cb9dff6db8920740",
+              "name": "Speed Date"
+            },
+            {
+              "artists": [
+                "Sunday Mourners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390d7058bd4f657fb8e638af6",
+              "name": "Careers In Acting"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23417076/FREEFORM",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/48VW1EvY8kb2bsnYlDVAZh"
         }
       },
       "needs_reconciliation": false
