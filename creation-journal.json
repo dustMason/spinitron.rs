@@ -40080,6 +40080,47 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23414593": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23414593,
+          "title": "WHUHS",
+          "url": "https://spinitron.com/KALX/pl/23414593/WHUHS",
+          "start_time": "2026-11-28T12:00:00-0800",
+          "end_time": "2026-11-28T13:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6HJOyuIftqWrvQhqGV9nVX",
+          "spotify:track:0DZeTdOEs9ZgPj1JESWBnv",
+          "spotify:track:5Sx7nme4uPeI6Ebe1DNm4o",
+          "spotify:track:6DZyFuFg57kuaPeo1CzsKN",
+          "spotify:track:6otafiDFVPOx2Q6lAtC3bT",
+          "spotify:track:0tYsFLROWchUco4i58rUZm",
+          "spotify:track:1WVh8i4T3KOGtPAZT5Fi2E",
+          "spotify:track:6xQE5wowns5qhB9lioTouU",
+          "spotify:track:2iRWb1FGxVTWxl92JpaLdy"
+        ],
+        "source_isrcs": {
+          "1": "US6PQ2600001",
+          "2": "GBBPW2602673",
+          "3": "DEN962633105",
+          "4": "SEVVQ2600007",
+          "5": "GBCKK2683611",
+          "6": "US78L2630805",
+          "7": "QM7282600139",
+          "8": "USNO12600143",
+          "9": "QMFD42600001"
+        },
+        "listing": {
+          "name": "KALX - WHUHS - 2026-11-28",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
