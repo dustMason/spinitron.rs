@@ -69167,7 +69167,7 @@
           "start_time": "2026-11-28T12:00:00-0800",
           "end_time": "2026-11-28T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4YwsJZkk4tU7I5niQ9864C",
         "desired_uris": [
@@ -69243,8 +69243,106 @@
           "34": "USC4R0917179"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T15:00:00-0800",
+          "broadcast_start": "2026-11-28T12:00:00-0800",
+          "imported_at": "2026-11-29T15:22:02.282369788+00:00",
+          "last_updated": "2026-11-29 15:22 UTC",
           "name": "KPOO - En Clave - 2026-11-28 12:00pm -0800 [KPOO:23414767]",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Carlos Embale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730aedc46922daef5b69864056",
+              "name": "Sabroso Que Bien Me Siento"
+            },
+            {
+              "artists": [
+                "Conjunto Rumbavana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732f14d895a7dcd0c2c8a49c01",
+              "name": "Lagrimas negras"
+            },
+            {
+              "artists": [
+                "Barbara Zamora"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f1ee1d5d5fc096ba0527d4fa",
+              "name": "Baila Conmigo - Remasterizado"
+            },
+            {
+              "artists": [
+                "Conjunto Son 14"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733096cd806ca217beadd9fb78",
+              "name": "Tal Vez Vuelvas a Llamarme - Remasterizado"
+            },
+            {
+              "artists": [
+                "Guillermo Rubalcaba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf22e49d9430a7ceb064a3d0",
+              "name": "Piano Y Violin"
+            },
+            {
+              "artists": [
+                "Pablo Milanés",
+                "Aymée Nuviola",
+                "Gonzalo Rubalcaba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a68488595c584a274459315",
+              "name": "Ámame Como Soy"
+            },
+            {
+              "artists": [
+                "Aymée Nuviola",
+                "Septeto Santiaguero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737cd27702d3ad1f003d022040",
+              "name": "Donde Estabas Anoche"
+            },
+            {
+              "artists": [
+                "Orestes Vilató"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735948203aebf05a4528be3c9d",
+              "name": "Como Baile Marieta"
+            },
+            {
+              "artists": [
+                "Eddie Palmieri"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733eb740cdd7cfde63416374fa",
+              "name": "Our Routine"
+            },
+            {
+              "artists": [
+                "The Mambo Legends Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372872ad741972fecde00aa31",
+              "name": "Camaguey Piñeiro Tenía Razón"
+            },
+            {
+              "artists": [
+                "Omara Portuondo",
+                "Orquesta Failde",
+                "Telmary"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a1766d86f056b9dbff09c6c",
+              "name": "Las Mulatas del Chachachá"
+            },
+            {
+              "artists": [
+                "Eddie Palmieri"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384457c878af20f366d0ce009",
+              "name": "Vanilla Extract"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23414767/En-Clave",
+          "station": "KPOO",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/4YwsJZkk4tU7I5niQ9864C"
         }
       },
       "needs_reconciliation": false
