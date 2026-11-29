@@ -40610,7 +40610,7 @@
           "start_time": "2026-11-28T20:30:00-0800",
           "end_time": "2026-11-28T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6tuyvaQHO30ygw6kqW0hE4",
         "desired_uris": [
@@ -40626,8 +40626,45 @@
           "4": "DETP62500193"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T21:00:00-0800",
+          "broadcast_start": "2026-11-28T20:30:00-0800",
+          "imported_at": "2026-11-29T15:17:57.989964301+00:00",
+          "last_updated": "2026-11-29 15:17 UTC",
           "name": "KALX - Penny Royal - 2026-11-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ibibio Sound Machine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738377ac5fbafebad9549413c8",
+              "name": "Burning in Lagos"
+            },
+            {
+              "artists": [
+                "San Kazakgascar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b25821635c55d0e25938e249",
+              "name": "Fangs of Commerce"
+            },
+            {
+              "artists": [
+                "Sosyete '25"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d20e59a7ebff5d0ebecfae8",
+              "name": "Bir Anda"
+            },
+            {
+              "artists": [
+                "Tamikrest"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c17ebd3df72f4d2456b77a49",
+              "name": "Iman Derhan Nasn"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23416461/Penny-Royal",
+          "station": "KALX",
+          "track_count": 4,
+          "url": "https://open.spotify.com/playlist/6tuyvaQHO30ygw6kqW0hE4"
         }
       },
       "needs_reconciliation": false
