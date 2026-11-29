@@ -69472,7 +69472,7 @@
           "start_time": "2026-11-28T16:00:00-0800",
           "end_time": "2026-11-28T19:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7yxrvA3AfMZbzvWHeicOYG",
         "desired_uris": [
@@ -69550,8 +69550,108 @@
           "36": "USRC11200465"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T19:00:00-0800",
+          "broadcast_start": "2026-11-28T16:00:00-0800",
+          "imported_at": "2026-11-29T15:23:22.906646660+00:00",
+          "last_updated": "2026-11-29 15:23 UTC",
           "name": "KPOO - #SaturdayAfternoonReggaeShow - 2026-11-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Joe Higgs And Jimmy Cliff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357229aae0ba726aac242b851",
+              "name": "Sound of the City"
+            },
+            {
+              "artists": [
+                "Joe Higgs And Jimmy Cliff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357229aae0ba726aac242b851",
+              "name": "Sound of the City"
+            },
+            {
+              "artists": [
+                "Freddie McKay ‎"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d06b8649bfbfd0f4f4618f6d",
+              "name": "In Times Of Trouble - with Dub"
+            },
+            {
+              "artists": [
+                "Hempress Sativa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738df36c57646fb7d9b9e968ee",
+              "name": "Strickly Roots"
+            },
+            {
+              "artists": [
+                "Basta Lion",
+                "Gold Up",
+                "Little Lion Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390d4bbe40a8bfb6f8be16e9e",
+              "name": "Dancehall Party"
+            },
+            {
+              "artists": [
+                "MIlton Henry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f31d5375aaa56a3d25d1de9c",
+              "name": "Gypsy Woman"
+            },
+            {
+              "artists": [
+                "Tetrack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309d78ff9cfe1ecbdcf9a98ce",
+              "name": "Isn't It Time"
+            },
+            {
+              "artists": [
+                "Buju Banton",
+                "Garnet Silk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335239296ff09688889c68390",
+              "name": "Complaint"
+            },
+            {
+              "artists": [
+                "Lila Iké",
+                "Protoje"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8ed5a0fbf30d763aa5f866b",
+              "name": "All Over the World (with Protoje)"
+            },
+            {
+              "artists": [
+                "Jo Mersa Marley",
+                "Busy Signal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273487b4c83ae374f47be3ea7c5",
+              "name": "Yo Dawg"
+            },
+            {
+              "artists": [
+                "Ruff Neck HiFi Records",
+                "Small Axe",
+                "Mmaps Athletics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a78eccb2e563b58374b5a707",
+              "name": "Run Dem Mouth"
+            },
+            {
+              "artists": [
+                "Stephen Marley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273193070192b1c8425ae513537",
+              "name": "Someone To Love"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23415452/SaturdayAfternoonReggaeShow",
+          "station": "KPOO",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/7yxrvA3AfMZbzvWHeicOYG"
         }
       },
       "needs_reconciliation": false
