@@ -70176,6 +70176,51 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23417512": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23417512,
+          "title": "BLUES TIL SUNRISE",
+          "url": "https://spinitron.com/KPOO/pl/23417512/BLUES-TIL-SUNRISE",
+          "start_time": "2026-11-29T02:00:00-0800",
+          "end_time": "2026-11-29T05:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:0fLwKttkpqaQDqDy8JH8Ul",
+          "spotify:track:0UCynwF0ZUwRTFK1DxvkOd",
+          "spotify:track:16c0gnwqsafXiydvpyOgwr",
+          "spotify:track:3Hvk645LrZ4elKC6iinEwf",
+          "spotify:track:3YXSrIUqh3nKdk7NAIaWWn",
+          "spotify:track:0NZ7VNzaj5ieAwumEDP3gd",
+          "spotify:track:0lxsR6Z1jzuvgBN4axfRyX",
+          "spotify:track:37LGqzBdos9iryyFoYx0a0",
+          "spotify:track:628A54HsxBPfgJPShyD7gx",
+          "spotify:track:2crEiBgrvX5Etv2E8yCysO",
+          "spotify:track:0t5odbee19yVf9q1ZuGl94"
+        ],
+        "source_isrcs": {
+          "1": "QZQAY2528179",
+          "2": "GBBKS1100049",
+          "3": "USMO19682793",
+          "4": "US4B90391403",
+          "5": "USRO29111006",
+          "6": "USFI88600061",
+          "7": "USFI80700424",
+          "8": "USFI87000405",
+          "9": "USPR36600063",
+          "10": "USCA26200192",
+          "11": "USCMG9700059"
+        },
+        "listing": {
+          "name": "KPOO - BLUES TIL SUNRISE - 2026-11-29",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
