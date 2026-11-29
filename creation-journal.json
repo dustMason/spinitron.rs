@@ -40600,6 +40600,37 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23416461": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23416461,
+          "title": "Penny Royal",
+          "url": "https://spinitron.com/KALX/pl/23416461/Penny-Royal",
+          "start_time": "2026-11-28T20:30:00-0800",
+          "end_time": "2026-11-28T21:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5DDqJUD3Cz4FDG9txUuBHP",
+          "spotify:track:0cWmZDFvTk6E6yKmImuLEY",
+          "spotify:track:739qW3DUiOlvyQKERuFXbQ",
+          "spotify:track:2ge9qaN4eqr1UBmdvgkAFS"
+        ],
+        "source_isrcs": {
+          "1": "USMRG2688601",
+          "2": "USHM22603641",
+          "3": "GBEUE2600005",
+          "4": "DETP62500193"
+        },
+        "listing": {
+          "name": "KALX - Penny Royal - 2026-11-28",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
