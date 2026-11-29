@@ -40206,7 +40206,7 @@
           "start_time": "2026-11-28T13:00:00-0800",
           "end_time": "2026-11-28T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "09UP85DFu9XpXqnMazf5PR",
         "desired_uris": [
@@ -40218,8 +40218,33 @@
           "2": "QZTV32663766"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T15:00:00-0800",
+          "broadcast_start": "2026-11-28T13:00:00-0800",
+          "imported_at": "2026-11-29T15:15:41.769966001+00:00",
+          "last_updated": "2026-11-29 15:15 UTC",
           "name": "KALX - FREEFORM - 2026-11-28 1:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Village Stompers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273810666f15e51bdde8b301fa5",
+              "name": "If I Had a Hammer"
+            },
+            {
+              "artists": [
+                "Will Bernard",
+                "Freelance Subversives",
+                "Skerik"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731915858caeb0057cb2268d88",
+              "name": "Mystic Change"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23414938/FREEFORM",
+          "station": "KALX",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/09UP85DFu9XpXqnMazf5PR"
         }
       },
       "needs_reconciliation": false
