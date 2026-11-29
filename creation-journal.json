@@ -69877,7 +69877,7 @@
           "start_time": "2026-11-28T22:00:00-0800",
           "end_time": "2026-11-29T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2SlufuRer4ltTpUGQyk0tP",
         "desired_uris": [
@@ -69918,8 +69918,101 @@
           "17": "USMO17082642"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T00:00:00-0800",
+          "broadcast_start": "2026-11-28T22:00:00-0800",
+          "imported_at": "2026-11-29T15:24:48.098411104+00:00",
+          "last_updated": "2026-11-29 15:24 UTC",
           "name": "KPOO - Cruising Through the 70's - 2026-11-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Gary Combs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d354ef03c7396d999813b2cf",
+              "name": "Slinky Steppin'"
+            },
+            {
+              "artists": [
+                "Ohio Players"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8f3e1eb33992b778f94bcf8",
+              "name": "Who'd She Coo?"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350e582ee5978aae37c04c92e",
+              "name": "Superbad, Superslick"
+            },
+            {
+              "artists": [
+                "Gladys Knight & The Pips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ae019f399ed76b00afc11dd",
+              "name": "On and On"
+            },
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374bf394db200791382590474",
+              "name": "Here I Am (Come and Take Me)"
+            },
+            {
+              "artists": [
+                "The Soul Searchers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737232ec62ee7db406b70215d1",
+              "name": "It's All in Your Mind"
+            },
+            {
+              "artists": [
+                "The O'Jays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba4834f5f0e175fffae7792b",
+              "name": "You Got Your Hooks In Me"
+            },
+            {
+              "artists": [
+                "Blue Magic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273231d88339eb743900976e4a9",
+              "name": "What's Come over Me"
+            },
+            {
+              "artists": [
+                "The Isley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d3cb0eff7ba768ff7aa1f3e",
+              "name": "The Pride - Disco Mix"
+            },
+            {
+              "artists": [
+                "Evelyn \"Champagne\" King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c90ed9f02f91c24d7d9cbd20",
+              "name": "Shame (Radio Edit)"
+            },
+            {
+              "artists": [
+                "G.Q."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322573f00235cee4b6d811d16",
+              "name": "Make My Dreams A Reality - 12\" Version"
+            },
+            {
+              "artists": [
+                "Donna Summer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1331447bd02b5c91c3ae726",
+              "name": "Bad Girls"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23416824/Cruising-Through-the-70-s",
+          "station": "KPOO",
+          "track_count": 17,
+          "url": "https://open.spotify.com/playlist/2SlufuRer4ltTpUGQyk0tP"
         }
       },
       "needs_reconciliation": false
