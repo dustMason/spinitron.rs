@@ -40412,7 +40412,7 @@
           "start_time": "2026-11-28T15:00:00-0800",
           "end_time": "2026-11-28T16:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7wTzO4cnquzmh4iZHtLyof",
         "desired_uris": [
@@ -40444,8 +40444,101 @@
           "13": "QT4K52688637"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T16:30:00-0800",
+          "broadcast_start": "2026-11-28T15:00:00-0800",
+          "imported_at": "2026-11-29T15:17:02.186442275+00:00",
+          "last_updated": "2026-11-29 15:17 UTC",
           "name": "KALX - Mocktail Hour - 2026-11-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Chloé Caillet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273803b15a805f41210bae8d90e",
+              "name": "After Dark"
+            },
+            {
+              "artists": [
+                "Morrissey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359b4da6cad2339e24b3e9388",
+              "name": "November Spawned a Monster"
+            },
+            {
+              "artists": [
+                "t.A.T.u."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273523c4b95f7336c591bd6dbfc",
+              "name": "How Soon Is Now?"
+            },
+            {
+              "artists": [
+                "Generation X"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d64245eb18975869fb139a3",
+              "name": "Happy People"
+            },
+            {
+              "artists": [
+                "Connie Francis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f35c3326d29c0395c0946189",
+              "name": "Schöner fremder Mann"
+            },
+            {
+              "artists": [
+                "Viola Swamp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef430d2226df443f9e49701f",
+              "name": "macabre waltz"
+            },
+            {
+              "artists": [
+                "Evelyn \"Champagne\" King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f0d0d55c740956c60ccd861",
+              "name": "Shame - 12\" Disco Mix"
+            },
+            {
+              "artists": [
+                "Shygirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273386f243bc8f40a2669ba7aa6",
+              "name": "Live The Life You Like"
+            },
+            {
+              "artists": [
+                "The English Beat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315012e4d503feb8c123138d6",
+              "name": "I Confess - 2012 Remaster"
+            },
+            {
+              "artists": [
+                "The Flying Hats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273172798acb57b380de9fc5614",
+              "name": "Step Up"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f1bd3c1e7cec5e0feedf0602",
+              "name": "Satanás"
+            },
+            {
+              "artists": [
+                "mHz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac39e29bc858c22308f2776b",
+              "name": "Quintuplets"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23415224/Mocktail-Hour",
+          "station": "KALX",
+          "track_count": 13,
+          "url": "https://open.spotify.com/playlist/7wTzO4cnquzmh4iZHtLyof"
         }
       },
       "needs_reconciliation": false
