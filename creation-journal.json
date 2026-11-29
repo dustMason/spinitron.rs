@@ -39580,7 +39580,7 @@
           "start_time": "2026-11-28T06:00:00-0800",
           "end_time": "2026-11-28T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1GTC4w2HIZrQaQ7aTn5fhm",
         "desired_uris": [
@@ -39644,8 +39644,104 @@
           "28": "USAT20103791"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T08:00:00-0800",
+          "broadcast_start": "2026-11-28T06:00:00-0800",
+          "imported_at": "2026-11-29T15:13:00.923266772+00:00",
+          "last_updated": "2026-11-29 15:13 UTC",
           "name": "KALX - FREEFORM - 2026-11-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Bernard Herrmann",
+                "Dave Blume"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ceb10ceef56846ba1282d15",
+              "name": "Theme from Taxi Driver - Reprise"
+            },
+            {
+              "artists": [
+                "Antibalas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb682f632878f11595ec63f9",
+              "name": "The Rat Catcher"
+            },
+            {
+              "artists": [
+                "SEATBELTS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e90a54d6e31d9ff3f1d566fa",
+              "name": "Rush"
+            },
+            {
+              "artists": [
+                "Visible Cloaks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2d419750ae6691b9a6b7301",
+              "name": "Telescoping"
+            },
+            {
+              "artists": [
+                "Bernard Herrmann",
+                "Dave Blume"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ceb10ceef56846ba1282d15",
+              "name": "Theme from Taxi Driver - Reprise"
+            },
+            {
+              "artists": [
+                "Lolina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374ec39c2eb247822c199984f",
+              "name": "Welcome To The Drift Of What's Already Begun"
+            },
+            {
+              "artists": [
+                "UNDERGROUND SPIRITUAL GAME"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370a25ed08c83dc256bfe0b10",
+              "name": "Hella's Room"
+            },
+            {
+              "artists": [
+                "Semiratruth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273266e3ff47090ffec38f2781d",
+              "name": "bitch!"
+            },
+            {
+              "artists": [
+                "Fela Kuti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a59b1e883ba7d1fff096e44f",
+              "name": "Lady"
+            },
+            {
+              "artists": [
+                "Edgardo Cambón"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0892806eb6d140cabc728e0",
+              "name": "EL FLACO"
+            },
+            {
+              "artists": [
+                "Bernard Herrmann",
+                "Dave Blume"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ceb10ceef56846ba1282d15",
+              "name": "Theme from Taxi Driver - Reprise"
+            },
+            {
+              "artists": [
+                "Dudley Perkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273218464d6b5fa42f49d62c053",
+              "name": "Come Here My Dear"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23413507/FREEFORM",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/1GTC4w2HIZrQaQ7aTn5fhm"
         }
       },
       "needs_reconciliation": false
