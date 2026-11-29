@@ -69125,7 +69125,7 @@
           "start_time": "2026-11-28T12:00:00-0800",
           "end_time": "2026-11-28T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4BSVhM1lU9xiB23FCV1zLi",
         "desired_uris": [
@@ -69135,8 +69135,24 @@
           "1": "GBNTC0603006"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T15:00:00-0800",
+          "broadcast_start": "2026-11-28T12:00:00-0800",
+          "imported_at": "2026-11-29T15:21:21.756678978+00:00",
+          "last_updated": "2026-11-29 15:21 UTC",
           "name": "KPOO - En Clave - 2026-11-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Carlos Embale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730aedc46922daef5b69864056",
+              "name": "Sabroso Que Bien Me Siento"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23414749/En-Clave",
+          "station": "KPOO",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/4BSVhM1lU9xiB23FCV1zLi"
         }
       },
       "needs_reconciliation": false
