@@ -69357,7 +69357,7 @@
           "start_time": "2026-11-28T15:00:00-0800",
           "end_time": "2026-11-28T16:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6ODkfqgcdLIaYrnp9K2Da5",
         "desired_uris": [
@@ -69383,8 +69383,81 @@
           "9": "ES7710931410"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T16:00:00-0800",
+          "broadcast_start": "2026-11-28T15:00:00-0800",
+          "imported_at": "2026-11-29T15:22:42.428647953+00:00",
+          "last_updated": "2026-11-29 15:22 UTC",
           "name": "KPOO - Andanzas - 2026-11-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Rafaelito y su Tumbao"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fa6b249d23bb7bf50f0c20a5",
+              "name": "Ritmo Saoco y Sabor"
+            },
+            {
+              "artists": [
+                "Diego El Cigala"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736e5b1565e2de0b129b018b7b",
+              "name": "El Ratón"
+            },
+            {
+              "artists": [
+                "Paoli Mejias"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e627e678d19a202b135385e4",
+              "name": "Ponle Sazón"
+            },
+            {
+              "artists": [
+                "Conjunto Sabrosura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b262a217d7b2ab006a21638",
+              "name": "Moña Pa' Mi Bongó"
+            },
+            {
+              "artists": [
+                "Pirulo",
+                "Ozuna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc342b52848f904a466587ca",
+              "name": "Yo Soy Yo"
+            },
+            {
+              "artists": [
+                "Luisito Quintero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8e0f1f12bbd037186ce5c76",
+              "name": "Tumbao"
+            },
+            {
+              "artists": [
+                "Don Perignon & La Puertorriqueña"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fef5498415cda32a9dc4bc45",
+              "name": "ELLA SIGUE BAILANDO"
+            },
+            {
+              "artists": [
+                "Spanish Harlem Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe60277f3fe1a784686ee09c",
+              "name": "Yo Viné Para Echar Candela"
+            },
+            {
+              "artists": [
+                "Peruchin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315eab2078f511e860e72ab87",
+              "name": "Cimarrón"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23415354/Andanzas",
+          "station": "KPOO",
+          "track_count": 9,
+          "url": "https://open.spotify.com/playlist/6ODkfqgcdLIaYrnp9K2Da5"
         }
       },
       "needs_reconciliation": false
