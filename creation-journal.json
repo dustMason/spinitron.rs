@@ -69114,6 +69114,31 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23414749": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23414749,
+          "title": "En Clave",
+          "url": "https://spinitron.com/KPOO/pl/23414749/En-Clave",
+          "start_time": "2026-11-28T12:00:00-0800",
+          "end_time": "2026-11-28T15:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5YhFrM2q46CY5bTIiObbmA"
+        ],
+        "source_isrcs": {
+          "1": "GBNTC0603006"
+        },
+        "listing": {
+          "name": "KPOO - En Clave - 2026-11-28",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
