@@ -40259,7 +40259,7 @@
           "start_time": "2026-11-28T13:00:00-0800",
           "end_time": "2026-11-28T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5AaxQYkpoRYXJVNfeoRMMu",
         "desired_uris": [
@@ -40303,8 +40303,101 @@
           "18": "USWB10102633"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T15:00:00-0800",
+          "broadcast_start": "2026-11-28T13:00:00-0800",
+          "imported_at": "2026-11-29T15:16:21.919379992+00:00",
+          "last_updated": "2026-11-29 15:16 UTC",
           "name": "KALX - FREEFORM - 2026-11-28 1:00pm -0800 [KALX:23414982]",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Animeros"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320691f284c83eb2510348784",
+              "name": "Uvas Negras"
+            },
+            {
+              "artists": [
+                "Neil Young"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340007250b3b5624f2c63d050",
+              "name": "Words (Between the Lines of Age) - 2009 Remaster"
+            },
+            {
+              "artists": [
+                "Phoebe Bridgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325a647ace83ba32770ab5d0f",
+              "name": "Kill Me"
+            },
+            {
+              "artists": [
+                "Bob Dylan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336e326d454c97d05a2eb409a",
+              "name": "Blind Willie McTell - Studio Outtake - 1983"
+            },
+            {
+              "artists": [
+                "Mary Gauthier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352698f2879a8f4cf52b2a138",
+              "name": "Reckoning"
+            },
+            {
+              "artists": [
+                "King Sunny Ade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739bd1b7a7f605aabeb1aeaf8a",
+              "name": "365 Is My Number/ The Message"
+            },
+            {
+              "artists": [
+                "Mdou Moctar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a090506a260f0d216f83104a",
+              "name": "Takoba"
+            },
+            {
+              "artists": [
+                "Tarwa N-Tiniri"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273444e12f6d0bd6b1beab58e4b",
+              "name": "Nbina"
+            },
+            {
+              "artists": [
+                "Meteor Airlines"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6c0a00932d9fb38f67f25b7",
+              "name": "Aghanib"
+            },
+            {
+              "artists": [
+                "The Lowest Pair"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bea8aa3f2acfef26def5b811",
+              "name": "Quantum Physics"
+            },
+            {
+              "artists": [
+                "Melvins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332d44bb6e15b2bd6d9f88ee6",
+              "name": "Bar-X the Rocking M"
+            },
+            {
+              "artists": [
+                "Tom Waits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bceb53cf3921342c923b9bcf",
+              "name": "Good Old World (Gypsy) - Instrumental"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23414982/FREEFORM",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/5AaxQYkpoRYXJVNfeoRMMu"
         }
       },
       "needs_reconciliation": false
