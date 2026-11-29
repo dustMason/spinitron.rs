@@ -39756,7 +39756,7 @@
           "start_time": "2026-11-28T08:00:00-0800",
           "end_time": "2026-11-28T10:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "02Zj56NPZtQu62yKIbmHjP",
         "desired_uris": [
@@ -39818,8 +39818,105 @@
           "27": "GBACC1401105"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T10:00:00-0800",
+          "broadcast_start": "2026-11-28T08:00:00-0800",
+          "imported_at": "2026-11-29T15:13:40.804441503+00:00",
+          "last_updated": "2026-11-29 15:13 UTC",
           "name": "KALX - FREEFORM - 2026-11-28 8:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ella Fitzgerald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e44164247fc08ef7b6c37488",
+              "name": "Flying Home"
+            },
+            {
+              "artists": [
+                "Haruomi Hosono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733af48613b19da7eb6758d587",
+              "name": "Happy Holiday"
+            },
+            {
+              "artists": [
+                "Big Star"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c48e4c24a0f5c10ade07ed3",
+              "name": "Thank You Friends"
+            },
+            {
+              "artists": [
+                "Gus Kahn",
+                "Arthur Johnston",
+                "Louis Armstrong",
+                "Louis Armstrong Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735abd5fbbb900942743021750",
+              "name": "Thanks a Million"
+            },
+            {
+              "artists": [
+                "Ani DiFranco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a68df648e3f81917e3cf638e",
+              "name": "Gratitude - live"
+            },
+            {
+              "artists": [
+                "Ezra Collective",
+                "Pa Salieu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab257f642f9b731a38105dde",
+              "name": "Only Love (feat. Pa Salieu)"
+            },
+            {
+              "artists": [
+                "ABBA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7ecaf9daf2c1d5ca89f7312",
+              "name": "Thank You For The Music"
+            },
+            {
+              "artists": [
+                "Natalie Merchant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27351cacfc80f084c565097574a",
+              "name": "Kind & Generous"
+            },
+            {
+              "artists": [
+                "He Jinhua"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b270584ede75a55a61766ae",
+              "name": "Oq mei leeq bee (Song of the Spirit of the Grain) - 谷神调"
+            },
+            {
+              "artists": [
+                "Johnny Cash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343d978694566927455ced3c6",
+              "name": "For The Good Times"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730639133400fd25de423ed993",
+              "name": "Thank You (Falettinme Be Mice Elf Agin) - Single Version"
+            },
+            {
+              "artists": [
+                "Morrissey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333c5e16084608319750d1627",
+              "name": "Now My Heart Is Full - 2014 Remaster"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23413742/FREEFORM",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/02Zj56NPZtQu62yKIbmHjP"
         }
       },
       "needs_reconciliation": false
