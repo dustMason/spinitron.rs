@@ -70027,7 +70027,7 @@
           "start_time": "2026-11-29T00:00:00-0800",
           "end_time": "2026-11-29T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5TFsFhsJfMtonrRzlpPXj6",
         "desired_uris": [
@@ -70077,8 +70077,102 @@
           "21": "USSM15900974"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T02:00:00-0800",
+          "broadcast_start": "2026-11-29T00:00:00-0800",
+          "imported_at": "2026-11-29T15:25:28.548013683+00:00",
+          "last_updated": "2026-11-29 15:25 UTC",
           "name": "KPOO - JJ's Vintage Soul Sounds The 60's - 2026-11-29",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Arthur Conley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731235218702f10fb99949662a",
+              "name": "Sweet Soul Music - Remastered Version"
+            },
+            {
+              "artists": [
+                "Young-Holt Unlimited"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d64dfdbeee72c68f207e2576",
+              "name": "Soulful Strut"
+            },
+            {
+              "artists": [
+                "Barbara Acklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361ea7774a12beccfd528fc21",
+              "name": "Am I The Same Girl"
+            },
+            {
+              "artists": [
+                "Faye Carol"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efa38d844d96ce2a412d5eed",
+              "name": "Good Man"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fdbc94b135b644825b87adcb",
+              "name": "Runaway Child, Running Wild"
+            },
+            {
+              "artists": [
+                "Eddie Holman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e3127fc3eb463fa26c97e39",
+              "name": "I Love You"
+            },
+            {
+              "artists": [
+                "Marvin Gaye",
+                "Tammi Terrell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df5efb734e08c8acdbf9634f",
+              "name": "You're All I Need To Get By"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730641344ff7a0966710bf43c8",
+              "name": "Baby I Love You - 2018 Mono Remaster"
+            },
+            {
+              "artists": [
+                "Albert Collins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a64565037dced3e707a3cad5",
+              "name": "Don't Lose Your Cool"
+            },
+            {
+              "artists": [
+                "Jr. Walker & The All Stars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27351e03cc86cd5042de1c63800",
+              "name": "Shotgun"
+            },
+            {
+              "artists": [
+                "Jimmy Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731aec0458e2092221dacbbef9",
+              "name": "If You Wanna Be Happy"
+            },
+            {
+              "artists": [
+                "Chuck Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352b6a4b4191636d47d72d5b8",
+              "name": "Any Day Now (My Wild Beautiful Bird)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23417208/JJ-s-Vintage-Soul-Sounds-The-60-s",
+          "station": "KPOO",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/5TFsFhsJfMtonrRzlpPXj6"
         }
       },
       "needs_reconciliation": false
