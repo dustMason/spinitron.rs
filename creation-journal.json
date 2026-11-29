@@ -39931,7 +39931,7 @@
           "start_time": "2026-11-28T10:00:00-0800",
           "end_time": "2026-11-28T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "61XrXXC14uRvLm9IFncfMK",
         "desired_uris": [
@@ -39974,8 +39974,108 @@
           "18": "QM7282558739"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T12:00:00-0800",
+          "broadcast_start": "2026-11-28T10:00:00-0800",
+          "imported_at": "2026-11-29T15:14:20.959623204+00:00",
+          "last_updated": "2026-11-29 15:14 UTC",
           "name": "KALX - FREEFORM - 2026-11-28 10:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Owen Chen",
+                "Eternal Wind"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a15badfa6cc8e0d77c47d56",
+              "name": "Carrying You (From \"Castle in the Sky\")"
+            },
+            {
+              "artists": [
+                "Alan Braufman",
+                "Patricia Brennan",
+                "Chad Taylor",
+                "Ken Filiano",
+                "Michael Wimberly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ca90b2492811aab70521df7",
+              "name": "Snow in Central Park - edit"
+            },
+            {
+              "artists": [
+                "Sam Cooke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379da8fe0f500d7e86453898f",
+              "name": "If I Had A Hammer (The Hammer Song) - Live"
+            },
+            {
+              "artists": [
+                "The Womack Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737cd19920a892d7d918302316",
+              "name": "Chauffeur"
+            },
+            {
+              "artists": [
+                "D'Angelo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273291ce4fb50f2185e1addbf0b",
+              "name": "Untitled (How Does It Feel) - Edit"
+            },
+            {
+              "artists": [
+                "Nubiyan Twist",
+                "eniola"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcd9f05623f94b1a105976f8",
+              "name": "Echoes"
+            },
+            {
+              "artists": [
+                "Sade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d6c05fb48d5834d425128bf",
+              "name": "Turn My Back On You"
+            },
+            {
+              "artists": [
+                "Stevie Wonder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f1fe539dd4b582349e39e4c",
+              "name": "Another Star"
+            },
+            {
+              "artists": [
+                "The Temptations",
+                "Rick James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384215af6b9bb9163f9867fb6",
+              "name": "Standing On The Top"
+            },
+            {
+              "artists": [
+                "Ethel Cain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccd1887cc78b0bd55f54bbe1",
+              "name": "Thoroughfare"
+            },
+            {
+              "artists": [
+                "Mama's Broke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273695c63e04132e57af553b6c1",
+              "name": "Bridges"
+            },
+            {
+              "artists": [
+                "colonel macabre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273246017529a392806d2f8889c",
+              "name": "exhaust pipe"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23414187/FREEFORM",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/61XrXXC14uRvLm9IFncfMK"
         }
       },
       "needs_reconciliation": false
