@@ -68936,7 +68936,7 @@
           "start_time": "2026-11-28T08:00:00-0800",
           "end_time": "2026-11-28T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0Co6IK156LoCQH1y28qAEs",
         "desired_uris": [
@@ -69014,8 +69014,103 @@
           "35": "USPR39402398"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T12:00:00-0800",
+          "broadcast_start": "2026-11-28T08:00:00-0800",
+          "imported_at": "2026-11-29T15:20:41.640669800+00:00",
+          "last_updated": "2026-11-29 15:20 UTC",
           "name": "KPOO - Saturday Morning in Real Time - 2026-11-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Terry Huff",
+                "Special Delivery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a6753c32dfdcf4b00ecd8cd",
+              "name": "I Destroyed Your Love Part 1"
+            },
+            {
+              "artists": [
+                "ESE GRITOS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273152a9ffedda1a9dae74b41da",
+              "name": "Mi Haina"
+            },
+            {
+              "artists": [
+                "The Controllers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f9580f87c1fff627f3a86e1",
+              "name": "Somebody's Gotta Win"
+            },
+            {
+              "artists": [
+                "Richard \"Dimples\" Fields"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3d121e2e48d2c9116c66b18",
+              "name": "She's Got Papers on Me"
+            },
+            {
+              "artists": [
+                "The Manhattans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730454e8dda607461e79c2307e",
+              "name": "I'll Never Find Another (Find Another Like You)"
+            },
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8f0a26e4100c490bc384003",
+              "name": "Please Don’t Stay (Once You Go Away)"
+            },
+            {
+              "artists": [
+                "Lonnie Liston Smith and the Cosmic Echoes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731bd0e9aae1d1c2b7f5666dc3",
+              "name": "Expansions"
+            },
+            {
+              "artists": [
+                "Jam Allstars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734db5796684f59c7f1b4d36c3",
+              "name": "Love Ballard"
+            },
+            {
+              "artists": [
+                "Gladys Knight & The Pips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b3bfae3894cb12e9e026e85",
+              "name": "The Way We Were / Try to Remember"
+            },
+            {
+              "artists": [
+                "Harold Melvin & The Blue Notes",
+                "Teddy Pendergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733deff5d6bfa4a307bc8eb36d",
+              "name": "I Miss You (feat. Teddy Pendergrass)"
+            },
+            {
+              "artists": [
+                "The Intruders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab43458414955175410beb5d",
+              "name": "I Wanna Know Your Name"
+            },
+            {
+              "artists": [
+                "The Delfonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f606a66ae319776c0dc86ce8",
+              "name": "Over and Over"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23413894/Saturday-Morning-in-Real-Time",
+          "station": "KPOO",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/0Co6IK156LoCQH1y28qAEs"
         }
       },
       "needs_reconciliation": false
