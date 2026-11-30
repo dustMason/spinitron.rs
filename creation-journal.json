@@ -72506,6 +72506,62 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23421338": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23421338,
+          "title": "Sounds of the City",
+          "url": "https://spinitron.com/KPOO/pl/23421338/Sounds-of-the-City",
+          "start_time": "2026-11-29T19:00:00-0800",
+          "end_time": "2026-11-29T22:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3OdBgzdF56PJ4wdRtjaGZa",
+          "spotify:track:5aKe49Rc5TbI4oWd2BD8A3",
+          "spotify:track:0PFev0r0Kx0Gg8BuRlVPDF",
+          "spotify:track:5Al4biQxtWuzwFlZWmaqyp",
+          "spotify:track:4w6YbD2AEMyOLP3SYWLmm3",
+          "spotify:track:3AnAWNiN1dSu2BQUJv7tIS",
+          "spotify:track:3h9uGxM4NhujCqfhmZYQBH",
+          "spotify:track:02daxhUpz2BH0dZtylq614",
+          "spotify:track:62DyTN5mU76tbPkdqJImcm",
+          "spotify:track:07h8wqAA5LatUtNWPtXHax",
+          "spotify:track:6Jm28iLu1MB2Cdd9kbE28k",
+          "spotify:track:07KvBLigVEeTtHxT1dalEN",
+          "spotify:track:0vIVgFBHTvy1WhG9B8prrv",
+          "spotify:track:2T6jJK8obrLeslHzpzNZ5N",
+          "spotify:track:00gzFbY4ROntgdOnxOxk0A",
+          "spotify:track:6iTCL1WFiQcGw18ipg7u6T",
+          "spotify:track:7hPv1lfCZmK5EGKzZgxxIA"
+        ],
+        "source_isrcs": {
+          "1": "USFI87300027",
+          "2": "USFI87300249",
+          "3": "GBRH31200197",
+          "4": "USAT20004066",
+          "5": "US2W66534111",
+          "6": "GBCPZ1817792",
+          "7": "USRC11200465",
+          "8": "USMAR2118001",
+          "9": "USMAR2118006",
+          "10": "USMAR2118007",
+          "11": "DEAM82000138",
+          "12": "DEAM82000139",
+          "13": "QMFME1558900",
+          "14": "QMFME1558895",
+          "16": "USSM10803629",
+          "17": "NZME01400041"
+        },
+        "listing": {
+          "name": "KPOO - Sounds of the City - 2026-11-29",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
