@@ -41219,7 +41219,7 @@
           "start_time": "2026-11-29T08:00:00-0800",
           "end_time": "2026-11-29T10:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3uHol8OkM8YrqnRuB6PrFH",
         "desired_uris": [
@@ -41261,8 +41261,101 @@
           "17": "USGF19029705"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T10:00:00-0800",
+          "broadcast_start": "2026-11-29T08:00:00-0800",
+          "imported_at": "2026-11-30T18:33:20.489599477+00:00",
+          "last_updated": "2026-11-30 18:33 UTC",
           "name": "KALX - Show Zero Tony - 2026-11-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Angine de Poitrine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
+              "name": "Utzp"
+            },
+            {
+              "artists": [
+                "Radio Moscow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273130534a986b2277b525f7206",
+              "name": "Open Your Eyes"
+            },
+            {
+              "artists": [
+                "Freddie Roach"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a304bc78e4cf381e42bbe028",
+              "name": "Brown Sugar"
+            },
+            {
+              "artists": [
+                "Gift Horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363c8a1d16d50cd78d7993974",
+              "name": "Rebar Redux"
+            },
+            {
+              "artists": [
+                "Sandy Bull"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367e93218ffe08d2d93775273",
+              "name": "No Deposit-No Return Blues"
+            },
+            {
+              "artists": [
+                "Budgie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1558de29cf014cf7fef9f2f",
+              "name": "The Author - 2013 Remaster"
+            },
+            {
+              "artists": [
+                "Frank Zappa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27329732634eb7969786436bcc1",
+              "name": "Speed-Freak Boogie"
+            },
+            {
+              "artists": [
+                "Bulgarian Voices Angelite"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2f28d28869d58f5b218b38f",
+              "name": "Kalimanko Denko"
+            },
+            {
+              "artists": [
+                "Art Blakey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273052a2aab2db292767a3f6841",
+              "name": "Split Skins"
+            },
+            {
+              "artists": [
+                "Kikagaku Moyo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a765313b610423c0f13aa59e",
+              "name": "Dripping Sun"
+            },
+            {
+              "artists": [
+                "Rick Wakeman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b2f6ed47204d254924a5392",
+              "name": "Anne Of Cleves"
+            },
+            {
+              "artists": [
+                "Babe Rainbow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273727dfede767d13b22241bfd2",
+              "name": "Acid and Honey"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23418808/Show-Zero-Tony",
+          "station": "KALX",
+          "track_count": 17,
+          "url": "https://open.spotify.com/playlist/3uHol8OkM8YrqnRuB6PrFH"
         }
       },
       "needs_reconciliation": false
