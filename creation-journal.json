@@ -41867,7 +41867,7 @@
           "start_time": "2026-11-29T18:00:00-0800",
           "end_time": "2026-11-29T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0nfyzJtQgFWTvW5fL3vEol",
         "desired_uris": [
@@ -41941,8 +41941,104 @@
           "33": "USL4Q2609892"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T21:00:00-0800",
+          "broadcast_start": "2026-11-29T18:00:00-0800",
+          "imported_at": "2026-11-30T18:36:05.184135736+00:00",
+          "last_updated": "2026-11-30 18:36 UTC",
           "name": "KALX - Fungal Zoning Permit - Holiday Heavy Metal Evac Edition - 2026-11-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Talking Heads"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273874328096de13649dd64c790",
+              "name": "I Zimbra"
+            },
+            {
+              "artists": [
+                "Helen Sung Big Band",
+                "Helen Sung"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f018db7487946a2b7c53a3c2",
+              "name": "Convergence"
+            },
+            {
+              "artists": [
+                "Nat King Cole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734844d89c57816f0fe6fdd02a",
+              "name": "The Very Thought Of You"
+            },
+            {
+              "artists": [
+                "The White Stripes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273033dbfae219de887bd94952a",
+              "name": "Dead Leaves and the Dirty Ground"
+            },
+            {
+              "artists": [
+                "Ginger Root"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376bbce9671ee85ec78a86fb8",
+              "name": "Weather"
+            },
+            {
+              "artists": [
+                "Boy Harsher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a30ac42529d47e0abeebfc94",
+              "name": "Coming Home"
+            },
+            {
+              "artists": [
+                "Haruna Fukazawa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc3384df95bea085c91a5eb9",
+              "name": "Plays at the Wrong Time"
+            },
+            {
+              "artists": [
+                "Dorothy Ashby",
+                "Frank Wess"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315ae5234f3d7a72b67cb25a2",
+              "name": "Autumn In Rome"
+            },
+            {
+              "artists": [
+                "Joan As Police Woman",
+                "Krystle Warren"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349fa0cda452cef6a926a01b1",
+              "name": "I Defy"
+            },
+            {
+              "artists": [
+                "Koko Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324726d9f0e2312507fbc1735",
+              "name": "Don't Mess With The Messer"
+            },
+            {
+              "artists": [
+                "Tom Petty"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f52b888480cfd15542ee9507",
+              "name": "You Can Still Change Your Mind - 2018 Remaster"
+            },
+            {
+              "artists": [
+                "St. Vincent"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730524d9e1814edb55d64cd36b",
+              "name": "Save Me from What I Want"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23420962/Fungal-Zoning-Permit-Holiday-Heavy-Metal-Evac-Edition",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/0nfyzJtQgFWTvW5fL3vEol"
         }
       },
       "needs_reconciliation": false
