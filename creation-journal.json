@@ -72329,7 +72329,7 @@
           "start_time": "2026-11-29T15:00:00-0800",
           "end_time": "2026-11-29T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4BmaouwoyaCqjXe25xSvdV",
         "desired_uris": [
@@ -72407,8 +72407,102 @@
           "35": "GBBBM9999966"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T18:00:00-0800",
+          "broadcast_start": "2026-11-29T15:00:00-0800",
+          "imported_at": "2026-11-30T18:40:53.885177960+00:00",
+          "last_updated": "2026-11-30 18:40 UTC",
           "name": "KPOO - Weekend Soul sounds - 2026-11-29",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Lighter Shade Of Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316c64c43d760dd3a21bd0061",
+              "name": "On A Sunday Afternoon"
+            },
+            {
+              "artists": [
+                "Exposé"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306ce47c68874ff2716dd94fb",
+              "name": "Point of No Return - 7\" Version"
+            },
+            {
+              "artists": [
+                "B.o.B",
+                "Bruno Mars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec145c782ffeebf494090ec6",
+              "name": "Nothin' on You (feat. Bruno Mars)"
+            },
+            {
+              "artists": [
+                "Madonna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9054a6256c08c0bb53ef9e0",
+              "name": "Vogue - Edit"
+            },
+            {
+              "artists": [
+                "New Radicals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfdedd4553b40bbaab342dae",
+              "name": "You Get What You Give"
+            },
+            {
+              "artists": [
+                "Chicago"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aeb259c3ab7fcbac58f3d799",
+              "name": "Saturday in the Park - 2007 Remaster"
+            },
+            {
+              "artists": [
+                "The Stylistics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359def3163987209bdea8818b",
+              "name": "Rockin' Roll Baby"
+            },
+            {
+              "artists": [
+                "The Isley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d3cb0eff7ba768ff7aa1f3e",
+              "name": "Livin' in the Life / Go for Your Guns - 12\" Disco Medley"
+            },
+            {
+              "artists": [
+                "Mary Jane Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d0fcaaf97f590228fc2ab446",
+              "name": "Candy Man"
+            },
+            {
+              "artists": [
+                "Shalamar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27387a02c28bcb36289e829d33f",
+              "name": "This Is for the Lover in You"
+            },
+            {
+              "artists": [
+                "*NSYNC"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cedf678d9ab4d417fe07a78b",
+              "name": "All I Want Is You (This Christmas)"
+            },
+            {
+              "artists": [
+                "Brick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320fbfee0676fdb7df7768fdf",
+              "name": "We Don't Wanna Sit Down, We Wanna Get Down"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23420293/Weekend-Soul-sounds",
+          "station": "KPOO",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/4BmaouwoyaCqjXe25xSvdV"
         }
       },
       "needs_reconciliation": false
