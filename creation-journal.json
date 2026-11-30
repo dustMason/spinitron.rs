@@ -73129,7 +73129,7 @@
           "start_time": "2026-11-30T05:00:00-0800",
           "end_time": "2026-11-30T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0k3vN4qJcp4mCgaxA4QBRS",
         "desired_uris": [
@@ -73294,8 +73294,104 @@
           "79": "FR59R2340261"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T09:00:00-0800",
+          "broadcast_start": "2026-11-30T05:00:00-0800",
+          "imported_at": "2026-11-30T18:44:09.359834445+00:00",
+          "last_updated": "2026-11-30 18:44 UTC",
           "name": "KPOO - Record Shop Oldies - Variety Oldies - 2026-11-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Clovers, The"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273511118b85cf289b44ad2ec05",
+              "name": "Middle of the Night"
+            },
+            {
+              "artists": [
+                "The Du Droppers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b685dc634fa0bbf6eada91b1",
+              "name": "I Wanna Know"
+            },
+            {
+              "artists": [
+                "The Ravens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27360c558f420735de072242311",
+              "name": "Mahzel (Means Good Luck)"
+            },
+            {
+              "artists": [
+                "The Beach Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e2d86193360aed125035217",
+              "name": "California Girls - Remix/Remastered 2001"
+            },
+            {
+              "artists": [
+                "The Beach Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310d709d905d269d37a41d4c4",
+              "name": "Surfin' Safari - Mono/Remastered 2012"
+            },
+            {
+              "artists": [
+                "The Beach Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c5634c0532097e175199f07e",
+              "name": "Kokomo"
+            },
+            {
+              "artists": [
+                "Allan Sherman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a3ceef082be3c776c9fb7411",
+              "name": "Hello Muddah, Hello Fadduh! (A Letter from Camp Granada)"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ae30006dceee5bb851de0d6",
+              "name": "Hey, Good Lookin' - 2024 Remaster"
+            },
+            {
+              "artists": [
+                "Chuck Berry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a496dc8c33ca6d10668b3157",
+              "name": "Maybellene"
+            },
+            {
+              "artists": [
+                "Chuck Berry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f0028276a55283a4305a6ce0",
+              "name": "Havana Moon"
+            },
+            {
+              "artists": [
+                "King Radio",
+                "The Counts",
+                "Roaring Lion",
+                "The Tiger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f00b39bf66a0468a3745a550",
+              "name": "Hot Tamales"
+            },
+            {
+              "artists": [
+                "The Drifters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737cd830532dea9e3ceb56e8fc",
+              "name": "Ruby Baby"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23423214/Record-Shop-Oldies-Variety-Oldies",
+          "station": "KPOO",
+          "track_count": 79,
+          "url": "https://open.spotify.com/playlist/0k3vN4qJcp4mCgaxA4QBRS"
         }
       },
       "needs_reconciliation": false
