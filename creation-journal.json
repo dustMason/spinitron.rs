@@ -41698,7 +41698,7 @@
           "start_time": "2026-11-29T15:00:00-0800",
           "end_time": "2026-11-29T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4MMWTPs9fc4ZgjmDyrBncr",
         "desired_uris": [
@@ -41758,8 +41758,101 @@
           "26": "USHR10421254"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T18:00:00-0800",
+          "broadcast_start": "2026-11-29T15:00:00-0800",
+          "imported_at": "2026-11-30T18:35:24.209909814+00:00",
+          "last_updated": "2026-11-30 18:35 UTC",
           "name": "KALX - I Scream Sundaze - 2026-11-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Martin Creed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e12bf606313af261012005dd",
+              "name": "I Can't Move"
+            },
+            {
+              "artists": [
+                "\"Weird Al\" Yankovic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346b82dabc56ec07aa3a552da",
+              "name": "Addicted to Spuds"
+            },
+            {
+              "artists": [
+                "White Dune"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b65c92ea9949bb7d1e17b17a",
+              "name": "ALL THINGS RETURN"
+            },
+            {
+              "artists": [
+                "Standard Errors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cd9845c3932531d54c42329",
+              "name": "Last Stand"
+            },
+            {
+              "artists": [
+                "Xibling"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e79762a88fb4a09623efcc89",
+              "name": "Latex Gloves"
+            },
+            {
+              "artists": [
+                "Kline Coma Xero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c5a7f4bbf134be0afe05a5e1",
+              "name": "Passage (Room 101 Mix)"
+            },
+            {
+              "artists": [
+                "CIA Debutante"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ade4151d4f5ea30380daeb4d",
+              "name": "Spill"
+            },
+            {
+              "artists": [
+                "Archie Bronson Outfit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358c443a7bf46b0bb503dffc6",
+              "name": "Love To Pin You Down"
+            },
+            {
+              "artists": [
+                "Blue Sausage Infant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27354a219c7acf9d41bf55ce3e8",
+              "name": "Afflicted by The Wind Disease - Original Mix"
+            },
+            {
+              "artists": [
+                "Mali Obomsawin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731def830a10f5628fc087f89f",
+              "name": "Automatic"
+            },
+            {
+              "artists": [
+                "Stephen Mallinder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273112cfcca9e8c4dbc7e5a7891",
+              "name": "Colour"
+            },
+            {
+              "artists": [
+                "Viper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273137ecad33e63bba5bbf49da0",
+              "name": "Reproduca"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23420258/I-Scream-Sundaze",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/4MMWTPs9fc4ZgjmDyrBncr"
         }
       },
       "needs_reconciliation": false
