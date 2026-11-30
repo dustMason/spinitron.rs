@@ -72673,7 +72673,7 @@
           "start_time": "2026-11-29T22:00:00-0800",
           "end_time": "2026-11-30T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4iedF0hWBekhJTTblBbqeB",
         "desired_uris": [
@@ -72789,8 +72789,101 @@
           "54": "USWB10405028"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T02:00:00-0800",
+          "broadcast_start": "2026-11-29T22:00:00-0800",
+          "imported_at": "2026-11-30T18:42:16.880000724+00:00",
+          "last_updated": "2026-11-30 18:42 UTC",
           "name": "KPOO - From The Vaults Record Shop Oldies - 2026-11-29",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Dick & Dee Dee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8c554e3aabe57f9d5cba30e",
+              "name": "The Mountain's High"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273325929aee133d293325469e4",
+              "name": "Climbing Higher Mountains - Live at New Temple Missionary Baptist Church, Los Angeles, January 13, 1972"
+            },
+            {
+              "artists": [
+                "J.J. Jackson and the Jackals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a38403f0397dc754721e21a7",
+              "name": "Ring Telephone"
+            },
+            {
+              "artists": [
+                "Ike & Tina Turner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384b17e572f7e0ab861e9b608",
+              "name": "River Deep - Mountain High"
+            },
+            {
+              "artists": [
+                "Jerry Butler"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c646bd3e3fa6c23682fd28c8",
+              "name": "Let It Be Me"
+            },
+            {
+              "artists": [
+                "Frankie Lymon & The Teenagers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a66cfb38454b315e1dabde2",
+              "name": "Why Do Fools Fall In Love"
+            },
+            {
+              "artists": [
+                "Percy Sledge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c8a01bf197adb9859044775",
+              "name": "When a Man Loves a Woman"
+            },
+            {
+              "artists": [
+                "Mickey & Sylvia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737711b7dd5e6c28f28bb75439",
+              "name": "Love Is Strange"
+            },
+            {
+              "artists": [
+                "The Fiestas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ab04374aca49b76ed1a4218",
+              "name": "So Fine"
+            },
+            {
+              "artists": [
+                "The Impressions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0a111bd5261394868af897b",
+              "name": "I'm So Proud"
+            },
+            {
+              "artists": [
+                "Inez & Charlie Foxx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8b498e03b93f35821df83f8",
+              "name": "Mockingbird"
+            },
+            {
+              "artists": [
+                "Betty Everett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e54973d07a9ab53e13959263",
+              "name": "The Shoop Shoop Song (It's In His Kiss)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23421941/From-The-Vaults-Record-Shop-Oldies",
+          "station": "KPOO",
+          "track_count": 54,
+          "url": "https://open.spotify.com/playlist/4iedF0hWBekhJTTblBbqeB"
         }
       },
       "needs_reconciliation": false
