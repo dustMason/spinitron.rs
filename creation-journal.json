@@ -41517,7 +41517,7 @@
           "start_time": "2026-11-29T12:00:00-0800",
           "end_time": "2026-11-29T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6qL9V2jMTw52rSYr1TUbj3",
         "desired_uris": [
@@ -41588,8 +41588,102 @@
           "33": "USDEA1410334"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T15:00:00-0800",
+          "broadcast_start": "2026-11-29T12:00:00-0800",
+          "imported_at": "2026-11-30T18:34:42.798215921+00:00",
+          "last_updated": "2026-11-30 18:34 UTC",
           "name": "KALX - FREEFORM - 2026-11-29 12:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Oranger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27383000cc91c509aac9527cca7",
+              "name": "Mike Love, Not War"
+            },
+            {
+              "artists": [
+                "Sylvan Esso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb86fe729e5625a8462922e9",
+              "name": "Back Again"
+            },
+            {
+              "artists": [
+                "Portishead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ebc6455b3ba773abc40119c0",
+              "name": "Strangers - Live"
+            },
+            {
+              "artists": [
+                "Elisapie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf334b1221a3f30846049570",
+              "name": "Qimatsilunga (I Want to Break Free)"
+            },
+            {
+              "artists": [
+                "Allah-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273328432b10017c1747ff69129",
+              "name": "Vini da Gama"
+            },
+            {
+              "artists": [
+                "Natalie Merchant",
+                "Chicago Symphony Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb8d2d4086838a8445067a74",
+              "name": "The Cuckoo"
+            },
+            {
+              "artists": [
+                "Phoebe Bridgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325a647ace83ba32770ab5d0f",
+              "name": "Lost Weekend"
+            },
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320a13bddf394768a532f5547",
+              "name": "Pali Gap"
+            },
+            {
+              "artists": [
+                "Taj Mahal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731725a84d9289cae3fa97b410",
+              "name": "Blues With A Feeling"
+            },
+            {
+              "artists": [
+                "Leo Kottke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385b0ed2c19ec030356debc71",
+              "name": "Jack Gets Up"
+            },
+            {
+              "artists": [
+                "Waxahatchee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec32288bb62a35d2a2517b1c",
+              "name": "Slow You Down"
+            },
+            {
+              "artists": [
+                "Antibalas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273435e6f17bc36621c0d067270",
+              "name": "Solace"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23419547/FREEFORM",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/6qL9V2jMTw52rSYr1TUbj3"
         }
       },
       "needs_reconciliation": false
