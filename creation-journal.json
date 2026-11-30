@@ -72898,7 +72898,7 @@
           "start_time": "2026-11-30T02:00:00-0800",
           "end_time": "2026-11-30T05:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5CIHffi9MBaOcsYL4ALkBa",
         "desired_uris": [
@@ -73020,8 +73020,101 @@
           "57": "FRX872017657"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T05:00:00-0800",
+          "broadcast_start": "2026-11-30T02:00:00-0800",
+          "imported_at": "2026-11-30T18:43:08.610851629+00:00",
+          "last_updated": "2026-11-30 18:43 UTC",
           "name": "KPOO - Music Variety - 2026-11-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Betty Everett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e54973d07a9ab53e13959263",
+              "name": "Getting Mighty Crowded"
+            },
+            {
+              "artists": [
+                "The Volumes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736158a965f33c2fcfb1f97b02",
+              "name": "I Love You - 45 Single Version"
+            },
+            {
+              "artists": [
+                "The Showmen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a19f3b1c8c56edb3cf436dc",
+              "name": "The Wrong Girl"
+            },
+            {
+              "artists": [
+                "The Primettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6ed1f91084943664654d5b2",
+              "name": "Pretty Baby - Mono Single Version"
+            },
+            {
+              "artists": [
+                "Erma Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398d2785a2b17a1f9b0b8d2cb",
+              "name": "Piece of My Heart"
+            },
+            {
+              "artists": [
+                "Bobby Hebb"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273104dd939c10a2ef4fde1f1df",
+              "name": "Love, Love, Love"
+            },
+            {
+              "artists": [
+                "Tony Clarke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735eb34a6967c1dee028e76a4d",
+              "name": "Landslide"
+            },
+            {
+              "artists": [
+                "Dana Valery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b48f8a6d1e432214c3d213c",
+              "name": "You Don't Know Where Your Interest Lies - Single Version"
+            },
+            {
+              "artists": [
+                "J.J. Barnes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6df35e37fc7e94dc4a13b7d",
+              "name": "Our Love Is In The Pocket"
+            },
+            {
+              "artists": [
+                "The Trilons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f0ee314fddb934b9a2fe964",
+              "name": "I'm the One"
+            },
+            {
+              "artists": [
+                "Dee Clark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273baf381c004786627a93272c0",
+              "name": "Raindrops"
+            },
+            {
+              "artists": [
+                "Rare Essence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390b5a031091de9bd925a1d90",
+              "name": "I Got That Feelin' / Roll Call"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23422714/Music-Variety",
+          "station": "KPOO",
+          "track_count": 57,
+          "url": "https://open.spotify.com/playlist/5CIHffi9MBaOcsYL4ALkBa"
         }
       },
       "needs_reconciliation": false
