@@ -72144,7 +72144,7 @@
           "start_time": "2026-11-29T12:00:00-0800",
           "end_time": "2026-11-29T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6VYZJjclWSMAmrodIpXIp4",
         "desired_uris": [
@@ -72217,8 +72217,104 @@
           "33": "USUYG1060604"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T15:00:00-0800",
+          "broadcast_start": "2026-11-29T12:00:00-0800",
+          "imported_at": "2026-11-30T18:40:12.896756903+00:00",
+          "last_updated": "2026-11-30 18:40 UTC",
           "name": "KPOO - Hip Hop For The People - 2026-11-29 12:00pm -0800 [KPOO:23419963]",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Shy'an G"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab329b6347102813a351cdcc",
+              "name": "Top Down"
+            },
+            {
+              "artists": [
+                "The Coup"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ccaff3dd331abe966f88c2f",
+              "name": "5 Million Ways To Kill A C.E.O."
+            },
+            {
+              "artists": [
+                "Tone Oliver",
+                "Spacedtime",
+                "Joy Post"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c8039f53fc48bfde426675a",
+              "name": "What Am I To Do"
+            },
+            {
+              "artists": [
+                "Khafre Jay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f43c906a20687a0616aba6e9",
+              "name": "How to Write a Song"
+            },
+            {
+              "artists": [
+                "Zion I"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343a3b9418570af67cb45cd71",
+              "name": "Calm Down"
+            },
+            {
+              "artists": [
+                "0417Trell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317794668b048c590e4b159a9",
+              "name": "Jazz Loops And Wounds"
+            },
+            {
+              "artists": [
+                "Khafre Jay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d532d2554708d16f170774a",
+              "name": "Melanin Magnetic"
+            },
+            {
+              "artists": [
+                "Alia Sharrief"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273365a530d8f53e98f5c26251e",
+              "name": "My Girls Rock"
+            },
+            {
+              "artists": [
+                "Iggy Azalea",
+                "Rita Ora"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ecdc9b06e4b96c6ed4c83699",
+              "name": "Black Widow"
+            },
+            {
+              "artists": [
+                "M.C. K~swift"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e49591bdaa66a4e50f3890b",
+              "name": "Fuck This City"
+            },
+            {
+              "artists": [
+                "LaRussell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0a134c171c20cedb29ad166",
+              "name": "Soup and Crackas"
+            },
+            {
+              "artists": [
+                "Liyah Dalani"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee1060715ed5add69117d35f",
+              "name": "Stargaze"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23419963/Hip-Hop-For-The-People",
+          "station": "KPOO",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/6VYZJjclWSMAmrodIpXIp4"
         }
       },
       "needs_reconciliation": false
