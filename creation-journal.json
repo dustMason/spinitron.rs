@@ -71994,7 +71994,7 @@
           "start_time": "2026-11-29T12:00:00-0800",
           "end_time": "2026-11-29T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6oDPW2O43QwDcTZLv2NwqE",
         "desired_uris": [
@@ -72030,8 +72030,106 @@
           "14": "QZBRF1893264"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T15:00:00-0800",
+          "broadcast_start": "2026-11-29T12:00:00-0800",
+          "imported_at": "2026-11-30T18:39:31.071065405+00:00",
+          "last_updated": "2026-11-30 18:39 UTC",
           "name": "KPOO - Hip Hop For The People - 2026-11-29",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Seneca"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e56913fb7ec4b97dde1a9a1",
+              "name": "Yes Indeed"
+            },
+            {
+              "artists": [
+                "Señor Gigio",
+                "Nán Fiero",
+                "Professa Gabel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730372cd40b6d019f21122c8cb",
+              "name": "Cool (If U Don't Like Me)"
+            },
+            {
+              "artists": [
+                "Shy'an G"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab329b6347102813a351cdcc",
+              "name": "Top Down"
+            },
+            {
+              "artists": [
+                "The Coup"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ccaff3dd331abe966f88c2f",
+              "name": "5 Million Ways To Kill A C.E.O."
+            },
+            {
+              "artists": [
+                "Tone Oliver",
+                "bE!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e673261bd0f2f329727dad57",
+              "name": "Sacred Geometry (feat. bE!)"
+            },
+            {
+              "artists": [
+                "Tone Oliver",
+                "Spacedtime",
+                "Joy Post"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c8039f53fc48bfde426675a",
+              "name": "What Am I To Do"
+            },
+            {
+              "artists": [
+                "Khafre Jay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f43c906a20687a0616aba6e9",
+              "name": "How to Write a Song"
+            },
+            {
+              "artists": [
+                "Zion I"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343a3b9418570af67cb45cd71",
+              "name": "Calm Down"
+            },
+            {
+              "artists": [
+                "MAE$TRO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dbae48d02584f2f36840aab1",
+              "name": "BUDDHASFREESTYLE"
+            },
+            {
+              "artists": [
+                "0417Trell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317794668b048c590e4b159a9",
+              "name": "Jazz Loops And Wounds"
+            },
+            {
+              "artists": [
+                "Brocko"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317d254cbbfa2e37b63f9dc59",
+              "name": "Avocado Sandwiches"
+            },
+            {
+              "artists": [
+                "0417Trell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ddda796491250391917aafb",
+              "name": "\"Lucid Loops\" Freestyle"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23419722/Hip-Hop-For-The-People",
+          "station": "KPOO",
+          "track_count": 14,
+          "url": "https://open.spotify.com/playlist/6oDPW2O43QwDcTZLv2NwqE"
         }
       },
       "needs_reconciliation": false
