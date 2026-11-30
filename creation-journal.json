@@ -41050,7 +41050,7 @@
           "start_time": "2026-11-29T06:00:00-0800",
           "end_time": "2026-11-29T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6BYEU0XIsVJS3fA7RHqtgI",
         "desired_uris": [
@@ -41107,8 +41107,104 @@
           "25": "USWB10104300"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T08:00:00-0800",
+          "broadcast_start": "2026-11-29T06:00:00-0800",
+          "imported_at": "2026-11-30T18:32:39.010995082+00:00",
+          "last_updated": "2026-11-30 18:32 UTC",
           "name": "KALX - mild at heart - 2026-11-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Dead Can Dance"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6cb015b1f5fa7ffc67b841c",
+              "name": "Children of the Sun"
+            },
+            {
+              "artists": [
+                "Allison De Groot",
+                "Rich Ruth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eb0c9068659226f8e9e0fec",
+              "name": "Sorgin"
+            },
+            {
+              "artists": [
+                "NEU!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c4dafea59399470cce454c3",
+              "name": "Hallogallo"
+            },
+            {
+              "artists": [
+                "El Búho"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5cd59314bcef42f02e8dc25",
+              "name": "At Home"
+            },
+            {
+              "artists": [
+                "Agnes Obel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c34bf09fe2f2369180efd46",
+              "name": "The Meaning of Flowers"
+            },
+            {
+              "artists": [
+                "Vladimir Cosma"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348d66b7b291c98ece266eb85",
+              "name": "Métro police - Remastered"
+            },
+            {
+              "artists": [
+                "Rodrigo y Gabriela"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ea4ddc2054730af8de737cd",
+              "name": "MADitation"
+            },
+            {
+              "artists": [
+                "Hermanos Gutiérrez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f3a9cedd778597ac88c73e5",
+              "name": "Los Ojos Del Cóndor"
+            },
+            {
+              "artists": [
+                "Little Feat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab4b19233710d24c159f0827",
+              "name": "Willin' (Live at Lisner Auditorium, Washington, DC, 8/10/77) - 2022 Remaster"
+            },
+            {
+              "artists": [
+                "Jim Lauderdale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c3462fb1cc34b5f0cb2ee771",
+              "name": "This Changes Everything"
+            },
+            {
+              "artists": [
+                "Allah-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fe822f5868d8a310d28d4e0",
+              "name": "Caldera II"
+            },
+            {
+              "artists": [
+                "Kaelor",
+                "Avarosa",
+                "Arth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273371db09155e2d60ff023e37e",
+              "name": "Raindrops Keep Fallin On My Head"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23418195/mild-at-heart",
+          "station": "KALX",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/6BYEU0XIsVJS3fA7RHqtgI"
         }
       },
       "needs_reconciliation": false
