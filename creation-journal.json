@@ -41370,7 +41370,7 @@
           "start_time": "2026-11-29T10:00:00-0800",
           "end_time": "2026-11-29T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4qco0ezIggByfSxKmjUF69",
         "desired_uris": [
@@ -41406,8 +41406,103 @@
           "15": "USPR36805196"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T12:00:00-0800",
+          "broadcast_start": "2026-11-29T10:00:00-0800",
+          "imported_at": "2026-11-30T18:34:01.876282658+00:00",
+          "last_updated": "2026-11-30 18:34 UTC",
           "name": "KALX - FREEFORM - 2026-11-29 10:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Aphex Twin",
+                "Four Tet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733352bbda8c8db9b15a1ad151",
+              "name": "Untitled [SAW2 CD1 Track1] - Four Tet Mix"
+            },
+            {
+              "artists": [
+                "Andy Boay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379ef7acda9f7dc02447e5ee6",
+              "name": "Around The Eyes"
+            },
+            {
+              "artists": [
+                "Animal Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7f85f2df08fbeb6dac5677c",
+              "name": "Brother Sport"
+            },
+            {
+              "artists": [
+                "Tristan Allen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec79b6fcc00ed6742a89bcdd",
+              "name": "Act IV: Everglow"
+            },
+            {
+              "artists": [
+                "Lightning Bolt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273616f51731a9e6493c58f7e35",
+              "name": "Mega Ghost"
+            },
+            {
+              "artists": [
+                "Burmese"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cdac9e6ec054135af16a7f07",
+              "name": "Preyer"
+            },
+            {
+              "artists": [
+                "Big Black"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273521b7d2c73ef8ec3530216a5",
+              "name": "Kerosene"
+            },
+            {
+              "artists": [
+                "Songs: Ohia",
+                "Jason Molina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389b54a2385458cbe68bc35c6",
+              "name": "Farewell Transmission"
+            },
+            {
+              "artists": [
+                "Neil Young"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340007250b3b5624f2c63d050",
+              "name": "Words (Between the Lines of Age) - 2009 Remaster"
+            },
+            {
+              "artists": [
+                "The Pogues"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b5d6f949e5759f4ef33e3d35",
+              "name": "A Pair of Brown Eyes - Edit"
+            },
+            {
+              "artists": [
+                "This Heat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ac758cdc1bee94e54c7bf39",
+              "name": "Health and Efficiency"
+            },
+            {
+              "artists": [
+                "Cameron Winter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f7045289e0dc19f1d45aa5d",
+              "name": "Cancer of the Skull - Live at Carnegie Hall"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23419086/FREEFORM",
+          "station": "KALX",
+          "track_count": 15,
+          "url": "https://open.spotify.com/playlist/4qco0ezIggByfSxKmjUF69"
         }
       },
       "needs_reconciliation": false
