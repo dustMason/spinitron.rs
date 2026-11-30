@@ -72517,7 +72517,7 @@
           "start_time": "2026-11-29T19:00:00-0800",
           "end_time": "2026-11-29T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2rFGpTALM0GaI9vjm3mTwE",
         "desired_uris": [
@@ -72558,8 +72558,107 @@
           "17": "NZME01400041"
         },
         "listing": {
+          "broadcast_end": "2026-11-29T22:00:00-0800",
+          "broadcast_start": "2026-11-29T19:00:00-0800",
+          "imported_at": "2026-11-30T18:41:34.901357794+00:00",
+          "last_updated": "2026-11-30 18:41 UTC",
           "name": "KPOO - Sounds of the City - 2026-11-29",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Black Nasty"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff7b025284933cd9bb9bbdb7",
+              "name": "Getting' Funky 'Round Here"
+            },
+            {
+              "artists": [
+                "Veda Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eac26ba8853d0c7a6696ca6f",
+              "name": "I Can See Every Woman's Man But Mine"
+            },
+            {
+              "artists": [
+                "Fruit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b42d03e1c7899e2e475e343",
+              "name": "If You Feel It, Say Yeah - Unreleased Full Version"
+            },
+            {
+              "artists": [
+                "Charles Mingus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed205df0a37cfd8d127c299d",
+              "name": "Pithecanthropus Erectus"
+            },
+            {
+              "artists": [
+                "Charles Mingus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fdd5ececc1fbdee998149760",
+              "name": "They Trespass The Land of The Sacred Sioux"
+            },
+            {
+              "artists": [
+                "The Vision",
+                "Nikki-O",
+                "Andreya Triana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389ee55a15a9e1e7e4fe8cf91",
+              "name": "Remember"
+            },
+            {
+              "artists": [
+                "R. Kelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f06ed757791f7aa92ffa254b",
+              "name": "Feelin' Single"
+            },
+            {
+              "artists": [
+                "Kenny Garrett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397d5debeabb22b60927096e6",
+              "name": "It’s Time to Come Home"
+            },
+            {
+              "artists": [
+                "Kenny Garrett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397d5debeabb22b60927096e6",
+              "name": "Soldiers of the Fields / Soldats des Champs"
+            },
+            {
+              "artists": [
+                "Kenny Garrett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397d5debeabb22b60927096e6",
+              "name": "Sounds from the Ancestors"
+            },
+            {
+              "artists": [
+                "Mal Waldron",
+                "Billy Higgins",
+                "Reggie Workman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e24065be52ca0ea58bbbd667",
+              "name": "Up Popped the Devil"
+            },
+            {
+              "artists": [
+                "Mal Waldron",
+                "Billy Higgins",
+                "Reggie Workman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e24065be52ca0ea58bbbd667",
+              "name": "Space Walk"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23421338/Sounds-of-the-City",
+          "station": "KPOO",
+          "track_count": 17,
+          "url": "https://open.spotify.com/playlist/2rFGpTALM0GaI9vjm3mTwE"
         }
       },
       "needs_reconciliation": false
