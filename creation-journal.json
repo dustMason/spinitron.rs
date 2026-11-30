@@ -42559,7 +42559,7 @@
           "start_time": "2026-11-30T07:00:00-0800",
           "end_time": "2026-11-30T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "79RseYzQvSTDpekjit9my7",
         "desired_uris": [
@@ -42609,8 +42609,105 @@
           "22": "USTR80302571"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T09:00:00-0800",
+          "broadcast_start": "2026-11-30T07:00:00-0800",
+          "imported_at": "2026-11-30T18:38:50.331615279+00:00",
+          "last_updated": "2026-11-30 18:38 UTC",
           "name": "KALX - Old & New Dreams - 2026-11-30",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Steve Roach"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc7af977cf1348a62a192f12",
+              "name": "Snow Canon"
+            },
+            {
+              "artists": [
+                "Hans P. Kjorstad"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ba4b26bc10c22bcecae7235",
+              "name": "Syn"
+            },
+            {
+              "artists": [
+                "Laika"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fe0c95501fbdb9e81b18b6b",
+              "name": "If You Miss"
+            },
+            {
+              "artists": [
+                "Son Rompe Pera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e8ecc157e39ead65c7ec292",
+              "name": "El Reencuentro"
+            },
+            {
+              "artists": [
+                "Penguin Cafe Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9343f02637e160084558a1c",
+              "name": "Isle Of View (Music For Helicopter Pilots) - 2008 Digital Remaster"
+            },
+            {
+              "artists": [
+                "Ian McDonald",
+                "Michael Giles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c945baa442de97585c09a8df",
+              "name": "FLIGHT OF THE IBIS"
+            },
+            {
+              "artists": [
+                "Foxwarren",
+                "Andy Shauf",
+                "Darryl Kissick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c567bf68aaa980e6d238a88c",
+              "name": "In Another Life"
+            },
+            {
+              "artists": [
+                "Mali Obomsawin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731def830a10f5628fc087f89f",
+              "name": "Automatic"
+            },
+            {
+              "artists": [
+                "Yusef Lateef"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731bf4320b93d132fdb9d43f30",
+              "name": "Technological Homosapien"
+            },
+            {
+              "artists": [
+                "The Honeymoon Killers",
+                "Les tueurs de la lune de miel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273047b4f5827ae2ca9c3ad1fd9",
+              "name": "Ariane"
+            },
+            {
+              "artists": [
+                "Cornelius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c7dae500573d747a2834ef5",
+              "name": "Too Pure"
+            },
+            {
+              "artists": [
+                "Carmen Quill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733099b287d4ba6ea9a16db4bf",
+              "name": "Perseid Afternoon"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23423567/Old-New-Dreams",
+          "station": "KALX",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/79RseYzQvSTDpekjit9my7"
         }
       },
       "needs_reconciliation": false
