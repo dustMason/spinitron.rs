@@ -44377,7 +44377,7 @@
           "start_time": "2026-12-01T12:00:00-0800",
           "end_time": "2026-12-01T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3B23ZrGUzLbjZvCEdczDLg",
         "desired_uris": [
@@ -44449,8 +44449,101 @@
           "33": "USHM81261654"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T15:00:00-0800",
+          "broadcast_start": "2026-12-01T12:00:00-0800",
+          "imported_at": "2026-12-02T01:31:25.805019052+00:00",
+          "last_updated": "2026-12-02 01:31 UTC",
           "name": "KALX - Deep Giving - 2026-12-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Lizzy Mercier Descloux"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320ebb31165b3e2e4ec0ae792",
+              "name": "Mission Impossible"
+            },
+            {
+              "artists": [
+                "Courtney Barnett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df405df8b5a2f68d71a4b509",
+              "name": "Avant Gardener"
+            },
+            {
+              "artists": [
+                "Ani DiFranco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a6d9af23a310616adac2564",
+              "name": "Fire Door"
+            },
+            {
+              "artists": [
+                "Shannon Lay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273964fbf1a498f5e688fe5d3b7",
+              "name": "Sky Song"
+            },
+            {
+              "artists": [
+                "Martha and the Muffins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27307e305ce07f43432b93bef92",
+              "name": "Echo Beach"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303991b9cd54805507eb86c13",
+              "name": "Queen of Cups"
+            },
+            {
+              "artists": [
+                "Hermanos Gutiérrez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273336267ef13760f7c7bfd8b21",
+              "name": "Tren Macho"
+            },
+            {
+              "artists": [
+                "Mayya"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a268f5d4f9c28fbbc8c73fa7",
+              "name": "Magic Happens"
+            },
+            {
+              "artists": [
+                "The Womack Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273359d25b180ae95c95cde86b8",
+              "name": "Laughter and Tears"
+            },
+            {
+              "artists": [
+                "Aerosmith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0730324d1ae1f22d3605f13",
+              "name": "Train Kept a Rollin'/Strangers in the Night - Live At Masonic Temple Theatre, Detroit, MI - April 1978"
+            },
+            {
+              "artists": [
+                "Rhiannon Giddens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273761c1892de7bd7c94b987eac",
+              "name": "Freight Train"
+            },
+            {
+              "artists": [
+                "John Mayall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1ded1ddec4e072d64f28978",
+              "name": "Catch That Train"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23430156/Deep-Giving",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/3B23ZrGUzLbjZvCEdczDLg"
         }
       },
       "needs_reconciliation": false
