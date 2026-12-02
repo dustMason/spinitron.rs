@@ -76691,7 +76691,7 @@
           "start_time": "2026-12-01T07:00:00-0800",
           "end_time": "2026-12-01T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1aTsJlKRc5igqstYZn88iH",
         "desired_uris": [
@@ -76773,8 +76773,104 @@
           "38": "USAT20800917"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T09:00:00-0800",
+          "broadcast_start": "2026-12-01T07:00:00-0800",
+          "imported_at": "2026-12-02T01:37:41.661140827+00:00",
+          "last_updated": "2026-12-02 01:37 UTC",
           "name": "KPOO - 70's and 60's Soul for Breakfast - 2026-12-01",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Isley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273556a169bc1a53626f4e48786",
+              "name": "Lay Lady Lay - Mono Single Version"
+            },
+            {
+              "artists": [
+                "The Dells"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db3d4fe32513b8b186483ced",
+              "name": "Open Up My Heart"
+            },
+            {
+              "artists": [
+                "Brenda And The Tabulations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4bf99d220b8460b2225f6f6",
+              "name": "A Part of You"
+            },
+            {
+              "artists": [
+                "Harold Melvin & The Blue Notes",
+                "Teddy Pendergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d16c594a794266454359de0",
+              "name": "I Miss You (feat. Teddy Pendergrass)"
+            },
+            {
+              "artists": [
+                "Blue Magic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273231d88339eb743900976e4a9",
+              "name": "Three Ring Circus"
+            },
+            {
+              "artists": [
+                "Ohio Players"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373be5c85f1ff974213318efd",
+              "name": "I Want To Be Free"
+            },
+            {
+              "artists": [
+                "Diana Ross",
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bae25edb5f8cb039ca639933",
+              "name": "My Mistake (Was To Love You)"
+            },
+            {
+              "artists": [
+                "Diana Ross",
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d6ecdcc0f42203b27e1620d",
+              "name": "My Mistake (Was To Love You)"
+            },
+            {
+              "artists": [
+                "Ann Peebles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273943b4cc92b7af0f22190eaef",
+              "name": "I Can't Stand the Rain"
+            },
+            {
+              "artists": [
+                "Ann Peebles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273943b4cc92b7af0f22190eaef",
+              "name": "I Can't Stand the Rain"
+            },
+            {
+              "artists": [
+                "Candi Staton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff43e886cd51aac5d7db18fa",
+              "name": "In the Ghetto"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eec44cc6087826afde426d03",
+              "name": "Soul Power - Pt. 1 (Promo Version)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23428995/70-s-and-60-s-Soul-for-Breakfast",
+          "station": "KPOO",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/1aTsJlKRc5igqstYZn88iH"
         }
       },
       "needs_reconciliation": false
