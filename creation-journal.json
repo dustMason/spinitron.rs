@@ -44859,7 +44859,7 @@
           "start_time": "2026-12-01T18:15:00-0800",
           "end_time": "2026-12-01T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0BIu9XFhi8O9CpFrtyAbAb",
         "desired_uris": [
@@ -44918,8 +44918,102 @@
           "26": "QZTV32663766"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T20:00:00-0800",
+          "broadcast_start": "2026-12-01T18:15:00-0800",
+          "imported_at": "2026-12-02T06:05:03.414686753+00:00",
+          "last_updated": "2026-12-02 06:05 UTC",
           "name": "KALX - BUZZ - 2026-12-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Louis Armstrong"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273927f0e9e7f6fe00cc3e90e0d",
+              "name": "Thanks A Million"
+            },
+            {
+              "artists": [
+                "The Womack Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273359d25b180ae95c95cde86b8",
+              "name": "Chauffeur"
+            },
+            {
+              "artists": [
+                "Roy Haynes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d28bdd8e298b8fda29df313",
+              "name": "I'm So High"
+            },
+            {
+              "artists": [
+                "Smoke Stack Rhino"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735282074f8d8d3ac28e4b4aaa",
+              "name": "Clearwater River"
+            },
+            {
+              "artists": [
+                "Jack White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ac6288d467ebcf60f8fb129",
+              "name": "Thick As Thieves"
+            },
+            {
+              "artists": [
+                "Jess Williamson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316554b313159ddc71db1bdc1",
+              "name": "Legends Die"
+            },
+            {
+              "artists": [
+                "Doris Day",
+                "George Sirava and His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f2ee02ef38c965d5ebe540fa",
+              "name": "Tacos, Enchiladas And Beans (with George Sirava and His Orchestra)"
+            },
+            {
+              "artists": [
+                "Tom Waits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736cc7a6e39b37eaf23e7cebe4",
+              "name": "No One Can Forgive Me"
+            },
+            {
+              "artists": [
+                "Sunday Mourners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273667333f3eabedf725b19985b",
+              "name": "When Dreams Come True"
+            },
+            {
+              "artists": [
+                "Chuck Prophet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334c0583f0b69e9f86adf5067",
+              "name": "Wake The Dead"
+            },
+            {
+              "artists": [
+                "The Beach Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737cb33b8fab5302942e6a78fb",
+              "name": "Surfin' U.S.A. - Remastered 2001"
+            },
+            {
+              "artists": [
+                "Eels"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd53c12646fd7cae04e94662",
+              "name": "Better Living Through Desperation"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23431656/BUZZ",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/0BIu9XFhi8O9CpFrtyAbAb"
         }
       },
       "needs_reconciliation": false
