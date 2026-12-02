@@ -44207,7 +44207,7 @@
           "start_time": "2026-12-01T09:30:00-0800",
           "end_time": "2026-12-01T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2f9zuIRcD2tpjIUoVQMQky",
         "desired_uris": [
@@ -44267,8 +44267,102 @@
           "27": "USA2Z2600678"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T12:00:00-0800",
+          "broadcast_start": "2026-12-01T09:30:00-0800",
+          "imported_at": "2026-12-02T01:30:45.860189827+00:00",
+          "last_updated": "2026-12-02 01:30 UTC",
           "name": "KALX - FREEFORM - 2026-12-01 9:30am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "ML Buch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27386a8513fec7563a8a6584c84",
+              "name": "High speed calm air tonight"
+            },
+            {
+              "artists": [
+                "Animal Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7f85f2df08fbeb6dac5677c",
+              "name": "In The Flowers"
+            },
+            {
+              "artists": [
+                "driveway ceiling"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb9c506309f6940a77913127",
+              "name": "sleepy river dawn"
+            },
+            {
+              "artists": [
+                "Wishy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273654e48d684f793d62201e0ef",
+              "name": "Covergirl"
+            },
+            {
+              "artists": [
+                "Matter Baby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d28fda3dc204c1ea1060a61",
+              "name": "days&days"
+            },
+            {
+              "artists": [
+                "colonel macabre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273246017529a392806d2f8889c",
+              "name": "desolation"
+            },
+            {
+              "artists": [
+                "ulyssescfm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731361602935699534229e27ee",
+              "name": "california"
+            },
+            {
+              "artists": [
+                "Tom Morello",
+                "KNEECAP"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef367ddbd61709ac9fa941e0",
+              "name": "Unconquered (feat. KNEECAP)"
+            },
+            {
+              "artists": [
+                "Wolf Alice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348b01d78f25468fa27897c55",
+              "name": "Formidable Cool"
+            },
+            {
+              "artists": [
+                "Cameron Winter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f7045289e0dc19f1d45aa5d",
+              "name": "Take It With You - Live at Carnegie Hall"
+            },
+            {
+              "artists": [
+                "Karen O"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a24c9380866d73f2ce0929f4",
+              "name": "Rapt"
+            },
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f4e05714b5d4d43486f39a8",
+              "name": "Seven Swans"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23429636/FREEFORM",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/2f9zuIRcD2tpjIUoVQMQky"
         }
       },
       "needs_reconciliation": false
