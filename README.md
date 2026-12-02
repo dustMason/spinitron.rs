@@ -442,6 +442,12 @@ failed inventory reads and multiple matches stop recovery. It uses the saved
 track sequence, including broadcasts older than the scraping window. A completed
 broadcast is left alone when the same recovery input is supplied again.
 
+If Spotify returns fewer rows than its page boundaries promise, recovery reads
+that range again in smaller pieces, down to individual positions if needed. All
+previously seen rows must still appear in order, and a second complete scan must
+agree. An unreadable position, a changed inventory, or a rate limit that outlasts
+the retry window leaves the broadcast pending.
+
 Spotify sometimes lists the same playlist ID more than once. The inventory
 counts those rows for pagination but retains one playlist per ID, only when its
 owner, name, and description agree. If any IDs repeat, a second complete scan

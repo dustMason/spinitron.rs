@@ -311,6 +311,56 @@ async fn recovery_inventory_confirms_details_once_per_repeated_owned_id() {
 }
 
 #[tokio::test]
+async fn recovery_inventory_recovers_missing_middle_row_and_confirms_before_retry() {
+    let marker = "Spinitron archive: KALX:23415640";
+    for (refresh, desc) in [(false, marker), (true, "different broadcast")] {
+        let (mut client, server) = mock_client(|base| {
+            let a = archive_item("a", "other");
+            let b = archive_item("b", desc);
+            let c = archive_item("c", "other");
+            vec![
+                // Spotify reports three positions on the terminal page but
+                // silently omits the middle one. It appears in a smaller slice.
+                exchange("GET", "/v1/me/playlists?limit=50&offset=0",
+                    serde_json::json!({"items":[a,c],"offset":0,"total":3,"next":null})),
+                exchange("GET", "/v1/me/playlists?limit=2&offset=0",
+                    serde_json::json!({"items":[a,b],"offset":0,"total":3,"next":format!("{base}/users/test-user/playlists?offset=2&limit=2")})),
+                exchange("GET", "/v1/me/playlists?limit=1&offset=2",
+                    serde_json::json!({"items":[c],"offset":2,"total":3,"next":null})),
+                exchange("GET", "/v1/me/playlists?limit=50&offset=0",
+                    serde_json::json!({"items":[a,b,c],"offset":0,"total":3,"next":null})),
+            ]
+        }).await;
+        let found = client.find_archive(marker, refresh).await.unwrap();
+        assert_eq!(
+            found.as_ref().map(|p| p.id.as_str()),
+            if refresh { None } else { Some("b") }
+        );
+        assert_eq!(requests(server).await.len(), 4);
+    }
+}
+
+#[tokio::test]
+async fn short_nonterminal_page_cannot_discard_an_observed_archive_marker() {
+    let marker = "Spinitron archive: KALX:23415640";
+    let (mut client, server) = mock_client(|base| vec![
+        exchange("GET", "/v1/me/playlists?limit=50&offset=0",
+            serde_json::json!({"items":[archive_item("seen",marker)],"offset":0,"total":3,"next":format!("{base}/me/playlists?offset=2")})),
+        exchange("GET", "/v1/me/playlists?limit=1&offset=0",
+            serde_json::json!({"items":[archive_item("other","other")],"offset":0,"total":3,"next":format!("{base}/me/playlists?offset=1")})),
+        exchange("GET", "/v1/me/playlists?limit=1&offset=1",
+            serde_json::json!({"items":[archive_item("unrelated","other")],"offset":1,"total":3,"next":format!("{base}/me/playlists?offset=2")})),
+    ]).await;
+    let error = client.find_archive(marker, true).await.unwrap_err();
+    assert!(
+        error.to_string().contains("changed while recovering"),
+        "{error}"
+    );
+    assert!(client.archive_inventory.is_none());
+    assert_eq!(requests(server).await.len(), 3);
+}
+
+#[tokio::test]
 async fn recovery_inventory_repeated_ids_do_not_excuse_an_incomplete_scan() {
     let marker = "Spinitron archive: KALX:1";
     let (mut client, server) = mock_client(|base| vec![
