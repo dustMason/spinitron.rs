@@ -75710,7 +75710,7 @@
           "start_time": "2026-11-30T15:00:00-0800",
           "end_time": "2026-11-30T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0n9DO2vgDCymyadq5Xsmea",
         "desired_uris": [
@@ -75773,8 +75773,105 @@
           "28": "HKI190150836"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T18:00:00-0800",
+          "broadcast_start": "2026-11-30T15:00:00-0800",
+          "imported_at": "2026-12-02T01:34:10.604392597+00:00",
+          "last_updated": "2026-12-02 01:34 UTC",
           "name": "KPOO - Gramophoney Baloney - 2026-11-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Joseph Spence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d024a699f6d9b69143dfa66",
+              "name": "Santa Claus Is Comin' To Town"
+            },
+            {
+              "artists": [
+                "Raymond Scott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390911fd5a3224597f28e6e0f",
+              "name": "Twilight In Turkey"
+            },
+            {
+              "artists": [
+                "Raymond Scott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390911fd5a3224597f28e6e0f",
+              "name": "Huckleberry Duck"
+            },
+            {
+              "artists": [
+                "Fess Williams",
+                "Fess Williams' Royal Flush Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273552c97ef2fa6ad2bffa72d61",
+              "name": "She's Still Dizzy"
+            },
+            {
+              "artists": [
+                "Slim Gaillard And His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735354f732ae90a94d2f83df49",
+              "name": "Flat Foot Floogie"
+            },
+            {
+              "artists": [
+                "Curley Weaver"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273faafe8dddb0d0f24e178008a",
+              "name": "City Cell Blues"
+            },
+            {
+              "artists": [
+                "Richard Rodgers",
+                "Erroll Garner",
+                "John Simmons",
+                "Harold 'Doc' West"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca36f4a70ebac34bc661b693",
+              "name": "The Girl Friend: The Blue Room"
+            },
+            {
+              "artists": [
+                "Mississippi John Hurt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369a600e3a66e495b04d2891a",
+              "name": "Louis Collins"
+            },
+            {
+              "artists": [
+                "Mississippi John Hurt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bad19c10730f6deb329b9fa",
+              "name": "Big Leg Blues"
+            },
+            {
+              "artists": [
+                "Joseph Falcon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fa7ade641af472fc5c9fa3af",
+              "name": "Lafayette"
+            },
+            {
+              "artists": [
+                "The Golden Gate Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fe5d6e77decbc24cfb6c5b2",
+              "name": "The Valley Of Time"
+            },
+            {
+              "artists": [
+                "Abdul Karim Khan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732dcf1d813bdd7b8a7c98c07c",
+              "name": "Gujri Todi Tarana: Dim Dara Dir Dir"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23425600/Gramophoney-Baloney",
+          "station": "KPOO",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/0n9DO2vgDCymyadq5Xsmea"
         }
       },
       "needs_reconciliation": false
