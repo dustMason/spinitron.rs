@@ -76567,7 +76567,7 @@
           "start_time": "2026-12-01T06:00:00-0800",
           "end_time": "2026-12-01T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3A8e4YcWned5IfnCNaw2GT",
         "desired_uris": [
@@ -76595,8 +76595,88 @@
           "10": "USSM10025950"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T07:00:00-0800",
+          "broadcast_start": "2026-12-01T06:00:00-0800",
+          "imported_at": "2026-12-02T01:37:01.448303914+00:00",
+          "last_updated": "2026-12-02 01:37 UTC",
           "name": "KPOO - More Overnight - 2026-12-01",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Nu Shooz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8fe3f77150d150f9aeca03b",
+              "name": "I Can't Wait"
+            },
+            {
+              "artists": [
+                "Rene & Angela"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273176d0c831f1d97ed4eb36979",
+              "name": "Your Smile"
+            },
+            {
+              "artists": [
+                "Zapp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273331ca9a41a3cbc693f76920d",
+              "name": "Mega Medley"
+            },
+            {
+              "artists": [
+                "Zapp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27321817d44b62050a9d27e6374",
+              "name": "Dance Floor"
+            },
+            {
+              "artists": [
+                "People's Choice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320feb2d9b7a8441e0405b79a",
+              "name": "Do It Any Way You Wanna"
+            },
+            {
+              "artists": [
+                "Bobby Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27353cf43170dc29787984cf6b4",
+              "name": "My Prerogative"
+            },
+            {
+              "artists": [
+                "Tony! Toni! Toné!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273157fe0dcee9fbffeda80218b",
+              "name": "Little Walter"
+            },
+            {
+              "artists": [
+                "De La Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343693c2f01ae89613c880ed5",
+              "name": "Me Myself and I"
+            },
+            {
+              "artists": [
+                "Charlie Wilson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273459e4e0d8b3ce78cecb8d3c7",
+              "name": "There Goes My Baby"
+            },
+            {
+              "artists": [
+                "Harold Melvin & The Blue Notes",
+                "Teddy Pendergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733deff5d6bfa4a307bc8eb36d",
+              "name": "Wake Up Everybody (feat. Teddy Pendergrass)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23428942/More-Overnight",
+          "station": "KPOO",
+          "track_count": 10,
+          "url": "https://open.spotify.com/playlist/3A8e4YcWned5IfnCNaw2GT"
         }
       },
       "needs_reconciliation": false
