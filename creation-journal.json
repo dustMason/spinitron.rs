@@ -44558,7 +44558,7 @@
           "start_time": "2026-12-01T15:00:00-0800",
           "end_time": "2026-12-01T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2K0QDQ9jGIAcPQlHiOpc7U",
         "desired_uris": [
@@ -44604,8 +44604,103 @@
           "19": "USHM82610845"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T17:00:00-0800",
+          "broadcast_start": "2026-12-01T15:00:00-0800",
+          "imported_at": "2026-12-02T06:03:41.366530849+00:00",
+          "last_updated": "2026-12-02 06:03 UTC",
           "name": "KALX - Queasy Listening - 2026-12-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Chills"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9b3fa74031dea9cc7742264",
+              "name": "Pink Frost"
+            },
+            {
+              "artists": [
+                "Spacemoth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273caaa6dd8839deca760d28f43",
+              "name": "Flower Memory"
+            },
+            {
+              "artists": [
+                "Biita Houdei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da0deccabc0a88b333f50a70",
+              "name": "Window in the Winter"
+            },
+            {
+              "artists": [
+                "Gary Peacock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c205cd867c9f082b5b3df56",
+              "name": "Flower Crystals"
+            },
+            {
+              "artists": [
+                "Edie Brickell & New Bohemians"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4cc3c70e4896a692ca6b582",
+              "name": "Air Of December"
+            },
+            {
+              "artists": [
+                "Slowdeck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d65b63ef0efa5004723febc2",
+              "name": "Fuzz"
+            },
+            {
+              "artists": [
+                "TOOL"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27347daa44983fa6079910ed295",
+              "name": "Ænema"
+            },
+            {
+              "artists": [
+                "mars kumari",
+                "Del The Funky Homosapien",
+                "Jel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346d7a4827528bfd8fd9dddcb",
+              "name": "Game Over"
+            },
+            {
+              "artists": [
+                "Antony Szmierek"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273329a279b0d4b88be53150fdc",
+              "name": "The Heron"
+            },
+            {
+              "artists": [
+                "Elvin Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734983f40128d67cdf3bef77d4",
+              "name": "Frost Bite"
+            },
+            {
+              "artists": [
+                "Kristin Hersh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739393ff5495048605ce1daee6",
+              "name": "Snow White Lies"
+            },
+            {
+              "artists": [
+                "Rising Storm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357ded60d2567d881d22fdd01",
+              "name": "Frozen Laughter"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23430921/Queasy-Listening",
+          "station": "KALX",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/2K0QDQ9jGIAcPQlHiOpc7U"
         }
       },
       "needs_reconciliation": false
