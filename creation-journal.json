@@ -44056,7 +44056,7 @@
           "start_time": "2026-12-01T07:00:00-0800",
           "end_time": "2026-12-01T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4uSXdI0noPXjzlsBFR54Mj",
         "desired_uris": [
@@ -44096,8 +44096,103 @@
           "16": "QMV8L2639410"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T09:00:00-0800",
+          "broadcast_start": "2026-12-01T07:00:00-0800",
+          "imported_at": "2026-12-02T01:30:05.507171897+00:00",
+          "last_updated": "2026-12-02 01:30 UTC",
           "name": "KALX - Off the Dome - 2026-12-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Klara Lewis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4c9254994758b20941278f7",
+              "name": "Vaknar"
+            },
+            {
+              "artists": [
+                "Sade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d6c05fb48d5834d425128bf",
+              "name": "Haunt Me"
+            },
+            {
+              "artists": [
+                "Elanor Moss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d76339289f137c23fd7bb2c8",
+              "name": "Fixer"
+            },
+            {
+              "artists": [
+                "Nona Hendryx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0b6c860fe5947f8c3f470e6",
+              "name": "Leaving Here Today"
+            },
+            {
+              "artists": [
+                "TRÍADA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5c311d72ee73e4ca16dc716",
+              "name": "Un Veneno"
+            },
+            {
+              "artists": [
+                "Amy Winehouse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fb01094cec77087399c721f",
+              "name": "I'm No Good - You Know I'm No Good / Original Demo"
+            },
+            {
+              "artists": [
+                "Etta James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388f270273c63b60535b87749",
+              "name": "Sugar on the Floor"
+            },
+            {
+              "artists": [
+                "Tim Moore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731506e1de9c1e4510e5367bab",
+              "name": "Sweet Navel Lightning"
+            },
+            {
+              "artists": [
+                "Ennio Morricone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388eb37784eee4c3651807406",
+              "name": "The Trio - 2004 Remaster"
+            },
+            {
+              "artists": [
+                "Morricone Youth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376df91e43fccc499d29668f1",
+              "name": "Bad Max (End Credits)"
+            },
+            {
+              "artists": [
+                "Nubiyan Twist",
+                "Patrice Rushen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcd9f05623f94b1a105976f8",
+              "name": "Threads"
+            },
+            {
+              "artists": [
+                "Jeremiah Chiu",
+                "Marta Sofia Honer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337baadc9ae36e14b953e09b3",
+              "name": "Sentimental Object"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23428975/Off-the-Dome",
+          "station": "KALX",
+          "track_count": 16,
+          "url": "https://open.spotify.com/playlist/4uSXdI0noPXjzlsBFR54Mj"
         }
       },
       "needs_reconciliation": false
