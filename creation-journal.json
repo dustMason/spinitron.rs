@@ -75242,7 +75242,7 @@
           "start_time": "2026-11-30T09:00:00-0800",
           "end_time": "2026-11-30T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2AQnP6isir8Q9KEnkRgpNz",
         "desired_uris": [
@@ -75333,8 +75333,108 @@
           "42": "USUR10200174"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T12:00:00-0800",
+          "broadcast_start": "2026-11-30T09:00:00-0800",
+          "imported_at": "2026-12-02T01:32:09.847824785+00:00",
+          "last_updated": "2026-12-02 01:32 UTC",
           "name": "KPOO - The Power of Blues Compels You - 2026-11-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Sounds of Oakland",
+                "Bobby Reed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737aa0440c4d27625ecfc2e31c",
+              "name": "The Joint"
+            },
+            {
+              "artists": [
+                "Big Belly Blues Band",
+                "Bobby Reed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273053480cf1a5ed0ee8e7314f6",
+              "name": "Be With Me (feat. Bobby Reed)"
+            },
+            {
+              "artists": [
+                "Bobby \"Blue\" Bland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c95f28bb7cdd70e86b351a2",
+              "name": "Ain't It A Good Thing - Single Version"
+            },
+            {
+              "artists": [
+                "James Brown & The Famous Flames"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c813101657895c26f990b719",
+              "name": "Dancin Little Thing"
+            },
+            {
+              "artists": [
+                "Denise LaSalle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ab2e5b178800c21cac144d8",
+              "name": "Trapped By a Thing Called Love"
+            },
+            {
+              "artists": [
+                "Richard Rodgers",
+                "André Previn",
+                "Frederica von Stade",
+                "Orchestra of St. Luke's"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a86c3f520fc2b89cfb7eb92",
+              "name": "The Sound of Music: My Favorite Things"
+            },
+            {
+              "artists": [
+                "Eddie Lang",
+                "Bessie Smith",
+                "Clarence Williams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1f1e8f0e86e107d3106ef05",
+              "name": "I'm Wild About That Thing"
+            },
+            {
+              "artists": [
+                "Connie McLean's Rhythm Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733241a7ef8eb73d229980b933",
+              "name": "I Can't Use That Thing"
+            },
+            {
+              "artists": [
+                "Ora Alexander"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736bc0e6531064c36e56d97fce",
+              "name": "You've Got To Save That Thing"
+            },
+            {
+              "artists": [
+                "Oscar's Chicago Swings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a4bd6366a08b8540aaf572c",
+              "name": "New Rubbin' on That Darn Old Things"
+            },
+            {
+              "artists": [
+                "Dinah Washington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362ce3d121a0bd4cb64a55f77",
+              "name": "Big Long Slidin' Thing - Single Version"
+            },
+            {
+              "artists": [
+                "The Original Broadway Cast Of 'The Color Purple'"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e27c8ccce6b68a25d261b27a",
+              "name": "Any Little Thing"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23424152/The-Power-of-Blues-Compels-You",
+          "station": "KPOO",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/2AQnP6isir8Q9KEnkRgpNz"
         }
       },
       "needs_reconciliation": false
