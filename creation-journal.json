@@ -77855,7 +77855,7 @@
           "start_time": "2026-12-01T18:00:00-0800",
           "end_time": "2026-12-01T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1p99NIGSDeZMajErALmAck",
         "desired_uris": [
@@ -77893,8 +77893,105 @@
           "15": "GB7WM0900143"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T20:00:00-0800",
+          "broadcast_start": "2026-12-01T18:00:00-0800",
+          "imported_at": "2026-12-02T06:07:07.451548657+00:00",
+          "last_updated": "2026-12-02 06:07 UTC",
           "name": "KPOO - On The Spot - 2026-12-01",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Cecil Payne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317cdbfa7b048f084b8a6cde9",
+              "name": "Flying Fish"
+            },
+            {
+              "artists": [
+                "Shamek Farrah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27347f57714ca022635b17a7182",
+              "name": "First Impressions"
+            },
+            {
+              "artists": [
+                "Piotr Wojtasik",
+                "Billy Harper",
+                "Leszek Możdżer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397a2e4b8bb9d2864ab84ba00",
+              "name": "Soran Buschi B.H."
+            },
+            {
+              "artists": [
+                "Joshua Redman Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732de04e5294cb1fc09f64e9c4",
+              "name": "Mischief"
+            },
+            {
+              "artists": [
+                "Jacques Schwarz-Bart",
+                "Grégory Privat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fec4efe147fc70ea811e827f",
+              "name": "Peace In The Middle East"
+            },
+            {
+              "artists": [
+                "Herbie Hancock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e9eb91ae8241234cb7aaaa4c",
+              "name": "Oliloqui Valley - Remastered"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eccedb0960b34c5e6cb3167f",
+              "name": "Cousin Mary - Mono"
+            },
+            {
+              "artists": [
+                "Kenny Garrett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734672a82189e87a4ac36f693e",
+              "name": "Brother Hubbard"
+            },
+            {
+              "artists": [
+                "Miles Davis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c395977751d680e96c230865",
+              "name": "Oleo - Album - Remastered"
+            },
+            {
+              "artists": [
+                "Hank Mobley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d277396016ea9ea46d55ce0",
+              "name": "Split Feelin's - Remastered 1999/Rudy Van Gelder Edition"
+            },
+            {
+              "artists": [
+                "Art Blakey",
+                "The Jazz Messengers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e16a4e25a2c4a745bd1fb2a1",
+              "name": "One By One"
+            },
+            {
+              "artists": [
+                "Alicia Keys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273405f6d9827ea4646a93c459a",
+              "name": "Truth Without Love"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23431813/On-The-Spot",
+          "station": "KPOO",
+          "track_count": 15,
+          "url": "https://open.spotify.com/playlist/1p99NIGSDeZMajErALmAck"
         }
       },
       "needs_reconciliation": false
