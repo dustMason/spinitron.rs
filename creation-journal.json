@@ -20689,7 +20689,7 @@
           "start_time": "2026-12-01T17:00:00-0800",
           "end_time": "2026-12-01T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2QLrzbEERMm2vRj9evyleH",
         "desired_uris": [
@@ -20724,8 +20724,101 @@
           "14": "USC4R2334235"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T18:00:00-0800",
+          "broadcast_start": "2026-12-01T17:00:00-0800",
+          "imported_at": "2026-12-02T06:04:22.249911359+00:00",
+          "last_updated": "2026-12-02 06:04 UTC",
           "name": "KALX - Americana, Folk, and Roots - 2026-12-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Lester Flatt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8e888c2efb123c8f3fe612b",
+              "name": "Foggy Mountain Breakdown - Live"
+            },
+            {
+              "artists": [
+                "The Stanley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b7fcac91eb43405be8eecef",
+              "name": "Pig In A Pen"
+            },
+            {
+              "artists": [
+                "The Stanley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397af039284505b4b506f8626",
+              "name": "Pig In The Pan"
+            },
+            {
+              "artists": [
+                "Ralph Stanley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273632b2c89bf3b23b84702b8bb",
+              "name": "Little Birdie"
+            },
+            {
+              "artists": [
+                "The Stanley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397af039284505b4b506f8626",
+              "name": "Little Birdie"
+            },
+            {
+              "artists": [
+                "Roland White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369cb95b24da016b99fd0ff1e",
+              "name": "Marathon"
+            },
+            {
+              "artists": [
+                "Roland White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369cb95b24da016b99fd0ff1e",
+              "name": "Marathon"
+            },
+            {
+              "artists": [
+                "Uncle Dave Macon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273475a5db4c2be399d7c4115a5",
+              "name": "Keep My Skillet Good and Greasy"
+            },
+            {
+              "artists": [
+                "Don Stover"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c31c02a115483efeb7a1941",
+              "name": "Old Dan Tucker"
+            },
+            {
+              "artists": [
+                "Alan Munde"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf1da7c9b2fbd6666532bda2",
+              "name": "Banjo Boy Chimes"
+            },
+            {
+              "artists": [
+                "Country Cooking"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c96fe68fb9a38b7dc28a01ca",
+              "name": "Huckling The Berries"
+            },
+            {
+              "artists": [
+                "Stone Mountain Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395cae81c4842b6e82b190d56",
+              "name": "Boggy Creek"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23347589/Americana-Folk-and-Roots",
+          "station": "KALX",
+          "track_count": 15,
+          "url": "https://open.spotify.com/playlist/2QLrzbEERMm2vRj9evyleH"
         }
       },
       "needs_reconciliation": false
