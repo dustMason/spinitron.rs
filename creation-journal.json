@@ -77097,7 +77097,7 @@
           "start_time": "2026-12-01T12:00:00-0800",
           "end_time": "2026-12-01T16:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2AydVbyDjd0vOXBbrucR6T",
         "desired_uris": [
@@ -77141,8 +77141,120 @@
           "18": "USAT20002141"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T16:00:00-0800",
+          "broadcast_start": "2026-12-01T12:00:00-0800",
+          "imported_at": "2026-12-02T01:39:02.814282842+00:00",
+          "last_updated": "2026-12-02 01:39 UTC",
           "name": "KPOO - Uplift Show - 2026-12-01",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c43e81166cfa4c9be997efd3",
+              "name": "A Love Supreme, Pt. I – Acknowledgement"
+            },
+            {
+              "artists": [
+                "Miles Davis",
+                "John Coltrane",
+                "Red Garland",
+                "Paul Chambers",
+                "Philly Joe Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb6f92683ff9ad65f27a3f9f",
+              "name": "'Round Midnight (feat. John Coltrane, Red Garland, Paul Chambers & Philly Joe Jones)"
+            },
+            {
+              "artists": [
+                "John Coltrane Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fe28fd56a929ca289f6534e",
+              "name": "Greensleeves"
+            },
+            {
+              "artists": [
+                "Tadd Dameron",
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a704ac1d33a8e22ba2a550f",
+              "name": "Mating Call"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ad9e58eaffaaa105ee9d34f",
+              "name": "Once In A While"
+            },
+            {
+              "artists": [
+                "Red Garland Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7cb710e8b311b128d176754",
+              "name": "Soft Winds"
+            },
+            {
+              "artists": [
+                "Miles Davis",
+                "John Coltrane",
+                "Cannonball Adderley",
+                "Bill Evans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ebc17239b6b18ba88cfb8ca",
+              "name": "So What (feat. John Coltrane, Cannonball Adderley & Bill Evans)"
+            },
+            {
+              "artists": [
+                "Miles Davis",
+                "John Coltrane",
+                "Bill Evans",
+                "Cannonball Adderley",
+                "Paul Chambers",
+                "Jimmy Cobb"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4241699012f4aafdaf2e03f",
+              "name": "Ah-Leu-Cha (feat. John Coltrane, Bill Evans, Cannonball Adderley, Paul Chambers & Jimmy Cobb) - Live at the Newport Jazz Festival, Newport, RI - July 1958"
+            },
+            {
+              "artists": [
+                "The Jazz Messengers",
+                "Art Blakey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734dd09307c9fe2171dd9a5c88",
+              "name": "Once Upon A Groove"
+            },
+            {
+              "artists": [
+                "Paul Chambers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273414f6f90c6785b23d8d73629",
+              "name": "Yesterdays - Remastered 2003"
+            },
+            {
+              "artists": [
+                "Wilbur Harden",
+                "John Coltrane",
+                "Curtis Fuller",
+                "Tommy Flanagan",
+                "Ali Jackson",
+                "Art Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a018ab3d217288fdafb9eb9d",
+              "name": "Dial Africa"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b806e05f8d992868bd15f9f2",
+              "name": "Kulu Sé Mama (Juno Sé Mama)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23430335/Uplift-Show",
+          "station": "KPOO",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/2AydVbyDjd0vOXBbrucR6T"
         }
       },
       "needs_reconciliation": false
