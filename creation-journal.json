@@ -75886,7 +75886,7 @@
           "start_time": "2026-11-30T18:00:00-0800",
           "end_time": "2026-11-30T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1xzieQRvMkO29zRF0iMeOx",
         "desired_uris": [
@@ -75976,8 +75976,111 @@
           "41": "DEZ651660008"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T21:00:00-0800",
+          "broadcast_start": "2026-11-30T18:00:00-0800",
+          "imported_at": "2026-12-02T01:34:51.275426399+00:00",
+          "last_updated": "2026-12-02 01:34 UTC",
           "name": "KPOO - Wheels - 2026-11-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Fletcher Henderson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c1111f40644954b8ed0485b",
+              "name": "Blue Lou"
+            },
+            {
+              "artists": [
+                "Michigan & Smiley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27386acbdec9be566b9e6640e31",
+              "name": "Nice Up The Dance (Previously Unreleased Version)"
+            },
+            {
+              "artists": [
+                "Dillgin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4848fb92f1b05ddbba1a96d",
+              "name": "Shining"
+            },
+            {
+              "artists": [
+                "Sly & Robbie",
+                "SPICY CHOCOLATE",
+                "Romain Virgo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736981f77ba8dd61fe723dfc8f",
+              "name": "Star Across The Sky (feat. Romain Virgo)"
+            },
+            {
+              "artists": [
+                "Rappa Robert",
+                "Rootstime"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305c87f6d366e6253128a2ffb",
+              "name": "Tables Turning"
+            },
+            {
+              "artists": [
+                "New Kingston"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273521c89fb352e45a32fef84d6",
+              "name": "Kingston Fyah (Instrumental)"
+            },
+            {
+              "artists": [
+                "Super Cat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e230b2cdf17dc059ecef77d9",
+              "name": "Don Dada"
+            },
+            {
+              "artists": [
+                "DJ Khaled",
+                "Buju Banton",
+                "Sizzla",
+                "Mavado",
+                "070 Shake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fa2741071b31bb94cb4232ae",
+              "name": "Holy Mountain (feat. Buju Banton, Sizzla, Mavado & 070 Shake)"
+            },
+            {
+              "artists": [
+                "Black Uhuru"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733eacbafaa2a9baf61da10d66",
+              "name": "Guess Who's Coming To Dinner"
+            },
+            {
+              "artists": [
+                "Aidonia 1V"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7d13b594e561ff03b966460",
+              "name": "Nuh Boring Gyal"
+            },
+            {
+              "artists": [
+                "Grace Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375a8b4d86fb3a88401b38282",
+              "name": "I've Seen That Face Before (Libertango)"
+            },
+            {
+              "artists": [
+                "Shaggy",
+                "Mohombi",
+                "Faydee",
+                "Costi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732524247a34b368c436296272",
+              "name": "I Need Your Love (feat. Mohombi, Faydee & Costi)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23426361/Wheels",
+          "station": "KPOO",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/1xzieQRvMkO29zRF0iMeOx"
         }
       },
       "needs_reconciliation": false
