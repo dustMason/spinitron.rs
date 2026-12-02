@@ -77781,7 +77781,7 @@
           "start_time": "2026-12-01T16:00:00-0800",
           "end_time": "2026-12-01T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5yQgA478Fa3BF0j4Hcaqf7",
         "desired_uris": [
@@ -77797,8 +77797,50 @@
           "4": "USCA28901194"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T18:00:00-0800",
+          "broadcast_start": "2026-12-01T16:00:00-0800",
+          "imported_at": "2026-12-02T06:06:25.849194280+00:00",
+          "last_updated": "2026-12-02 06:06 UTC",
           "name": "KPOO - Wake Up Everybody - 2026-12-01",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Miles Davis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273207f344c7aea50427d949378",
+              "name": "Blue Xmas (To Whom It May Concern)"
+            },
+            {
+              "artists": [
+                "Colossus Brass Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361d9044cdc635309a59c0697",
+              "name": "Jingle Bells"
+            },
+            {
+              "artists": [
+                "Colossus Brass Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361d9044cdc635309a59c0697",
+              "name": "I Have a Little Dreidel"
+            },
+            {
+              "artists": [
+                "Maze",
+                "Frankie Beverly",
+                "Kurtis Blow",
+                "Hank Shocklee",
+                "Eric Sadler",
+                "Paul Shabazz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a2e4ca13a96828e3b0da0c3b",
+              "name": "Joy And Pain"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23431352/Wake-Up-Everybody",
+          "station": "KPOO",
+          "track_count": 4,
+          "url": "https://open.spotify.com/playlist/5yQgA478Fa3BF0j4Hcaqf7"
         }
       },
       "needs_reconciliation": false
