@@ -75534,6 +75534,74 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23425091": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23425091,
+          "title": "Soul Explosion",
+          "url": "https://spinitron.com/KPOO/pl/23425091/Soul-Explosion",
+          "start_time": "2026-11-30T13:00:00-0800",
+          "end_time": "2026-11-30T15:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1mGO8rwCE9zk7H06OxcU5m",
+          "spotify:track:429LexgxhQV2vUbOp13Gj2",
+          "spotify:track:4jsPXSR5zZoOHv8uWX0PGG",
+          "spotify:track:1Ix3Z5qooRGsYYFGLYsNum",
+          "spotify:track:1GPIF0zDGMKFUuOjcFAS7Z",
+          "spotify:track:7zuZJBYe9vlX15u6WflweO",
+          "spotify:track:03Fxn8EdKYjlipVJ6f1ngx",
+          "spotify:track:5xzdDMhFYiuUONB0Mha9VS",
+          "spotify:track:3KiAl8LF5ggN3cYmatsPaS",
+          "spotify:track:17VtxFjHpsSBGG2m0KRCC4",
+          "spotify:track:3mJ3ddMOTmLPIsNgWVqr1u",
+          "spotify:track:1STbECuTK5RCUXqxhNbblR",
+          "spotify:track:4eJv4loWsscKMwkXDPsYAk",
+          "spotify:track:5FTxVjEJTmie5SRnnf9jJY",
+          "spotify:track:2u3HmBPHrk3ooSdVikignW",
+          "spotify:track:0WO97JiTY9A9SB4kAelsTq",
+          "spotify:track:3B6QJzABFSTlPcsHupSqOj",
+          "spotify:track:4shFFsEAF1j6RcI42EeNS8",
+          "spotify:track:3MGNretkjfPdtL1YfZY34Z",
+          "spotify:track:0CcL4kSHKIEwF3IW0BGgb6",
+          "spotify:track:63awlyzN8MbrBTZtzh1UG8",
+          "spotify:track:3YJX9C1NUz0pSmWDhf6u0b",
+          "spotify:track:0P4rYCd3WoolMwDFxP8s8L"
+        ],
+        "source_isrcs": {
+          "1": "USAT21502614",
+          "2": "USPG19190042",
+          "3": "USUR19902261",
+          "4": "USWWW0135581",
+          "5": "USAT20102264",
+          "6": "GBBLY0701379",
+          "7": "USHM80916984",
+          "8": "GBAYE6200144",
+          "9": "NLG620408764",
+          "10": "FRX202036101",
+          "11": "NLRD51420191",
+          "12": "USJ5G2022005",
+          "13": "USRC11301299",
+          "14": "FR2X41923175",
+          "15": "USSM10104364",
+          "16": "USC4R0817297",
+          "17": "TCAAS1036449",
+          "18": "USMC16751547",
+          "19": "USAT20102294",
+          "20": "GBAFR7310002",
+          "21": "USBU19452103",
+          "22": "US4B90477031"
+        },
+        "listing": {
+          "name": "KPOO - Soul Explosion - 2026-11-30",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
