@@ -75545,7 +75545,7 @@
           "start_time": "2026-11-30T13:00:00-0800",
           "end_time": "2026-11-30T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4IjEL5aKc9WbGAO7aySfJ1",
         "desired_uris": [
@@ -75598,8 +75598,104 @@
           "22": "US4B90477031"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T15:00:00-0800",
+          "broadcast_start": "2026-11-30T13:00:00-0800",
+          "imported_at": "2026-12-02T01:33:30.102794692+00:00",
+          "last_updated": "2026-12-02 01:33 UTC",
           "name": "KPOO - Soul Explosion - 2026-11-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Christopher Jackson",
+                "Lin-Manuel Miranda",
+                "Original Broadway Cast of Hamilton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d72fb5571087bca0a2fed008",
+              "name": "History Has Its Eyes on You"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739835bdfdec4671ca853aae32",
+              "name": "Say It Loud - I'm Black And I'm Proud - Pt. 1"
+            },
+            {
+              "artists": [
+                "Erykah Badu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f4c01f37a44b9eaf01d5a51",
+              "name": "Certainly"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bac1b8facdc8bb14d3422a40",
+              "name": "Go On Now - Instrumental"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738381327dd7e71fd1e3bccdb5",
+              "name": "People Get Ready"
+            },
+            {
+              "artists": [
+                "Percy Mayfield"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27355e3823b305494a937f8242f",
+              "name": "Please Send Me Someone to Love"
+            },
+            {
+              "artists": [
+                "Curtis Lawson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731dc290b9b11b17791561c5be",
+              "name": "San Francisco, My Town"
+            },
+            {
+              "artists": [
+                "Little Eva"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bac7945a78398a7e4954562f",
+              "name": "The Locomotion"
+            },
+            {
+              "artists": [
+                "Bob & Earl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a4df4d07f0f2acfbc530bee",
+              "name": "Harlem Shuffle"
+            },
+            {
+              "artists": [
+                "Larry Williams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de52d0d35d7ff1896a682a3b",
+              "name": "Bony Moronie"
+            },
+            {
+              "artists": [
+                "B.B. King",
+                "Albert Collins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325c6e88224b6f36a6e5bc215",
+              "name": "Frosty"
+            },
+            {
+              "artists": [
+                "Aaron Frazer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f1111b4b0a9f611b0838053b",
+              "name": "Have Mercy"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23425091/Soul-Explosion",
+          "station": "KPOO",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/4IjEL5aKc9WbGAO7aySfJ1"
         }
       },
       "needs_reconciliation": false
