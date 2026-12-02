@@ -43618,7 +43618,7 @@
           "start_time": "2026-11-30T22:00:00-0800",
           "end_time": "2026-12-01T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "03Vqb3q3FWd0hmhg2pb4Xn",
         "desired_uris": [
@@ -43678,8 +43678,102 @@
           "26": "USCW61201083"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T00:00:00-0800",
+          "broadcast_start": "2026-11-30T22:00:00-0800",
+          "imported_at": "2026-12-02T01:28:44.064206788+00:00",
+          "last_updated": "2026-12-02 01:28 UTC",
           "name": "KALX - FREEFORM - 2026-11-30 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Broadcast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efeb5afb5e7bcb9c6660fe39",
+              "name": "America's Boy"
+            },
+            {
+              "artists": [
+                "@"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27393c812017763535bb202b703",
+              "name": "I Know You Are (But What Am I Thinking)"
+            },
+            {
+              "artists": [
+                "Sparklehorse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273060fb9578297e72d624904a7",
+              "name": "Cow"
+            },
+            {
+              "artists": [
+                "MJ Lenderman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273167e429b8c9284a10b90cb9d",
+              "name": "Knockin - Live"
+            },
+            {
+              "artists": [
+                "Sun Kil Moon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739eb39412ac03eb70cd2a8ddc",
+              "name": "Salvador Sanchez"
+            },
+            {
+              "artists": [
+                "The Almighty Easter Bunny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a00167c0ef1de77b8f96f6fb",
+              "name": "We Are Energy, Sentient And Cycling"
+            },
+            {
+              "artists": [
+                "Angela Autumn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b85760c1bed1bea6c5fc6d4",
+              "name": "Electric Lizard"
+            },
+            {
+              "artists": [
+                "Silver Jews"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325191c5b6270c93029d1c896",
+              "name": "Random Rules"
+            },
+            {
+              "artists": [
+                "Big Thief"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc0e4e5c8a618daf90693b57",
+              "name": "Not"
+            },
+            {
+              "artists": [
+                "Songs: Ohia",
+                "Jason Molina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389b54a2385458cbe68bc35c6",
+              "name": "Farewell Transmission"
+            },
+            {
+              "artists": [
+                "The Sleeves"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336f247a5e3690383834e59ca",
+              "name": "Empty Thoughts"
+            },
+            {
+              "artists": [
+                "Smog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273492972cfda75eefb0abede01",
+              "name": "Back In School"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23427260/FREEFORM",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/03Vqb3q3FWd0hmhg2pb4Xn"
         }
       },
       "needs_reconciliation": false
