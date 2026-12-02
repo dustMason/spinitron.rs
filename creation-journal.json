@@ -45166,7 +45166,7 @@
           "start_time": "2026-12-01T20:00:00-0800",
           "end_time": "2026-12-01T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "62bYEEpG7ryLOncKpCYk8Q",
         "desired_uris": [
@@ -45215,8 +45215,103 @@
           "21": "QMDA62676997"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T22:00:00-0800",
+          "broadcast_start": "2026-12-01T20:00:00-0800",
+          "imported_at": "2026-12-02T08:05:45.380549145+00:00",
+          "last_updated": "2026-12-02 08:05 UTC",
           "name": "KALX - FREEFORM - 2026-12-01 8:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Cameron Winter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f7045289e0dc19f1d45aa5d",
+              "name": "It All Fell in the River - Live at Carnegie Hall"
+            },
+            {
+              "artists": [
+                "@"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c5a4e456d268a2f5abd1de6",
+              "name": "Autosmile"
+            },
+            {
+              "artists": [
+                "Andrew Sa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732bfe9f10a13875fac3c5ad1c",
+              "name": "You Turned Me On"
+            },
+            {
+              "artists": [
+                "Christelle Bofale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733790358f56dceb30c4ae2771",
+              "name": "U Ouchea"
+            },
+            {
+              "artists": [
+                "Jess Williamson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316554b313159ddc71db1bdc1",
+              "name": "Goodbye to All That"
+            },
+            {
+              "artists": [
+                "Moses Sumney"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f198d483ba10e30153d8385",
+              "name": "Bless Me"
+            },
+            {
+              "artists": [
+                "ROSALÍA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c76ccdb32228d3ea38a9f5d6",
+              "name": "Nos Quedamos Solitos"
+            },
+            {
+              "artists": [
+                "Maria Arnal",
+                "Marcel Bagés"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339b3e7293671afdf19e7aa5d",
+              "name": "45 Cerebros y 1 Corazón"
+            },
+            {
+              "artists": [
+                "Salvador Sobral",
+                "Sílvia Pérez Cruz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389564cda39810b0678c7fb2e",
+              "name": "Este presente"
+            },
+            {
+              "artists": [
+                "Pantxoa Eta Peio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730989f07f30ed5942c6649361",
+              "name": "Amets Batean Xori"
+            },
+            {
+              "artists": [
+                "Mikel Laboa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344be735b7ef7bbe98d1b58b6",
+              "name": "Txoria Txori"
+            },
+            {
+              "artists": [
+                "Estitxu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6b544a371f137cfb2d162f1",
+              "name": "Bakea'ren urtxo xuria"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23432293/FREEFORM",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/62bYEEpG7ryLOncKpCYk8Q"
         }
       },
       "needs_reconciliation": false
