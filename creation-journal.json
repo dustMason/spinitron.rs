@@ -45326,7 +45326,7 @@
           "start_time": "2026-12-01T20:00:00-0800",
           "end_time": "2026-12-01T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5daMSsTH9jblQkksOgp6n3",
         "desired_uris": [
@@ -45370,8 +45370,103 @@
           "18": "GB67V1461777"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T22:00:00-0800",
+          "broadcast_start": "2026-12-01T20:00:00-0800",
+          "imported_at": "2026-12-02T08:06:26.279833937+00:00",
+          "last_updated": "2026-12-02 08:06 UTC",
           "name": "KALX - Dirty Blonde - 2026-12-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Faye Carol"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e83eccf053daa7b66d3f0fe",
+              "name": "After Hours"
+            },
+            {
+              "artists": [
+                "Antonio Adolfo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c9c7fdfd5387cac2be5c575",
+              "name": "Journey to the Interior"
+            },
+            {
+              "artists": [
+                "Motihari Brigade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddc603e6b07ecff87118a349",
+              "name": "Chatbot Don't Like It - Radio"
+            },
+            {
+              "artists": [
+                "Béla Fleck and the Flecktones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ddcb5cc3ea8722358859ddd",
+              "name": "The Sinister Minister"
+            },
+            {
+              "artists": [
+                "Squirrel Nut Zippers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734cc77ca435ae3a4d2d5a29fd",
+              "name": "Hell - Remastered 2016"
+            },
+            {
+              "artists": [
+                "Clarence Hines Jazz Orchestra",
+                "Todd DelGiudice",
+                "Clay Jenkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8a63ee472c96412e4f54f00",
+              "name": "Altered States"
+            },
+            {
+              "artists": [
+                "Tom Waits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b320ef2985361a68b784484c",
+              "name": "Telephone Call From Istanbul"
+            },
+            {
+              "artists": [
+                "My Chemical Romance"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e03908e972480601f9b38f3",
+              "name": "The Sharpest Lives"
+            },
+            {
+              "artists": [
+                "Blondie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344b45662755a96df78978fbd",
+              "name": "Atomic"
+            },
+            {
+              "artists": [
+                "ANCIENT FARMERS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f814e8e4970e02d6eedc1bc",
+              "name": "Rockers Delight"
+            },
+            {
+              "artists": [
+                "Velocity Girl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376ab88e3874371740ac22dd6",
+              "name": "I Don't Care If You Go"
+            },
+            {
+              "artists": [
+                "Steve Martin and The Toot Uncommons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c468f28433094b6bd99b840a",
+              "name": "King Tut - 45 Version"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23432640/Dirty-Blonde",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/5daMSsTH9jblQkksOgp6n3"
         }
       },
       "needs_reconciliation": false
