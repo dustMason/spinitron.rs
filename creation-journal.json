@@ -76305,7 +76305,7 @@
           "start_time": "2026-11-30T23:00:00-0800",
           "end_time": "2026-12-01T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6TuyCz9FcBiayRkGHlTMqK",
         "desired_uris": [
@@ -76457,8 +76457,102 @@
           "72": "USAT28000001"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T06:00:00-0800",
+          "broadcast_start": "2026-11-30T23:00:00-0800",
+          "imported_at": "2026-12-02T01:36:20.738602486+00:00",
+          "last_updated": "2026-12-02 01:36 UTC",
           "name": "KPOO - Over Nite Sounds - 2026-11-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Nina Simone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8ef777dbf6677f99f96210d",
+              "name": "Little Girl Blue - Live In New York, 1964"
+            },
+            {
+              "artists": [
+                "Charles Mingus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273474447a4f4d63d952111a3ba",
+              "name": "Mood Indigo"
+            },
+            {
+              "artists": [
+                "Lambert, Hendricks & Ross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b42600448633e61af40fe729",
+              "name": "Midnight Indigo"
+            },
+            {
+              "artists": [
+                "Duke Ellington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730405b7489c772ff3158eff6f",
+              "name": "Polly - aka Grace Valse, Haupe, Low Key Lightly, Midnight Indigo"
+            },
+            {
+              "artists": [
+                "Billie Holiday"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339122256fd160eae50fc98d1",
+              "name": "Violets for Your Furs"
+            },
+            {
+              "artists": [
+                "Eddie Chamblee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731381ed70d4506e7837093844",
+              "name": "Rhapsody in Purple"
+            },
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bfdcc5707e04f9418d2b69d",
+              "name": "Purple Haze"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273daa60e47efb2ec905d72a363",
+              "name": "My Coloring Book"
+            },
+            {
+              "artists": [
+                "Chicago"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ac413b28547dbc45412a3ce",
+              "name": "Colour My World"
+            },
+            {
+              "artists": [
+                "Disjam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737109560851fe6ed60e5eeb1e",
+              "name": "Colorful"
+            },
+            {
+              "artists": [
+                "Patti LaBelle",
+                "The Bluebelles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd746a8a8f667dbad671a87e",
+              "name": "Over the Rainbow"
+            },
+            {
+              "artists": [
+                "The Impressions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b67c38900dbef0db210f00b",
+              "name": "Choice of Colors - Single Version"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23427803/Over-Nite-Sounds",
+          "station": "KPOO",
+          "track_count": 72,
+          "url": "https://open.spotify.com/playlist/6TuyCz9FcBiayRkGHlTMqK"
         }
       },
       "needs_reconciliation": false
