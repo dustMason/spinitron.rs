@@ -43450,7 +43450,7 @@
           "start_time": "2026-11-30T20:00:00-0800",
           "end_time": "2026-11-30T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5o1I013iNXvfTIbZbiG3mo",
         "desired_uris": [
@@ -43508,8 +43508,102 @@
           "25": "QM84B2611803"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T22:00:00-0800",
+          "broadcast_start": "2026-11-30T20:00:00-0800",
+          "imported_at": "2026-12-02T01:28:03.826686739+00:00",
+          "last_updated": "2026-12-02 01:28 UTC",
           "name": "KALX - FREEFORM - 2026-11-30 8:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Art Ensemble Of Chicago"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273889cf9ed015a0a39148c2dc7",
+              "name": "Thème de Yoyo"
+            },
+            {
+              "artists": [
+                "Allison De Groot",
+                "Rich Ruth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eb0c9068659226f8e9e0fec",
+              "name": "Nervion"
+            },
+            {
+              "artists": [
+                "Ty Segall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5d7f1a5ae236fd9e49f494e",
+              "name": "Thank God For Sinners"
+            },
+            {
+              "artists": [
+                "Margo Cilker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e1dc97d3e053d87467b4115",
+              "name": "State Line"
+            },
+            {
+              "artists": [
+                "Jake Blount"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad59739b51811aba0c800290",
+              "name": "Pork Fat Makes My Chicken Tan"
+            },
+            {
+              "artists": [
+                "Neil Young"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6fec9d0d66f1959bc393d8b",
+              "name": "For the Turnstiles"
+            },
+            {
+              "artists": [
+                "The Gun Club"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd0ce9240696f17932c714be",
+              "name": "Ghost on the Highway - Remastered 2020"
+            },
+            {
+              "artists": [
+                "The Untamed Youth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ace4bd8c8772b1b04809f89a",
+              "name": "Pabst Blue Ribbon"
+            },
+            {
+              "artists": [
+                "Burning Spear"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b5487779fb1e2dbe99033ee",
+              "name": "The Sun"
+            },
+            {
+              "artists": [
+                "The Flying Hats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273172798acb57b380de9fc5614",
+              "name": "Stout"
+            },
+            {
+              "artists": [
+                "TRÍADA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5c311d72ee73e4ca16dc716",
+              "name": "Silencio"
+            },
+            {
+              "artists": [
+                "Laika"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fe0c95501fbdb9e81b18b6b",
+              "name": "Red River"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23426840/FREEFORM",
+          "station": "KALX",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/5o1I013iNXvfTIbZbiG3mo"
         }
       },
       "needs_reconciliation": false
