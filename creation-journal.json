@@ -43095,7 +43095,7 @@
           "start_time": "2026-11-30T15:00:00-0800",
           "end_time": "2026-11-30T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1STda6VNqbhltX4qsqAxOB",
         "desired_uris": [
@@ -43143,8 +43143,103 @@
           "20": "DEA892600077"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T17:00:00-0800",
+          "broadcast_start": "2026-11-30T15:00:00-0800",
+          "imported_at": "2026-12-02T01:26:01.429801514+00:00",
+          "last_updated": "2026-12-02 01:26 UTC",
           "name": "KALX - No Motion Picture - 2026-11-30",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Hadley Caliman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be8b5b93e15f229299aa51d7",
+              "name": "Iapetus"
+            },
+            {
+              "artists": [
+                "Art Pepper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382609dbf546f0b10d6a3fd78",
+              "name": "Softly As In A Morning Sunrise"
+            },
+            {
+              "artists": [
+                "Bolbec"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2d72d37edf0e06a20a4fe89",
+              "name": "Fanny"
+            },
+            {
+              "artists": [
+                "Metronome The City"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357c2e827d2bfc28fcdd2a720",
+              "name": "Gesticulating Replicant"
+            },
+            {
+              "artists": [
+                "Hermeto Pascoal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273888c1b51ae53dfc7da9776e0",
+              "name": "Religiosidade"
+            },
+            {
+              "artists": [
+                "Os Mutantes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e25f3e044f691f07b958ddd",
+              "name": "Hey Boy"
+            },
+            {
+              "artists": [
+                "Will Bernard",
+                "Freelance Subversives",
+                "Henry Hey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300a596feae238b844bd8198c",
+              "name": "Silent Partner"
+            },
+            {
+              "artists": [
+                "Rodrigo y Gabriela"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f03b53489dc6f1494634e52",
+              "name": "Quicksand"
+            },
+            {
+              "artists": [
+                "Suzanne Vega"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730231a997ba3aba7e6fa6fb55",
+              "name": "Undertow"
+            },
+            {
+              "artists": [
+                "The Concretes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397ca00e42d4a9faa4da28772",
+              "name": "This One's for You"
+            },
+            {
+              "artists": [
+                "Steve Miller Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363e77da96aff1158bdc4f618",
+              "name": "Baby's Callin' Me Home"
+            },
+            {
+              "artists": [
+                "Michael Bierylo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273921d140c97e778ba8a0ff922",
+              "name": "Closing Time in Mexico"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23425560/No-Motion-Picture",
+          "station": "KALX",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/1STda6VNqbhltX4qsqAxOB"
         }
       },
       "needs_reconciliation": false
