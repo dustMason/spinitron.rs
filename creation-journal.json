@@ -42722,7 +42722,7 @@
           "start_time": "2026-11-30T09:00:00-0800",
           "end_time": "2026-11-30T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6tE08HM9iEpygRg28qMRp6",
         "desired_uris": [
@@ -42793,8 +42793,104 @@
           "33": "USAT20105296"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T12:00:00-0800",
+          "broadcast_start": "2026-11-30T09:00:00-0800",
+          "imported_at": "2026-12-02T01:24:40.899630887+00:00",
+          "last_updated": "2026-12-02 01:24 UTC",
           "name": "KALX - FREEFORM - 2026-11-30 9:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mountain Man"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310f106a80f3e80289c17af06",
+              "name": "Sewee Sewee"
+            },
+            {
+              "artists": [
+                "The Low & Sweet Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8dab86e18c3768b5b366c8c",
+              "name": "Pencils And Shades"
+            },
+            {
+              "artists": [
+                "Dallas Good",
+                "Richard Reed Parry",
+                "Margaret Atwood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3ac070de998883734e396a0",
+              "name": "Are You Gone (When You're Gone)"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333fb5db961f7e9e4a6bb919d",
+              "name": "Memory of Water"
+            },
+            {
+              "artists": [
+                "Mercury Rev",
+                "Hope Sandoval"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d109aa76240c6022ec2b502",
+              "name": "Big Boss Man"
+            },
+            {
+              "artists": [
+                "Lydia Loveless"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcc3c117a22353515db1d3d5",
+              "name": "Alison"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333fb5db961f7e9e4a6bb919d",
+              "name": "Everything Is in Color"
+            },
+            {
+              "artists": [
+                "Phoebe Bridgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273881947e0aace2ea429e7304a",
+              "name": "Anything"
+            },
+            {
+              "artists": [
+                "Hallie Austin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273426d56f64fe13bf29204d0e9",
+              "name": "Killer"
+            },
+            {
+              "artists": [
+                "Dinosaur Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a17e39798523ee1aaed20d9",
+              "name": "No Friends"
+            },
+            {
+              "artists": [
+                "Generation X"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac4411ccad92e09867b5bb1c",
+              "name": "Kiss Me Deadly - 2002 Remaster"
+            },
+            {
+              "artists": [
+                "The Runaways"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1c553575418ca43404cb48b",
+              "name": "Cherry Bomb"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23424231/FREEFORM",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/6tE08HM9iEpygRg28qMRp6"
         }
       },
       "needs_reconciliation": false
