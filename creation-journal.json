@@ -40697,7 +40697,7 @@
           "start_time": "2026-11-28T16:30:00-0800",
           "end_time": "2026-11-28T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1kxsWzBpALoovjJsBiZVqc",
         "desired_uris": [
@@ -40739,8 +40739,103 @@
           "18": "USMRG2688601"
         },
         "listing": {
+          "broadcast_end": "2026-11-28T21:00:00-0800",
+          "broadcast_start": "2026-11-28T16:30:00-0800",
+          "imported_at": "2026-12-02T08:05:00.291870929+00:00",
+          "last_updated": "2026-12-02 08:05 UTC",
           "name": "KALX - Cal Football Game - 2026-11-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Odd Numbers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273429863d8107d9cef2ab68f1a",
+              "name": "A Place in the Sun"
+            },
+            {
+              "artists": [
+                "The Jam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304e7372b26d27803779696f4",
+              "name": "That's Entertainment"
+            },
+            {
+              "artists": [
+                "John Handy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27307100efeb501cc9a53bb1719",
+              "name": "Hard Work"
+            },
+            {
+              "artists": [
+                "Majestic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323848ec1f3c65c4dd4950002",
+              "name": "Bub"
+            },
+            {
+              "artists": [
+                "Director's Cut",
+                "Frankie Knuckles",
+                "Supernova"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731bfeaa4b275a305cd28f1292",
+              "name": "The Whistle Song - Supernova Remix"
+            },
+            {
+              "artists": [
+                "The Resistoleros"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e649c323f9f4819667c45d3",
+              "name": "Desperate times"
+            },
+            {
+              "artists": [
+                "Los Fresones Rebeldes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335a82b3dbdad58934c917508",
+              "name": "Suave"
+            },
+            {
+              "artists": [
+                "Georgie Fame"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb1699cde142c65ce632f35e",
+              "name": "Last Night"
+            },
+            {
+              "artists": [
+                "The Autocollants"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273489e5a9f8e72a80fe983713b",
+              "name": "We Can't Have It All"
+            },
+            {
+              "artists": [
+                "The Jam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304e7372b26d27803779696f4",
+              "name": "That's Entertainment"
+            },
+            {
+              "artists": [
+                "The Pharcyde"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ec4abd35652fafe34ee7dfb",
+              "name": "Passin' Me By"
+            },
+            {
+              "artists": [
+                "Main Source"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337aaf9ddd26291a1a0769911",
+              "name": "Looking At The Front Door"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23415640/Cal-Football-Game",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/1kxsWzBpALoovjJsBiZVqc"
         }
       },
       "needs_reconciliation": false
