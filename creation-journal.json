@@ -75449,7 +75449,7 @@
           "start_time": "2026-11-30T12:00:00-0800",
           "end_time": "2026-11-30T13:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0tFzvKSuHN9nn4e3uy4WHr",
         "desired_uris": [
@@ -75471,8 +75471,66 @@
           "7": "USHM20561440"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T13:00:00-0800",
+          "broadcast_start": "2026-11-30T12:00:00-0800",
+          "imported_at": "2026-12-02T01:32:49.691354423+00:00",
+          "last_updated": "2026-12-02 01:32 UTC",
           "name": "KPOO - Let Me Touch Your Mind - 2026-11-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Ike & Tina Turner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739415ef0c87009c80f09053e6",
+              "name": "Let Me Touch Your Mind"
+            },
+            {
+              "artists": [
+                "Édith Piaf"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d69a1082b9d676263912178",
+              "name": "Bravo pour le clown !"
+            },
+            {
+              "artists": [
+                "Charles Prevost Linton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90fd5dd6c89cd39a1e2418",
+              "name": "Barbier ''Cieco, Cieco''"
+            },
+            {
+              "artists": [
+                "The Smithereens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736cae5ff552331e907bd14839",
+              "name": "Blood And Roses"
+            },
+            {
+              "artists": [
+                "Dennis Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313623c5e4f3eacfec6e79263",
+              "name": "Blood Son"
+            },
+            {
+              "artists": [
+                "Rosin Coven"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3eb07bb4c4f208a5acbb89c",
+              "name": "March of the Modern Pagans"
+            },
+            {
+              "artists": [
+                "Rosin Coven"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3eb07bb4c4f208a5acbb89c",
+              "name": "I Scare Myself"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23424831/Let-Me-Touch-Your-Mind",
+          "station": "KPOO",
+          "track_count": 7,
+          "url": "https://open.spotify.com/playlist/0tFzvKSuHN9nn4e3uy4WHr"
         }
       },
       "needs_reconciliation": false
