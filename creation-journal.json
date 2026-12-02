@@ -76885,7 +76885,7 @@
           "start_time": "2026-12-01T09:00:00-0800",
           "end_time": "2026-12-01T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6RVbGr9JUNh2xftFY2qw5f",
         "desired_uris": [
@@ -76987,8 +76987,102 @@
           "47": "USMO10500256"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T12:00:00-0800",
+          "broadcast_start": "2026-12-01T09:00:00-0800",
+          "imported_at": "2026-12-02T01:38:22.737162135+00:00",
+          "last_updated": "2026-12-02 01:38 UTC",
           "name": "KPOO - Grown Folks Music - 2026-12-01",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Jr. Walker & The All Stars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c5dfc824a16414b91befcd8",
+              "name": "(I'm A) Road Runner - Single Version"
+            },
+            {
+              "artists": [
+                "James Brown & The Famous Flames"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735dc33ad22c8879d3da4cff8e",
+              "name": "Get It Together - Pt. 1 / Version 2"
+            },
+            {
+              "artists": [
+                "Wes Montgomery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f235df0d5fa7b42c0a1a2414",
+              "name": "Canadian Sunset"
+            },
+            {
+              "artists": [
+                "Ella Fitzgerald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27311a088a00a05da64837e52f2",
+              "name": "A Man and a Woman"
+            },
+            {
+              "artists": [
+                "Frank Chacksfield & His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324be6e4134a06ce96d11f046",
+              "name": "You'll Never Get To Heaven"
+            },
+            {
+              "artists": [
+                "Andy Williams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b51b2bd0ca77a53eb4cd14c",
+              "name": "Love Is a Many-Splendored Thing - From the 20th Century-Fox Picture \"Love Is a Many-Splendored Thing\""
+            },
+            {
+              "artists": [
+                "Joe Williams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a349eae71d66064ccabc86d",
+              "name": "A Good Thing"
+            },
+            {
+              "artists": [
+                "Dinah Washington",
+                "Teddy Stewart Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d07b5282a3a99a86f6d11724",
+              "name": "It Isn't Fair - Single Version"
+            },
+            {
+              "artists": [
+                "Etta James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2229a8fdf377abaf3652624",
+              "name": "Trust In Me"
+            },
+            {
+              "artists": [
+                "Frank Sinatra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7720a6a8b713b833313f396",
+              "name": "I've Got You Under My Skin - Remastered 1998"
+            },
+            {
+              "artists": [
+                "Nat King Cole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6fecd589c6242188967249a",
+              "name": "The Christmas Song (Merry Christmas To You) - 1996 Remaster"
+            },
+            {
+              "artists": [
+                "Brook Benton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362c93ff7e8b9297f1b2e88f7",
+              "name": "It's Just A Matter Of Time"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23429625/Grown-Folks-Music",
+          "station": "KPOO",
+          "track_count": 47,
+          "url": "https://open.spotify.com/playlist/6RVbGr9JUNh2xftFY2qw5f"
         }
       },
       "needs_reconciliation": false
