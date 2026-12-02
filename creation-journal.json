@@ -42905,7 +42905,7 @@
           "start_time": "2026-11-30T12:00:00-0800",
           "end_time": "2026-11-30T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4VnftL3zfL561hM7uijsKw",
         "desired_uris": [
@@ -42986,8 +42986,101 @@
           "38": "ARF220601278"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T15:00:00-0800",
+          "broadcast_start": "2026-11-30T12:00:00-0800",
+          "imported_at": "2026-12-02T01:25:21.276762499+00:00",
+          "last_updated": "2026-12-02 01:25 UTC",
           "name": "KALX - Hot Lasagna - 2026-11-30",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Tapper Zukie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d39d9c789a00f90c4da896a4",
+              "name": "Man Ah Warrior"
+            },
+            {
+              "artists": [
+                "Ween"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273500cad0cb8eab562600c1fac",
+              "name": "Maybelle - Waste Version"
+            },
+            {
+              "artists": [
+                "Jeff Sova"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a77f05e0491769cb1b29da57",
+              "name": "A New Day"
+            },
+            {
+              "artists": [
+                "Gazing Into Space"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa2a1c70d1200b36a18d347b",
+              "name": "Lion's Mane"
+            },
+            {
+              "artists": [
+                "Penza Penza"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304d42793258e8793568b0237",
+              "name": "Der Himmel Über Kakumäe"
+            },
+            {
+              "artists": [
+                "Yea-Ming and The Rumours"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731aa734956a16d0a7230b5e51",
+              "name": "Treasury of Loved Ones"
+            },
+            {
+              "artists": [
+                "The Centurians"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273263f0ca16cd73c27e0975d0a",
+              "name": "Surfin' at Mazatland"
+            },
+            {
+              "artists": [
+                "Steeleye Span"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273083f1f9bbc4c82c4ab400822",
+              "name": "Orfeo Nathans Reel - 2010 Remaster"
+            },
+            {
+              "artists": [
+                "The Knights"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273590b30a507d4ddd317e7dc57",
+              "name": "Ditch Day"
+            },
+            {
+              "artists": [
+                "The Tunespinners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273635eb022a6fc3d3cf4aa92e3",
+              "name": "You Were Born For Me"
+            },
+            {
+              "artists": [
+                "David Axelrod"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731aa817c1659c065a82172b37",
+              "name": "The Shadow Knows"
+            },
+            {
+              "artists": [
+                "The Music Machine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273831ede720017414a94f99b8c",
+              "name": "Mother Nature-Father Earth"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23424800/Hot-Lasagna",
+          "station": "KALX",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/4VnftL3zfL561hM7uijsKw"
         }
       },
       "needs_reconciliation": false
