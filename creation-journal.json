@@ -43788,7 +43788,7 @@
           "start_time": "2026-12-01T01:00:00-0800",
           "end_time": "2026-12-01T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4FMOK6DJMpoMMRioPgjxpC",
         "desired_uris": [
@@ -43938,8 +43938,110 @@
           "71": "USFVZ2691685"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T07:00:00-0800",
+          "broadcast_start": "2026-12-01T01:00:00-0800",
+          "imported_at": "2026-12-02T01:29:24.588772701+00:00",
+          "last_updated": "2026-12-02 01:29 UTC",
           "name": "KALX - FREEFORM - 2026-12-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Blue Dot Sessions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1e2798af95bddcd5cd99698",
+              "name": "Are We Loose Yet"
+            },
+            {
+              "artists": [
+                "New Monsoon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337645011fef61a95329d4517",
+              "name": "Song for Marie"
+            },
+            {
+              "artists": [
+                "Phillip Golub",
+                "Yuma Uesaka",
+                "Jon Starks",
+                "Amir ElSaffar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304d0526896df703a2553d192",
+              "name": "loyalty oath"
+            },
+            {
+              "artists": [
+                "Ezra Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d02e8be17bfe4eb4afb2141",
+              "name": "Blow Your Trumpet"
+            },
+            {
+              "artists": [
+                "Lau Ro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303257114b4009621243355ad",
+              "name": "Feel"
+            },
+            {
+              "artists": [
+                "Gilberto Gil"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733762d8dd07be1fd1cb3cc752",
+              "name": "Here And Now"
+            },
+            {
+              "artists": [
+                "Wes Montgomery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734670952b94c4205d4895fa0a",
+              "name": "How Insensitive"
+            },
+            {
+              "artists": [
+                "Tin Hat",
+                "Ben Goldberg",
+                "Mark Orton",
+                "Ara Anderson",
+                "Carla Kihlstedt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273096c87db78ffac9168caf37c",
+              "name": "Foreign Legion"
+            },
+            {
+              "artists": [
+                "Wendy Eisenberg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ecb3863ab06eb30af64f0e1",
+              "name": "Old Myth Dying"
+            },
+            {
+              "artists": [
+                "Bill Callahan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273171ec34bf14cf5467cfaef4f",
+              "name": "Lonely City"
+            },
+            {
+              "artists": [
+                "T Bone Burnett",
+                "Jay Bellerose",
+                "Keefus Ciancia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737447d339a51aed213e442f35",
+              "name": "You May Leave But This Will Bring You Back"
+            },
+            {
+              "artists": [
+                "Kristin Hersh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739393ff5495048605ce1daee6",
+              "name": "Dom In Orange"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23427990/FREEFORM",
+          "station": "KALX",
+          "track_count": 71,
+          "url": "https://open.spotify.com/playlist/4FMOK6DJMpoMMRioPgjxpC"
         }
       },
       "needs_reconciliation": false
