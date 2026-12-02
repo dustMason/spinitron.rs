@@ -76095,7 +76095,7 @@
           "start_time": "2026-11-30T21:00:00-0800",
           "end_time": "2026-12-01T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6FA23pzBZXqzVihJ1mVXNi",
         "desired_uris": [
@@ -76190,8 +76190,107 @@
           "44": "USBB10600070"
         },
         "listing": {
+          "broadcast_end": "2026-12-01T00:00:00-0800",
+          "broadcast_start": "2026-11-30T21:00:00-0800",
+          "imported_at": "2026-12-02T01:35:31.521795558+00:00",
+          "last_updated": "2026-12-02 01:35 UTC",
           "name": "KPOO - Grinders Grooveyard - 2026-11-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "MFSB",
+                "The Three Degrees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd82a45b652fb7ea2e9e6e21",
+              "name": "Love Is the Message (feat. The Three Degrees)"
+            },
+            {
+              "artists": [
+                "OMI"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c61cec78c70409b783d1480",
+              "name": "Cheerleader - Felix Jaehn Remix Radio Edit"
+            },
+            {
+              "artists": [
+                "Israel Kamakawiwo'ole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273812fa32814f5091076f98691",
+              "name": "Somewhere Over The Rainbow/What A Wonderful World"
+            },
+            {
+              "artists": [
+                "The Rolling Stones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305cacb20d1b13075c99a205d",
+              "name": "She's A Rainbow - Full Version / With Intro"
+            },
+            {
+              "artists": [
+                "Kermit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325440ce722ccf10e4d000c3d",
+              "name": "Rainbow Connection - From \"The Muppet Movie\"/Soundtrack Version"
+            },
+            {
+              "artists": [
+                "Elis Regina",
+                "Antônio Carlos Jobim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec71ce1c06c435c807812f66",
+              "name": "Chovendo Na Roseira"
+            },
+            {
+              "artists": [
+                "James Moody"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739caab5edf26a13600ef72e88",
+              "name": "Over The Rainbow"
+            },
+            {
+              "artists": [
+                "Jimmie Gordon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273afd0adb8d1b130cea58f1f77",
+              "name": "Little Red Dress - Mary Usta Wear"
+            },
+            {
+              "artists": [
+                "Robert Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732f017e3180aca26809813d2c",
+              "name": "They're Red Hot"
+            },
+            {
+              "artists": [
+                "Howlin' Wolf"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301dd571c86f5e43f8d5d27bc",
+              "name": "Little Red Rooster"
+            },
+            {
+              "artists": [
+                "Howlin' Wolf",
+                "Eric Clapton",
+                "Steve Winwood",
+                "Charlie Watts",
+                "Bill Wyman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738486530de7b90693af0976cd",
+              "name": "Highway 49"
+            },
+            {
+              "artists": [
+                "Blondie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe3f12dccf7a927630d33d08",
+              "name": "Contact In Red Square - Remastered"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23427172/Grinders-Grooveyard",
+          "station": "KPOO",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/6FA23pzBZXqzVihJ1mVXNi"
         }
       },
       "needs_reconciliation": false
