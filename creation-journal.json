@@ -43296,7 +43296,7 @@
           "start_time": "2026-11-30T18:15:00-0800",
           "end_time": "2026-11-30T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3FgUIxLeeRd8QFYr5HyK3j",
         "desired_uris": [
@@ -43341,8 +43341,101 @@
           "19": "USHM20489534"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T20:00:00-0800",
+          "broadcast_start": "2026-11-30T18:15:00-0800",
+          "imported_at": "2026-12-02T01:27:22.828637577+00:00",
+          "last_updated": "2026-12-02 01:27 UTC",
           "name": "KALX - FREEFORM - 2026-11-30 6:15pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Matter Baby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d28fda3dc204c1ea1060a61",
+              "name": "gardentongue"
+            },
+            {
+              "artists": [
+                "Jodi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300fff374d820ce4123d365a2",
+              "name": "I Find You in the Night"
+            },
+            {
+              "artists": [
+                "Ben Kweller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca8f3dd67a59b0e902ebdb13",
+              "name": "Mountains, Oceans, Elephants"
+            },
+            {
+              "artists": [
+                "Joi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ba831fae53bbc126b9cfc9c",
+              "name": "Fingers"
+            },
+            {
+              "artists": [
+                "Cocoonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b58be3cb2caedbff622c6a9",
+              "name": "Message in a Tofu"
+            },
+            {
+              "artists": [
+                "White Dune"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736018c3b651cd31f09a593419",
+              "name": "PALISADE HEAD"
+            },
+            {
+              "artists": [
+                "Shovel Dance Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730dc9aa89ee62271a4764d33d",
+              "name": "Jer the Rigger"
+            },
+            {
+              "artists": [
+                "Cameron Winter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f7045289e0dc19f1d45aa5d",
+              "name": "If You Turn Back Now - Live at Carnegie Hall"
+            },
+            {
+              "artists": [
+                "John Wizards"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730cd6e16a661cfd68e592650d",
+              "name": "Leuk"
+            },
+            {
+              "artists": [
+                "Triston Marez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a17169d6fbd5d49b6715ac5",
+              "name": "Dizzy"
+            },
+            {
+              "artists": [
+                "Jockstrap"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357515ce4c71195397b1b1fbe",
+              "name": "Glasgow"
+            },
+            {
+              "artists": [
+                "Shygirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e1128b0f3ecbe0f572e72cd",
+              "name": "Alyse"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23426417/FREEFORM",
+          "station": "KALX",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/3FgUIxLeeRd8QFYr5HyK3j"
         }
       },
       "needs_reconciliation": false
