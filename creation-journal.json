@@ -43286,6 +43286,66 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23426417": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23426417,
+          "title": "FREEFORM",
+          "url": "https://spinitron.com/KALX/pl/23426417/FREEFORM",
+          "start_time": "2026-11-30T18:15:00-0800",
+          "end_time": "2026-11-30T20:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1JLFJdwhyBkFGd3LpI8UvA",
+          "spotify:track:3DZ5GPHtRNM08Cxyv9Mk7n",
+          "spotify:track:2UYPtLi9ubV6YGG5ZSwP5c",
+          "spotify:track:6UApV4eNsZtIgEwSdOU5S5",
+          "spotify:track:1zrw9qt69m7MqhLbXs9FRv",
+          "spotify:track:3aSjMQvQfevS7jexbGvXJS",
+          "spotify:track:45ZNoRKkr93BquHw77NVGh",
+          "spotify:track:0v0BMYE3RHQI8vANQRCGd6",
+          "spotify:track:36Xj2Uroq21xD2pZ8CvoYc",
+          "spotify:track:4zTy4V8FIrbVtS5SnmPX76",
+          "spotify:track:0lARtu6GY3Nkm17tSSSxSJ",
+          "spotify:track:3KJ9LSGMl7vTZ1lHIP2CBZ",
+          "spotify:track:3602Fdbvx2xiq7poVE23J8",
+          "spotify:track:2IhgZNqw0J9HxneAXIU9Vv",
+          "spotify:track:6X7r5bSxJR7cLDSm0tfFN8",
+          "spotify:track:1iydzFPHVsaMwz0ON7z7ch",
+          "spotify:track:0OWysVtfA6hfj2W9hQWkwT",
+          "spotify:track:7f48C0q0RDyNqXA7T7Yk49",
+          "spotify:track:53d5QfCuf205uFdVzmfdg7",
+          "spotify:track:53d5QfCuf205uFdVzmfdg7"
+        ],
+        "source_isrcs": {
+          "2": "ES44A1800513",
+          "3": "US4L81206302",
+          "4": "FRZ810605237",
+          "5": "QT4K52688636",
+          "6": "QZA2U2600071",
+          "8": "USBQU2600140",
+          "9": "US78Q1310098",
+          "10": "USWP41900215",
+          "11": "GBCVZ2200083",
+          "12": "GBMVH2600290",
+          "13": "GBAFL1100140",
+          "14": "USA2B1511450",
+          "15": "USCW61003201",
+          "16": "QZEPW1903802",
+          "17": "QZTB92337963",
+          "18": "GBPVV2400513",
+          "19": "USHM20489534"
+        },
+        "listing": {
+          "name": "KALX - FREEFORM - 2026-11-30 6:15pm",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
