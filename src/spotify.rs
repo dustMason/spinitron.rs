@@ -237,13 +237,22 @@ struct PlaylistCache {
     playlists: HashMap<String, SpotifyPlaylist>, // Key is spinitron_id
 }
 
-#[derive(PartialEq)]
 struct ArchiveInventory {
     playlists: Vec<RemotePlaylist>,
     // Keep returned order and repetitions so the confirmation scan cannot hide
     // changed membership behind deduplication. Only these fields are compared.
     entries: Vec<Value>,
-    repeated_ids: usize,
+    confirm_scan: bool,
+}
+
+// Ignore volatile fields such as cover-image URLs when comparing two reads.
+fn inventory_identity(item: &Value) -> Value {
+    serde_json::json!([
+        item["id"],
+        item["owner"]["id"],
+        item["name"],
+        item["description"]
+    ])
 }
 
 struct PlaylistTrack {
@@ -1177,53 +1186,115 @@ impl SpotifyClient {
         unreachable!("last attempt returns without retrying")
     }
 
+    async fn read_inventory_page(
+        &self,
+        offset: u64,
+        limit: u64,
+        total: &mut Option<u64>,
+        repair_reads: &mut usize,
+    ) -> Result<Vec<Value>> {
+        let response = self
+            .archive_request(
+                reqwest::Method::GET,
+                &format!("me/playlists?limit={limit}&offset={offset}"),
+                None,
+            )
+            .await?;
+        let page_total = response["total"]
+            .as_u64()
+            .ok_or_else(|| anyhow!("Spotify library response is missing total"))?;
+        if page_total > 100_000 || total.is_some_and(|count| count != page_total) {
+            return Err(anyhow!("Spotify library changed during pagination or is too large; retry the inventory later"));
+        }
+        *total = Some(page_total);
+        let items = response["items"]
+            .as_array()
+            .ok_or_else(|| anyhow!("Spotify library response is missing items"))?;
+        if response["offset"].as_u64() != Some(offset) || items.len() as u64 > limit {
+            return Err(anyhow!(
+                "Spotify library page has an unexpected offset or size"
+            ));
+        }
+
+        // The advertised next offset delimits this page, even if Spotify omitted
+        // a row in the middle. Appending from offset + items.len() can duplicate
+        // the last row and silently skip the missing playlist.
+        let end = match response.get("next") {
+            Some(Value::Null) => page_total,
+            Some(Value::String(link)) => reqwest::Url::parse(link)
+                .ok()
+                .and_then(|url| {
+                    url.query_pairs()
+                        .find(|(k, _)| k == "offset")
+                        .and_then(|(_, value)| value.parse::<u64>().ok())
+                })
+                .filter(|next| *next > offset && *next < page_total)
+                .ok_or_else(|| anyhow!("Spotify library returned an invalid next offset"))?,
+            _ => {
+                return Err(anyhow!(
+                    "Spotify library response is missing valid pagination"
+                ))
+            }
+        };
+        if end < offset || end > offset + limit || items.len() as u64 > end - offset {
+            return Err(anyhow!("Spotify library pagination disagrees at offset {offset} (end {end}, limit {limit}, total {page_total})"));
+        }
+        if items.len() as u64 == end - offset {
+            return Ok(items.clone());
+        }
+        let span = end - offset;
+        if span == 1 {
+            return Err(anyhow!("Spotify library inventory is incomplete at offset {offset} of {page_total}; refusing to infer that a playlist is missing"));
+        }
+
+        let chunk = span.div_ceil(2).min(20);
+        let mut recovered = Vec::new();
+        let mut cursor = offset;
+        while cursor < end {
+            *repair_reads += 1;
+            if *repair_reads > 100 {
+                return Err(anyhow!(
+                    "Spotify library inventory is incomplete after 100 additional reads"
+                ));
+            }
+            let page = Box::pin(self.read_inventory_page(
+                cursor,
+                chunk.min(end - cursor),
+                total,
+                repair_reads,
+            ))
+            .await?;
+            cursor += page.len() as u64;
+            recovered.extend(page);
+        }
+        // Every row from the short response must still occur in the same order.
+        let mut confirmed = recovered.iter().map(inventory_identity);
+        if !items
+            .iter()
+            .map(inventory_identity)
+            .all(|row| confirmed.any(|other| other == row))
+        {
+            return Err(anyhow!(
+                "Spotify library changed while recovering a short page at offset {offset}"
+            ));
+        }
+        Ok(recovered)
+    }
+
     async fn read_archive_inventory(&self, refresh: bool) -> Result<ArchiveInventory> {
         let mut inventory = Vec::new();
         let mut offset = 0;
         let mut total = None;
         let mut seen = HashMap::new();
         let mut entries = Vec::new();
-        let mut repeated_ids = 0;
+        let mut saw_repeat = false;
+        let mut repair_reads = 0;
         loop {
-            let response = self
-                .archive_request(
-                    reqwest::Method::GET,
-                    &format!("me/playlists?limit=50&offset={offset}"),
-                    None,
-                )
+            let items = self
+                .read_inventory_page(offset, 50, &mut total, &mut repair_reads)
                 .await?;
-            let items = response["items"]
-                .as_array()
-                .ok_or_else(|| anyhow!("Spotify library response is missing items"))?;
-            let page_total = response["total"]
-                .as_u64()
-                .ok_or_else(|| anyhow!("Spotify library response is missing total"))?;
-            if page_total > 100_000 || total.is_some_and(|count| count != page_total) {
-                return Err(anyhow!("Spotify library changed during pagination or is too large; retry the inventory later"));
-            }
-            total = Some(page_total);
-            if response["offset"].as_u64() != Some(offset) || items.len() > 50 {
-                return Err(anyhow!(
-                    "Spotify library page has an unexpected offset or size"
-                ));
-            }
-            let has_next = match response.get("next") {
-                Some(Value::Null) => false,
-                Some(Value::String(next)) if !next.is_empty() => true,
-                _ => {
-                    return Err(anyhow!(
-                        "Spotify library response is missing valid pagination"
-                    ))
-                }
-            };
             offset += items.len() as u64;
-            if offset > page_total
-                || has_next != (offset < page_total)
-                || (items.is_empty() && has_next)
-            {
-                return Err(anyhow!("Spotify library inventory is incomplete; refusing to infer that a playlist is missing"));
-            }
-            for item in items {
+            for item in &items {
                 let id = item["id"]
                     .as_str()
                     .filter(|id| !id.is_empty())
@@ -1234,13 +1305,13 @@ impl SpotifyClient {
                     .ok_or_else(|| anyhow!("Spotify library item is missing its owner"))?;
                 // Compare only identity/recovery metadata. Image URLs and track
                 // counts can change independently of library membership.
-                let identity = serde_json::json!([id, owner, item["name"], item["description"]]);
+                let identity = inventory_identity(item);
                 entries.push(identity.clone());
                 if let Some(previous) = seen.insert(id.to_owned(), identity.clone()) {
                     if previous != identity {
                         return Err(anyhow!("Spotify library returned conflicting metadata for repeated playlist {id}; retry the inventory later"));
                     }
-                    repeated_ids += 1;
+                    saw_repeat = true;
                     continue;
                 }
                 // The list endpoint can omit descriptions. A manual retry
@@ -1266,14 +1337,14 @@ impl SpotifyClient {
                     inventory.push(Self::archive_metadata(item)?);
                 }
             }
-            if !has_next {
+            if Some(offset) == total {
                 break;
             }
         }
         Ok(ArchiveInventory {
             playlists: inventory,
             entries,
-            repeated_ids,
+            confirm_scan: saw_repeat || repair_reads > 0,
         })
     }
 
@@ -1325,20 +1396,22 @@ impl ArchiveSpotify for SpotifyClient {
         if self.archive_inventory.is_none() {
             let scan = async {
                 let inventory = self.read_archive_inventory(refresh).await?;
-                if inventory.repeated_ids > 0 {
+                if inventory.confirm_scan {
                     eprintln!(
-                        "Spotify library returned {} repeated entries; confirming with a second complete scan",
-                        inventory.repeated_ids
+                        "Confirming the recovered Spotify inventory with a second complete scan"
                     );
                     let confirmation = self.read_archive_inventory(refresh).await?;
-                    if inventory != confirmation {
+                    if inventory.entries != confirmation.entries
+                        || inventory.playlists != confirmation.playlists
+                    {
                         return Err(anyhow!(
                             "Spotify library changed between scans; refusing to use the inventory"
                         ));
                     }
                 }
                 Ok(inventory.playlists)
-            }.await;
+            }
+            .await;
             match scan {
                 Ok(playlists) => self.archive_inventory = Some(playlists),
                 Err(error) => {
