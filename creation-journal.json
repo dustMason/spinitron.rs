@@ -76556,6 +76556,49 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23428942": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23428942,
+          "title": "More Overnight",
+          "url": "https://spinitron.com/KPOO/pl/23428942/More-Overnight",
+          "start_time": "2026-12-01T06:00:00-0800",
+          "end_time": "2026-12-01T07:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6lCzt2FS4uIXYd83SYplO0",
+          "spotify:track:6BMvYopGljZPSRmLQSIxVK",
+          "spotify:track:6QRHr540RPyPgWNyCtX0Y5",
+          "spotify:track:6d4XP98nTswxMycT6fdZNN",
+          "spotify:track:2Ede3F4IK319I9ZDpXmv8K",
+          "spotify:track:0v9kGNjkKdQUdDoBIuiph4",
+          "spotify:track:2VAK1wpNtziRwQrJxg0eQe",
+          "spotify:track:792UwI6utk5DMQUT1KXa5E",
+          "spotify:track:6rZsGpXDr0WsUSFitx3v8N",
+          "spotify:track:3tRW6b0mZdgs1LcNefRiqd"
+        ],
+        "source_isrcs": {
+          "1": "USAT20400888",
+          "2": "USPR38504008",
+          "3": "USRE10901486",
+          "4": "USWB10002038",
+          "5": "USSM10202944",
+          "6": "USMC18825732",
+          "7": "USMR18886887",
+          "8": "USTB10250139",
+          "9": "USJI10801080",
+          "10": "USSM10025950"
+        },
+        "listing": {
+          "name": "KPOO - More Overnight - 2026-12-01",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
