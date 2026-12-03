@@ -46217,7 +46217,7 @@
           "start_time": "2026-12-02T09:00:00-0800",
           "end_time": "2026-12-02T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "46j8YhWz1WkpyvYmc53rTT",
         "desired_uris": [
@@ -46283,8 +46283,105 @@
           "29": "USK112631402"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T12:00:00-0800",
+          "broadcast_start": "2026-12-02T09:00:00-0800",
+          "imported_at": "2026-12-03T06:33:07.274643253+00:00",
+          "last_updated": "2026-12-03 06:33 UTC",
           "name": "KALX - FREEFORM - 2026-12-02 9:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "moonsomoon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a0c2e7a6cd1c369d8934d63",
+              "name": "Always"
+            },
+            {
+              "artists": [
+                "Tristan Allen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f4e29121ac7b14d7e3897f7",
+              "name": "Act III: Land and Growth"
+            },
+            {
+              "artists": [
+                "Claude Debussy",
+                "Bruce Liu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27354c16e4c5ba7f6d61f185019",
+              "name": "Rêverie, CD 76"
+            },
+            {
+              "artists": [
+                "Ingenting Kollektiva"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a43b21908195366f801715fb",
+              "name": "Visions Obscurcies"
+            },
+            {
+              "artists": [
+                "BASIC",
+                "Chris Forsyth",
+                "Douglas McCombs",
+                "Mikel Patrick Avery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737dc13f6495f644e3ae9c3046",
+              "name": "Brutalist With Filigree"
+            },
+            {
+              "artists": [
+                "Hiss Golden Messenger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d83a3f88cfcb7a84e02f8532",
+              "name": "Mercy Avenue"
+            },
+            {
+              "artists": [
+                "Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7e1b574a9e6b9f26c7c3f49",
+              "name": "Sugar Man"
+            },
+            {
+              "artists": [
+                "Bob Dylan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c98ec23b9851ae3b4e1f4206",
+              "name": "Everything Is Broken"
+            },
+            {
+              "artists": [
+                "Van Morrison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efab733040817107e43a4441",
+              "name": "Alan Watts Blues"
+            },
+            {
+              "artists": [
+                "The Specific Heats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27354a4d7e103742894f419219d",
+              "name": "Sedentary Heart"
+            },
+            {
+              "artists": [
+                "Squirrel Flower"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389fe56851f5d68e971126056",
+              "name": "Helicopters"
+            },
+            {
+              "artists": [
+                "Spacemoth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e58bb4dcf5a304f2ab4f1c08",
+              "name": "Internet Fantasy"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23434918/FREEFORM",
+          "station": "KALX",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/46j8YhWz1WkpyvYmc53rTT"
         }
       },
       "needs_reconciliation": false
