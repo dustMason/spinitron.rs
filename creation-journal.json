@@ -78828,7 +78828,7 @@
           "start_time": "2026-12-02T06:00:00-0800",
           "end_time": "2026-12-02T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3a3K2FENAd9GMNZy4iCezN",
         "desired_uris": [
@@ -78920,8 +78920,102 @@
           "42": "QZZ7R2455156"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T09:00:00-0800",
+          "broadcast_start": "2026-12-02T06:00:00-0800",
+          "imported_at": "2026-12-03T06:26:17.469747014+00:00",
+          "last_updated": "2026-12-03 06:26 UTC",
           "name": "KPOO - Way back Wednesday with DJ Marcus 6:00 AM PST to 8:00 AM PST WEST COAST GOSPEL 8 - 2026-12-02",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Anita Baker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d9ca8067332c2b03bfc7caf",
+              "name": "Same Ole Love (365 Days a Week)"
+            },
+            {
+              "artists": [
+                "Donny Hathaway"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5963216e0078f6616715c9a",
+              "name": "This Christmas"
+            },
+            {
+              "artists": [
+                "Dionne Warwick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f8ae6d9ef1237baecfd85ff",
+              "name": "Deja Vu"
+            },
+            {
+              "artists": [
+                "Case"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0b8500fb8681345c0672e6d",
+              "name": "Missing You"
+            },
+            {
+              "artists": [
+                "Jade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27329cf454757f957fb528cb18e",
+              "name": "Don't Walk Away"
+            },
+            {
+              "artists": [
+                "Al B. Sure!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382343089a599c42d8b113782",
+              "name": "If I'm Not Your Lover"
+            },
+            {
+              "artists": [
+                "Club Nouveau"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de6621b3af0f89047dbc5117",
+              "name": "Rumors - Rerecorded"
+            },
+            {
+              "artists": [
+                "The Main Ingredient"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a50af71a9a8f954d0f985cf7",
+              "name": "Everybody Plays the Fool"
+            },
+            {
+              "artists": [
+                "TLC"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ae63e3e2d9da8366e33fdab",
+              "name": "Diggin' On You"
+            },
+            {
+              "artists": [
+                "Ray Parker Jr.",
+                "Raydio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273841c8f567b42b8b9a1aa54ec",
+              "name": "You Can't Change That"
+            },
+            {
+              "artists": [
+                "The O'Jays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a16940757631d7ef81ec75e",
+              "name": "I Can Hardly Wait 'Til Christmas"
+            },
+            {
+              "artists": [
+                "En Vogue"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3f0da6220b1c2bc11876f76",
+              "name": "Don't Let Go (Love)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23434201/Way-back-Wednesday-with-DJ-Marcus-6-00-AM-PST-to-8-00-AM-PST-WEST-COAST-GOSPEL-8-00-AM-PST-TO-9-00A",
+          "station": "KPOO",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/3a3K2FENAd9GMNZy4iCezN"
         }
       },
       "needs_reconciliation": false
