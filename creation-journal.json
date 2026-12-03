@@ -79387,6 +79387,69 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23436511": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23436511,
+          "title": "Wake The Town",
+          "url": "https://spinitron.com/KPOO/pl/23436511/Wake-The-Town",
+          "start_time": "2026-12-02T15:00:00-0800",
+          "end_time": "2026-12-02T17:30:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:0ffBSfq9wwGVA8eKfxlwaX",
+          "spotify:track:0MtXMb9inqgymxVulJ0Oqs",
+          "spotify:track:1OPThk3FB9i4NyUROTlY4L",
+          "spotify:track:7s0juvtmhFDea2NPPgSDsK",
+          "spotify:track:09HGQWHXr6vX6IzHIegSeh",
+          "spotify:track:3bgovWpMRPao6VyGWyNkQn",
+          "spotify:track:4a8CJZV2x5kUCIxBCaDDMp",
+          "spotify:track:0SAAhkBiQx0wacCWgvFbsT",
+          "spotify:track:5FmjuRiiAGy9nTWCy4cQRs",
+          "spotify:track:3EcOh7rkqvseHYXdiLoUq8",
+          "spotify:track:1PxkWdi6K7tENTRqXTbRAu",
+          "spotify:track:3Saosamh8mM3CedIBJkQbZ",
+          "spotify:track:6YntI9UvyMUgMmzkue2qPG",
+          "spotify:track:6g9j7TEsmB1gLyqevcOSFS",
+          "spotify:track:1qZIOPqrQKVGBKKP06i9do",
+          "spotify:track:4Mt8Ei5Fm6VnLAFYZhfUgB",
+          "spotify:track:7jPcmkRtO3BPBEAA9Q58AN",
+          "spotify:track:57vLKSsU2gUirCUpUttlX2",
+          "spotify:track:7gi6Ubb7U59vMVbgZaJ8Dx",
+          "spotify:track:7k7syXYFuHNfY06Z2rftoh"
+        ],
+        "source_isrcs": {
+          "1": "JMA020601626",
+          "2": "QZMZ92447828",
+          "3": "GBVVQ1901850",
+          "4": "GB5KW1702287",
+          "5": "GBAJE0615359",
+          "6": "GBAAN6200002",
+          "7": "FR2X42281674",
+          "8": "GBQ2F1127727",
+          "9": "GB5KW1901811",
+          "10": "GBAJE7100931",
+          "11": "JMA020602502",
+          "12": "GBAJE6800587",
+          "13": "JMA020601079",
+          "14": "JPR221301289",
+          "15": "US38Y2310040",
+          "16": "CH6541669547",
+          "17": "USSM10202945",
+          "18": "FRZ019203450",
+          "19": "FR5U11804493",
+          "20": "GBHWT0500072"
+        },
+        "listing": {
+          "name": "KPOO - Wake The Town - 2026-12-02",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
