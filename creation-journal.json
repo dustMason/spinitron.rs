@@ -44798,7 +44798,7 @@
           "start_time": "2026-11-30T00:00:00-0800",
           "end_time": "2026-11-30T01:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "75wnHm647pUuw1isI3I82A",
         "desired_uris": [
@@ -44828,8 +44828,112 @@
           "11": "US65R1409818"
         },
         "listing": {
+          "broadcast_end": "2026-11-30T01:00:00-0800",
+          "broadcast_start": "2026-11-30T00:00:00-0800",
+          "imported_at": "2026-12-03T06:30:24.158761595+00:00",
+          "last_updated": "2026-12-03 06:30 UTC",
           "name": "KALX - Discourse on the 8th & 9th - 2026-11-30 12:00am -0800 [KALX:23430911]",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Coil"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352cec25f91a2adb340f20996",
+              "name": "Corybantic Ennui"
+            },
+            {
+              "artists": [
+                "Missy Mazzoli",
+                "Victoire",
+                "Glenn Kotche"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a69978a6d054ffd4498aa899",
+              "name": "Vespers for a New Dark Age: I. Wayward Free Radical Dreams"
+            },
+            {
+              "artists": [
+                "Missy Mazzoli",
+                "Victoire",
+                "Glenn Kotche"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a69978a6d054ffd4498aa899",
+              "name": "Vespers for a New Dark Age: II. Hello Lord"
+            },
+            {
+              "artists": [
+                "Missy Mazzoli",
+                "Victoire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a69978a6d054ffd4498aa899",
+              "name": "Vespers for a New Dark Age: III. Interlude 1"
+            },
+            {
+              "artists": [
+                "Missy Mazzoli",
+                "Victoire",
+                "Glenn Kotche"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a69978a6d054ffd4498aa899",
+              "name": "Vespers for a New Dark Age: IV. Come On All You"
+            },
+            {
+              "artists": [
+                "Missy Mazzoli",
+                "Victoire",
+                "Glenn Kotche"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a69978a6d054ffd4498aa899",
+              "name": "Vespers for a New Dark Age: V. New Dark Age"
+            },
+            {
+              "artists": [
+                "Missy Mazzoli",
+                "Victoire",
+                "Glenn Kotche"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a69978a6d054ffd4498aa899",
+              "name": "Vespers for a New Dark Age: VI. Interlude 2"
+            },
+            {
+              "artists": [
+                "Missy Mazzoli",
+                "Victoire",
+                "Glenn Kotche"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a69978a6d054ffd4498aa899",
+              "name": "Vespers for a New Dark Age: VII. Machine"
+            },
+            {
+              "artists": [
+                "Missy Mazzoli",
+                "Victoire",
+                "Glenn Kotche"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a69978a6d054ffd4498aa899",
+              "name": "Vespers for a New Dark Age: VIII. Postlude"
+            },
+            {
+              "artists": [
+                "Dylan Mattingly",
+                "Contemporaneous",
+                "David Bloom"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738aab37e7bb9a72d989a69e33",
+              "name": "Sunt Lacrimae Rerum (These Are the Tears Of Things)"
+            },
+            {
+              "artists": [
+                "Philip Glass",
+                "Maki Namekawa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273429b199c18d5a7271c524e8b",
+              "name": "Etude No. 18"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23430911/Discourse-on-the-8th-9th",
+          "station": "KALX",
+          "track_count": 11,
+          "url": "https://open.spotify.com/playlist/75wnHm647pUuw1isI3I82A"
         }
       },
       "needs_reconciliation": false
