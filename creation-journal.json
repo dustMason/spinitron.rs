@@ -45631,7 +45631,7 @@
           "start_time": "2026-12-02T00:00:00-0800",
           "end_time": "2026-12-02T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0b0G5OHJm5DVy5vztunCGC",
         "desired_uris": [
@@ -45716,8 +45716,102 @@
           "39": "USRC16307035"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T03:00:00-0800",
+          "broadcast_start": "2026-12-02T00:00:00-0800",
+          "imported_at": "2026-12-03T06:31:05.094434497+00:00",
+          "last_updated": "2026-12-03 06:31 UTC",
           "name": "KALX - FREEFORM - 2026-12-02",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Pan-American"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273acbc40696ad4eb8b04172aa8",
+              "name": "Silver Plane, Now Boarding"
+            },
+            {
+              "artists": [
+                "Jim Nollman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e160d42bfff42841228f91d9",
+              "name": "Froggy-Went-a-Courting (300 Turkeys)"
+            },
+            {
+              "artists": [
+                "Neil Young"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fdc42bd269c4ea66f644b119",
+              "name": "Four Strong Winds - 2016 Remaster"
+            },
+            {
+              "artists": [
+                "Morrissey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738609a2ac949cf0bf0f183def",
+              "name": "Ouija Board, Ouija Board - 2010 Remaster"
+            },
+            {
+              "artists": [
+                "Karate Boogaloo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0e0e9e7d8eabdc14eccd6f7",
+              "name": "Butterfly"
+            },
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1fc113a6858d0824d9aaf38",
+              "name": "Let's Stay Together"
+            },
+            {
+              "artists": [
+                "The Lijadu Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273949aad45781849228a420a4b",
+              "name": "Orere-Elejigbo"
+            },
+            {
+              "artists": [
+                "Ricky Nelson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddea09d25600995a84a26e78",
+              "name": "Poor Little Fool"
+            },
+            {
+              "artists": [
+                "Elanor Moss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a6f249e10af403bc3b514d6",
+              "name": "Again, My Love"
+            },
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e046d6de331a47175ee2fbb",
+              "name": "Jumping Fences"
+            },
+            {
+              "artists": [
+                "Yea-Ming and The Rumours"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ed0fdf63845bf4e445df02c",
+              "name": "I Will Make You Mine"
+            },
+            {
+              "artists": [
+                "John Lennon",
+                "Yoko Ono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361a389971d7842d02b0623ab",
+              "name": "Cold Turkey - Live"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23433120/FREEFORM",
+          "station": "KALX",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/0b0G5OHJm5DVy5vztunCGC"
         }
       },
       "needs_reconciliation": false
