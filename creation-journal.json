@@ -79398,7 +79398,7 @@
           "start_time": "2026-12-02T15:00:00-0800",
           "end_time": "2026-12-02T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6jryuFd6xHuNY4IfsZ3b23",
         "desired_uris": [
@@ -79446,8 +79446,104 @@
           "20": "GBHWT0500072"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T17:30:00-0800",
+          "broadcast_start": "2026-12-02T15:00:00-0800",
+          "imported_at": "2026-12-03T06:28:20.502537034+00:00",
+          "last_updated": "2026-12-03 06:28 UTC",
           "name": "KPOO - Wake The Town - 2026-12-02",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Freddie McKay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be5a19109c7991ad532e2d46",
+              "name": "Old and Grey"
+            },
+            {
+              "artists": [
+                "David McIntosh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273459447a97daf8b0e7a8f42c5",
+              "name": "Trying to Be Nice"
+            },
+            {
+              "artists": [
+                "Nora Dean"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273571e4a0fdb9fd5d959d701ff",
+              "name": "Peace Begins Within"
+            },
+            {
+              "artists": [
+                "The Conquerors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f54ba6d0d8b9cc499e7a1edd",
+              "name": "Look Pon You"
+            },
+            {
+              "artists": [
+                "Pat Kelly",
+                "Techniques"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335057fbf18c9a3867e5a88ee",
+              "name": "You're My Everything"
+            },
+            {
+              "artists": [
+                "Derrick & Patsy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336e83601de92e1b7bdb86e0c",
+              "name": "Housewives Choice"
+            },
+            {
+              "artists": [
+                "Derrick Harriott",
+                "The Jiving Juniors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362286287278abbaf0734aecb",
+              "name": "Sugar Dandy"
+            },
+            {
+              "artists": [
+                "Prince Buster"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27353e89903be07e8a180a347fe",
+              "name": "One Hand Washes the Other"
+            },
+            {
+              "artists": [
+                "Pauline Morgan",
+                "The Loveletts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b2618a727e1a6e74b8e85c2",
+              "name": "Stop the Wedding"
+            },
+            {
+              "artists": [
+                "Phyllis Dillon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f39528a866c00a4c3be22b9",
+              "name": "We Belong Together"
+            },
+            {
+              "artists": [
+                "Marcia Griffiths"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1397fff95f3292ffd788dfc",
+              "name": "Hold Me Tight"
+            },
+            {
+              "artists": [
+                "Joya Landis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27321f137a771f4b9fe3653095f",
+              "name": "Kansas City"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23436511/Wake-The-Town",
+          "station": "KPOO",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/6jryuFd6xHuNY4IfsZ3b23"
         }
       },
       "needs_reconciliation": false
