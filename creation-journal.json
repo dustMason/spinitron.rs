@@ -45826,7 +45826,7 @@
           "start_time": "2026-12-02T03:00:00-0800",
           "end_time": "2026-12-02T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1ZmB2RWVWsiqdUyyCY3EIZ",
         "desired_uris": [
@@ -45938,8 +45938,102 @@
           "52": "QZDMQ2550188"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T07:00:00-0800",
+          "broadcast_start": "2026-12-02T03:00:00-0800",
+          "imported_at": "2026-12-03T06:31:45.873998429+00:00",
+          "last_updated": "2026-12-03 06:31 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-02",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Station Model Violence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c35d95e9007ae98dead80464",
+              "name": "Learn To Hate"
+            },
+            {
+              "artists": [
+                "figure eight"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273300383ba6979a24d0dcf34b3",
+              "name": "until the sun swallows the earth"
+            },
+            {
+              "artists": [
+                "Periwinkle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323c3ae7be1dd448bdb3c5574",
+              "name": "Straight Talk"
+            },
+            {
+              "artists": [
+                "Ben Hudson Begay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f56ad4ddef816813612e3587",
+              "name": "Yeibichei Song: Calling God's Song"
+            },
+            {
+              "artists": [
+                "Lorelei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f0e660e732ec8b076310e7ff",
+              "name": "Windmill"
+            },
+            {
+              "artists": [
+                "Tricky",
+                "Mitch Sanders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd0c0f2e47fbd2d369bff442",
+              "name": "I'm Yours"
+            },
+            {
+              "artists": [
+                "Angelo Badalamenti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c3deb4ba912e7b0a7c160f74",
+              "name": "The Pink Room"
+            },
+            {
+              "artists": [
+                "Bruce Springsteen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e7af3a709aeac0c796ab542",
+              "name": "State Trooper"
+            },
+            {
+              "artists": [
+                "Randy Newman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b9c2cdd6cbc2afa8d2271b8",
+              "name": "Pretty Boy"
+            },
+            {
+              "artists": [
+                "Chat Pile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab1229a45362b56b4d06a405",
+              "name": "October All the Time"
+            },
+            {
+              "artists": [
+                "Angelo Badalamenti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c3deb4ba912e7b0a7c160f74",
+              "name": "Moving Through Time"
+            },
+            {
+              "artists": [
+                "U.S. Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cae51cd5a1b23bce2e64e246",
+              "name": "Island Song"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23433674/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 52,
+          "url": "https://open.spotify.com/playlist/1ZmB2RWVWsiqdUyyCY3EIZ"
         }
       },
       "needs_reconciliation": false
