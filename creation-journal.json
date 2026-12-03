@@ -79211,7 +79211,7 @@
           "start_time": "2026-12-02T12:00:00-0800",
           "end_time": "2026-12-02T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4dDi9fseSZCYs8LgKrjS9b",
         "desired_uris": [
@@ -79285,8 +79285,105 @@
           "33": "GBKWT0500530"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T15:00:00-0800",
+          "broadcast_start": "2026-12-02T12:00:00-0800",
+          "imported_at": "2026-12-03T06:27:39.520819274+00:00",
+          "last_updated": "2026-12-03 06:27 UTC",
           "name": "KPOO - THE MUSIC FILL SHOW - 2026-12-02",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Postmodern Jukebox",
+                "Morgan James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306851a751c422828b47e4fa0",
+              "name": "Dream On"
+            },
+            {
+              "artists": [
+                "Maxine Miller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333fedf95e008251bafbe602f",
+              "name": "Dark of Night"
+            },
+            {
+              "artists": [
+                "Ed Sheeran"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba5db46f4b838ef6027e6f96",
+              "name": "Perfect"
+            },
+            {
+              "artists": [
+                "BuzzRock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273552a1b52f11c420ed87ac28c",
+              "name": "Mystical Man"
+            },
+            {
+              "artists": [
+                "BuzzRock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27383cce0b61f981325284925f3",
+              "name": "Mystical Dub"
+            },
+            {
+              "artists": [
+                "Akinsanya"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6fa582cca5debba0e8cabf0",
+              "name": "Incient Chant"
+            },
+            {
+              "artists": [
+                "The Paradox Musicians"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308c7b401693d925d321225e3",
+              "name": "Pulsar Riddim"
+            },
+            {
+              "artists": [
+                "The Twinkle Brothers",
+                "Jah Shaka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273733f0b91df1d51342613cb4f",
+              "name": "Jah Shall Reign"
+            },
+            {
+              "artists": [
+                "Max Romeo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db8332696a57951b89c06926",
+              "name": "REVERANT (DUBPLATE MIX)"
+            },
+            {
+              "artists": [
+                "Horace Andy",
+                "Jah Shaka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7caf9376f90f8f67c4b0a40",
+              "name": "Jah Glory"
+            },
+            {
+              "artists": [
+                "Rod Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f1bc8e3422b9ac61e0c2a2f",
+              "name": "Created by the Father"
+            },
+            {
+              "artists": [
+                "Keety Roots",
+                "Ashanti Selah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731717c5f73189d6a6bb4bcb2c",
+              "name": "Establishment Dub"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23435695/THE-MUSIC-FILL-SHOW",
+          "station": "KPOO",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/4dDi9fseSZCYs8LgKrjS9b"
         }
       },
       "needs_reconciliation": false
