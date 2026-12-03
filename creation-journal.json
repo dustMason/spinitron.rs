@@ -78626,7 +78626,7 @@
           "start_time": "2026-12-02T00:00:00-0800",
           "end_time": "2026-12-02T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5gXLce1CyayDfO5VWE2Nls",
         "desired_uris": [
@@ -78708,8 +78708,112 @@
           "37": "USMC16947488"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T06:00:00-0800",
+          "broadcast_start": "2026-12-02T00:00:00-0800",
+          "imported_at": "2026-12-03T06:25:36.757587196+00:00",
+          "last_updated": "2026-12-03 06:25 UTC",
           "name": "KPOO - Over Nite Sounds - 2026-12-02",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "House Gospel Choir",
+                "MORGAN",
+                "2fox"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303f4885204d105df88167d77",
+              "name": "Angels - 2fox Disco Reprise"
+            },
+            {
+              "artists": [
+                "Ten City",
+                "Marshall Jefferson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b15f0f88a841558840dee25",
+              "name": "Love Is Love"
+            },
+            {
+              "artists": [
+                "Luka",
+                "Alison Crockett",
+                "Keys Snow"
+              ],
+              "image_url": "https://i.scdn.co/image/c72c2f2f2ad66b60b2facbe8c9613cf0a3672fdb",
+              "name": "Love Glow - Keys Snow Remix"
+            },
+            {
+              "artists": [
+                "Culoe De Song",
+                "Shota"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bad54e0895a9a58bb7e04f2c",
+              "name": "Ma Afrika"
+            },
+            {
+              "artists": [
+                "KAYTRANADA",
+                "Little Dragon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2f893f4215f2930e7320355",
+              "name": "BULLETS"
+            },
+            {
+              "artists": [
+                "House Gospel Choir",
+                "MORGAN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303f4885204d105df88167d77",
+              "name": "Angels - Original Vocal Mix"
+            },
+            {
+              "artists": [
+                "AC Soul Symphony",
+                "Dave 'Love' Lee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d189605b93a056463c82bc8",
+              "name": "The Mystery, The Moment"
+            },
+            {
+              "artists": [
+                "Sampha"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365fa072296480cea19a38cd0",
+              "name": "Inclination Compass (Tenderness)"
+            },
+            {
+              "artists": [
+                "Jill Scott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7c08261d34c3bb31f9489e5",
+              "name": "Hear My Call"
+            },
+            {
+              "artists": [
+                "Sting"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273653b110d9560eb1656f4c583",
+              "name": "It's Probably Me"
+            },
+            {
+              "artists": [
+                "Becca Perret",
+                "Theo Zagrae",
+                "Mousik"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367da4122486ce1a4d2bdb818",
+              "name": "Arte"
+            },
+            {
+              "artists": [
+                "Stevie Wonder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f97219e49a23bfdd4de7eed1",
+              "name": "As"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23433384/Over-Nite-Sounds",
+          "station": "KPOO",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/5gXLce1CyayDfO5VWE2Nls"
         }
       },
       "needs_reconciliation": false
