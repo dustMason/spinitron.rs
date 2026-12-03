@@ -46386,6 +46386,35 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23435723": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23435723,
+          "title": "Javanese Gamelan Live from Hertz Hall",
+          "url": "https://spinitron.com/KALX/pl/23435723/Javanese-Gamelan-Live-from-Hertz-Hall",
+          "start_time": "2026-12-02T12:00:00-0800",
+          "end_time": "2026-12-02T13:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:0UPKwJB1gfVt9UPt25ynzs",
+          "spotify:track:6vyHMRVPGPYYcVSPGq2tM6",
+          "spotify:track:5DZgqtW9BJgftYLKCvghkW"
+        ],
+        "source_isrcs": {
+          "1": "CAENV2683912",
+          "2": "US3R42652604",
+          "3": "QMFMG2566119"
+        },
+        "listing": {
+          "name": "KALX - Javanese Gamelan Live from Hertz Hall - 2026-12-02",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
