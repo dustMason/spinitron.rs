@@ -79609,7 +79609,7 @@
           "start_time": "2026-12-02T18:00:00-0800",
           "end_time": "2026-12-02T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5C3oSSzsslePGJ97kwSHwZ",
         "desired_uris": [
@@ -79637,8 +79637,88 @@
           "10": "USFI86000090"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T20:00:00-0800",
+          "broadcast_start": "2026-12-02T18:00:00-0800",
+          "imported_at": "2026-12-03T06:29:43.353559281+00:00",
+          "last_updated": "2026-12-03 06:29 UTC",
           "name": "KPOO - Voices of the Native Nations - 2026-12-02",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Mariah Carey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
+              "name": "All I Want for Christmas Is You"
+            },
+            {
+              "artists": [
+                "Destiny's Child"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27354e20e8c91d74559c0ace5d4",
+              "name": "8 Days of Christmas"
+            },
+            {
+              "artists": [
+                "Donny Hathaway"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315b4801ea97bec74170e35b0",
+              "name": "This Christmas"
+            },
+            {
+              "artists": [
+                "The Jackson 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a80e17c84ea1570f32ba5d9",
+              "name": "I Saw Mommy Kissing Santa Claus"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d3df358418d3cf65e6c8322",
+              "name": "Let's Unite The Whole World At Christmas"
+            },
+            {
+              "artists": [
+                "Rose Royce"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d70d756139525b8e805860a7",
+              "name": "Wishing on a Star"
+            },
+            {
+              "artists": [
+                "Dionne Warwick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6778167c51a6c50b87ffdfb",
+              "name": "Alfie"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b1385fb83980dc0ae43fbf4",
+              "name": "Silent Night - Solo Piano Version"
+            },
+            {
+              "artists": [
+                "Whitney Houston",
+                "The Georgia Mass Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318262e319060dda67816bca7",
+              "name": "Joy to the World (with Georgia Mass Choir)"
+            },
+            {
+              "artists": [
+                "Kenny Dorham"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273028ede8b512bcdad84b887e1",
+              "name": "Blue Friday - Rudy Van Gelder Remaster"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23437191/Voices-of-the-Native-Nations",
+          "station": "KPOO",
+          "track_count": 10,
+          "url": "https://open.spotify.com/playlist/5C3oSSzsslePGJ97kwSHwZ"
         }
       },
       "needs_reconciliation": false
