@@ -46048,7 +46048,7 @@
           "start_time": "2026-12-02T07:00:00-0800",
           "end_time": "2026-12-02T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2hT3iJTczHPJcScoXuitm2",
         "desired_uris": [
@@ -46106,8 +46106,103 @@
           "26": "PLE351000001"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T09:00:00-0800",
+          "broadcast_start": "2026-12-02T07:00:00-0800",
+          "imported_at": "2026-12-03T06:32:26.281998323+00:00",
+          "last_updated": "2026-12-03 06:32 UTC",
           "name": "KALX - FREEFORM - 2026-12-02 7:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mad Professor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738168d50840f33f177757a24c",
+              "name": "Kunte Kinte - Version 3"
+            },
+            {
+              "artists": [
+                "Los Orientales de Paramonga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305560d83a74dd60442b523a5",
+              "name": "Guajira Oriental"
+            },
+            {
+              "artists": [
+                "Maya De Vitry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2461a6fa776d8feebc958b6",
+              "name": "Bachelorette Lessons"
+            },
+            {
+              "artists": [
+                "Chloé Caillet",
+                "Myd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731190b2589cbe23a4d23e0528",
+              "name": "Lemme Dance"
+            },
+            {
+              "artists": [
+                "Tom Skinner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273759bd3e78801c76f0af08dd1",
+              "name": "There's Nothing To Be Scared Of"
+            },
+            {
+              "artists": [
+                "Bob Marley & The Wailers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c5b065922d8b4de6e052f15",
+              "name": "Heathen - Live At The Pavillon De Paris, 1977"
+            },
+            {
+              "artists": [
+                "Fugazi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337c996d93a2ffc93e70e58d5",
+              "name": "Walken's Syndrome"
+            },
+            {
+              "artists": [
+                "Son Rompe Pera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e8ecc157e39ead65c7ec292",
+              "name": "La Cura"
+            },
+            {
+              "artists": [
+                "Jake Blount"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad59739b51811aba0c800290",
+              "name": "Pork Fat Makes My Chicken Tan"
+            },
+            {
+              "artists": [
+                "Sosyete '25"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d20e59a7ebff5d0ebecfae8",
+              "name": "Bir Anda"
+            },
+            {
+              "artists": [
+                "Prince Fatty",
+                "Nostalgia 77"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb9d1da18e4c121b1ef3a8bb",
+              "name": "Medicine Chest Dub"
+            },
+            {
+              "artists": [
+                "Sam And Gigi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a52d753ac21694b0330ce1d1",
+              "name": "Bau Au"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23434354/FREEFORM",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/2hT3iJTczHPJcScoXuitm2"
         }
       },
       "needs_reconciliation": false
