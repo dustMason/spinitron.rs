@@ -46972,7 +46972,7 @@
           "start_time": "2026-12-02T18:15:00-0800",
           "end_time": "2026-12-02T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "70YP8nVGSbcjVc53KnU397",
         "desired_uris": [
@@ -47014,8 +47014,106 @@
           "17": "DEU671600250"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T20:00:00-0800",
+          "broadcast_start": "2026-12-02T18:15:00-0800",
+          "imported_at": "2026-12-03T06:37:16.205649121+00:00",
+          "last_updated": "2026-12-03 06:37 UTC",
           "name": "KALX - Far Away So Close - 2026-12-02",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Nackt",
+                "CM4"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f072031ed1b591d7495ebfff",
+              "name": "Ocean View"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de3cb404fe385ef93ad5cfc2",
+              "name": "Nightsteps"
+            },
+            {
+              "artists": [
+                "Chris Spheeris",
+                "Paul Voudouris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac600a08ca2a1b408b7fff12",
+              "name": "Prism"
+            },
+            {
+              "artists": [
+                "Miguel Atwood-Ferguson",
+                "Jeff Parker",
+                "Elena Pinderhughes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d8d546ecd0987364cb15bfc",
+              "name": "After The Rain (feat. Jeff Parker, Elena Pinderhughes)"
+            },
+            {
+              "artists": [
+                "Amon Düül II"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0816cf38f5d3642d8d37b61",
+              "name": "Im Krater Blühn Wieder Die Baume"
+            },
+            {
+              "artists": [
+                "Haruomi Hosono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733af48613b19da7eb6758d587",
+              "name": "Humming “Dream of Love”"
+            },
+            {
+              "artists": [
+                "The Durutti Column"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306863efd26b96b3d1b7e43eb",
+              "name": "Time Present and Time Past"
+            },
+            {
+              "artists": [
+                "Moebius",
+                "Plank"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394cc218c861938aa8c259dc6",
+              "name": "Nordöstliches Gefühl"
+            },
+            {
+              "artists": [
+                "Tangerine Dream"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385fd45c4e543f5edf3801458",
+              "name": "Hyde Parc"
+            },
+            {
+              "artists": [
+                "Gazing Into Space"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa2a1c70d1200b36a18d347b",
+              "name": "My Birds Draw Acid"
+            },
+            {
+              "artists": [
+                "Dax Pierson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736dc46aa3e19210826e0534b0",
+              "name": "For The Angels"
+            },
+            {
+              "artists": [
+                "White Dune"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b65c92ea9949bb7d1e17b17a",
+              "name": "LANTHANUM"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23437296/Far-Away-So-Close",
+          "station": "KALX",
+          "track_count": 17,
+          "url": "https://open.spotify.com/playlist/70YP8nVGSbcjVc53KnU397"
         }
       },
       "needs_reconciliation": false
