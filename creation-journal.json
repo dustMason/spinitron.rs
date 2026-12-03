@@ -46612,7 +46612,7 @@
           "start_time": "2026-12-02T15:00:00-0800",
           "end_time": "2026-12-02T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "33lV5QMh2uYTwruqgBGJmU",
         "desired_uris": [
@@ -46660,8 +46660,105 @@
           "21": "DEA420000006"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T17:00:00-0800",
+          "broadcast_start": "2026-12-02T15:00:00-0800",
+          "imported_at": "2026-12-03T06:35:10.472311615+00:00",
+          "last_updated": "2026-12-03 06:35 UTC",
           "name": "KALX - FREEFORM - 2026-12-02 3:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Nisennenmondai"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323862aa1324456d81de26b79",
+              "name": "Mirror Ball'13 - Live"
+            },
+            {
+              "artists": [
+                "Sweeping Promises"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731202a359bc1c2774bc1eb704",
+              "name": "Does He Want To Be The Weatherman?"
+            },
+            {
+              "artists": [
+                "Delta 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3a18ce7493529a2f964b487",
+              "name": "Mind Your Own Business"
+            },
+            {
+              "artists": [
+                "Spacemoth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273caaa6dd8839deca760d28f43",
+              "name": "Internet Fantasy"
+            },
+            {
+              "artists": [
+                "Either/Orchestra",
+                "John Dirac"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331418b1222effeed5f4c9a25",
+              "name": "Red"
+            },
+            {
+              "artists": [
+                "Henry Threadgill",
+                "Vijay Iyer",
+                "Dafnis Prieto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273895ca849663e51b4f2e1d940",
+              "name": "Last Night"
+            },
+            {
+              "artists": [
+                "Joseph Dee Bradshaw"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbee419768871efdecf7420d",
+              "name": "The Unforeseen (1)"
+            },
+            {
+              "artists": [
+                "Cardiacs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b51dee5f85a193b611810cf4",
+              "name": "Dive"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
+              "name": "When Doves Cry"
+            },
+            {
+              "artists": [
+                "Patti Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273397b834aae5f4e022d35150a",
+              "name": "When Doves Cry"
+            },
+            {
+              "artists": [
+                "Laika"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336d5551631979d7e753f602b",
+              "name": "Widow's Weed"
+            },
+            {
+              "artists": [
+                "Automatic",
+                "Nick Zinner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730249a03d0fecd02c6abd445e",
+              "name": "Black Box (Nick Zinner Remix)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23436341/FREEFORM",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/33lV5QMh2uYTwruqgBGJmU"
         }
       },
       "needs_reconciliation": false
