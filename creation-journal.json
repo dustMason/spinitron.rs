@@ -46456,7 +46456,7 @@
           "start_time": "2026-12-02T13:00:00-0800",
           "end_time": "2026-12-02T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2Zv77VmHSQj4VR5834MTWL",
         "desired_uris": [
@@ -46500,8 +46500,104 @@
           "18": "QM4TW1834420"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T15:00:00-0800",
+          "broadcast_start": "2026-12-02T13:00:00-0800",
+          "imported_at": "2026-12-03T06:34:29.057803960+00:00",
+          "last_updated": "2026-12-03 06:34 UTC",
           "name": "KALX - I'd Prefer Not To - 2026-12-02",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Kim Carter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a7a24970399960ac76c6148",
+              "name": "Energy"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de3cb404fe385ef93ad5cfc2",
+              "name": "Far Away so Close"
+            },
+            {
+              "artists": [
+                "Foot Village"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273707d00cfa130a9097c7ec487",
+              "name": "World Fantasy (Featuring Weirdo/Begeirdo)"
+            },
+            {
+              "artists": [
+                "Joey Casio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcce6c7fb2242fd244a5ecda",
+              "name": "The Frame"
+            },
+            {
+              "artists": [
+                "CIA Debutante"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ade4151d4f5ea30380daeb4d",
+              "name": "Came Across a Potter"
+            },
+            {
+              "artists": [
+                "L'Rain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ea5a26ce4370090fc6698f4",
+              "name": "july 5th"
+            },
+            {
+              "artists": [
+                "Wave Temples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273099380f57b5c591d25c5b5d9",
+              "name": "Mother Moon and the Mangrove Midnight"
+            },
+            {
+              "artists": [
+                "Obaako"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3272f7e0c805ba73d47b233",
+              "name": "Baamunu"
+            },
+            {
+              "artists": [
+                "Nackt",
+                "CM4"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f072031ed1b591d7495ebfff",
+              "name": "Ocean View"
+            },
+            {
+              "artists": [
+                "The Flying Hats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273172798acb57b380de9fc5614",
+              "name": "Kick About"
+            },
+            {
+              "artists": [
+                "Ken Nordine",
+                "The Fred Katz Group"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739064c490c67bae091c088c53",
+              "name": "Looks Like It's Going To Rain"
+            },
+            {
+              "artists": [
+                "Cornelius",
+                "The Monochrome Set"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b7ba65d73f083ce260f0f49",
+              "name": "You Make Me Cyborg"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23435814/I-d-Prefer-Not-To",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/2Zv77VmHSQj4VR5834MTWL"
         }
       },
       "needs_reconciliation": false
