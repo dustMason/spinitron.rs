@@ -79030,7 +79030,7 @@
           "start_time": "2026-12-02T09:00:00-0800",
           "end_time": "2026-12-02T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4zV7ha10QfDetTYieSJ9Fg",
         "desired_uris": [
@@ -79100,8 +79100,103 @@
           "31": "USAT20403358"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T12:00:00-0800",
+          "broadcast_start": "2026-12-02T09:00:00-0800",
+          "imported_at": "2026-12-03T06:26:58.540750964+00:00",
+          "last_updated": "2026-12-03 06:26 UTC",
           "name": "KPOO - Tia Carroll's Awesome Radio Show - 2026-12-02",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Breeze the Voice",
+                "DeNya",
+                "Jae Ward"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7c5514d3e8c6a29fc5395f9",
+              "name": "This Christmas"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c201519cf697e07c8144560",
+              "name": "Tit For Tat (Ain't No Taking Back)"
+            },
+            {
+              "artists": [
+                "The Doobie Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273338ef055d7501cf241e7437e",
+              "name": "Jesus Is Just Alright with Me - 2007 Remaster"
+            },
+            {
+              "artists": [
+                "Bonnie Pointer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dffe131390f69747766575cb",
+              "name": "Heaven Must Have Sent You - Radio Version"
+            },
+            {
+              "artists": [
+                "Led Zeppelin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322f1b6c28ce5735646b2e569",
+              "name": "Since I've Been Loving You - Remaster"
+            },
+            {
+              "artists": [
+                "Sugaray Rayford"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335a164cc091d743d3d0c7d21",
+              "name": "Homemade Disaster"
+            },
+            {
+              "artists": [
+                "Terrie Odabi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273039833c9490870ba103e734f",
+              "name": "Love Trumps Hate"
+            },
+            {
+              "artists": [
+                "Percy Mayfield"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27355e3823b305494a937f8242f",
+              "name": "Please Send Me Someone to Love"
+            },
+            {
+              "artists": [
+                "Little Milton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ebd9a671bdafdf7bb8b338e7",
+              "name": "If Walls Could Talk - Single Version"
+            },
+            {
+              "artists": [
+                "Wilson Pickett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de2fa4447ab2ec77256b4345",
+              "name": "Time Is on My Side"
+            },
+            {
+              "artists": [
+                "Little Willie John"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6cd8be709d64ea95ee27e2e",
+              "name": "I'm Shakin'"
+            },
+            {
+              "artists": [
+                "Earth, Wind & Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e691caf11b86a3729899a304",
+              "name": "Let's Groove"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23434956/Tia-Carroll-s-Awesome-Radio-Show",
+          "station": "KPOO",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/4zV7ha10QfDetTYieSJ9Fg"
         }
       },
       "needs_reconciliation": false
