@@ -78417,7 +78417,7 @@
           "start_time": "2026-12-01T20:00:00-0800",
           "end_time": "2026-12-02T01:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4502mlNc8nasbhcQGIJ8Cy",
         "desired_uris": [
@@ -78513,8 +78513,105 @@
           "44": "USBN29800479"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T01:00:00-0800",
+          "broadcast_start": "2026-12-01T20:00:00-0800",
+          "imported_at": "2026-12-03T06:24:55.360725316+00:00",
+          "last_updated": "2026-12-03 06:24 UTC",
           "name": "KPOO - Fingersnaps Salon...Music & Conversation - 2026-12-01",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Sy Smith",
+                "DominiqueXavier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f2be328c59ae270d421ca3d8",
+              "name": "Feeling Good"
+            },
+            {
+              "artists": [
+                "Patrice Rushen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ade19168eeeab5c32301e17c",
+              "name": "Haven't You Heard - 12\" Version"
+            },
+            {
+              "artists": [
+                "Frankie Knuckles",
+                "Director's Cut",
+                "Eric Kupper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f248e2055d74152b0d78f2c5",
+              "name": "The Whistle Song - Re-Directed – 2019 Remaster"
+            },
+            {
+              "artists": [
+                "Harvey Mason"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d0974bef6597b4926806c926",
+              "name": "Groovin' You - 12\" Version"
+            },
+            {
+              "artists": [
+                "Diana Ross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e256bd0a6313fc2e75204e10",
+              "name": "If The World Just Danced"
+            },
+            {
+              "artists": [
+                "Jungle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273775f28b18db542ae81fafee3",
+              "name": "Move Like You Do"
+            },
+            {
+              "artists": [
+                "Nasir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9d3aaaf3a86c09f11fc9985",
+              "name": "whirlwind"
+            },
+            {
+              "artists": [
+                "George Michael"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339bd6b1e4716e33c235adee1",
+              "name": "Freedom! '90 - Live from MTV Unplugged, 1996"
+            },
+            {
+              "artists": [
+                "Robin S",
+                "StoneBridge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333bd0b64f9d6e2d46e69417a",
+              "name": "Show Me Love"
+            },
+            {
+              "artists": [
+                "Sampha"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365fa072296480cea19a38cd0",
+              "name": "Jonathan L. Seagull"
+            },
+            {
+              "artists": [
+                "Nayanna Holley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27321e3896acdd44d6f3cc9c59d",
+              "name": "Black & Gold"
+            },
+            {
+              "artists": [
+                "John Legend"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273658ab4a422774b3cea5fc23a",
+              "name": "Daylight"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23432174/Fingersnaps-Salon-Music-Conversation",
+          "station": "KPOO",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/4502mlNc8nasbhcQGIJ8Cy"
         }
       },
       "needs_reconciliation": false
