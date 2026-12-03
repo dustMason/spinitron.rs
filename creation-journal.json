@@ -46920,6 +46920,31 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23437230": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23437230,
+          "title": "NEWS",
+          "url": "https://spinitron.com/KALX/pl/23437230/NEWS",
+          "start_time": "2026-12-02T18:00:00-0800",
+          "end_time": "2026-12-02T18:15:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:02BjwL3NYE266p90iyPSaV"
+        ],
+        "source_isrcs": {
+          "1": "ITO0P1200009"
+        },
+        "listing": {
+          "name": "KALX - NEWS - 2026-12-02",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
