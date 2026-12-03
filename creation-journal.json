@@ -46773,7 +46773,7 @@
           "start_time": "2026-12-02T17:00:00-0800",
           "end_time": "2026-12-02T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5xTYVZPSxWEiHqh5LFUKDL",
         "desired_uris": [
@@ -46817,8 +46817,105 @@
           "18": "JPVI00441290"
         },
         "listing": {
+          "broadcast_end": "2026-12-02T18:00:00-0800",
+          "broadcast_start": "2026-12-02T17:00:00-0800",
+          "imported_at": "2026-12-03T06:35:51.186845568+00:00",
+          "last_updated": "2026-12-03 06:35 UTC",
           "name": "KALX - Radio Dunya - 2026-12-02",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Conjunto Los Rumberos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d14e13c524ead70faad2d54f",
+              "name": "Cumbia del Puerto"
+            },
+            {
+              "artists": [
+                "Climaco Sarmiento Y Su Orquesta",
+                "Trío Primavera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6a6957a90cbf4b9aa164dd8",
+              "name": "La Pata y el Pato"
+            },
+            {
+              "artists": [
+                "Alex Acosta Y Su Orquesta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d6a6ddf852d5f00ba6143e7",
+              "name": "La Gozadera"
+            },
+            {
+              "artists": [
+                "Los Guacharacos",
+                "Emilio Oviedo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338e9458b005463d3073dcada",
+              "name": "Baila Rosita"
+            },
+            {
+              "artists": [
+                "Los Mirlos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27383788cd5daba2d6beb968769",
+              "name": "Sonido Amazonico"
+            },
+            {
+              "artists": [
+                "Afrosound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331d82f490e0b10b30ffcb4c1",
+              "name": "Pacifico"
+            },
+            {
+              "artists": [
+                "Cumbia Machuca"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273451f11d7555dc85ba12971fd",
+              "name": "Cumbia De Los Bee Gees"
+            },
+            {
+              "artists": [
+                "Los Ángeles Azules",
+                "Natalia Lafourcade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee781f78d61281d76e98e900",
+              "name": "Nunca Es Suficiente"
+            },
+            {
+              "artists": [
+                "Fito Olivares Y La Pura Sabrosura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388051b3c1507627c33aacb43",
+              "name": "Juana la Cubana"
+            },
+            {
+              "artists": [
+                "Margarita la diosa de la cumbia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342ad8c4648dece69dd546d7f",
+              "name": "Corazón partido"
+            },
+            {
+              "artists": [
+                "Mexican Institute Of Sound",
+                "Meridian Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370ddaea002796dfe4d92e53a",
+              "name": "Cumbia de los estudiantes"
+            },
+            {
+              "artists": [
+                "Kevin Johansen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ece46afd34a7eeff4ba1cfc6",
+              "name": "Cumbiera Intelectual"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23436885/Radio-Dunya",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/5xTYVZPSxWEiHqh5LFUKDL"
         }
       },
       "needs_reconciliation": false
