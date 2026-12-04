@@ -83865,7 +83865,7 @@
           "start_time": "2026-12-03T09:00:00-0800",
           "end_time": "2026-12-03T11:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4dh0yGihvGyNCcRk9FO3cF",
         "desired_uris": [
@@ -83921,8 +83921,101 @@
           "24": "USEG40700630"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T11:00:00-0800",
+          "broadcast_start": "2026-12-03T09:00:00-0800",
+          "imported_at": "2026-12-04T14:38:02.954194976+00:00",
+          "last_updated": "2026-12-04 14:38 UTC",
           "name": "KPOO - JIVIN' AROUND - 2026-12-03",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Charles Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368b23e7c0a31e55693920eb8",
+              "name": "Please Come Home for Christmas"
+            },
+            {
+              "artists": [
+                "Mark de Clive-Lowe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357a32b83e3832ad56ebf2a3b",
+              "name": "Imam"
+            },
+            {
+              "artists": [
+                "Luther Vandross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273776964359e391c1ec106e85d",
+              "name": "Have Yourself a Merry Little Christmas"
+            },
+            {
+              "artists": [
+                "Jerry Butler"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb07100242261b807ca5baef",
+              "name": "I Stand Accused"
+            },
+            {
+              "artists": [
+                "Jimmy Reed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d23d1fa5c78e6fb1aff617fb",
+              "name": "Ain't No Big Deal"
+            },
+            {
+              "artists": [
+                "Amos Milburn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cf1b194e8aea6ff00837fc8",
+              "name": "Christmas Comes But Once A Year"
+            },
+            {
+              "artists": [
+                "The Impressions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732df55cf7615380642bb6f19b",
+              "name": "This Is My Country"
+            },
+            {
+              "artists": [
+                "Chuck Berry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737cacd4e030d99ee5c7359aee",
+              "name": "Too Pooped To Pop"
+            },
+            {
+              "artists": [
+                "Dave Brubeck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4f2dbed632c384cba21d800",
+              "name": "Winter Wonderland"
+            },
+            {
+              "artists": [
+                "Mongo Santamaria"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6a17005f98655eb00fe9f1b",
+              "name": "Yeh-Yeh"
+            },
+            {
+              "artists": [
+                "The Drifters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7bff9987a877f73e2480edf",
+              "name": "The Christmas Song"
+            },
+            {
+              "artists": [
+                "The Jackson 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a80e17c84ea1570f32ba5d9",
+              "name": "J5 Christmas Medley"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23440326/JIVIN-AROUND",
+          "station": "KPOO",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/4dh0yGihvGyNCcRk9FO3cF"
         }
       },
       "needs_reconciliation": false
