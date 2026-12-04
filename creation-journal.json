@@ -48190,7 +48190,7 @@
           "start_time": "2026-12-03T15:00:00-0800",
           "end_time": "2026-12-03T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3DIltWdMqzlPfBCU1D7vaq",
         "desired_uris": [
@@ -48248,8 +48248,104 @@
           "27": "US4GZ2608601"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T17:00:00-0800",
+          "broadcast_start": "2026-12-03T15:00:00-0800",
+          "imported_at": "2026-12-04T14:30:21.773116103+00:00",
+          "last_updated": "2026-12-04 14:30 UTC",
           "name": "KALX - BLOOM & DOOM - 2026-12-03",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Specimen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c26721c64c53b02dfd8c0671",
+              "name": "Kiss Kiss Bang Bang - 12\" version"
+            },
+            {
+              "artists": [
+                "Bauhaus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273952512c5b68d789b43e72cef",
+              "name": "Dark Entries - Live at The Royal Court, Liverpool"
+            },
+            {
+              "artists": [
+                "Non Plus Temps"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731231dfe75a101bbc0125649c",
+              "name": "Heads of State Roll"
+            },
+            {
+              "artists": [
+                "Sonic Youth",
+                "Lydia Lunch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273896ba9f44fd8600672ce212b",
+              "name": "Death Valley '69"
+            },
+            {
+              "artists": [
+                "PJ Harvey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735950e19534bed4e25b6048f1",
+              "name": "Ecstasy"
+            },
+            {
+              "artists": [
+                "Sextile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273856054d52966befd61ef2f81",
+              "name": "Contortion"
+            },
+            {
+              "artists": [
+                "ACTORS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273884d8f2329949236d8607453",
+              "name": "Left On Read"
+            },
+            {
+              "artists": [
+                "Buttechno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fccdaf82a9092c2927389ba9",
+              "name": "P-L"
+            },
+            {
+              "artists": [
+                "CHALK TEETH"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273333afcbf7372a38659427d41",
+              "name": "Paskuda!"
+            },
+            {
+              "artists": [
+                "HAAi",
+                "Kaiden Ford",
+                "ILĀ"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737367baab27ffb34152c61b84",
+              "name": "RE-HUMANiSE"
+            },
+            {
+              "artists": [
+                "Black Cats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cff70225876795cde4854919",
+              "name": "Rhythm of Love"
+            },
+            {
+              "artists": [
+                "Léonie Pernet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ce543ec6a7168be83316094",
+              "name": "Butterfly"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23441806/BLOOM-DOOM",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/3DIltWdMqzlPfBCU1D7vaq"
         }
       },
       "needs_reconciliation": false
