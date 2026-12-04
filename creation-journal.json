@@ -48883,7 +48883,7 @@
           "start_time": "2026-12-03T22:00:00-0800",
           "end_time": "2026-12-04T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6VbkHbESWAGa962ll9oH5o",
         "desired_uris": [
@@ -48893,8 +48893,24 @@
           "1": "USMTD0037107"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T00:00:00-0800",
+          "broadcast_start": "2026-12-03T22:00:00-0800",
+          "imported_at": "2026-12-04T14:33:51.991116722+00:00",
+          "last_updated": "2026-12-04 14:33 UTC",
           "name": "KALX - FREEFORM - 2026-12-03 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Yo La Tengo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aeab02c26a630fc706b7ec60",
+              "name": "You Can Have It All"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23443432/FREEFORM",
+          "station": "KALX",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/6VbkHbESWAGa962ll9oH5o"
         }
       },
       "needs_reconciliation": false
