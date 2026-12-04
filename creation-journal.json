@@ -84329,7 +84329,7 @@
           "start_time": "2026-12-03T17:30:00-0800",
           "end_time": "2026-12-03T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0b3pKSGPBhps0rkNcYuDlY",
         "desired_uris": [
@@ -84339,8 +84339,24 @@
           "1": "GBBGU9700749"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T18:00:00-0800",
+          "broadcast_start": "2026-12-03T17:30:00-0800",
+          "imported_at": "2026-12-04T14:40:11.544508144+00:00",
+          "last_updated": "2026-12-04 14:40 UTC",
           "name": "KPOO - KPOO Community News - 2026-12-03",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Ruben Gonzalez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7ae97fbba1069acc3732afa",
+              "name": "Almendra"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23442454/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/0b3pKSGPBhps0rkNcYuDlY"
         }
       },
       "needs_reconciliation": false
