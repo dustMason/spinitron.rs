@@ -48676,7 +48676,7 @@
           "start_time": "2026-12-03T18:00:00-0800",
           "end_time": "2026-12-03T18:15:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5QTiRv5nv3hGeITlFrDjbk",
         "desired_uris": [
@@ -48688,8 +48688,31 @@
           "2": "JPVI00441290"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T18:15:00-0800",
+          "broadcast_start": "2026-12-03T18:00:00-0800",
+          "imported_at": "2026-12-04T14:32:27.404535730+00:00",
+          "last_updated": "2026-12-04 14:32 UTC",
           "name": "KALX - NEWS - 2026-12-03",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mark Mothersbaugh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273769806907c94f115020e0100",
+              "name": "Ping Island/Lightning Strike Rescue Op"
+            },
+            {
+              "artists": [
+                "Nujabes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273878ed741b8e1342d58a332ca",
+              "name": "sanctuary ship"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23442562/NEWS",
+          "station": "KALX",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/5QTiRv5nv3hGeITlFrDjbk"
         }
       },
       "needs_reconciliation": false
