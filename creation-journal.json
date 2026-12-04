@@ -84030,7 +84030,7 @@
           "start_time": "2026-12-03T11:00:00-0800",
           "end_time": "2026-12-03T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1MpX15Y9f3Q7vUM0XAjSIP",
         "desired_uris": [
@@ -84054,8 +84054,77 @@
           "8": "USUM71021173"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T15:00:00-0800",
+          "broadcast_start": "2026-12-03T11:00:00-0800",
+          "imported_at": "2026-12-04T14:38:45.328932421+00:00",
+          "last_updated": "2026-12-04 14:38 UTC",
           "name": "KPOO - KPOO Public Affairs Programming - 2026-12-03",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Minister King X Pyeface",
+                "Louis C. Powell Jr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b085f999ed3313b237630fa",
+              "name": "The STRIKE soundtrack California Prison Focus The Menticide Project"
+            },
+            {
+              "artists": [
+                "Stephen Marley",
+                "Julian Marley",
+                "Mr. Cheeks",
+                "Spragga Benz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d8b1dc04e30f99815260ef7",
+              "name": "Iron Bars"
+            },
+            {
+              "artists": [
+                "Tom Morello: the Nightwatchman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273623368f45d47277c6e04f307",
+              "name": "Union Town"
+            },
+            {
+              "artists": [
+                "Dengbej Halıt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b41db13badd57d3044dd70aa",
+              "name": "Taye Taye"
+            },
+            {
+              "artists": [
+                "Tom Morello: the Nightwatchman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273623368f45d47277c6e04f307",
+              "name": "Union Town"
+            },
+            {
+              "artists": [
+                "Bensound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea21cd53b7cf22433dd722c1",
+              "name": "Adventure"
+            },
+            {
+              "artists": [
+                "Mariah Carey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
+              "name": "All I Want for Christmas Is You"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e840240f60a2002adb9cdac",
+              "name": "Cold Sweat - 1967 Album Version - edit"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23440753/KPOO-Public-Affairs-Programming",
+          "station": "KPOO",
+          "track_count": 8,
+          "url": "https://open.spotify.com/playlist/1MpX15Y9f3Q7vUM0XAjSIP"
         }
       },
       "needs_reconciliation": false
