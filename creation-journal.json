@@ -49265,7 +49265,7 @@
           "start_time": "2026-12-04T02:00:00-0800",
           "end_time": "2026-12-04T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "23wkncqDtP26utAY5ISFWp",
         "desired_uris": [
@@ -49284,8 +49284,59 @@
           "6": "GBAHT1322594"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T03:00:00-0800",
+          "broadcast_start": "2026-12-04T02:00:00-0800",
+          "imported_at": "2026-12-04T14:35:56.725650137+00:00",
+          "last_updated": "2026-12-04 14:35 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-04",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Robert Rich"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319080e5f40f45e2338d142ee",
+              "name": "Bioelectric Plasma"
+            },
+            {
+              "artists": [
+                "Mary Gauthier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbbbba7922d1f04b74e6610a",
+              "name": "Heaven"
+            },
+            {
+              "artists": [
+                "Hour"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f65bc828123b1282f19bf93b",
+              "name": "Ghost Bridge"
+            },
+            {
+              "artists": [
+                "Guy Carawan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273242b4fb7394c9e00d15955b2",
+              "name": "Ain't You Got a Right to the Tree of Life"
+            },
+            {
+              "artists": [
+                "Righteous Boy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7ab602b6f865d616724ffe3",
+              "name": "You Better Do Good"
+            },
+            {
+              "artists": [
+                "Air"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f4dc15877a3c43f611a2709",
+              "name": "Kelly Watch the Stars"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23444234/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 6,
+          "url": "https://open.spotify.com/playlist/23wkncqDtP26utAY5ISFWp"
         }
       },
       "needs_reconciliation": false
