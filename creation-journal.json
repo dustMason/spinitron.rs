@@ -83744,6 +83744,45 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23438649": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23438649,
+          "title": "Lover's Lounge",
+          "url": "https://spinitron.com/KPOO/pl/23438649/Lover-s-Lounge",
+          "start_time": "2026-12-02T23:00:00-0800",
+          "end_time": "2026-12-03T02:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1oeEiyXOmu8zHKdUKoqffO",
+          "spotify:track:1M7eYZzo4LbBw6K9UighMp",
+          "spotify:track:1a3nRmgl53pUy5RH97KuHQ",
+          "spotify:track:2k6hDzlOPhNMXaRR8Uphr9",
+          "spotify:track:6nyDPJKxSxjO34X2KxHx7a",
+          "spotify:track:4EP7FmyFkDMlxU5TKrKpkx",
+          "spotify:track:7gcPswwwVLlk7S37EDINEd",
+          "spotify:track:5nMkes2yfVdHz9vzUviq7r"
+        ],
+        "source_isrcs": {
+          "1": "DKARS9402401",
+          "2": "USA2B1704212",
+          "3": "USUM71811799",
+          "4": "USBN20600159",
+          "5": "USBN29801307",
+          "6": "USSJ10000622",
+          "7": "GBGQH1310364",
+          "8": "USST17600069"
+        },
+        "listing": {
+          "name": "KPOO - Lover's Lounge - 2026-12-02",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
