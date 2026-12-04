@@ -84139,7 +84139,7 @@
           "start_time": "2026-12-03T15:00:00-0800",
           "end_time": "2026-12-03T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7j6Xc5DlkuVzYWBGTXaVRu",
         "desired_uris": [
@@ -84219,8 +84219,102 @@
           "36": "USBT21612080"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T17:30:00-0800",
+          "broadcast_start": "2026-12-03T15:00:00-0800",
+          "imported_at": "2026-12-04T14:39:29.835511137+00:00",
+          "last_updated": "2026-12-04 14:39 UTC",
           "name": "KPOO - Blues and Oldies - 2026-12-03",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273adfbf1495a1dd9f1801482ad",
+              "name": "Pass The Peas - Live in Las Vegas 2007"
+            },
+            {
+              "artists": [
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd0069b3e02e49852c694fa7",
+              "name": "Them That Got"
+            },
+            {
+              "artists": [
+                "Les Cooper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375e00e9c97ffe1a92f91587f",
+              "name": "Wiggle Wobble"
+            },
+            {
+              "artists": [
+                "Little Richard",
+                "Johnny Otis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273301cdd22ab15499a027e9a77",
+              "name": "Little Richard's Boogie"
+            },
+            {
+              "artists": [
+                "Bobby Day"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa7ca65b117869c35e7dd6d5",
+              "name": "The Bluebird, the Buzzard & the Oriole"
+            },
+            {
+              "artists": [
+                "Little Luther"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca2c393bdbebc1d6b9a66735",
+              "name": "Du De Squat"
+            },
+            {
+              "artists": [
+                "Al 'TNT' Braggs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273baadb29a6885925230abd472",
+              "name": "Cigarettes and Coffee - Remastered"
+            },
+            {
+              "artists": [
+                "Bobby \"Blue\" Bland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396e071628f592025eebb5a10",
+              "name": "Call On Me - Single Version"
+            },
+            {
+              "artists": [
+                "Chyvonne Scott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381463fe357a6836f71ae8293",
+              "name": "Thanks For The Invitation"
+            },
+            {
+              "artists": [
+                "The Ikettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b56b88e5bbe3aba7780b550",
+              "name": "I'm Blue (The Gong Gong Song)"
+            },
+            {
+              "artists": [
+                "Gene McDaniels"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a12e6e65f87589ff34c6e0b",
+              "name": "It's A Lonely Town"
+            },
+            {
+              "artists": [
+                "Joe Boot & The Fabulous Winds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a09420fa69f13f396956664",
+              "name": "Rock and Roll Radio"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23441879/Blues-and-Oldies",
+          "station": "KPOO",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/7j6Xc5DlkuVzYWBGTXaVRu"
         }
       },
       "needs_reconciliation": false
