@@ -30719,7 +30719,7 @@
           "start_time": "2026-12-03T09:00:00-0800",
           "end_time": "2026-12-03T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0lbU5NVSH8Gwo9UHOcw3j9",
         "desired_uris": [
@@ -30775,8 +30775,105 @@
           "26": "USMC16652161"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T12:00:00-0800",
+          "broadcast_start": "2026-12-03T09:00:00-0800",
+          "imported_at": "2026-12-04T14:26:10.546319794+00:00",
+          "last_updated": "2026-12-04 14:26 UTC",
           "name": "KALX - The Lysergic Listen - 2026-12-03",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Shovel Dance Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730dc9aa89ee62271a4764d33d",
+              "name": "The Worms Crept Out (A Leuven Carillon)"
+            },
+            {
+              "artists": [
+                "Terry Callier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4fa824b1962d1b72b64905c",
+              "name": "Lazarus Man"
+            },
+            {
+              "artists": [
+                "Ane Brun",
+                "ARY"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7382796b4ab3a7991d0c0dc",
+              "name": "Hold Me"
+            },
+            {
+              "artists": [
+                "Kassa Overall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7b1313613b3e7fcbca7df66",
+              "name": "FREEDOM JAZZ DANCE"
+            },
+            {
+              "artists": [
+                "Whitney Johnson",
+                "Lia Kohl",
+                "Macie Stewart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730884df836349b95ba7bf131a",
+              "name": "fog | mirror"
+            },
+            {
+              "artists": [
+                "Josh Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f20e0c445b6d0e550d11eb35",
+              "name": "It Can Be Everywhere"
+            },
+            {
+              "artists": [
+                "David Crosby",
+                "Richard Dworsky"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731dc246801a1557e00eb30ec3",
+              "name": "Guinnevere"
+            },
+            {
+              "artists": [
+                "Station Model Violence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c35d95e9007ae98dead80464",
+              "name": "Apex Calling"
+            },
+            {
+              "artists": [
+                "Grateful Dead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735957523a16ad9d089e0d66d0",
+              "name": "Weather Report Suite: Prelude / Pt. I / Pt. II (Let It Grow)"
+            },
+            {
+              "artists": [
+                "John Doe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732f733558bed9997c00613ddf",
+              "name": "My Offering"
+            },
+            {
+              "artists": [
+                "Duran Duran"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d29063b6507573e97aebf8b",
+              "name": "Friends of Mine"
+            },
+            {
+              "artists": [
+                "Linda Ronstadt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c92ae3671c68932f34a69705",
+              "name": "Rogaciano El Huapanguero (Rogiciano)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23383965/The-Lysergic-Listen",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/0lbU5NVSH8Gwo9UHOcw3j9"
         }
       },
       "needs_reconciliation": false
