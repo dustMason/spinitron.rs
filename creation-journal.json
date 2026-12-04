@@ -83603,7 +83603,7 @@
           "start_time": "2026-12-02T20:00:00-0800",
           "end_time": "2026-12-03T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7e8IoHctV4ODpqafF7RCFm",
         "desired_uris": [
@@ -83646,8 +83646,101 @@
           "17": "DEAM82000357"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T00:00:00-0800",
+          "broadcast_start": "2026-12-02T20:00:00-0800",
+          "imported_at": "2026-12-04T14:36:38.729763871+00:00",
+          "last_updated": "2026-12-04 14:36 UTC",
           "name": "KPOO - LBD - 2026-12-02",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Roy Haynes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3c9702e640d7d353f19ddab",
+              "name": "Hag / Cymbalism / Oleo - Medley"
+            },
+            {
+              "artists": [
+                "Roy Haynes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3c9702e640d7d353f19ddab",
+              "name": "La Palomeinding"
+            },
+            {
+              "artists": [
+                "The Roy Haynes Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d5cbb2c6e3240dde72e5058",
+              "name": "Cymbalism"
+            },
+            {
+              "artists": [
+                "Art Farmer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8f6f1617c57f1a9e85edbb2",
+              "name": "Wailin' With Hank"
+            },
+            {
+              "artists": [
+                "Art Farmer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ece5a1259b7db9e31313b97",
+              "name": "Overnight"
+            },
+            {
+              "artists": [
+                "Art Farmer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ece5a1259b7db9e31313b97",
+              "name": "Concord"
+            },
+            {
+              "artists": [
+                "Art Farmer & Benny Golson Jazztet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739694d30732e66aaca7370d75",
+              "name": "A November Afternoon"
+            },
+            {
+              "artists": [
+                "Sonny Clark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f81fa652c728029c8955311d",
+              "name": "Voodoo"
+            },
+            {
+              "artists": [
+                "Sonny Clark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f81fa652c728029c8955311d",
+              "name": "Midnight Mambo"
+            },
+            {
+              "artists": [
+                "Cliff Jordan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348165cbc980a298bf095ccac",
+              "name": "Soul-Lo Blues"
+            },
+            {
+              "artists": [
+                "Clifford Jordan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27386bc4697402830eab020f382",
+              "name": "Laconia"
+            },
+            {
+              "artists": [
+                "Clifford Jordan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27386bc4697402830eab020f382",
+              "name": "Cliff Craft"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23437780/LBD",
+          "station": "KPOO",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/7e8IoHctV4ODpqafF7RCFm"
         }
       },
       "needs_reconciliation": false
