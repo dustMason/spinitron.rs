@@ -84371,7 +84371,7 @@
           "start_time": "2026-12-03T18:00:00-0800",
           "end_time": "2026-12-03T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2zUpEaEx0IzX7wzzDsXTg3",
         "desired_uris": [
@@ -84401,8 +84401,98 @@
           "11": "USUM72308558"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T20:00:00-0800",
+          "broadcast_start": "2026-12-03T18:00:00-0800",
+          "imported_at": "2026-12-04T14:40:53.656057781+00:00",
+          "last_updated": "2026-12-04 14:40 UTC",
           "name": "KPOO - Pajaro Latinoamericano - 2026-12-03",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Silvio Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e34491e26e43395d987cc422",
+              "name": "Sueño Con Serpientes"
+            },
+            {
+              "artists": [
+                "Silvio Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e99d9cadfaa998b1c6f9bf42",
+              "name": "¿Qué Hago Ahora?"
+            },
+            {
+              "artists": [
+                "Los De Abajo",
+                "Rita Guerrero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c76e69d47a8f0c622602ebe",
+              "name": "Esto No Es una Elegía"
+            },
+            {
+              "artists": [
+                "Óscar Chávez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a10254c7d5ec42e22690434",
+              "name": "Gallo Rojo, Gallo Negro"
+            },
+            {
+              "artists": [
+                "Los Folkloristas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332499362d1c3bbeb381069d6",
+              "name": "Causas y Azares (Cuba)"
+            },
+            {
+              "artists": [
+                "Rolando Alarcon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738120fd2f7b0b67d06e924194",
+              "name": "No Pasaran"
+            },
+            {
+              "artists": [
+                "Mercedes Sosa",
+                "Shakira"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef3b7e0e077a821abbac6bf6",
+              "name": "La Maza (with Shakira)"
+            },
+            {
+              "artists": [
+                "La Doña"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c22364c732a087353e04343",
+              "name": "Corrido Palestina"
+            },
+            {
+              "artists": [
+                "Pablo Milanés",
+                "Silvio Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273426916b03ed278cbfeb5b449",
+              "name": "Oleo de Mujer Con Sombrero"
+            },
+            {
+              "artists": [
+                "Salvador Negro Ojeda"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fca37557fada8d40ebdb3176",
+              "name": "La Llorona"
+            },
+            {
+              "artists": [
+                "EI8HT",
+                "Offset"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ed9aef791159496b286179f",
+              "name": "Silk & Cologne (EI8HT & Offset) - Spider-Verse Remix"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23442541/Pajaro-Latinoamericano",
+          "station": "KPOO",
+          "track_count": 11,
+          "url": "https://open.spotify.com/playlist/2zUpEaEx0IzX7wzzDsXTg3"
         }
       },
       "needs_reconciliation": false
