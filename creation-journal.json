@@ -48010,7 +48010,7 @@
           "start_time": "2026-12-03T12:30:00-0800",
           "end_time": "2026-12-03T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4ouNijn5TEYTv4M0BRxTt6",
         "desired_uris": [
@@ -48079,8 +48079,103 @@
           "31": "QMB622516107"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T15:00:00-0800",
+          "broadcast_start": "2026-12-03T12:30:00-0800",
+          "imported_at": "2026-12-04T14:29:39.627167718+00:00",
+          "last_updated": "2026-12-04 14:29 UTC",
           "name": "KALX - Music, Memories and Forgetting - 2026-12-03",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Them Are Us Too"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27371d3ca8ae329913c4bacf4c8",
+              "name": "Angelene"
+            },
+            {
+              "artists": [
+                "Kristin Hersh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739393ff5495048605ce1daee6",
+              "name": "Pink Nightgowns"
+            },
+            {
+              "artists": [
+                "Laura Marling"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b5ae992c50fa06f45a8a77b2",
+              "name": "Caroline"
+            },
+            {
+              "artists": [
+                "Wu Fei",
+                "Abigail Washburn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301c6b6810d41157e08ef2574",
+              "name": "Pretty Bird"
+            },
+            {
+              "artists": [
+                "Alela Diane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3400b4b3fb978c5d964238b",
+              "name": "Kids, Cats & Dog"
+            },
+            {
+              "artists": [
+                "Charlie Parr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af711afde5479c5c36c68af1",
+              "name": "Bank Robber"
+            },
+            {
+              "artists": [
+                "Leyla McCalla"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3aba78d5e76d40ca0656113",
+              "name": "Latibonit"
+            },
+            {
+              "artists": [
+                "Pharis & Jason Romero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6c84472593f316fb9690f60",
+              "name": "Last Call"
+            },
+            {
+              "artists": [
+                "Jess Williamson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316554b313159ddc71db1bdc1",
+              "name": "Tracking the Tropics"
+            },
+            {
+              "artists": [
+                "The Lostines"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df094b505b6640edd784be2d",
+              "name": "Southwest Texas"
+            },
+            {
+              "artists": [
+                "Allison De Groot",
+                "Rich Ruth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eb0c9068659226f8e9e0fec",
+              "name": "A Wizard and a Stork"
+            },
+            {
+              "artists": [
+                "Cosmo Sheldrake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b92440f789d42eca1014ae5",
+              "name": "Comfort of Your Unsustainable Lives"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23441196/Music-Memories-and-Forgetting",
+          "station": "KALX",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/4ouNijn5TEYTv4M0BRxTt6"
         }
       },
       "needs_reconciliation": false
