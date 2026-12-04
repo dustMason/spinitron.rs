@@ -47801,7 +47801,7 @@
           "start_time": "2026-12-03T03:00:00-0800",
           "end_time": "2026-12-03T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "79YhXaJS9YvFxNlE8XkGbD",
         "desired_uris": [
@@ -47895,8 +47895,107 @@
           "44": "GBCEQ1210496"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T07:00:00-0800",
+          "broadcast_start": "2026-12-03T03:00:00-0800",
+          "imported_at": "2026-12-04T14:28:58.135682829+00:00",
+          "last_updated": "2026-12-04 14:28 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-03",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mary Gauthier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce0d83846e4ffc30e1132821",
+              "name": "Thanksgiving"
+            },
+            {
+              "artists": [
+                "Mary Gauthier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352698f2879a8f4cf52b2a138",
+              "name": "Reckoning"
+            },
+            {
+              "artists": [
+                "Margo Price"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b55af9d0c3ac049860a31f9",
+              "name": "Oval Room"
+            },
+            {
+              "artists": [
+                "Chong Wizard",
+                "Estee Nack",
+                "Open Mike Eagle",
+                "Lungs",
+                "Phiik"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d33b469eb3f192e22806664f",
+              "name": "Snake In The Eagle's Shadow"
+            },
+            {
+              "artists": [
+                "Open Mike Eagle",
+                "Kenny Segal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c1cbfd191d80e28a524b0ed",
+              "name": "Watching a Movie Called Freedom By Myself"
+            },
+            {
+              "artists": [
+                "Arctic Monkeys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738187cf1b141898d7c7d04d1a",
+              "name": "Body Paint"
+            },
+            {
+              "artists": [
+                "Belle and Sebastian"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d59a82906bf6e03df83082f7",
+              "name": "Come On Home"
+            },
+            {
+              "artists": [
+                "Darlene Love"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddeb5bd676fbc5c2631ac3fe",
+              "name": "All Alone on Christmas"
+            },
+            {
+              "artists": [
+                "Jenny Hval"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273218bffe4a218706bd9aa7e0b",
+              "name": "Cemetery of Splendour"
+            },
+            {
+              "artists": [
+                "Jessica Moss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357a4c4f555bfa036bd292fd4",
+              "name": "Galaxy Heart"
+            },
+            {
+              "artists": [
+                "Fly Anakin",
+                "Nogum Hundo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a4c128f4a528e214ba77d8f",
+              "name": "Sayless"
+            },
+            {
+              "artists": [
+                "Ella Fitzgerald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731209c27327cbaa7e5b08c467",
+              "name": "Have Yourself A Merry Little Christmas"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23439142/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/79YhXaJS9YvFxNlE8XkGbD"
         }
       },
       "needs_reconciliation": false
