@@ -48727,7 +48727,7 @@
           "start_time": "2026-12-03T18:15:00-0800",
           "end_time": "2026-12-03T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4A3SXTIUiq9z0PVTnzAEuh",
         "desired_uris": [
@@ -48773,8 +48773,102 @@
           "20": "USA560432580"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T20:00:00-0800",
+          "broadcast_start": "2026-12-03T18:15:00-0800",
+          "imported_at": "2026-12-04T14:33:09.318154919+00:00",
+          "last_updated": "2026-12-04 14:33 UTC",
           "name": "KALX - FREEFORM - 2026-12-03 6:15pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Heldon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736075b5f8f494070bd62d299a",
+              "name": "Stand By"
+            },
+            {
+              "artists": [
+                "Acid King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d7de3b4be527aa90318127d",
+              "name": "Fruit Cup"
+            },
+            {
+              "artists": [
+                "Dmitri Shostakovich",
+                "Emerson String Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dce75ff93bf35e5476fd2064",
+              "name": "String Quartet No. 5 in B Flat Major, Op. 92: I. Allegro non troppo - Live"
+            },
+            {
+              "artists": [
+                "Jeremiah Chiu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337baadc9ae36e14b953e09b3",
+              "name": "Doubles"
+            },
+            {
+              "artists": [
+                "Matter Baby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d28fda3dc204c1ea1060a61",
+              "name": "gardentongue"
+            },
+            {
+              "artists": [
+                "LCD Soundsystem"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee0d0dce888c6c8a70db6e8b",
+              "name": "Drunk Girls"
+            },
+            {
+              "artists": [
+                "Pete Shelley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e851fcdadd489f45be26150e",
+              "name": "Homosapien"
+            },
+            {
+              "artists": [
+                "BLARF"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273308b6e0f29848474bf8a3d1a",
+              "name": "1869 Overture"
+            },
+            {
+              "artists": [
+                "John Cale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f3af9b8c6cb467855846307",
+              "name": "Gun"
+            },
+            {
+              "artists": [
+                "Siouxsie and the Banshees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730db79a3a0711b3e5949cad1a",
+              "name": "Gun"
+            },
+            {
+              "artists": [
+                "Cardiacs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b51dee5f85a193b611810cf4",
+              "name": "Is This The Life?"
+            },
+            {
+              "artists": [
+                "The Damned"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392f7225fcf3d2c3482fb93ec",
+              "name": "Neat Neat Neat"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23442669/FREEFORM",
+          "station": "KALX",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/4A3SXTIUiq9z0PVTnzAEuh"
         }
       },
       "needs_reconciliation": false
