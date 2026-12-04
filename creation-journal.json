@@ -47622,7 +47622,7 @@
           "start_time": "2026-12-03T00:00:00-0800",
           "end_time": "2026-12-03T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3VaJjNTtBhw2GbGSrfWY9b",
         "desired_uris": [
@@ -47691,8 +47691,102 @@
           "32": "BEN581400124"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T03:00:00-0800",
+          "broadcast_start": "2026-12-03T00:00:00-0800",
+          "imported_at": "2026-12-04T14:28:16.662536814+00:00",
+          "last_updated": "2026-12-04 14:28 UTC",
           "name": "KALX - Tribute to Ghost Ship and Larry Hoffman WHFR DJ 1991-1999 - 2026-12-03",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Smashing Pumpkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273431ac6e6f393acf475730ec6",
+              "name": "Porcelina Of The Vast Oceans - Remastered 2012"
+            },
+            {
+              "artists": [
+                "Gazing Into Space"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa2a1c70d1200b36a18d347b",
+              "name": "Paths to Memory"
+            },
+            {
+              "artists": [
+                "Russell Gunn",
+                "Blackhawk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27371b16f615b1a3f64fb348b3a",
+              "name": "Pan Afrikan Benediction"
+            },
+            {
+              "artists": [
+                "Them Are Us Too"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27371d3ca8ae329913c4bacf4c8",
+              "name": "Amends"
+            },
+            {
+              "artists": [
+                "Pooja Goswami Pavan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe5b8cabc68ca77bbe588ef8",
+              "name": "I’m Terrified and I’m Laughing"
+            },
+            {
+              "artists": [
+                "Jeff Sova"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a77f05e0491769cb1b29da57",
+              "name": "Monarch"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303991b9cd54805507eb86c13",
+              "name": "Lake of the Sorrows"
+            },
+            {
+              "artists": [
+                "Various Artists"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273157c11a08cc2227a5bd9333a",
+              "name": "Fantasia On A Theme By Sandy Bull"
+            },
+            {
+              "artists": [
+                "Cocteau Twins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733191b3e67e0211b30e98d1d4",
+              "name": "Iceblink Luck"
+            },
+            {
+              "artists": [
+                "Sonic Youth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b690940b6544fb39bf3653d2",
+              "name": "Mote"
+            },
+            {
+              "artists": [
+                "Nirvana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1f5fcef5fb5f70aa0a717fc",
+              "name": "Big Long Now"
+            },
+            {
+              "artists": [
+                "All Natural Lemon & Lime Flavors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a85b006777f01cdf4d22fd96",
+              "name": "Paradigm Somehow"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23438468/Tribute-to-Ghost-Ship-and-Larry-Hoffman-WHFR-DJ-1991-1999",
+          "station": "KALX",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/3VaJjNTtBhw2GbGSrfWY9b"
         }
       },
       "needs_reconciliation": false
