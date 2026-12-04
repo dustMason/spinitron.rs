@@ -48360,7 +48360,7 @@
           "start_time": "2026-12-03T20:00:00-0800",
           "end_time": "2026-12-03T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3hgLyjUbNlvKSUdEcZKzbP",
         "desired_uris": [
@@ -48424,8 +48424,101 @@
           "28": "QMBZ92660679"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T22:00:00-0800",
+          "broadcast_start": "2026-12-03T20:00:00-0800",
+          "imported_at": "2026-12-04T14:31:03.515295103+00:00",
+          "last_updated": "2026-12-04 14:31 UTC",
           "name": "KALX - I'm Grounded - 2026-12-03",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Cheater Slicks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737dc2c8925e554614cebfb338",
+              "name": "I'm Grounded"
+            },
+            {
+              "artists": [
+                "Class"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac4009319933210c089e01ac",
+              "name": "Distort the Truth"
+            },
+            {
+              "artists": [
+                "The Exploding Hearts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a51506ab47151d89e31eeaa",
+              "name": "Throwaway Style"
+            },
+            {
+              "artists": [
+                "Royal Headache"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397c3dfca3de6e7b86392c302",
+              "name": "High"
+            },
+            {
+              "artists": [
+                "Hubble Bubble"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273235bf032f095abbc86b98cf9",
+              "name": "I'm Not Like Everybody Else"
+            },
+            {
+              "artists": [
+                "I.U.D."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344bbe377085fe3eef0f452c0",
+              "name": "Baby Junky"
+            },
+            {
+              "artists": [
+                "Psychic Ills"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732413847996eb874b04c33dac",
+              "name": "I Don't Mind"
+            },
+            {
+              "artists": [
+                "ulyssescfm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731361602935699534229e27ee",
+              "name": "it's what you know"
+            },
+            {
+              "artists": [
+                "Sharp Pins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8b94d45a520aabe29d71205",
+              "name": "Live Without Her Love"
+            },
+            {
+              "artists": [
+                "Twisted Teens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d3cb1617c4102f951a24e8b",
+              "name": "When We First Met"
+            },
+            {
+              "artists": [
+                "The Bats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf02419daf7ce61944f1a4ce",
+              "name": "Things"
+            },
+            {
+              "artists": [
+                "Paper Jam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734419fcf2470e3e222ff50b02",
+              "name": "Polka Dot Girl"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23441933/I-m-Grounded",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/3hgLyjUbNlvKSUdEcZKzbP"
         }
       },
       "needs_reconciliation": false
