@@ -83592,6 +83592,64 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23437780": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23437780,
+          "title": "LBD",
+          "url": "https://spinitron.com/KPOO/pl/23437780/LBD",
+          "start_time": "2026-12-02T20:00:00-0800",
+          "end_time": "2026-12-03T00:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:2hJF3LoFggymJS988IlHai",
+          "spotify:track:5NIBBmaPusjTbW1NJAoqZr",
+          "spotify:track:0NPgZXP10mZg7HctZ1PB3D",
+          "spotify:track:6ObDBzrDYYOZl5AhilbGbf",
+          "spotify:track:2S3BSf5jUjs5gAicAGofVA",
+          "spotify:track:7oOO236eszmC6UtkPvOn6Y",
+          "spotify:track:5YRKUyNb4i3XSpPQ6JllYR",
+          "spotify:track:1XrghpSKRLuC4G8lpMth1B",
+          "spotify:track:4Lp28xhDHUNvdcnfYf4Hhq",
+          "spotify:track:6NoywnalBW3Nzyy6JBaKL5",
+          "spotify:track:1WGNVSc8ac52NOumYQhOtu",
+          "spotify:track:6NWgoWAfcICQZdQRqAQnlc",
+          "spotify:track:31J3AuV3rLsEzgvAyE3fh9",
+          "spotify:track:1TMGTT8OFf2Wj5sR7nTHDA",
+          "spotify:track:4J8yxeULZSuO9XIp3oyFLB",
+          "spotify:track:7MqgQoi319ysmugxj4RByH",
+          "spotify:track:438MMNreOQsCnW5iPQBvMA",
+          "spotify:track:4oPfEFlQlf1FuFHNRIXuLr"
+        ],
+        "source_isrcs": {
+          "1": "USV351410279",
+          "2": "NLHR52145528",
+          "3": "USFI86100319",
+          "4": "DELM41402104",
+          "5": "DEAM89800016",
+          "6": "DEAM89800015",
+          "7": "USGR10200391",
+          "8": "USBN28700206",
+          "9": "USBN28700204",
+          "10": "GBACF2319602",
+          "11": "USBN29900438",
+          "12": "USBN29900440",
+          "13": "USBN25700091",
+          "14": "USC4R0304236",
+          "15": "USBN25700093",
+          "16": "USFI86000598",
+          "17": "DEAM82000357"
+        },
+        "listing": {
+          "name": "KPOO - LBD - 2026-12-02",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
