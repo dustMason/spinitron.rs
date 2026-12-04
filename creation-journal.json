@@ -48533,7 +48533,7 @@
           "start_time": "2026-12-03T17:00:00-0800",
           "end_time": "2026-12-03T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0TfiP5flQOL9E0cCAwEDFu",
         "desired_uris": [
@@ -48567,8 +48567,101 @@
           "13": "GBAFL8600039"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T18:00:00-0800",
+          "broadcast_start": "2026-12-03T17:00:00-0800",
+          "imported_at": "2026-12-04T14:31:45.981416797+00:00",
+          "last_updated": "2026-12-04 14:31 UTC",
           "name": "KALX - Dealer's Choice - 2026-12-03",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Debbie Harry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732bc06678cf75e8270e51b54c",
+              "name": "French Kissin'"
+            },
+            {
+              "artists": [
+                "The Go-Betweens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313062fa199e8a05149d71beb",
+              "name": "Spring Rain - Remastered"
+            },
+            {
+              "artists": [
+                "Mekons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337a89fce099db5c1efda62bd",
+              "name": "Hello Cruel World"
+            },
+            {
+              "artists": [
+                "The Church"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332e2397028dc916eed4d2e43",
+              "name": "Myrrh - 2002 Remastered"
+            },
+            {
+              "artists": [
+                "Robyn Hitchcock & The Egyptians"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef38c638ccc920d242de6984",
+              "name": "If You Were A Priest"
+            },
+            {
+              "artists": [
+                "Felt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d96b800bdbd4efe2b74be994",
+              "name": "Gather Up Your Wings and Fly"
+            },
+            {
+              "artists": [
+                "Spacemen 3"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e245335a6d92db425896ca9",
+              "name": "Walkin' With Jesus"
+            },
+            {
+              "artists": [
+                "Throwing Muses"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5017b864907342d7c8bf150",
+              "name": "Fish"
+            },
+            {
+              "artists": [
+                "The Woodentops"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736cd13a7c03f2e6c6bb105ca2",
+              "name": "Everything Breaks"
+            },
+            {
+              "artists": [
+                "The Fall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e47f8ce7e85977ecf82ef90",
+              "name": "Lucifer Over Lancashire - Remastered"
+            },
+            {
+              "artists": [
+                "Sonic Youth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273272b5e233006c97ac493334c",
+              "name": "Starpower"
+            },
+            {
+              "artists": [
+                "Agent Orange"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efea843e605726150fbb9789",
+              "name": "Fire in the Rain"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23442258/Dealer-s-Choice",
+          "station": "KALX",
+          "track_count": 13,
+          "url": "https://open.spotify.com/playlist/0TfiP5flQOL9E0cCAwEDFu"
         }
       },
       "needs_reconciliation": false
