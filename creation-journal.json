@@ -43859,7 +43859,7 @@
           "start_time": "2026-12-03T07:00:00-0800",
           "end_time": "2026-12-03T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6mPbAtRz1KRGMW3y6KzKoB",
         "desired_uris": [
@@ -43915,8 +43915,101 @@
           "24": "QMFME2429303"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T09:00:00-0800",
+          "broadcast_start": "2026-12-03T07:00:00-0800",
+          "imported_at": "2026-12-04T14:26:53.131014997+00:00",
+          "last_updated": "2026-12-04 14:26 UTC",
           "name": "KALX - FREEFORM - 2026-12-03",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "George Clanton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e9a535fa10fcf9bc311b3f4",
+              "name": "It Makes the Babies Want to Cry"
+            },
+            {
+              "artists": [
+                "ML Buch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9ce9bcd4ab167980bfaa12b",
+              "name": "Can't Get Over You With You"
+            },
+            {
+              "artists": [
+                "colonel macabre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273246017529a392806d2f8889c",
+              "name": "dirt lots"
+            },
+            {
+              "artists": [
+                "Boy Harsher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a30ac42529d47e0abeebfc94",
+              "name": "Ronny"
+            },
+            {
+              "artists": [
+                "Elliott Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b46d1c138ed05574c6449ca",
+              "name": "Clementine"
+            },
+            {
+              "artists": [
+                "Coup Dur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273940a1f68dd00fe8f41cea162",
+              "name": "Mon Amie"
+            },
+            {
+              "artists": [
+                "The Chutes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d3ae2c0201831173c25e332",
+              "name": "Everything Loses Its Color in the Dark"
+            },
+            {
+              "artists": [
+                "cootie catcher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1ad7219e469a49a4ccbcd82",
+              "name": "Puzzle pop"
+            },
+            {
+              "artists": [
+                "above me"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736de01736c40c2c7c90ee2b86",
+              "name": "water drops"
+            },
+            {
+              "artists": [
+                "Built To Spill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c8cece24badfb7bfce2f38d",
+              "name": "Carry the Zero"
+            },
+            {
+              "artists": [
+                "Joyce Manor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273831b901fe12744c3003ff901",
+              "name": "Falling in Love Again"
+            },
+            {
+              "artists": [
+                "American Football"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9c6c2c9e047a2963aae3565",
+              "name": "The Summer Ends"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23426758/FREEFORM",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/6mPbAtRz1KRGMW3y6KzKoB"
         }
       },
       "needs_reconciliation": false
