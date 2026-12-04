@@ -47462,7 +47462,7 @@
           "start_time": "2026-12-02T20:00:00-0800",
           "end_time": "2026-12-03T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6EMUJKvE6Bi8Euutyp1z2V",
         "desired_uris": [
@@ -47512,8 +47512,102 @@
           "21": "ESA011714934"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T00:00:00-0800",
+          "broadcast_start": "2026-12-02T20:00:00-0800",
+          "imported_at": "2026-12-04T14:27:34.728140333+00:00",
+          "last_updated": "2026-12-04 14:27 UTC",
           "name": "KALX - GHOST SHIP FIRE TRIBUTE SHOW - 2026-12-02",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Lavender"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382ef03957761b5f65bf157e2",
+              "name": "Holding a Dreamer's Hand and Other Meaningful Achievements"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333fb5db961f7e9e4a6bb919d",
+              "name": "Moonflower Galaxy"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333fb5db961f7e9e4a6bb919d",
+              "name": "Everything Is in Color"
+            },
+            {
+              "artists": [
+                "Ornette Coleman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e843590f3e03b7a7081419c",
+              "name": "What Reason Could I Give"
+            },
+            {
+              "artists": [
+                "time fraud"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd4cb1978e8595cdc8ea8190",
+              "name": "houston"
+            },
+            {
+              "artists": [
+                "Psychic TV"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342f5265048c643e6f1f3c7f6",
+              "name": "The Orchids"
+            },
+            {
+              "artists": [
+                "Sun Ra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737916af541f4ee62fa3cbe9f8",
+              "name": "Love in Outer Space - Vocal"
+            },
+            {
+              "artists": [
+                "Martin Rev"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f7dba84a33f535f8584253a",
+              "name": "Mari"
+            },
+            {
+              "artists": [
+                "CC Dust"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392290e3f514e020eee679b1c",
+              "name": "New Ways"
+            },
+            {
+              "artists": [
+                "Dax Pierson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273037bb0ac94f71bee6baa92b6",
+              "name": "A Snap of the Neck (Live)"
+            },
+            {
+              "artists": [
+                "Nackt",
+                "CM4"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f072031ed1b591d7495ebfff",
+              "name": "Ocean View"
+            },
+            {
+              "artists": [
+                "Introflirt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d514a9804e6413e6f8704e0",
+              "name": "Heavy Wings"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23437605/GHOST-SHIP-FIRE-TRIBUTE-SHOW",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/6EMUJKvE6Bi8Euutyp1z2V"
         }
       },
       "needs_reconciliation": false
