@@ -49100,7 +49100,7 @@
           "start_time": "2026-12-04T00:00:00-0800",
           "end_time": "2026-12-04T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "28oZrDKiPaUAknBnoFcn94",
         "desired_uris": [
@@ -49148,8 +49148,109 @@
           "21": "USFI86900028"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T02:00:00-0800",
+          "broadcast_start": "2026-12-04T00:00:00-0800",
+          "imported_at": "2026-12-04T14:35:15.258303685+00:00",
+          "last_updated": "2026-12-04 14:35 UTC",
           "name": "KALX - Wiggly Air - 2026-12-04",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ana Lua Caiano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd0e158809eaeace3d33b886",
+              "name": "Meu Amor, Fui"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ca2964542a0e053db7f45dc",
+              "name": "La Bruja"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f1bd3c1e7cec5e0feedf0602",
+              "name": "Satanás"
+            },
+            {
+              "artists": [
+                "Siouxsie and the Banshees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304272eb83a6af47cc14ccf76",
+              "name": "Happy House"
+            },
+            {
+              "artists": [
+                "Ane Brun",
+                "Emilie Nicolas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7382796b4ab3a7991d0c0dc",
+              "name": "How Can I Hold Your Hand"
+            },
+            {
+              "artists": [
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e366dfaa897950cc97e65910",
+              "name": "Jack's Back"
+            },
+            {
+              "artists": [
+                "De La Soul",
+                "CeeLo Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc73ac82be91683ebae9e196",
+              "name": "Held Down"
+            },
+            {
+              "artists": [
+                "Afrofuturistics",
+                "Levi Stress"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc250b71b612f2b9308b4669",
+              "name": "These Things Happen"
+            },
+            {
+              "artists": [
+                "Odd Nosdam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df458c9976de62a96ccd01e6",
+              "name": "Skateloops - Machete Mix"
+            },
+            {
+              "artists": [
+                "Modest Mussorgsky",
+                "Isao Tomita",
+                "Nathaniel S. Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee13535a66943e79572950ce",
+              "name": "Pictures at an Exhibition: Promenade II"
+            },
+            {
+              "artists": [
+                "Modest Mussorgsky",
+                "Isao Tomita",
+                "Nathaniel S. Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee13535a66943e79572950ce",
+              "name": "Pictures at an Exhibition: The Old Castle"
+            },
+            {
+              "artists": [
+                "Massive Attack",
+                "Sinéad O'Connor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737fb18164a998591a94662aef",
+              "name": "What Your Soul Sings - Remastered 2006"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23443808/Wiggly-Air",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/28oZrDKiPaUAknBnoFcn94"
         }
       },
       "needs_reconciliation": false
