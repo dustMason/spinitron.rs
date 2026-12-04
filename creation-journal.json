@@ -83755,7 +83755,7 @@
           "start_time": "2026-12-02T23:00:00-0800",
           "end_time": "2026-12-03T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0Kbpk225tBi8iI6m4aspb3",
         "desired_uris": [
@@ -83779,8 +83779,78 @@
           "8": "USST17600069"
         },
         "listing": {
+          "broadcast_end": "2026-12-03T02:00:00-0800",
+          "broadcast_start": "2026-12-02T23:00:00-0800",
+          "imported_at": "2026-12-04T14:37:20.773236003+00:00",
+          "last_updated": "2026-12-04 14:37 UTC",
           "name": "KPOO - Lover's Lounge - 2026-12-02",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Clifford Jordan",
+                "Cedar Walton",
+                "Sam Jones",
+                "Billy Higgins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322734522ff15f41efda45317",
+              "name": "Seven Minds - Live"
+            },
+            {
+              "artists": [
+                "Ted Sirota's Rebel Souls",
+                "Jeff Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273410a6128c7fa37e10e916b92",
+              "name": "Saro-Wiwa"
+            },
+            {
+              "artists": [
+                "Hank Mobley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be78432e8c4c810753da83f7",
+              "name": "East Of Brooklyn"
+            },
+            {
+              "artists": [
+                "Hank Mobley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a39dca6c816f49e443ac388",
+              "name": "Hank's Other Soul - Remastered 2006"
+            },
+            {
+              "artists": [
+                "Hank Mobley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739adc4b73e2df384b1d6b6109",
+              "name": "Ultramarine - 1998 - Remaster"
+            },
+            {
+              "artists": [
+                "Hank Mobley",
+                "Lee Morgan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273516aedd9dcbcea7435999ca1",
+              "name": "Doug's Minor Bouk"
+            },
+            {
+              "artists": [
+                "Art Blakey & The Jazz Messengers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732832fa9fd9cf4c3d7b950088",
+              "name": "Blues for Eros - Live"
+            },
+            {
+              "artists": [
+                "Cecil Payne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317cdbfa7b048f084b8a6cde9",
+              "name": "Flying Fish"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23438649/Lover-s-Lounge",
+          "station": "KPOO",
+          "track_count": 8,
+          "url": "https://open.spotify.com/playlist/0Kbpk225tBi8iI6m4aspb3"
         }
       },
       "needs_reconciliation": false
