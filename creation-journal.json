@@ -48925,7 +48925,7 @@
           "start_time": "2026-12-03T22:00:00-0800",
           "end_time": "2026-12-04T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4t74cOuMsDqiXmxRxwso81",
         "desired_uris": [
@@ -48991,8 +48991,101 @@
           "29": "GBCFB2600207"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T00:00:00-0800",
+          "broadcast_start": "2026-12-03T22:00:00-0800",
+          "imported_at": "2026-12-04T14:34:33.874176999+00:00",
+          "last_updated": "2026-12-04 14:34 UTC",
           "name": "KALX - rip michael caine - 2026-12-03",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Yo La Tengo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aeab02c26a630fc706b7ec60",
+              "name": "You Can Have It All"
+            },
+            {
+              "artists": [
+                "feeble little horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b89878a9b4cf4b7b71625711",
+              "name": "Poison"
+            },
+            {
+              "artists": [
+                "Outkast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333ff7ff98c3b4de675568516",
+              "name": "Rosa Parks"
+            },
+            {
+              "artists": [
+                "The Catburgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b99e40139426ee2449c8b46b",
+              "name": "I've Got a Friend"
+            },
+            {
+              "artists": [
+                "Kitty Craft"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376e99480beae58462d2de124",
+              "name": "Alright"
+            },
+            {
+              "artists": [
+                "CCFX"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d197c40af9430ac602748d34",
+              "name": "Ode"
+            },
+            {
+              "artists": [
+                "Lenny Kravitz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f1157b7dcd21bae0c2c75d89",
+              "name": "I Belong To You"
+            },
+            {
+              "artists": [
+                "The Police"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3d470d6b255ecdfaa506f38",
+              "name": "Next To You - Remastered 2003"
+            },
+            {
+              "artists": [
+                "Built To Spill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c8cece24badfb7bfce2f38d",
+              "name": "Bad Light"
+            },
+            {
+              "artists": [
+                "The Sundays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e42fa353a47b65eb2a472fa",
+              "name": "Wild Horses"
+            },
+            {
+              "artists": [
+                "Sinéad O'Connor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273401327dd3276d4bacbfac28f",
+              "name": "Just Like U Said It Would B"
+            },
+            {
+              "artists": [
+                "Angine de Poitrine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
+              "name": "Sarniezz"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23443490/rip-michael-caine",
+          "station": "KALX",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/4t74cOuMsDqiXmxRxwso81"
         }
       },
       "needs_reconciliation": false
