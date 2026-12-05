@@ -49952,7 +49952,7 @@
           "start_time": "2026-12-04T12:00:00-0800",
           "end_time": "2026-12-04T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "16NCVKWhIcZHyvxyOwktXB",
         "desired_uris": [
@@ -50034,8 +50034,107 @@
           "37": "GBAYK8100019"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T15:00:00-0800",
+          "broadcast_start": "2026-12-04T12:00:00-0800",
+          "imported_at": "2026-12-05T15:21:57.534190448+00:00",
+          "last_updated": "2026-12-05 15:21 UTC",
           "name": "KALX - Last Of The Independents - 2026-12-04",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Lee Ranaldo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f766c649687f78f23a749eb",
+              "name": "An Exploding Dandelion"
+            },
+            {
+              "artists": [
+                "Maceo And All The King's Men"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3dc08f93d3c50f2d366f09d",
+              "name": "Maceo - Original"
+            },
+            {
+              "artists": [
+                "Ibibio Sound Machine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738377ac5fbafebad9549413c8",
+              "name": "When You Want to Dance"
+            },
+            {
+              "artists": [
+                "Nubiyan Twist",
+                "The Zawose Queens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcd9f05623f94b1a105976f8",
+              "name": "Mlonje: Voices Joined"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "Ocotillo"
+            },
+            {
+              "artists": [
+                "The Womack Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273359d25b180ae95c95cde86b8",
+              "name": "All Around"
+            },
+            {
+              "artists": [
+                "Gil Scott-Heron"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfed1a68bf39e65c2910ee3d",
+              "name": "Winter in America - 2010 Live Studio Version"
+            },
+            {
+              "artists": [
+                "Makaya McCraven"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3e796997e37d6d89e3441db",
+              "name": "In These Times"
+            },
+            {
+              "artists": [
+                "BASIC",
+                "Chris Forsyth",
+                "Douglas McCombs",
+                "Mikel Patrick Avery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737dc13f6495f644e3ae9c3046",
+              "name": "Index of Memories"
+            },
+            {
+              "artists": [
+                "Edgardo Cambón"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0892806eb6d140cabc728e0",
+              "name": "MADRE RUMBA, PADRE SON"
+            },
+            {
+              "artists": [
+                "Mexican Institute Of Sound",
+                "Meridian Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c0c8e0521014e2fa77a6425",
+              "name": "Cumbia fantasia"
+            },
+            {
+              "artists": [
+                "Pussy Riot",
+                "Avenged Sevenfold"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c2d605a42565e8f7542b10c",
+              "name": "CANDY DOPAMINE"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23446329/Last-Of-The-Independents",
+          "station": "KALX",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/16NCVKWhIcZHyvxyOwktXB"
         }
       },
       "needs_reconciliation": false
