@@ -49767,7 +49767,7 @@
           "start_time": "2026-12-04T09:30:00-0800",
           "end_time": "2026-12-04T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4FELNfDwEVG1U4MeSCrZuE",
         "desired_uris": [
@@ -49831,8 +49831,113 @@
           "32": "QZK6K2601793"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T12:00:00-0800",
+          "broadcast_start": "2026-12-04T09:30:00-0800",
+          "imported_at": "2026-12-05T15:21:16.868578364+00:00",
+          "last_updated": "2026-12-05 15:21 UTC",
           "name": "KALX - All Cats Are Beautiful - 2026-12-04",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ornette Coleman",
+                "Pat Metheny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d9a236c48f3bb620ebdffca",
+              "name": "Endangered Species"
+            },
+            {
+              "artists": [
+                "Dopplereffekt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ff295d6c7ab69b8f9ed35d0",
+              "name": "Gesamtkunstwerk"
+            },
+            {
+              "artists": [
+                "Julius Eastman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273adc5a9ce130ac97e32ead63c",
+              "name": "Femenine"
+            },
+            {
+              "artists": [
+                "Myra Hinrichs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273faead1e64f4f9aca64a8f120",
+              "name": "Taylor"
+            },
+            {
+              "artists": [
+                "A Small Good Thing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d90fe2f89d9f793521bd180",
+              "name": "Air Traffic Controller (With Cougar)"
+            },
+            {
+              "artists": [
+                "ELEH"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd9b723f8fd388d3f274b8e7",
+              "name": "In The Ear of the Gods"
+            },
+            {
+              "artists": [
+                "Ben Luca Robertson",
+                "Matt Sargent"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273408b7706be12827ed1572233",
+              "name": "Walk in Praise of All Metals"
+            },
+            {
+              "artists": [
+                "Dub Trees",
+                "Youth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273061ee04f28bc9f700c812196",
+              "name": "Delfic Tongue - l'Association Of The Venus Oracle Dub"
+            },
+            {
+              "artists": [
+                "555"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273999162fd65482d8024e1a8e1",
+              "name": "Twin Verses"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342466b8003e6be67d839762a",
+              "name": "Untitled Original 11386"
+            },
+            {
+              "artists": [
+                "Luke Stewart Exposure Quintet",
+                "Luke Stewart",
+                "Edward Wilkinson Jr",
+                "Ken Vandermark",
+                "Jim Baker",
+                "Avreeayl Ra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339ee72fa67fc079c3605f212",
+              "name": "Harp and Concrete Silhouette Pt. II"
+            },
+            {
+              "artists": [
+                "Alex Cunningham",
+                "Kevin Cheli",
+                "K. Curtis Lyle",
+                "Damon Smith",
+                "Jaap Blonk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338cdd2541194954059e00175",
+              "name": "Parade Drums and Contra Bass"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23445742/All-Cats-Are-Beautiful",
+          "station": "KALX",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/4FELNfDwEVG1U4MeSCrZuE"
         }
       },
       "needs_reconciliation": false
