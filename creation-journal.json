@@ -87510,7 +87510,7 @@
           "start_time": "2026-12-04T18:00:00-0800",
           "end_time": "2026-12-04T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5NrqOXAywxglP5NzobAG2n",
         "desired_uris": [
@@ -87578,8 +87578,101 @@
           "30": "USLZJ1146503"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T21:00:00-0800",
+          "broadcast_start": "2026-12-04T18:00:00-0800",
+          "imported_at": "2026-12-05T15:31:25.309004358+00:00",
+          "last_updated": "2026-12-05 15:31 UTC",
           "name": "KPOO - Beats Me - 2026-12-04",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Isley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273509a7a314735c4272429f73d",
+              "name": "Between The Sheets"
+            },
+            {
+              "artists": [
+                "The Isley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d3f50705897bcadaf717f89",
+              "name": "Between the Sheets - Instrumental"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b6c1871dd0e14bfb0070c6b",
+              "name": "Let A Man Come In And Do The Popcorn"
+            },
+            {
+              "artists": [
+                "Maceo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273295b8bf53cdc58944e7cd49c",
+              "name": "Parrty - Pts. 1 & 2"
+            },
+            {
+              "artists": [
+                "Fred Wesley & The J.B.'s"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273186d5b1a39027ebe2fd569af",
+              "name": "Damn Right I Am Somebody - Pts. 1 & 2"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea3fbba42ad7d36291d917d1",
+              "name": "Super Bad, Super Slick"
+            },
+            {
+              "artists": [
+                "Maceo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bd38f677c9c30305ed47b1c",
+              "name": "Doing It To Death"
+            },
+            {
+              "artists": [
+                "Deee-Lite"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbcb5083c56df2a557625bca",
+              "name": "Groove Is in the Heart"
+            },
+            {
+              "artists": [
+                "The James Brown Soul Train"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273295b8bf53cdc58944e7cd49c",
+              "name": "Honky Tonk - Pt. 1"
+            },
+            {
+              "artists": [
+                "Maceo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bd38f677c9c30305ed47b1c",
+              "name": "Show And Tell"
+            },
+            {
+              "artists": [
+                "Cameo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394013d1dcfe36f394302fe8b",
+              "name": "It's Over"
+            },
+            {
+              "artists": [
+                "Linda Clifford"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff154b77d37a7230c3bd4281",
+              "name": "Runaway Love"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23447769/Beats-Me",
+          "station": "KPOO",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/5NrqOXAywxglP5NzobAG2n"
         }
       },
       "needs_reconciliation": false
