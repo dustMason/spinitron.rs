@@ -50592,7 +50592,7 @@
           "start_time": "2026-12-04T18:00:00-0800",
           "end_time": "2026-12-04T18:15:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4LiN7fNTc8l2cTHVRfoW6T",
         "desired_uris": [
@@ -50602,8 +50602,24 @@
           "1": "USQX90901418"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T18:15:00-0800",
+          "broadcast_start": "2026-12-04T18:00:00-0800",
+          "imported_at": "2026-12-05T15:24:39.236184276+00:00",
+          "last_updated": "2026-12-05 15:24 UTC",
           "name": "KALX - NEWS - 2026-12-04",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398ca421e7e364a6fd177b6ff",
+              "name": "Sunshine Of Your Love"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23447799/NEWS",
+          "station": "KALX",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/4LiN7fNTc8l2cTHVRfoW6T"
         }
       },
       "needs_reconciliation": false
