@@ -87086,7 +87086,7 @@
           "start_time": "2026-12-04T12:00:00-0800",
           "end_time": "2026-12-04T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4Km6vUKrFdg8VQNpNeTu5p",
         "desired_uris": [
@@ -87146,8 +87146,102 @@
           "26": "UKPFB1881230"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T15:00:00-0800",
+          "broadcast_start": "2026-12-04T12:00:00-0800",
+          "imported_at": "2026-12-05T15:29:24.017793102+00:00",
+          "last_updated": "2026-12-05 15:29 UTC",
           "name": "KPOO - La Verdad Musical (The Musical Truth) - 2026-12-04",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "El Atolon De Funafuti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe126d3be9fd2f64b0f3a2f0",
+              "name": "Santa Clara"
+            },
+            {
+              "artists": [
+                "Domingo Quiñones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338168dee3a04e63d25f0d33f",
+              "name": "Crazy For You"
+            },
+            {
+              "artists": [
+                "The New York Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738cba0c62299e81ef473455a9",
+              "name": "Always"
+            },
+            {
+              "artists": [
+                "Los Hermanos Moreno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e242440f40e4ddf243b8e426",
+              "name": "Reunited"
+            },
+            {
+              "artists": [
+                "Guayacán Orquesta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ecc219a3762f2aa8a3b8b323",
+              "name": "Oiga, Mire, Vea"
+            },
+            {
+              "artists": [
+                "La-33"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273333d328ae20bffef1d2e372f",
+              "name": "La Pantera Mambo"
+            },
+            {
+              "artists": [
+                "Willie Colón"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f37950978573d045e79d886b",
+              "name": "Sin Poderte Hablar"
+            },
+            {
+              "artists": [
+                "Benny Velarde Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734682caab92925e7b5c922e5d",
+              "name": "Canto Guajiro"
+            },
+            {
+              "artists": [
+                "Dizzy Gillespie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd8cb2524d1cbf0fb000c5ed",
+              "name": "Three-Afro-Cuban Jazz Moods: Exuberante"
+            },
+            {
+              "artists": [
+                "The Latin Jazz Quintet",
+                "Eric Dolphy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734320932626d329783b2b269c",
+              "name": "Mambo Ricci"
+            },
+            {
+              "artists": [
+                "Francisco Aguabella Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734682caab92925e7b5c922e5d",
+              "name": "Que Mambo"
+            },
+            {
+              "artists": [
+                "Pucho & The Latin Soul Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e593a368217744b500761ab",
+              "name": "Milestones"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23446409/La-Verdad-Musical-The-Musical-Truth",
+          "station": "KPOO",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/4Km6vUKrFdg8VQNpNeTu5p"
         }
       },
       "needs_reconciliation": false
