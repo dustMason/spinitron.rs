@@ -87687,7 +87687,7 @@
           "start_time": "2026-12-04T22:00:00-0800",
           "end_time": "2026-12-05T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3mQnG8oHQR2r8WIbBEYGLI",
         "desired_uris": [
@@ -87807,8 +87807,109 @@
           "56": "USSM19803110"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T02:00:00-0800",
+          "broadcast_start": "2026-12-04T22:00:00-0800",
+          "imported_at": "2026-12-05T15:32:09.215128718+00:00",
+          "last_updated": "2026-12-05 15:32 UTC",
           "name": "KPOO - GHETTO GUMBO - 2026-12-04",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Glasses Malone",
+                "Mack 10",
+                "Boobie Soprano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389945daa2f5c52976e2bb64a",
+              "name": "Girls Everywhere"
+            },
+            {
+              "artists": [
+                "R. Kelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f06ed757791f7aa92ffa254b",
+              "name": "Feelin' Single"
+            },
+            {
+              "artists": [
+                "Eric B. & Rakim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d67eac5384fb3c555843058",
+              "name": "Lyrics Of Fury"
+            },
+            {
+              "artists": [
+                "Public Enemy Featuring Paris",
+                "Immortal Technique"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732584f1b09f36f47cdeb8c03a",
+              "name": "Field N*gga Boogie - XLR8R Remix"
+            },
+            {
+              "artists": [
+                "King Sun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de7d415117dd8adae1696eed",
+              "name": "Big Shots"
+            },
+            {
+              "artists": [
+                "Lil' O",
+                "Destiny's Child"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273852031213e9095afaabe8302",
+              "name": "Can't Stop"
+            },
+            {
+              "artists": [
+                "Master P",
+                "Silkk The Shocker",
+                "Mia X",
+                "Fiend"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373e23ea2f6d836ef5a8ef15b",
+              "name": "Make Em' Say Uhh"
+            },
+            {
+              "artists": [
+                "Mystikal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739402a22e19d2ba8e25e57fbd",
+              "name": "The Man Right Chea"
+            },
+            {
+              "artists": [
+                "Kris Kross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ffe5d4aa25c7bd1b1fc4847",
+              "name": "Warm It Up"
+            },
+            {
+              "artists": [
+                "R. Kelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f06ed757791f7aa92ffa254b",
+              "name": "Feelin' Single"
+            },
+            {
+              "artists": [
+                "Ludacris",
+                "Pharrell Williams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384095c1ebcc1f46cb8cf1526",
+              "name": "Southern Hospitality (Featuring Pharrell)"
+            },
+            {
+              "artists": [
+                "Special Ed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737207f6678f4592ab949401c7",
+              "name": "I Got It Made"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23448689/GHETTO-GUMBO",
+          "station": "KPOO",
+          "track_count": 56,
+          "url": "https://open.spotify.com/playlist/3mQnG8oHQR2r8WIbBEYGLI"
         }
       },
       "needs_reconciliation": false
