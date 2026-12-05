@@ -50149,7 +50149,7 @@
           "start_time": "2026-12-04T15:00:00-0800",
           "end_time": "2026-12-04T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "43LOpUNm8KkNQXjmmdiwPt",
         "desired_uris": [
@@ -50201,8 +50201,104 @@
           "23": "TCAEH1924758"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T17:00:00-0800",
+          "broadcast_start": "2026-12-04T15:00:00-0800",
+          "imported_at": "2026-12-05T15:22:37.973725254+00:00",
+          "last_updated": "2026-12-05 15:22 UTC",
           "name": "KALX - ding dong! i'll get it - 2026-12-04",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Carthago"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f02a26ecb617130eb96b9f0",
+              "name": "Hanen"
+            },
+            {
+              "artists": [
+                "YELLOW MAGIC ORCHESTRA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273075ea5331b8612d0d18bf247",
+              "name": "COSMIC SURFIN’ - Live at The Venue October 24 1979"
+            },
+            {
+              "artists": [
+                "Karate Boogaloo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0e0e9e7d8eabdc14eccd6f7",
+              "name": "Head First"
+            },
+            {
+              "artists": [
+                "Thee Sinseers",
+                "Joey Quiñones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cea5e810a36bf0e912d4bcab",
+              "name": "Did Ya Know?"
+            },
+            {
+              "artists": [
+                "France Lise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4e5d1fff40b7ec5b2450f24",
+              "name": "Pour Moi Ça Va"
+            },
+            {
+              "artists": [
+                "Almendra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccf6d7a68e129185513921e8",
+              "name": "A Estos Hombres Tristes"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b1804895a3ce499c4212bca",
+              "name": "If You Want Me to Stay"
+            },
+            {
+              "artists": [
+                "Vanishing Twin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273787772bfe16950fbfe145193",
+              "name": "Familiar Fruit"
+            },
+            {
+              "artists": [
+                "Broadcast",
+                "The Focus Group"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734af76977c437fe4fc1db8477",
+              "name": "the be colony"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Haruomi Hosono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d100df0be7285a2f1176c7a",
+              "name": "The Pavements Light (feat. Haruomi Hosono)"
+            },
+            {
+              "artists": [
+                "Haruomi Hosono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733af48613b19da7eb6758d587",
+              "name": "Happy Holiday"
+            },
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c798254ac294f96f42c16c85",
+              "name": "The Winter Solstice"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23447067/ding-dong-i-ll-get-it",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/43LOpUNm8KkNQXjmmdiwPt"
         }
       },
       "needs_reconciliation": false
