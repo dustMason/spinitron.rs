@@ -50785,7 +50785,7 @@
           "start_time": "2026-12-04T20:00:00-0800",
           "end_time": "2026-12-04T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2kmL39baJpSVZZy44VjOcD",
         "desired_uris": [
@@ -50836,8 +50836,101 @@
           "22": "USATO2600167"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T22:00:00-0800",
+          "broadcast_start": "2026-12-04T20:00:00-0800",
+          "imported_at": "2026-12-05T15:26:00.060958072+00:00",
+          "last_updated": "2026-12-05 15:26 UTC",
           "name": "KALX - FREEFORM - 2026-12-04 8:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "SUUNS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2725762d38e376d21e6146b",
+              "name": "2020"
+            },
+            {
+              "artists": [
+                "Losses"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d824c27f8a6fcc5b9ef6f979",
+              "name": "PSFG (Private Security Force Group)"
+            },
+            {
+              "artists": [
+                "Shizuo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dbf6661e28c233374a1e33d8",
+              "name": "Sweat"
+            },
+            {
+              "artists": [
+                "mHz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac39e29bc858c22308f2776b",
+              "name": "Restricted Left-truncatable + Restricted Right-truncatable + Two-Sided"
+            },
+            {
+              "artists": [
+                "808 State"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b3a4127d23d83171c118427",
+              "name": "Cobra Bora"
+            },
+            {
+              "artists": [
+                "Nina Winder-Lind"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326d5753c5db30d8c069ff284",
+              "name": "Grandma and Robert De Niro"
+            },
+            {
+              "artists": [
+                "PIPE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0806102da8e400d0d0a49d0",
+              "name": "Pie"
+            },
+            {
+              "artists": [
+                "Rev. Johnny L. 'Hurricane' Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733bba3598f05c04d1fa88b904",
+              "name": "I'm Going Through"
+            },
+            {
+              "artists": [
+                "The Gories"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350f2463fd7789b3d053b6eac",
+              "name": "I Got Eyes for You"
+            },
+            {
+              "artists": [
+                "Art Lown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ced83c41e7a42918cbd23e5",
+              "name": "Power of Rain"
+            },
+            {
+              "artists": [
+                "Mary Gauthier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352698f2879a8f4cf52b2a138",
+              "name": "Reckoning"
+            },
+            {
+              "artists": [
+                "Ween"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273500cad0cb8eab562600c1fac",
+              "name": "Pretty Girl - Demo"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23448214/FREEFORM",
+          "station": "KALX",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/2kmL39baJpSVZZy44VjOcD"
         }
       },
       "needs_reconciliation": false
