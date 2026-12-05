@@ -84070,7 +84070,7 @@
           "start_time": "2026-12-04T09:00:00-0800",
           "end_time": "2026-12-04T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6dHDOqdH9kHWwnAyrYp30D",
         "desired_uris": [
@@ -84121,8 +84121,103 @@
           "25": "ES28A0711123"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T12:00:00-0800",
+          "broadcast_start": "2026-12-04T09:00:00-0800",
+          "imported_at": "2026-12-05T15:28:02.405829405+00:00",
+          "last_updated": "2026-12-05 15:28 UTC",
           "name": "KPOO - Cuba Canta - 2026-12-04",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Machito and His Salsa Big Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273959339e164f4bed209804408",
+              "name": "Tibiri Tabara"
+            },
+            {
+              "artists": [
+                "Tito Rodríguez Y Su Orquesta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378164e4d2a85ec4da59ae027",
+              "name": "El Jamaiquino"
+            },
+            {
+              "artists": [
+                "Tito Puente"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27371eaa6d6fd3f98a9c596b1dd",
+              "name": "Mambo Diablo"
+            },
+            {
+              "artists": [
+                "R. Kelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f06ed757791f7aa92ffa254b",
+              "name": "Feelin' Single"
+            },
+            {
+              "artists": [
+                "Tito Puente"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308af7ab6ca7e13bed5795445",
+              "name": "Tito On Timbales"
+            },
+            {
+              "artists": [
+                "Azuquita"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396a06d1f73bc6c1b8376428e",
+              "name": "Felicidad"
+            },
+            {
+              "artists": [
+                "Azuquita"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396a06d1f73bc6c1b8376428e",
+              "name": "Felicidad"
+            },
+            {
+              "artists": [
+                "Héctor Lavoe",
+                "Willie Colón",
+                "Yomo Toro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313e70f64c34593619e1e9ea3",
+              "name": "Vive Tu Vida Contento"
+            },
+            {
+              "artists": [
+                "Asharti Szabó Andrea"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f1fb347d3b71acc90472dc8",
+              "name": "Híd a mező felett"
+            },
+            {
+              "artists": [
+                "Tito Gonzalez Y Su Son De Cuba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a0e1a7c01d0dd6e06f52444",
+              "name": "Para Componer un Son"
+            },
+            {
+              "artists": [
+                "Tito Gonzalez Y Su Son De Cuba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a0e1a7c01d0dd6e06f52444",
+              "name": "Para Componer un Son"
+            },
+            {
+              "artists": [
+                "O.J.K."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5b3e418fd2c0b165473e545",
+              "name": "Wonderland - Extended Mix"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23431665/Cuba-Canta",
+          "station": "KPOO",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/6dHDOqdH9kHWwnAyrYp30D"
         }
       },
       "needs_reconciliation": false
