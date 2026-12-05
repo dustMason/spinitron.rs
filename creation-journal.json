@@ -49556,7 +49556,7 @@
           "start_time": "2026-12-04T07:00:00-0800",
           "end_time": "2026-12-04T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4x610km5hsHFiEK1WIO60A",
         "desired_uris": [
@@ -49616,8 +49616,101 @@
           "26": "GBBBM8802023"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T09:00:00-0800",
+          "broadcast_start": "2026-12-04T07:00:00-0800",
+          "imported_at": "2026-12-05T15:19:55.595471591+00:00",
+          "last_updated": "2026-12-05 15:19 UTC",
           "name": "KALX - FREEFORM - 2026-12-04",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Squirrel Flower"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273476ff62f2d0291b215cf68a6",
+              "name": "Not Me"
+            },
+            {
+              "artists": [
+                "Suver"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dcf0e636463c27dd3e3c7a71",
+              "name": "Clear"
+            },
+            {
+              "artists": [
+                "Elliott Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b82c19b95a3adc173b76e96",
+              "name": "New Monkey"
+            },
+            {
+              "artists": [
+                "Big Thief"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eeb6db11310ea7159381cfdb",
+              "name": "Objects"
+            },
+            {
+              "artists": [
+                "Cameron Winter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734738aa171569052376f162fe",
+              "name": "Nausicaä (Love Will Be Revealed)"
+            },
+            {
+              "artists": [
+                "Björk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bd598408bc507d070b7ba4c",
+              "name": "Come to Me"
+            },
+            {
+              "artists": [
+                "Sade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d6c05fb48d5834d425128bf",
+              "name": "Siempre Hay Esperanza"
+            },
+            {
+              "artists": [
+                "The Beatles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ce8b4e42588bf18182a1ad2",
+              "name": "Rocky Raccoon - Remastered 2009"
+            },
+            {
+              "artists": [
+                "Paul Simon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735dda2645eec52985d170cbd9",
+              "name": "Hearts and Bones"
+            },
+            {
+              "artists": [
+                "The Marshall Tucker Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f254d160fea87a7c0ae4f5cd",
+              "name": "Fly Eagle Fly"
+            },
+            {
+              "artists": [
+                "America"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f1376d1c0ec3fcd2e366cba",
+              "name": "Tin Man"
+            },
+            {
+              "artists": [
+                "Roy Orbison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef89c52c42eaf1f89347a16c",
+              "name": "You Got It"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23445185/FREEFORM",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/4x610km5hsHFiEK1WIO60A"
         }
       },
       "needs_reconciliation": false
