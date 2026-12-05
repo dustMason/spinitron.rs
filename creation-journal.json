@@ -49715,6 +49715,31 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23445588": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23445588,
+          "title": "Earthlines",
+          "url": "https://spinitron.com/KALX/pl/23445588/Earthlines",
+          "start_time": "2026-12-04T09:00:00-0800",
+          "end_time": "2026-12-04T09:30:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3mfqZTAa197c1UhnAgQbH4"
+        ],
+        "source_isrcs": {
+          "1": "SE5Q52302952"
+        },
+        "listing": {
+          "name": "KALX - Earthlines - 2026-12-04",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
