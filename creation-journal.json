@@ -50945,7 +50945,7 @@
           "start_time": "2026-12-04T22:00:00-0800",
           "end_time": "2026-12-05T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7K0v4uf3ozgfmFX9imGxw3",
         "desired_uris": [
@@ -50997,8 +50997,101 @@
           "22": "USCA29901042"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T00:00:00-0800",
+          "broadcast_start": "2026-12-04T22:00:00-0800",
+          "imported_at": "2026-12-05T15:26:40.810522309+00:00",
+          "last_updated": "2026-12-05 15:26 UTC",
           "name": "KALX - FREEFORM - 2026-12-04 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ebi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fd4b64880ec1c7f99a03e91",
+              "name": "Kolbeh Man"
+            },
+            {
+              "artists": [
+                "Virginia MacDonald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731394565979fcd24abfa45234",
+              "name": "Last Call at Dimitri's"
+            },
+            {
+              "artists": [
+                "Viola Swamp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef430d2226df443f9e49701f",
+              "name": "Ms.Nelson Has A Field Day"
+            },
+            {
+              "artists": [
+                "Sen Morimoto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d33adedb1d56d8da6d526c84",
+              "name": "Time Is On Your Side"
+            },
+            {
+              "artists": [
+                "Tom Lehrer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a77904d74231fcf39cb7079",
+              "name": "The Masochism Tango"
+            },
+            {
+              "artists": [
+                "Elton John"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273904e306cf32fa5dc93dd927a",
+              "name": "Crocodile Rock - Remastered 2017"
+            },
+            {
+              "artists": [
+                "Mötley Crüe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
+              "name": "Kickstart My Heart"
+            },
+            {
+              "artists": [
+                "Blondie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325378a67a3533da8b2de9312",
+              "name": "Hanging On The Telephone - Remastered 2001"
+            },
+            {
+              "artists": [
+                "My Chemical Romance"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0c0ef1157d2b44f4761c086",
+              "name": "The Jetset Life Is Gonna Kill You - 2025 Mix"
+            },
+            {
+              "artists": [
+                "The Ronettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb3f972145ced47e76a95c63",
+              "name": "Be My Baby"
+            },
+            {
+              "artists": [
+                "Queen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0d0806aa028a44744b231d9",
+              "name": "Good Old-Fashioned Lover Boy"
+            },
+            {
+              "artists": [
+                "Albert Castiglia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273400f60c0ed48250554a00a44",
+              "name": "Uncertainty"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23448592/FREEFORM",
+          "station": "KALX",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/7K0v4uf3ozgfmFX9imGxw3"
         }
       },
       "needs_reconciliation": false
