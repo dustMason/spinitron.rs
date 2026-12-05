@@ -50313,7 +50313,7 @@
           "start_time": "2026-12-04T17:00:00-0800",
           "end_time": "2026-12-04T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0I1rHB4R295jagsGzD6IR7",
         "desired_uris": [
@@ -50340,8 +50340,89 @@
           "10": "QM6N21413193"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T18:00:00-0800",
+          "broadcast_start": "2026-12-04T17:00:00-0800",
+          "imported_at": "2026-12-05T15:23:18.430207627+00:00",
+          "last_updated": "2026-12-05 15:23 UTC",
           "name": "KALX - Shortrave - 2026-12-04",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Elisapie",
+                "Hologramme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4ebacef2535865c2f3ce6b8",
+              "name": "Sinnatuumait (Dreams) - Remix"
+            },
+            {
+              "artists": [
+                "Ora the Molecule",
+                "Rigopolar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737773be6b6d84c66ef0cf7e5b",
+              "name": "If I Believed - Rigopolar Remix"
+            },
+            {
+              "artists": [
+                "Chanson E"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ff49aaed639d039e8ebedba",
+              "name": "A Long Walk"
+            },
+            {
+              "artists": [
+                "Oh Mama"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d13b9348201cb9ac0ca8842",
+              "name": "Töfrandi Kvöld"
+            },
+            {
+              "artists": [
+                "Bjarki"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c1e423610da158d005fdb19",
+              "name": "Two Bodies Are Better Than One"
+            },
+            {
+              "artists": [
+                "onetwodo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738cae61881b4db81d3c04262a",
+              "name": "Remind Me I Existed"
+            },
+            {
+              "artists": [
+                "Vladimir Dubyshkin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273333d5d62bb72716c0e0b55ca",
+              "name": "la fiebre"
+            },
+            {
+              "artists": [
+                "Kedr Livanskiy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303d253e6c1b16a7a95330534",
+              "name": "Bounce 2"
+            },
+            {
+              "artists": [
+                "Juan Atkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f464ead5707d6ce8cc14b73f",
+              "name": "Dusk Til Dawn"
+            },
+            {
+              "artists": [
+                "Nujabes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273878ed741b8e1342d58a332ca",
+              "name": "sanctuary ship"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23447491/Shortrave",
+          "station": "KALX",
+          "track_count": 10,
+          "url": "https://open.spotify.com/playlist/0I1rHB4R295jagsGzD6IR7"
         }
       },
       "needs_reconciliation": false
