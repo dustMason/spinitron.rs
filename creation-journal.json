@@ -50634,7 +50634,7 @@
           "start_time": "2026-12-04T18:15:00-0800",
           "end_time": "2026-12-04T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4eR6mkYaichveb2TSrfe6L",
         "desired_uris": [
@@ -50673,8 +50673,104 @@
           "18": "USZC70669901"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T20:00:00-0800",
+          "broadcast_start": "2026-12-04T18:15:00-0800",
+          "imported_at": "2026-12-05T15:25:19.777470973+00:00",
+          "last_updated": "2026-12-05 15:25 UTC",
           "name": "KALX - FREEFORM - 2026-12-04 6:15pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Pentangle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9587ababd13bd90db19ebd1",
+              "name": "Hunting Song"
+            },
+            {
+              "artists": [
+                "Sairie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ce458fc01e74ca856016c52",
+              "name": "Beneath The Spreading Tree"
+            },
+            {
+              "artists": [
+                "Amber Asylum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734861e34a964b47bb79ddfad9",
+              "name": "Ave Maria"
+            },
+            {
+              "artists": [
+                "Caroline Shaw",
+                "Sō Percussion"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378826ceee75cff5fb5d42cf1",
+              "name": "To Music"
+            },
+            {
+              "artists": [
+                "Julee Cruise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c3deb4ba912e7b0a7c160f74",
+              "name": "Questions in a World of Blue"
+            },
+            {
+              "artists": [
+                "HAAi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737367baab27ffb34152c61b84",
+              "name": "HUMANiSE Radio"
+            },
+            {
+              "artists": [
+                "Burial"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b8b79008be491e4b6fb9eec",
+              "name": "Rough Sleeper"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Suzanne Ciani",
+                "Barry Can't Swim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d100df0be7285a2f1176c7a",
+              "name": "Our Love Is Alive (feat. Suzanne Ciani & Barry Can't Swim)"
+            },
+            {
+              "artists": [
+                "Regis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273185a7dfe7f2e53b2f2f78da7",
+              "name": "Keep Planning"
+            },
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396465a44ab5a0fc6e5c32a38",
+              "name": "Greedy"
+            },
+            {
+              "artists": [
+                "Faust"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c42b9259f85c569fedc11dc1",
+              "name": "The Sad Skinhead"
+            },
+            {
+              "artists": [
+                "The Cords"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739407675ba15cae56a6e0bf1d",
+              "name": "Ghost Power"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23447858/FREEFORM",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/4eR6mkYaichveb2TSrfe6L"
         }
       },
       "needs_reconciliation": false
