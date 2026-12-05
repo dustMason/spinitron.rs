@@ -49725,7 +49725,7 @@
           "start_time": "2026-12-04T09:00:00-0800",
           "end_time": "2026-12-04T09:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0frZhCXx6Rmjc2rqd5iGhO",
         "desired_uris": [
@@ -49735,8 +49735,24 @@
           "1": "SE5Q52302952"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T09:30:00-0800",
+          "broadcast_start": "2026-12-04T09:00:00-0800",
+          "imported_at": "2026-12-05T15:20:35.791817126+00:00",
+          "last_updated": "2026-12-05 15:20 UTC",
           "name": "KALX - Earthlines - 2026-12-04",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Phello"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273169b3f65fc1655716f3211bc",
+              "name": "Caipirinha"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23445588/Earthlines",
+          "station": "KALX",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/0frZhCXx6Rmjc2rqd5iGhO"
         }
       },
       "needs_reconciliation": false
