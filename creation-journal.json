@@ -51106,7 +51106,7 @@
           "start_time": "2026-12-05T03:00:00-0800",
           "end_time": "2026-12-05T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7BCWe4t6MXJdTG2onarMvT",
         "desired_uris": [
@@ -51174,8 +51174,103 @@
           "30": "JPWP02670611"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T06:00:00-0800",
+          "broadcast_start": "2026-12-05T03:00:00-0800",
+          "imported_at": "2026-12-05T15:27:21.805688137+00:00",
+          "last_updated": "2026-12-05 15:27 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-05",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Felicia Atkinson",
+                "Christina Vantzou"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f47b2cbda0f690a5cc74baac",
+              "name": "Film Still / The Sea"
+            },
+            {
+              "artists": [
+                "Sarah Davachi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273633eec77538dc204a829a0c1",
+              "name": "The Second Tuning"
+            },
+            {
+              "artists": [
+                "Agnes Obel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c34bf09fe2f2369180efd46",
+              "name": "Blood so Red"
+            },
+            {
+              "artists": [
+                "Ane Brun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7382796b4ab3a7991d0c0dc",
+              "name": "Reevaluating You"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333fb5db961f7e9e4a6bb919d",
+              "name": "Still Dreaming"
+            },
+            {
+              "artists": [
+                "Kristin Hersh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739393ff5495048605ce1daee6",
+              "name": "Samson"
+            },
+            {
+              "artists": [
+                "Allison De Groot",
+                "Rich Ruth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eb0c9068659226f8e9e0fec",
+              "name": "Distance From Then"
+            },
+            {
+              "artists": [
+                "Mary Gauthier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352698f2879a8f4cf52b2a138",
+              "name": "Reckoning"
+            },
+            {
+              "artists": [
+                "Rhiannon Giddens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273761c1892de7bd7c94b987eac",
+              "name": "Angel Fire Rise"
+            },
+            {
+              "artists": [
+                "Biita Houdei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b4f5ea4dbc7790c8b1047b4",
+              "name": "The Ground Here"
+            },
+            {
+              "artists": [
+                "The Village Stompers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273810666f15e51bdde8b301fa5",
+              "name": "If I Had a Hammer"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "A Vision Of Crimson"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23449647/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/7BCWe4t6MXJdTG2onarMvT"
         }
       },
       "needs_reconciliation": false
