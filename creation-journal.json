@@ -50624,6 +50624,60 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23447858": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23447858,
+          "title": "FREEFORM",
+          "url": "https://spinitron.com/KALX/pl/23447858/FREEFORM",
+          "start_time": "2026-12-04T18:15:00-0800",
+          "end_time": "2026-12-04T20:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1nuXhx75lJsQ47o4naR8sj",
+          "spotify:track:3FMdbNICqJbvypzZRLW0ng",
+          "spotify:track:0gitqpFVPPMRIASDkZNFxM",
+          "spotify:track:6W7Oy339clUsrDt1sN5NYP",
+          "spotify:track:1wQPh3k4rfhvBHBBX6vjB6",
+          "spotify:track:7CmMDJf1bTVBWadE4B37pR",
+          "spotify:track:50VmIKhVo14CKVFkw4TCCR",
+          "spotify:track:6WBaphmlacrNz0dE5p76ld",
+          "spotify:track:0IGlQgAILKJfjD6SkFlLE1",
+          "spotify:track:22GynHk2uiOQfBBn27dVK2",
+          "spotify:track:5IN0T372yrxjQdseNvAlek",
+          "spotify:track:1ZpbMXqPNVgD432CQH6O1d",
+          "spotify:track:1JLFJdwhyBkFGd3LpI8UvA",
+          "spotify:track:7hFvk2VOEq9DFOMidt1R52",
+          "spotify:track:187RnlBJi9ETifxFlyXNI6",
+          "spotify:track:4koGF4vd2AV8pF7R3TVBVq",
+          "spotify:track:3WQzjZsLvlMXQVO8ca6buL",
+          "spotify:track:1W6Op6BeuL4C2ZvtCs3nPP"
+        ],
+        "source_isrcs": {
+          "1": "GBAJE0414238",
+          "2": "UK6822609011",
+          "3": "DES561413308",
+          "4": "USNO12400013",
+          "5": "USWB19904042",
+          "6": "GBR8R2600108",
+          "7": "GBLZC1200110",
+          "11": "GBAAA7300183",
+          "12": "USCW62050601",
+          "14": "GBBPW9500075",
+          "15": "GBAJH0600551",
+          "17": "USZC70669901",
+          "18": "USZC70669901"
+        },
+        "listing": {
+          "name": "KALX - FREEFORM - 2026-12-04 6:15pm",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
