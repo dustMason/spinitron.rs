@@ -87450,7 +87450,7 @@
           "start_time": "2026-12-04T17:30:00-0800",
           "end_time": "2026-12-04T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5Rr8q8jnT3wokkJtirMkqY",
         "desired_uris": [
@@ -87464,8 +87464,38 @@
           "3": "USUM71302053"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T18:00:00-0800",
+          "broadcast_start": "2026-12-04T17:30:00-0800",
+          "imported_at": "2026-12-05T15:30:44.784538239+00:00",
+          "last_updated": "2026-12-05 15:30 UTC",
           "name": "KPOO - KPOO Community News - 2026-12-04",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Mad Lads"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ffc5961f40bcdc6af83172c",
+              "name": "By The Time I Get To Phoenix"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273812aa5daf1640a93b8cd40a2",
+              "name": "Beauty Is Only Skin Deep"
+            },
+            {
+              "artists": [
+                "Four Tops"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd54cb909416d292eff91257",
+              "name": "Ask The Lonely - Extended Single Version (Mono)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23447708/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 3,
+          "url": "https://open.spotify.com/playlist/5Rr8q8jnT3wokkJtirMkqY"
         }
       },
       "needs_reconciliation": false
