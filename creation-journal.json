@@ -50437,7 +50437,7 @@
           "start_time": "2026-12-05T00:00:00-0800",
           "end_time": "2026-12-05T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3gg4W2EIZt2zijpHxpxcis",
         "desired_uris": [
@@ -50483,8 +50483,101 @@
           "23": "USA2Z1610697"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T03:00:00-0800",
+          "broadcast_start": "2026-12-05T00:00:00-0800",
+          "imported_at": "2026-12-05T15:23:58.839496709+00:00",
+          "last_updated": "2026-12-05 15:23 UTC",
           "name": "KALX - Pink Entries - 2026-12-05",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Tuxedomoon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27307ac90529ac448ff6eb2e0fa",
+              "name": "No Tears"
+            },
+            {
+              "artists": [
+                "The Stooges"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c7d41ae194ef7aaaba3fee3",
+              "name": "Fun House"
+            },
+            {
+              "artists": [
+                "The Linda Lindas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310fb1010838a88051010df10",
+              "name": "Blood On Our Hands"
+            },
+            {
+              "artists": [
+                "Pussy Riot"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c2d605a42565e8f7542b10c",
+              "name": "MURKA"
+            },
+            {
+              "artists": [
+                "Peaches"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389b0019be4309b44fc33d23d",
+              "name": "Serpentine (I Don't Give A... Part 2)"
+            },
+            {
+              "artists": [
+                "A Taste Of Honey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731da1b4064fc8eb0d2a65dc97",
+              "name": "Boogie Oogie Oogie - New Boogie Mix"
+            },
+            {
+              "artists": [
+                "Naima Bock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339175bb0d635e5864c250298",
+              "name": "Kaley"
+            },
+            {
+              "artists": [
+                "Rising Appalachia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8a9078855240b62b5b132d7",
+              "name": "Life is a Poem"
+            },
+            {
+              "artists": [
+                "Rhiannon Giddens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273761c1892de7bd7c94b987eac",
+              "name": "Angel Fire Rise"
+            },
+            {
+              "artists": [
+                "Kristin Hersh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739393ff5495048605ce1daee6",
+              "name": "Silver Beach"
+            },
+            {
+              "artists": [
+                "Arlo Parks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732484ff82a37d8d94d21a0f4b",
+              "name": "Beams"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303991b9cd54805507eb86c13",
+              "name": "Lake of the Sorrows"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23447692/Pink-Entries",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/3gg4W2EIZt2zijpHxpxcis"
         }
       },
       "needs_reconciliation": false
