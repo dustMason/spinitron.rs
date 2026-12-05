@@ -87256,7 +87256,7 @@
           "start_time": "2026-12-04T15:00:00-0800",
           "end_time": "2026-12-04T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7ytAksWoax4Ex6dDI1d8pU",
         "desired_uris": [
@@ -87339,8 +87339,103 @@
           "38": "USSM19914215"
         },
         "listing": {
+          "broadcast_end": "2026-12-04T17:30:00-0800",
+          "broadcast_start": "2026-12-04T15:00:00-0800",
+          "imported_at": "2026-12-05T15:30:05.090990700+00:00",
+          "last_updated": "2026-12-05 15:30 UTC",
           "name": "KPOO - Living For the Weekend - 2026-12-04",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Memphis Horns"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363f2121574593f7b3e0f44b9",
+              "name": "Just for Your Love"
+            },
+            {
+              "artists": [
+                "Norman Connors",
+                "Phyllis Hyman",
+                "Michael Henderson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273144086c6dd30d5b570c44df7",
+              "name": "We Both Need Each Other (feat. Phyllis Hyman & Michael Henderson)"
+            },
+            {
+              "artists": [
+                "Johnny \"Guitar\" Watson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369c75ed120aca16fb267a083",
+              "name": "I Don't Want To Be A Lone Ranger"
+            },
+            {
+              "artists": [
+                "The Stylistics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3a052d51a0d8322b7d982bb",
+              "name": "Let's Put It All Together"
+            },
+            {
+              "artists": [
+                "Wilson Pickett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273467fd6717cb9ceee0d4fbb24",
+              "name": "Mr. Magic Man"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e80a4cf3e805729a5ed49b60",
+              "name": "Oh Me Oh My (I'm a Fool for You Baby)"
+            },
+            {
+              "artists": [
+                "The Persuaders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e064d2667b354bd56691389",
+              "name": "Thin Line Between Love and Hate"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730639133400fd25de423ed993",
+              "name": "Everybody Is a Star - Mono Single Master"
+            },
+            {
+              "artists": [
+                "The Spinners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737498e00e3712e7cf62946874",
+              "name": "It's A Shame"
+            },
+            {
+              "artists": [
+                "The Isley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273909aebcb90706329a98b5819",
+              "name": "Lay Away"
+            },
+            {
+              "artists": [
+                "Barry White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738be7a811c839f3485de9647f",
+              "name": "Never, Never Gonna Give Ya Up"
+            },
+            {
+              "artists": [
+                "Minnie Riperton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d3aab58dd4e235e7059b6a1",
+              "name": "Reasons"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23447149/Living-For-the-Weekend",
+          "station": "KPOO",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/7ytAksWoax4Ex6dDI1d8pU"
         }
       },
       "needs_reconciliation": false
