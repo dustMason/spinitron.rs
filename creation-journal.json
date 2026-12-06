@@ -90145,7 +90145,7 @@
           "start_time": "2026-12-05T15:00:00-0800",
           "end_time": "2026-12-05T16:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7N1YH0ORJu6gCRVIGEpr06",
         "desired_uris": [
@@ -90175,8 +90175,98 @@
           "11": "FR6F31601590"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T16:00:00-0800",
+          "broadcast_start": "2026-12-05T15:00:00-0800",
+          "imported_at": "2026-12-06T15:32:06.676054719+00:00",
+          "last_updated": "2026-12-06 15:32 UTC",
           "name": "KPOO - Andanzas - 2026-12-05",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Papo Vazquez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739797e3f23f9689c71e9806b6",
+              "name": "Bomba Voulez"
+            },
+            {
+              "artists": [
+                "Orquesta Failde",
+                "Gaby Moreno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd82665898542343562208f5",
+              "name": "Aquellos Ojos Verdes"
+            },
+            {
+              "artists": [
+                "Natalia Lafourcade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730106e80c9055f8de4aa9322b",
+              "name": "María la Curandera"
+            },
+            {
+              "artists": [
+                "Omara Portuondo",
+                "Orquesta Failde"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320d641d2ae930519027692b7",
+              "name": "La Llorona"
+            },
+            {
+              "artists": [
+                "Gerardo Rosales"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376dff057d7ed1e7d34bb6e60",
+              "name": "Picadillo"
+            },
+            {
+              "artists": [
+                "Orquesta Failde",
+                "Eugenia Leon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739badd08cec8273df91b3c39c",
+              "name": "Yiri Yiri Bom - Deluxe Version"
+            },
+            {
+              "artists": [
+                "Black Sugar Sextet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273834c136173abd11d790d657a",
+              "name": "El Muñeco De La Ciudad"
+            },
+            {
+              "artists": [
+                "Manolito Simonet y su Trabuco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c2242f4a65dc5a75c868852",
+              "name": "CUIDAITA"
+            },
+            {
+              "artists": [
+                "Charlie Musselwhite"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367f01204ae670177307b8b28",
+              "name": "Que Te Parece Cholita?"
+            },
+            {
+              "artists": [
+                "Iseo & Dodosound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27311fd470cf10b8b980adb7465",
+              "name": "Chan Chan"
+            },
+            {
+              "artists": [
+                "Inna De Yard",
+                "Kush McAnuff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a52a34a25836c5f89c775e1",
+              "name": "Black to I Roots (feat. Kush McAnuff)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23452130/Andanzas",
+          "station": "KPOO",
+          "track_count": 11,
+          "url": "https://open.spotify.com/playlist/7N1YH0ORJu6gCRVIGEpr06"
         }
       },
       "needs_reconciliation": false
