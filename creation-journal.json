@@ -51486,6 +51486,57 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23450659": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23450659,
+          "title": "FREEFORM",
+          "url": "https://spinitron.com/KALX/pl/23450659/FREEFORM",
+          "start_time": "2026-12-05T08:00:00-0800",
+          "end_time": "2026-12-05T10:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:2u00DQoxKIsaI0bGpZ4pZ7",
+          "spotify:track:0bULfC8e3CthpyYQHKeoZB",
+          "spotify:track:7H933tZwo3zm54joUy4UO8",
+          "spotify:track:3StPpm6bkVBRzx5jlsLOqD",
+          "spotify:track:6OKQm8tPxhgqQADZ5FloP4",
+          "spotify:track:0uhRlN1X3rFVB6MbEEhkhp",
+          "spotify:track:0v0BMYE3RHQI8vANQRCGd6",
+          "spotify:track:43cayX1eE7Fsxb73J9EjsO",
+          "spotify:track:449pCl9XpIsmXl9pN4HZiV",
+          "spotify:track:2Qu3cArhc8UogztsMQoRhy",
+          "spotify:track:2r0Cx5ci6kRtzUU1S1jgKf",
+          "spotify:track:7cthTcmxDCnTmHyTBGVqny",
+          "spotify:track:0KIvhS9Ncc7GMuRAJpD7Yt",
+          "spotify:track:1Lax22eq33B4UGDfRszPqu"
+        ],
+        "source_isrcs": {
+          "1": "GBBKS0200481",
+          "2": "QM5CR2626106",
+          "3": "US6PQ2600008",
+          "4": "JPB762300003",
+          "5": "QT6F42524642",
+          "6": "USVT19700018",
+          "7": "USBQU2600140",
+          "8": "GBKZV2600075",
+          "9": "USFI86300169",
+          "10": "US3T50400021",
+          "11": "DEH620606718",
+          "12": "JPG921000709",
+          "13": "GBAKW0080352",
+          "14": "QM2CM1500017"
+        },
+        "listing": {
+          "name": "KALX - FREEFORM - 2026-12-05 8:00am -0800 [KALX:23450659]",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
