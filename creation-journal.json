@@ -90134,6 +90134,51 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23452130": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23452130,
+          "title": "Andanzas ",
+          "url": "https://spinitron.com/KPOO/pl/23452130/Andanzas",
+          "start_time": "2026-12-05T15:00:00-0800",
+          "end_time": "2026-12-05T16:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6N6AffkTiNEWxt3rcFhIVl",
+          "spotify:track:1TdO37hdFCrdXIurHZMCut",
+          "spotify:track:1xNi99xP8ioHUGXB5HrpNb",
+          "spotify:track:4jL0kkWWOn8721OKpm6Z6a",
+          "spotify:track:6OOiWLs2GvH3ZH9vvbBjN2",
+          "spotify:track:3quU9caNdXt56VOltmpzcP",
+          "spotify:track:1vK9HYcESRJfQmLp4WE4Ud",
+          "spotify:track:0tVeWciUYjlWdBDrMVEumz",
+          "spotify:track:57Sa2Fp2q4Ifv1FytabczQ",
+          "spotify:track:7wQ3PHT0oNWwjPuTZ2z7cS",
+          "spotify:track:2rF4mNSEHviXIzkQ96xGu3"
+        ],
+        "source_isrcs": {
+          "1": "NLA410814635",
+          "2": "MXD782400518",
+          "3": "QMEU32211374",
+          "4": "MXD782400746",
+          "5": "USCGJ1402293",
+          "6": "QMDA62542415",
+          "7": "UKXN22257950",
+          "8": "DEU912200003",
+          "9": "USUM71900391",
+          "10": "QM6N21960722",
+          "11": "FR6F31601590"
+        },
+        "listing": {
+          "name": "KPOO - Andanzas - 2026-12-05",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
