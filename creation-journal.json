@@ -52277,7 +52277,7 @@
           "start_time": "2026-12-05T18:30:00-0800",
           "end_time": "2026-12-05T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2Z28vwQunkAaDCVcl9C6Jd",
         "desired_uris": [
@@ -52353,8 +52353,101 @@
           "34": "USYBL2600675"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T21:00:00-0800",
+          "broadcast_start": "2026-12-05T18:30:00-0800",
+          "imported_at": "2026-12-06T15:27:06.533095378+00:00",
+          "last_updated": "2026-12-06 15:27 UTC",
           "name": "KALX - Shenanigans and Diablerie - 2026-12-05",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Flora"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a96e487428168a02460b40c7",
+              "name": "Stop Talking"
+            },
+            {
+              "artists": [
+                "Taste"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273267f9e2ad19a4fca36c2242c",
+              "name": "Lowlife or Hero"
+            },
+            {
+              "artists": [
+                "Dorian Pimpernel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392fd3021e1ec3f22a9c413e0",
+              "name": "Brücke"
+            },
+            {
+              "artists": [
+                "The MIDI Janitor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fa1540a2b52da0fd4ade9ac0",
+              "name": "Serenade Box"
+            },
+            {
+              "artists": [
+                "Billy Fuller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf7e596e291c3e6cabcb4e41",
+              "name": "Rummer"
+            },
+            {
+              "artists": [
+                "J. Zunz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338629f78615e62a9db5a5652",
+              "name": "Osiris"
+            },
+            {
+              "artists": [
+                "Carmen Quill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733099b287d4ba6ea9a16db4bf",
+              "name": "Across the waves"
+            },
+            {
+              "artists": [
+                "Lee Ranaldo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f766c649687f78f23a749eb",
+              "name": "Tajikistan (Nice To Meet You)"
+            },
+            {
+              "artists": [
+                "Jeremiah Chiu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337baadc9ae36e14b953e09b3",
+              "name": "Non-narrative"
+            },
+            {
+              "artists": [
+                "Resavoir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273763725716304cadbf068e255",
+              "name": "Cumulonimbus"
+            },
+            {
+              "artists": [
+                "Crying Laughing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e2b1d75f557e45a125c1709",
+              "name": "Tato"
+            },
+            {
+              "artists": [
+                "The Village Stompers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273810666f15e51bdde8b301fa5",
+              "name": "If I Had a Hammer"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23452893/Shenanigans-and-Diablerie",
+          "station": "KALX",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/2Z28vwQunkAaDCVcl9C6Jd"
         }
       },
       "needs_reconciliation": false
