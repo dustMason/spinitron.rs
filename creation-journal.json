@@ -89467,7 +89467,7 @@
           "start_time": "2026-12-05T02:00:00-0800",
           "end_time": "2026-12-05T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6X5SCoT8PHtvMPUUm8DoAG",
         "desired_uris": [
@@ -89591,8 +89591,106 @@
           "58": "USMR50871122"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T08:00:00-0800",
+          "broadcast_start": "2026-12-05T02:00:00-0800",
+          "imported_at": "2026-12-06T15:29:25.071075986+00:00",
+          "last_updated": "2026-12-06 15:29 UTC",
           "name": "KPOO - All Night After Hours Show - 2026-12-05",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "R. Kelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f06ed757791f7aa92ffa254b",
+              "name": "Feelin' Single"
+            },
+            {
+              "artists": [
+                "Technohead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273996678f26bba2ff891b49e4d",
+              "name": "Original Soundboy"
+            },
+            {
+              "artists": [
+                "Chio Panteon Rococo",
+                "Chio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733db8640daed956e7860661c3",
+              "name": "Kenia"
+            },
+            {
+              "artists": [
+                "Hans Zimmer",
+                "Steve Mazzaro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357ba52e5a0489481ee1bc7e9",
+              "name": "Crazy Train"
+            },
+            {
+              "artists": [
+                "Luo Zongxian",
+                "Various Artists"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273968e4fb7e1829b85c5d30986",
+              "name": "Feeling Pain in the Heart"
+            },
+            {
+              "artists": [
+                "Jah House Massive",
+                "Rohan Fuller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314afb898b567f9f5e37c8c41",
+              "name": "Rice & Peas Riddim"
+            },
+            {
+              "artists": [
+                "DJ Maze"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27347548a60d2d0db844de3cf41",
+              "name": "Sound Effects"
+            },
+            {
+              "artists": [
+                "Fessa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d19336bba70ca9552d945da",
+              "name": "Ghost"
+            },
+            {
+              "artists": [
+                "Southside"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea496959f274974f9bac4064",
+              "name": "Dirtybook"
+            },
+            {
+              "artists": [
+                "Realpeoplez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e81144a39140f6503a6774e8",
+              "name": "P.G.T"
+            },
+            {
+              "artists": [
+                "Ananda Reggae"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f4511c3029dccd69b4f5ec9",
+              "name": "Dicen que no hay tiempo"
+            },
+            {
+              "artists": [
+                "Interestelariz",
+                "digital xtreme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d956908c77b5eed60f052d35",
+              "name": "Solo síguele"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23449465/All-Night-After-Hours-Show",
+          "station": "KPOO",
+          "track_count": 58,
+          "url": "https://open.spotify.com/playlist/6X5SCoT8PHtvMPUUm8DoAG"
         }
       },
       "needs_reconciliation": false
