@@ -52462,7 +52462,7 @@
           "start_time": "2026-12-06T00:00:00-0800",
           "end_time": "2026-12-06T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1AdgLVtJTS5l6XRml14CYl",
         "desired_uris": [
@@ -52537,8 +52537,101 @@
           "35": "USEE11000531"
         },
         "listing": {
+          "broadcast_end": "2026-12-06T03:00:00-0800",
+          "broadcast_start": "2026-12-06T00:00:00-0800",
+          "imported_at": "2026-12-06T15:27:47.388858426+00:00",
+          "last_updated": "2026-12-06 15:27 UTC",
           "name": "KALX - . - 2026-12-06",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Kathy Dalton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac289e325deeae76000d6cbe",
+              "name": "I Need You Tonight"
+            },
+            {
+              "artists": [
+                "Michael Stanley Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739433677f78b5514f4a92fcab",
+              "name": "I'll Never Need Anyone More (Remastered)"
+            },
+            {
+              "artists": [
+                "Styrofoam Winos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ca4b6271c017b6cf1e3e3c9",
+              "name": "Pearls"
+            },
+            {
+              "artists": [
+                "Kali Malone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736153a93ea0494f7ef19650ab",
+              "name": "Map The Path"
+            },
+            {
+              "artists": [
+                "Bobbie Gentry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734199ed9dedbc768fc8fecf35",
+              "name": "Okolona River Bottom Band"
+            },
+            {
+              "artists": [
+                "Kristin Hersh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739393ff5495048605ce1daee6",
+              "name": "Snow White Lies"
+            },
+            {
+              "artists": [
+                "Duran Duran"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f94d8df3eae0d0510fc0cf1b",
+              "name": "The Night Boat"
+            },
+            {
+              "artists": [
+                "Hans P. Kjorstad"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ba4b26bc10c22bcecae7235",
+              "name": "Ost"
+            },
+            {
+              "artists": [
+                "Benjamin Fulwood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e18d9799252fd7fd79bd6279",
+              "name": "The Meadow, Softly Bloomed with Celery & Violets I"
+            },
+            {
+              "artists": [
+                "Jeffrey Lewis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273178f88e251ede6c5dd287b38",
+              "name": "Moving"
+            },
+            {
+              "artists": [
+                "Starting Fires"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f20576d69a689bd0fe2144d8",
+              "name": "Make My Own Way"
+            },
+            {
+              "artists": [
+                "Bob Seger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de13fd8d22d886e0b355c1ad",
+              "name": "Mainstreet - Remastered 2011"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23453928/-",
+          "station": "KALX",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/1AdgLVtJTS5l6XRml14CYl"
         }
       },
       "needs_reconciliation": false
