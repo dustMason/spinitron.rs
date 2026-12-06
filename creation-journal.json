@@ -52234,7 +52234,7 @@
           "start_time": "2026-12-05T18:30:00-0800",
           "end_time": "2026-12-05T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4wZD9598Sw8ObMgHLpFiRV",
         "desired_uris": [
@@ -52244,8 +52244,25 @@
           "1": "USWD10110067"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T21:00:00-0800",
+          "broadcast_start": "2026-12-05T18:30:00-0800",
+          "imported_at": "2026-12-06T15:26:25.641472464+00:00",
+          "last_updated": "2026-12-06 15:26 UTC",
           "name": "KALX - FREEFORM - 2026-12-05 6:30pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "London Philharmonic Orchestra",
+                "Wendy Carlos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273361cd82f7639dcc7254bf9c0",
+              "name": "The Light Sailer"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23452890/FREEFORM",
+          "station": "KALX",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/4wZD9598Sw8ObMgHLpFiRV"
         }
       },
       "needs_reconciliation": false
