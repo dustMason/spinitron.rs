@@ -89962,7 +89962,7 @@
           "start_time": "2026-12-05T12:00:00-0800",
           "end_time": "2026-12-05T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0VUsVh4xckutSA5vInLkiD",
         "desired_uris": [
@@ -90034,8 +90034,103 @@
           "32": "NLA410814635"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T15:00:00-0800",
+          "broadcast_start": "2026-12-05T12:00:00-0800",
+          "imported_at": "2026-12-06T15:31:25.957724634+00:00",
+          "last_updated": "2026-12-06 15:31 UTC",
           "name": "KPOO - En Clave - 2026-12-05 12:00pm -0800 [KPOO:23451538]",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Don Perignon & La Puertorriqueña"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fef5498415cda32a9dc4bc45",
+              "name": "ELLA SIGUE BAILANDO"
+            },
+            {
+              "artists": [
+                "The Mambo Legends Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372872ad741972fecde00aa31",
+              "name": "Camaguey Piñeiro Tenía Razón"
+            },
+            {
+              "artists": [
+                "Septeto Nacional de Ignacio Piñeiro",
+                "Gilberto Santa Rosa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273289ac854e93a7cb8981b6d46",
+              "name": "Que Me Lo Den en Vida"
+            },
+            {
+              "artists": [
+                "Sonora Ponceña"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737142fc3600c6bfde4e064198",
+              "name": "Los Palos"
+            },
+            {
+              "artists": [
+                "Yolanda Rivera la Dama de la Salsa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b471b7e9b42f147701bcbf2",
+              "name": "La Blanca Rumbera"
+            },
+            {
+              "artists": [
+                "Truco & Zaperoko"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273356d3e1a5989edb1774f84c5",
+              "name": "Sigan la clave"
+            },
+            {
+              "artists": [
+                "Giovanni Hidalgo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738821e89b2afcb46916b0a3de",
+              "name": "4 Beat Cha Cha"
+            },
+            {
+              "artists": [
+                "Spanish Harlem Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738de2be3f653f58a53cd74e8f",
+              "name": "El Negro Tiene Tumbao"
+            },
+            {
+              "artists": [
+                "Charansalsa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373076621dbc8469b47214acd",
+              "name": "Los Del Son"
+            },
+            {
+              "artists": [
+                "Jose Luis Quintana \"Changuito\"",
+                "Rodrigo Mendoza"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d0bd23641327501fb70a1db",
+              "name": "Changuito Se Botó"
+            },
+            {
+              "artists": [
+                "La Maxima 79"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dcbc4673b43ab6b46d643d8c",
+              "name": "Kun Kin"
+            },
+            {
+              "artists": [
+                "Louie Romero Y Su Grupo Mazacote"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b64d31d97663b11b79bceeb6",
+              "name": "Lou´s Afro Cuban Blues"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23451538/En-Clave",
+          "station": "KPOO",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/0VUsVh4xckutSA5vInLkiD"
         }
       },
       "needs_reconciliation": false
