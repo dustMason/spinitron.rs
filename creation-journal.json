@@ -89705,7 +89705,7 @@
           "start_time": "2026-12-05T08:00:00-0800",
           "end_time": "2026-12-05T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3YT3VTNkZMppKToE1M8n3J",
         "desired_uris": [
@@ -89799,8 +89799,104 @@
           "43": "USUM70951035"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T12:00:00-0800",
+          "broadcast_start": "2026-12-05T08:00:00-0800",
+          "imported_at": "2026-12-06T15:30:05.943989456+00:00",
+          "last_updated": "2026-12-06 15:30 UTC",
           "name": "KPOO - Saturday Morning in Real Time - 2026-12-05",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Grant Green Jr",
+                "Reuben Wilson & Leo Gandelman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dabf99be578cb99cfd783d8a",
+              "name": "Cantaloupe Women"
+            },
+            {
+              "artists": [
+                "The Silver Fox"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735aa1251e802f55bb932274b1",
+              "name": "Honey Bee"
+            },
+            {
+              "artists": [
+                "Koko Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738202c8abddf0ea5487dac9a0",
+              "name": "I Can Love You Like A Woman (Or I Can Fight You Like A Man)"
+            },
+            {
+              "artists": [
+                "Denise LaSalle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344900bbd45705eb38600a09d",
+              "name": "Your Husband Is Cheatin' On Us"
+            },
+            {
+              "artists": [
+                "Melvin Leonard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edefbdfa28e2a73f303aa4e0",
+              "name": "Drunk Woman Ain't No Good for Me"
+            },
+            {
+              "artists": [
+                "L.A. Big Daddy's"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c3cc843bf13e173c0ebc46bc",
+              "name": "Grant's Big Band Shuffle"
+            },
+            {
+              "artists": [
+                "Snooky Pryor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735eb1999cacd00d6bd01e8859",
+              "name": "Mind Your Own Business"
+            },
+            {
+              "artists": [
+                "Bobby \"Blue\" Bland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9ebbb6ffaac871bc2e3d7aa",
+              "name": "There's a Rat Loose In My House"
+            },
+            {
+              "artists": [
+                "Faye Carol"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb218812ce6b6301fb3ca925",
+              "name": "I'm Gonna Do What They Do To Me"
+            },
+            {
+              "artists": [
+                "Gene Harris",
+                "Jack McDuff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309a820a39d77725a54b735a9",
+              "name": "Down Home Blues"
+            },
+            {
+              "artists": [
+                "Gene Harris",
+                "Jack McDuff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273546b10b6e028c95a52f742a7",
+              "name": "J & G Blues"
+            },
+            {
+              "artists": [
+                "Tia Carroll"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730868b1cfd72a0a6df5f78e5e",
+              "name": "Our Last Time"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23450622/Saturday-Morning-in-Real-Time",
+          "station": "KPOO",
+          "track_count": 43,
+          "url": "https://open.spotify.com/playlist/3YT3VTNkZMppKToE1M8n3J"
         }
       },
       "needs_reconciliation": false
