@@ -51643,7 +51643,7 @@
           "start_time": "2026-12-05T10:00:00-0800",
           "end_time": "2026-12-05T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0nUBn4F3MPa59hUa1YwpMa",
         "desired_uris": [
@@ -51655,8 +51655,34 @@
           "2": "USMC10112193"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T12:00:00-0800",
+          "broadcast_start": "2026-12-05T10:00:00-0800",
+          "imported_at": "2026-12-06T15:23:42.037228435+00:00",
+          "last_updated": "2026-12-06 15:23 UTC",
           "name": "KALX - FREEFORM - 2026-12-05 10:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Paul Nice",
+                "A.G.",
+                "Gennessee",
+                "Babu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339e9dd64e32a25d10819033d",
+              "name": "Definition of Nice (feat. Ag, DJ Babu, And Gennessee)"
+            },
+            {
+              "artists": [
+                "Brenda K. Starr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cf30d4dc0072a9827ec662f",
+              "name": "What You See Is What You Get"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23451022/FREEFORM",
+          "station": "KALX",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/0nUBn4F3MPa59hUa1YwpMa"
         }
       },
       "needs_reconciliation": false
