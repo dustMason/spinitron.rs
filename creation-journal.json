@@ -51445,7 +51445,7 @@
           "start_time": "2026-12-05T08:00:00-0800",
           "end_time": "2026-12-05T10:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6LjVyMCTvIVfxwOqcVm6fe",
         "desired_uris": [
@@ -51457,8 +51457,31 @@
           "2": "QM5CR2626101"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T10:00:00-0800",
+          "broadcast_start": "2026-12-05T08:00:00-0800",
+          "imported_at": "2026-12-06T15:22:21.394706066+00:00",
+          "last_updated": "2026-12-06 15:22 UTC",
           "name": "KALX - FREEFORM - 2026-12-05 8:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Lemon Jelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365e8a78ff91d2e9b56313173",
+              "name": "Ramblin' Man"
+            },
+            {
+              "artists": [
+                "Pooja Goswami Pavan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe5b8cabc68ca77bbe588ef8",
+              "name": "In the Cave of the Sky"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23450598/FREEFORM",
+          "station": "KALX",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/6LjVyMCTvIVfxwOqcVm6fe"
         }
       },
       "needs_reconciliation": false
