@@ -51496,7 +51496,7 @@
           "start_time": "2026-12-05T08:00:00-0800",
           "end_time": "2026-12-05T10:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7AM8e2KCLjtqTwfV26KmMh",
         "desired_uris": [
@@ -51532,8 +51532,103 @@
           "14": "QM2CM1500017"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T10:00:00-0800",
+          "broadcast_start": "2026-12-05T08:00:00-0800",
+          "imported_at": "2026-12-06T15:23:01.610641790+00:00",
+          "last_updated": "2026-12-06 15:23 UTC",
           "name": "KALX - FREEFORM - 2026-12-05 8:00am -0800 [KALX:23450659]",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Lemon Jelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365e8a78ff91d2e9b56313173",
+              "name": "Ramblin' Man"
+            },
+            {
+              "artists": [
+                "Pooja Goswami Pavan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe5b8cabc68ca77bbe588ef8",
+              "name": "First Get Wise, Then Sing"
+            },
+            {
+              "artists": [
+                "Felicia Atkinson",
+                "Christina Vantzou",
+                "John Also Bennett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f47b2cbda0f690a5cc74baac",
+              "name": "Scorpio Purple Skies"
+            },
+            {
+              "artists": [
+                "Les Rallizes Dénudés"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736da8a502c72c0b982b7be2a1",
+              "name": "Deeper Than the Night"
+            },
+            {
+              "artists": [
+                "The Lowest Pair"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bea8aa3f2acfef26def5b811",
+              "name": "Quantum Physics"
+            },
+            {
+              "artists": [
+                "Chocolate Genius Incorporated"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394b1facb3da0ccc26fc48903",
+              "name": "Hangover Nine"
+            },
+            {
+              "artists": [
+                "Cameron Winter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f7045289e0dc19f1d45aa5d",
+              "name": "If You Turn Back Now - Live at Carnegie Hall"
+            },
+            {
+              "artists": [
+                "Nina Winder-Lind"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326d5753c5db30d8c069ff284",
+              "name": "You're not an Angel"
+            },
+            {
+              "artists": [
+                "John Fahey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a28d3929269506abc58a2c76",
+              "name": "On Doing An Evil Deed Blues - Original Recording"
+            },
+            {
+              "artists": [
+                "Le Tigre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394ff21e7129facecb73ee0c2",
+              "name": "Gone B4 Yr Home"
+            },
+            {
+              "artists": [
+                "The Inner Space"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce4921e7e8a9886836f979b1",
+              "name": "Kamera Song"
+            },
+            {
+              "artists": [
+                "hideka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314634abb975399bb09be8776",
+              "name": "Echoes"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23450659/FREEFORM",
+          "station": "KALX",
+          "track_count": 14,
+          "url": "https://open.spotify.com/playlist/7AM8e2KCLjtqTwfV26KmMh"
         }
       },
       "needs_reconciliation": false
