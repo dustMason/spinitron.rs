@@ -51285,7 +51285,7 @@
           "start_time": "2026-12-05T06:00:00-0800",
           "end_time": "2026-12-05T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1rJMOobcP9guhgzr6Xloqp",
         "desired_uris": [
@@ -51331,8 +51331,106 @@
           "19": "GBUM71502370"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T08:00:00-0800",
+          "broadcast_start": "2026-12-05T06:00:00-0800",
+          "imported_at": "2026-12-06T15:21:41.021327854+00:00",
+          "last_updated": "2026-12-06 15:21 UTC",
           "name": "KALX - FREEFORM - 2026-12-05",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Thee Sinseers",
+                "Joey Quiñones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cea5e810a36bf0e912d4bcab",
+              "name": "Minute By Minute"
+            },
+            {
+              "artists": [
+                "Harold Alexander"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273abd935661127bdebace0f870",
+              "name": "Mama Soul - Single Version"
+            },
+            {
+              "artists": [
+                "David Axelrod"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cdda8716bdd2cde0e0063630",
+              "name": "A Divine Image - Remastered"
+            },
+            {
+              "artists": [
+                "Dan Deacon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735fb61d76e5eb2633a1c0cfaf",
+              "name": "Build Voice"
+            },
+            {
+              "artists": [
+                "Rising Appalachia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8a9078855240b62b5b132d7",
+              "name": "Come Undone"
+            },
+            {
+              "artists": [
+                "Bart Davenport"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf3b8e4f6b536547aa2fff12",
+              "name": "Maria Bethânia"
+            },
+            {
+              "artists": [
+                "Rodrigo y Gabriela",
+                "Hiromi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273045cdd9dae08d55631e4c5f1",
+              "name": "Akatsuki"
+            },
+            {
+              "artists": [
+                "Brian Eno",
+                "David Byrne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f59ebf677c575904a9b489a",
+              "name": "Mea Culpa"
+            },
+            {
+              "artists": [
+                "Veronika Wu",
+                "Tomoki Tai"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341529224d8a139043ff8b93f",
+              "name": "Under the Ocean: I. A Mermaid Without Legs"
+            },
+            {
+              "artists": [
+                "Massive Attack",
+                "Elizabeth Fraser"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732fcb0a3c7a66e516b11cd26e",
+              "name": "Teardrop"
+            },
+            {
+              "artists": [
+                "Boards of Canada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3d11f5fd4ca73e13cf2a973",
+              "name": "Kid For Today"
+            },
+            {
+              "artists": [
+                "Four Tet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c60d216c55dbf149c6ed5cb",
+              "name": "Love Cry"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23450052/FREEFORM",
+          "station": "KALX",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/1rJMOobcP9guhgzr6Xloqp"
         }
       },
       "needs_reconciliation": false
