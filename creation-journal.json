@@ -90281,7 +90281,7 @@
           "start_time": "2026-12-05T16:00:00-0800",
           "end_time": "2026-12-05T19:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "27lHlB9pLjRXp1ecrZZtLW",
         "desired_uris": [
@@ -90369,8 +90369,107 @@
           "41": "DGA082568754"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T19:00:00-0800",
+          "broadcast_start": "2026-12-05T16:00:00-0800",
+          "imported_at": "2026-12-06T15:32:50.672301465+00:00",
+          "last_updated": "2026-12-06 15:32 UTC",
           "name": "KPOO - #SaturdayAfternoonReggaeShow - 2026-12-05",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Inna De Yard",
+                "Kush McAnuff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273402b04930d4fc43a3a3ac07b",
+              "name": "Black to I Roots (feat. Kush McAnuff)"
+            },
+            {
+              "artists": [
+                "Junior Kelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df390b290693e4fc4186cae3",
+              "name": "Paradise"
+            },
+            {
+              "artists": [
+                "Winston Paddy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384b869c83311a61b3bcd4da3",
+              "name": "Release Me"
+            },
+            {
+              "artists": [
+                "Protoje",
+                "Lila Iké"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731306aa674989e0c4df9089bd",
+              "name": "Late at Night (feat. Lila Iké)"
+            },
+            {
+              "artists": [
+                "Sizzla"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301c6d0b21bdc3f1994ff4f34",
+              "name": "Your Culture"
+            },
+            {
+              "artists": [
+                "Rorystonelove",
+                "Samory I"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739dee81dcc5849119ca7e38a2",
+              "name": "Lost Africans"
+            },
+            {
+              "artists": [
+                "Skip Marley",
+                "Masicka",
+                "DING DONG",
+                "Kardinal Offishall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394e6b67eb7439f42c81bf200",
+              "name": "`Close (Remix) (with Masicka and DING DONG)"
+            },
+            {
+              "artists": [
+                "Luciano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273942dcfbcfe63a212f90206e7",
+              "name": "No Night In Zion"
+            },
+            {
+              "artists": [
+                "Augustus Pablo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b98e3cb14d2638b02bf91a0",
+              "name": "King Tubby Meets Rockers Uptown"
+            },
+            {
+              "artists": [
+                "Prince Far I"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325afd15feffedec9fe124341",
+              "name": "Throw Away Your Gun"
+            },
+            {
+              "artists": [
+                "Grace Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334b96c483824a6c3cf6c7efa",
+              "name": "My Jamaican Guy"
+            },
+            {
+              "artists": [
+                "Carl Malcolm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d0dc0a5369aa63a0e5be31f",
+              "name": "Fattie Bum Bum"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23452356/SaturdayAfternoonReggaeShow",
+          "station": "KPOO",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/27lHlB9pLjRXp1ecrZZtLW"
         }
       },
       "needs_reconciliation": false
