@@ -89911,7 +89911,7 @@
           "start_time": "2026-12-05T12:00:00-0800",
           "end_time": "2026-12-05T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4liX6UUlTgHx8KqgHb9rh4",
         "desired_uris": [
@@ -89923,8 +89923,31 @@
           "2": "QT6F22594337"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T15:00:00-0800",
+          "broadcast_start": "2026-12-05T12:00:00-0800",
+          "imported_at": "2026-12-06T15:30:45.792123448+00:00",
+          "last_updated": "2026-12-06 15:30 UTC",
           "name": "KPOO - En Clave - 2026-12-05",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "R. Kelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f06ed757791f7aa92ffa254b",
+              "name": "Feelin' Single"
+            },
+            {
+              "artists": [
+                "Don Perignon & La Puertorriqueña"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fef5498415cda32a9dc4bc45",
+              "name": "ELLA SIGUE BAILANDO"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23451432/En-Clave",
+          "station": "KPOO",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/4liX6UUlTgHx8KqgHb9rh4"
         }
       },
       "needs_reconciliation": false
