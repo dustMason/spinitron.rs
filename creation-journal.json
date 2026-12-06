@@ -90484,7 +90484,7 @@
           "start_time": "2026-12-05T19:00:00-0800",
           "end_time": "2026-12-05T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3kxO07yPvbL1JjWP44qq1w",
         "desired_uris": [
@@ -90566,8 +90566,102 @@
           "37": "USWB19801232"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T22:00:00-0800",
+          "broadcast_start": "2026-12-05T19:00:00-0800",
+          "imported_at": "2026-12-06T15:33:32.427387808+00:00",
+          "last_updated": "2026-12-06 15:33 UTC",
           "name": "KPOO - THE SOUL OF R&B - 2026-12-05",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Ruff Endz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ee5c99a337d2e70b306f2a8",
+              "name": "Someone To Love You"
+            },
+            {
+              "artists": [
+                "Janet Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273724724a69063c116c820fb23",
+              "name": "Rope Burn"
+            },
+            {
+              "artists": [
+                "The Deele"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328e38a8c30f031179a76c5df",
+              "name": "Just My Luck"
+            },
+            {
+              "artists": [
+                "New Edition"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c31996a0e8cacc4c908249ca",
+              "name": "I'm Comin' Home"
+            },
+            {
+              "artists": [
+                "Mariah Carey",
+                "The Clark Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738923b2fb0074a7a01ce01571",
+              "name": "Jesus I Do (feat. The Clark Sisters)"
+            },
+            {
+              "artists": [
+                "New Edition"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef1bbba1b15f6aa21b484ea4",
+              "name": "I'm Still In Love With You"
+            },
+            {
+              "artists": [
+                "Brownstone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309f1bb99a848c77c21f4f121",
+              "name": "Grapevyne"
+            },
+            {
+              "artists": [
+                "Dru Hill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273677c540448268b663711ca81",
+              "name": "The Love We Had (Stays On My Mind)"
+            },
+            {
+              "artists": [
+                "Alexander O'Neal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fccb81b6a27e497b616e97bf",
+              "name": "Sunshine"
+            },
+            {
+              "artists": [
+                "Ready For The World"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b4040a6eac8787fced28246",
+              "name": "Gently"
+            },
+            {
+              "artists": [
+                "Jesse Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b64e55366c321ab07c44f4a8",
+              "name": "Special Love"
+            },
+            {
+              "artists": [
+                "Samus Jay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2c41d81b3e76fdbe2fc6a70",
+              "name": "Pump It, Vol. 15 - Megamix"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23453038/THE-SOUL-OF-R-B",
+          "station": "KPOO",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/3kxO07yPvbL1JjWP44qq1w"
         }
       },
       "needs_reconciliation": false
