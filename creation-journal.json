@@ -51697,7 +51697,7 @@
           "start_time": "2026-12-05T10:00:00-0800",
           "end_time": "2026-12-05T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6u13uIMl2KrloWWIj3yo2o",
         "desired_uris": [
@@ -51751,8 +51751,101 @@
           "23": "US4GE0400043"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T12:00:00-0800",
+          "broadcast_start": "2026-12-05T10:00:00-0800",
+          "imported_at": "2026-12-06T15:24:22.648033399+00:00",
+          "last_updated": "2026-12-06 15:24 UTC",
           "name": "KALX - FREEFORM - 2026-12-05 10:00am -0800 [KALX:23451120]",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "DJ Paul Nice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273137d6ebc2752018f545dff77",
+              "name": "Definition of Nice"
+            },
+            {
+              "artists": [
+                "Book Of Love"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fcc84f37ae91a1ebac1fba85",
+              "name": "Boy"
+            },
+            {
+              "artists": [
+                "Portraits Of Tracy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273588603e17ec61c5462a0ca9c",
+              "name": "Caught In A Jam"
+            },
+            {
+              "artists": [
+                "Elvis Costello & The Attractions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346f35168612cbb305def7458",
+              "name": "Everyday I Write The Book"
+            },
+            {
+              "artists": [
+                "Twisted Teens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d3cb1617c4102f951a24e8b",
+              "name": "I Spend My Time Crying"
+            },
+            {
+              "artists": [
+                "Orange Juice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336da1e63dda45a43d43da6ef",
+              "name": "L.O.V.E. Love"
+            },
+            {
+              "artists": [
+                "Tom Petty"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341be6d9cf0ec0067d095a072",
+              "name": "You Don't Know How It Feels"
+            },
+            {
+              "artists": [
+                "The Specials"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273675b974d0ada890c41804e99",
+              "name": "A Message to You Rudy - 2015 Remaster"
+            },
+            {
+              "artists": [
+                "Widowspeak"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273374f80be15d7524fbb6e3159",
+              "name": "If You Change"
+            },
+            {
+              "artists": [
+                "@"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27393c812017763535bb202b703",
+              "name": "I'm Not In Pain"
+            },
+            {
+              "artists": [
+                "Otis Redding"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ffffe932598090498459b77c",
+              "name": "Try a Little Tenderness"
+            },
+            {
+              "artists": [
+                "Twisted Teens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27380c2f52bea9c3900db0bebf1",
+              "name": "Marionette"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23451120/FREEFORM",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/6u13uIMl2KrloWWIj3yo2o"
         }
       },
       "needs_reconciliation": false
