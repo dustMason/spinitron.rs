@@ -52047,7 +52047,7 @@
           "start_time": "2026-12-05T15:00:00-0800",
           "end_time": "2026-12-05T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5Zg6H5T8C2ff9NtjS4m86g",
         "desired_uris": [
@@ -52125,8 +52125,101 @@
           "35": "QZTLA2503700"
         },
         "listing": {
+          "broadcast_end": "2026-12-05T17:30:00-0800",
+          "broadcast_start": "2026-12-05T15:00:00-0800",
+          "imported_at": "2026-12-06T15:25:45.092674876+00:00",
+          "last_updated": "2026-12-06 15:25 UTC",
           "name": "KALX - DJ TransTrender's KALX Wrapped - 2026-12-05",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Francis of Delirium"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273978ddc98145b2d3c5ac640d3",
+              "name": "Out Tonight"
+            },
+            {
+              "artists": [
+                "Eliza McLamb"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273207276d8716602ca1a462f64",
+              "name": "Like the Boys"
+            },
+            {
+              "artists": [
+                "Fruit Bats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27302458ea9c31fdcc153a098fd",
+              "name": "The Landfill"
+            },
+            {
+              "artists": [
+                "Wyse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b8fe6373a685521a208cb7e",
+              "name": "Drown"
+            },
+            {
+              "artists": [
+                "Stéphane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f698b044749db66cee61f195",
+              "name": "Ma chérie"
+            },
+            {
+              "artists": [
+                "Pascal Parisot"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f486e2c1f14c82843afc6cf3",
+              "name": "Ca alors"
+            },
+            {
+              "artists": [
+                "Coup Dur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273226475b913572cd73aec82a8",
+              "name": "Tu Dis Des Choses"
+            },
+            {
+              "artists": [
+                "Chrissy Chlapecka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6144cb0df09065622793b8a",
+              "name": "Passionfruit"
+            },
+            {
+              "artists": [
+                "Erika Vikman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e608c2f4c0701df872f833f9",
+              "name": "FATHER (I Will Never Confess)"
+            },
+            {
+              "artists": [
+                "Alewya"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ee28f525d2cbe7813e242d2",
+              "name": "Cairo FM"
+            },
+            {
+              "artists": [
+                "Ana Lua Caiano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365118b7e90f1751da68132f4",
+              "name": "Uma Vida A Menos"
+            },
+            {
+              "artists": [
+                "La rappresentante di lista"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335512651e551060b9a34cf58",
+              "name": "La Città Addosso"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23452052/DJ-TransTrender-s-KALX-Wrapped",
+          "station": "KALX",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/5Zg6H5T8C2ff9NtjS4m86g"
         }
       },
       "needs_reconciliation": false
