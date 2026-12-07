@@ -63127,7 +63127,7 @@
           "start_time": "2026-12-06T21:01:30-08:00",
           "end_time": "2026-12-07T00:00:06-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6inPzQ7NPpwu00Dh6TxHmT",
         "desired_uris": [
@@ -63167,8 +63167,108 @@
           "spotify:track:5EXAXTrmBGZgdxDZr2GiMc"
         ],
         "listing": {
+          "broadcast_end": "2026-12-07T00:00:06-08:00",
+          "broadcast_start": "2026-12-06T21:01:30-08:00",
+          "imported_at": "2026-12-07T19:03:33.474410399+00:00",
+          "last_updated": "2026-12-07 19:03 UTC",
           "name": "KEXP - Expansions - 2026-12-06",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Octane",
+                "DLR",
+                "Script"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a52fc07949f0ec1bf2692cd2",
+              "name": "Set Up The Set"
+            },
+            {
+              "artists": [
+                "Everything But The Girl",
+                "Logistics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273765b2267133e8acd2f3dff06",
+              "name": "Run A Red Light - Logistics Remix"
+            },
+            {
+              "artists": [
+                "Robert Hood",
+                "Radio Slave"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376b86e28aa42594b04c823f5",
+              "name": "Radio Hood - Version"
+            },
+            {
+              "artists": [
+                "Tiger Stripes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a3f57fef4b27e550251dff3",
+              "name": "Clocking"
+            },
+            {
+              "artists": [
+                "Fouk",
+                "LYMA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396f601c55e2ff3affb1aa778",
+              "name": "Mighty Lover"
+            },
+            {
+              "artists": [
+                "D1"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731754cb1ed5fa89b9bc9dd4cd",
+              "name": "Never Seen"
+            },
+            {
+              "artists": [
+                "NINA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbf2fcf12b0829129fc90853",
+              "name": "Midnight Fear"
+            },
+            {
+              "artists": [
+                "Breakage"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df59deee05e5cf3b55ffa17b",
+              "name": "Rubadub"
+            },
+            {
+              "artists": [
+                "Digital"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273516be8dd6e3356ab5c24337a",
+              "name": "Deadline"
+            },
+            {
+              "artists": [
+                "Calibre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c564269ec2239ffc5656579",
+              "name": "Brit Flick - Original Mix"
+            },
+            {
+              "artists": [
+                "Dogger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a016af592e4cd36c3d54bbc5",
+              "name": "North West"
+            },
+            {
+              "artists": [
+                "EVABEE",
+                "DRS",
+                "Submorphics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f597a71a863f7bd716b3287c",
+              "name": "What You Sayin'?"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68515/",
+          "station": "KEXP",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/6inPzQ7NPpwu00Dh6TxHmT"
         }
       },
       "needs_reconciliation": false
