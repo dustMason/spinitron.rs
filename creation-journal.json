@@ -56182,7 +56182,7 @@
           "start_time": "2026-12-01T07:02:04-08:00",
           "end_time": "2026-12-01T10:00:24-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7eOLxJBWQ8Oi5A1YBOvPyL",
         "desired_uris": [
@@ -56226,8 +56226,102 @@
           "spotify:track:26JkaeeVVIPLquHEsf7YJd"
         ],
         "listing": {
+          "broadcast_end": "2026-12-01T10:00:24-08:00",
+          "broadcast_start": "2026-12-01T07:02:04-08:00",
+          "imported_at": "2026-12-07T18:30:35.072585324+00:00",
+          "last_updated": "2026-12-07 18:30 UTC",
           "name": "KEXP - The Morning Show - 2026-12-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Julee Cruise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732cbf4c697c4c807d3c656875",
+              "name": "Falling"
+            },
+            {
+              "artists": [
+                "Hooverphonic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f0b3636ab5f7bf10b57858e",
+              "name": "Eden"
+            },
+            {
+              "artists": [
+                "Sneaker Pimps"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd5b848b692f571fe69541ca",
+              "name": "Post-Modern Sleaze"
+            },
+            {
+              "artists": [
+                "Ex:Re"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e34d50309f27afc22745e6a",
+              "name": "Am I Even Real?"
+            },
+            {
+              "artists": [
+                "Peter Gabriel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b59552a3ff3cf0a897d894e",
+              "name": "i/o - Bright-Side Mix"
+            },
+            {
+              "artists": [
+                "Depeche Mode"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736144972849ae37bd0d955140",
+              "name": "Ghosts Again"
+            },
+            {
+              "artists": [
+                "untitled (halo)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a00988b30de44831ff54d637",
+              "name": "you're going to jail now"
+            },
+            {
+              "artists": [
+                "Halou"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5ad85cfa3c11923819d9718",
+              "name": "Him To Me To You"
+            },
+            {
+              "artists": [
+                "MorMor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e16138303f2907ed0939c7a3",
+              "name": "Don't Need It"
+            },
+            {
+              "artists": [
+                "The Doors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300d037dd3dfb578da4692088",
+              "name": "Break on Through (To the Other Side)"
+            },
+            {
+              "artists": [
+                "Erasure",
+                "Ladytron"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8b6d776a6a6b66371cfefe9",
+              "name": "Wings Of Love - Ladytron Remix"
+            },
+            {
+              "artists": [
+                "Duran Duran"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b66a8f4f3f57f2cc43c88775",
+              "name": "Union of the Snake - The Monkey Mix; 2010 Remaster"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68466/",
+          "station": "KEXP",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/7eOLxJBWQ8Oi5A1YBOvPyL"
         }
       },
       "needs_reconciliation": false
