@@ -58467,7 +58467,7 @@
           "start_time": "2026-12-03T05:00:00-08:00",
           "end_time": "2026-12-03T07:00:16-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1lUEV5THeCvgNLlWYDyrRm",
         "desired_uris": [
@@ -58496,8 +58496,101 @@
           "spotify:track:2VDg6h3Qr3F8UuFVInQxE6"
         ],
         "listing": {
+          "broadcast_end": "2026-12-03T07:00:16-08:00",
+          "broadcast_start": "2026-12-03T05:00:00-08:00",
+          "imported_at": "2026-12-07T18:41:18.599710547+00:00",
+          "last_updated": "2026-12-07 18:41 UTC",
           "name": "KEXP - Early - 2026-12-03",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Twin Temple"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361f6863f8d14a82dbd37d4d5",
+              "name": "Nothing Matters"
+            },
+            {
+              "artists": [
+                "June McDoom"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343538c044ebafd7c0640993e",
+              "name": "Without You"
+            },
+            {
+              "artists": [
+                "Joni Mitchell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b80ea8399313aeffb10b0acb",
+              "name": "The Circle Game"
+            },
+            {
+              "artists": [
+                "M. Ward"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314e2c4536a2296977c0ee6b7",
+              "name": "Chinese Translation"
+            },
+            {
+              "artists": [
+                "Nao"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1b24b9de54af03f93af5f3d",
+              "name": "Living Room"
+            },
+            {
+              "artists": [
+                "Patrice Rushen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a0b6bb4fb3cbc646d395716",
+              "name": "Forget Me Nots"
+            },
+            {
+              "artists": [
+                "Young-Holt Unlimited"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273826a15123a537d3242cfb767",
+              "name": "Wah Wah Man"
+            },
+            {
+              "artists": [
+                "Alchemical Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f224496376a72c04834c0407",
+              "name": "Double Acid"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "Song of Mana"
+            },
+            {
+              "artists": [
+                "Oneohtrix Point Never"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735268728e8c615af586d43412",
+              "name": "Black Snow"
+            },
+            {
+              "artists": [
+                "Party Dozen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334671880be8a3e299d95d2f4",
+              "name": "PMFD"
+            },
+            {
+              "artists": [
+                "Al Doyle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27345ab43af4855ce8631a05e23",
+              "name": "Rent Free"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68481/",
+          "station": "KEXP",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/1lUEV5THeCvgNLlWYDyrRm"
         }
       },
       "needs_reconciliation": false
