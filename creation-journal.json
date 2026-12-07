@@ -54837,7 +54837,7 @@
           "start_time": "2026-11-30T05:00:00-08:00",
           "end_time": "2026-11-30T07:02:38-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3oCvMdEK6ATFpANIqyHmHA",
         "desired_uris": [
@@ -54870,8 +54870,104 @@
           "spotify:track:14EFjRnc2jMPQ0qc5W8Zuu"
         ],
         "listing": {
+          "broadcast_end": "2026-11-30T07:02:38-08:00",
+          "broadcast_start": "2026-11-30T05:00:00-08:00",
+          "imported_at": "2026-12-07T18:24:07.306390319+00:00",
+          "last_updated": "2026-12-07 18:24 UTC",
           "name": "KEXP - Early - 2026-11-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Wolfgang Amadeus Mozart",
+                "Vladimir Horowitz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff94a0a83be86d64c240427d",
+              "name": "Sonata No. 11 in A Major for Piano, K. 331 (300i): III. (Rondo) alla Turca. Allegretto"
+            },
+            {
+              "artists": [
+                "Charles Mingus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273842e3b1b9439467c636f6ac5",
+              "name": "E's Flat Ah's Flat Too"
+            },
+            {
+              "artists": [
+                "Hortense Ellis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f69821957556230cef14dfa4",
+              "name": "People Make the World Go Round"
+            },
+            {
+              "artists": [
+                "The Ethiopians",
+                "Neville \"Ethiopian\" Duncan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737df2393ccdb9bd42d95e86d9",
+              "name": "Let It Be"
+            },
+            {
+              "artists": [
+                "The Winston Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27347864c4174f3372436cea62c",
+              "name": "Drummer XXX"
+            },
+            {
+              "artists": [
+                "U2"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273831c51426c89ade9bf275a77",
+              "name": "Zoo Station"
+            },
+            {
+              "artists": [
+                "Dead Man's Bones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e4c302ef8e42b1e0324ff15",
+              "name": "Lost In The Night"
+            },
+            {
+              "artists": [
+                "Depeche Mode"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738efe52d83f0644ff868c4f8a",
+              "name": "In The End - from the Memento Mori Sessions"
+            },
+            {
+              "artists": [
+                "Yukimi",
+                "Little Dragon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378a114aa23583b7c8de68567",
+              "name": "Break Me Down"
+            },
+            {
+              "artists": [
+                "Shabazz Palaces"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eeeeb22c9e71adc45bc6bd9",
+              "name": "Olivia According To Touch"
+            },
+            {
+              "artists": [
+                "Amber Mark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d38e9545b73b9711204701f2",
+              "name": "ooo"
+            },
+            {
+              "artists": [
+                "Gotts Street Park"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27380e79e1e4aa993c0302bf9c5",
+              "name": "Nico's Theme"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68457/",
+          "station": "KEXP",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/3oCvMdEK6ATFpANIqyHmHA"
         }
       },
       "needs_reconciliation": false
