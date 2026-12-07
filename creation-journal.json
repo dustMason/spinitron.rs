@@ -57261,7 +57261,7 @@
           "start_time": "2026-12-02T05:00:00-08:00",
           "end_time": "2026-12-02T07:02:44-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1PzfVSo8tFHEiO6gWd4hbB",
         "desired_uris": [
@@ -57292,8 +57292,101 @@
           "spotify:track:15BQ7vEDv2LJuh8TxWIhtd"
         ],
         "listing": {
+          "broadcast_end": "2026-12-02T07:02:44-08:00",
+          "broadcast_start": "2026-12-02T05:00:00-08:00",
+          "imported_at": "2026-12-07T18:35:35.951586256+00:00",
+          "last_updated": "2026-12-07 18:35 UTC",
           "name": "KEXP - Early - 2026-12-02",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Josh White Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273835563121673d2dd4158696d",
+              "name": "One Meatball"
+            },
+            {
+              "artists": [
+                "Julia Jacklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27311cac66f5d62c8eced7a021b",
+              "name": "You Turned On The Tap"
+            },
+            {
+              "artists": [
+                "Drugstore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733148334daa3a4230a6ee444a",
+              "name": "El President"
+            },
+            {
+              "artists": [
+                "Shout Out Louds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7c08e4aba663d774b3468b2",
+              "name": "Closer"
+            },
+            {
+              "artists": [
+                "SOFT VEIN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7607490648a2209b3729afc",
+              "name": "All We've Known of Heaven"
+            },
+            {
+              "artists": [
+                "Mireal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731add9c3acc1a78f7d3f0fa17",
+              "name": "Do You Remember?"
+            },
+            {
+              "artists": [
+                "Awning"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378abe7079ddfff2ad63640e8",
+              "name": "Little Green Book"
+            },
+            {
+              "artists": [
+                "Psychedelic Porn Crumpets"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348b9a4083978f1754ec338b7",
+              "name": "Beam Me Up Then!"
+            },
+            {
+              "artists": [
+                "Naughty By Nature"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374671e277952dde4c49efd90",
+              "name": "O.P.P."
+            },
+            {
+              "artists": [
+                "The Doors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300d037dd3dfb578da4692088",
+              "name": "Soul Kitchen"
+            },
+            {
+              "artists": [
+                "The Police"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb1bc65edf4717e75fbc70ab",
+              "name": "Driven To Tears"
+            },
+            {
+              "artists": [
+                "Joy Division"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4bd5e92d66207ec37255902",
+              "name": "Atmosphere"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68473/",
+          "station": "KEXP",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/1PzfVSo8tFHEiO6gWd4hbB"
         }
       },
       "needs_reconciliation": false
