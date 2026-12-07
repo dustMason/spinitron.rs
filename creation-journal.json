@@ -62064,7 +62064,7 @@
           "start_time": "2026-12-06T00:00:00-08:00",
           "end_time": "2026-12-06T02:02:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6pdjyH1WqpwXzUKdhjRQLX",
         "desired_uris": [
@@ -62086,8 +62086,101 @@
           "spotify:track:7GBOmTV3eb5NY4YFBWQGML"
         ],
         "listing": {
+          "broadcast_end": "2026-12-06T02:02:00-08:00",
+          "broadcast_start": "2026-12-06T00:00:00-08:00",
+          "imported_at": "2026-12-07T18:58:27.509885727+00:00",
+          "last_updated": "2026-12-07 18:58 UTC",
           "name": "KEXP - Seek & Destroy - 2026-12-06",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "None"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359e45c55e9d853655f8a7b8a",
+              "name": "Cold"
+            },
+            {
+              "artists": [
+                "Naðra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273659f46c66a83c6a37146e876",
+              "name": "Fallið"
+            },
+            {
+              "artists": [
+                "Vorga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273639f3abc84596314b8b472b3",
+              "name": "Prophet and Loss"
+            },
+            {
+              "artists": [
+                "Assumption"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337f34f18318dc5e3f1340f89",
+              "name": "Tombs Upon the Sun"
+            },
+            {
+              "artists": [
+                "Therion"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27312c0054215d753b95099555b",
+              "name": "The Return"
+            },
+            {
+              "artists": [
+                "Devourment"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf02e14639d5f416c22589f3",
+              "name": "Mortiferous Dependency"
+            },
+            {
+              "artists": [
+                "Fraxinus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddfa91aae6e0295e958a9e7a",
+              "name": "Lamentation of Sorrow"
+            },
+            {
+              "artists": [
+                "Naglfar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e57cdf06b36d4a053e3b611",
+              "name": "12th Rising - Re-issue 2023"
+            },
+            {
+              "artists": [
+                "BLACK BIRCH"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273380cfbd3c5a7cbf4b91c311e",
+              "name": "Refuse This Wreath Of Thorns"
+            },
+            {
+              "artists": [
+                "Root"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273827dd4f268d4499fb50eb4a2",
+              "name": "666"
+            },
+            {
+              "artists": [
+                "Bathory"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335f5af2b63ac3d5dee27972b",
+              "name": "For All Those Who Died"
+            },
+            {
+              "artists": [
+                "Napalm Death"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273855838704e837c6ed8ed0b03",
+              "name": "Continuing War On Stupidity"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68508/",
+          "station": "KEXP",
+          "track_count": 16,
+          "url": "https://open.spotify.com/playlist/6pdjyH1WqpwXzUKdhjRQLX"
         }
       },
       "needs_reconciliation": false
