@@ -54142,7 +54142,7 @@
           "start_time": "2026-12-07T01:00:00-0800",
           "end_time": "2026-12-07T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7gGDFXTF6affuiUJmK9vFg",
         "desired_uris": [
@@ -54278,8 +54278,102 @@
           "65": "DER801100444"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T07:00:00-0800",
+          "broadcast_start": "2026-12-07T01:00:00-0800",
+          "imported_at": "2026-12-07T18:21:15.743576825+00:00",
+          "last_updated": "2026-12-07 18:21 UTC",
           "name": "KALX - FREEFORM - 2026-12-07",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mountain Man"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310f106a80f3e80289c17af06",
+              "name": "Sewee Sewee"
+            },
+            {
+              "artists": [
+                "Tom Waits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e06e346c1c99e600eded13f1",
+              "name": "Hang On St. Christopher"
+            },
+            {
+              "artists": [
+                "Mountain Man"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310f106a80f3e80289c17af06",
+              "name": "White Heron"
+            },
+            {
+              "artists": [
+                "The Low & Sweet Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8dab86e18c3768b5b366c8c",
+              "name": "Pencils And Shades"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333fb5db961f7e9e4a6bb919d",
+              "name": "Memory of Water"
+            },
+            {
+              "artists": [
+                "Mercury Rev",
+                "Hope Sandoval"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b1cfe25c1d269872e10042a",
+              "name": "Big Boss Man"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333fb5db961f7e9e4a6bb919d",
+              "name": "Everything Is in Color"
+            },
+            {
+              "artists": [
+                "Phoebe Bridgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273881947e0aace2ea429e7304a",
+              "name": "Anything"
+            },
+            {
+              "artists": [
+                "Hallie Austin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273426d56f64fe13bf29204d0e9",
+              "name": "Killer"
+            },
+            {
+              "artists": [
+                "Dinosaur Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a17e39798523ee1aaed20d9",
+              "name": "No Friends"
+            },
+            {
+              "artists": [
+                "Generation X"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac4411ccad92e09867b5bb1c",
+              "name": "Kiss Me Deadly - 2002 Remaster"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333fb5db961f7e9e4a6bb919d",
+              "name": "Everything Is in Color"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23459416/FREEFORM",
+          "station": "KALX",
+          "track_count": 65,
+          "url": "https://open.spotify.com/playlist/7gGDFXTF6affuiUJmK9vFg"
         }
       },
       "needs_reconciliation": false
