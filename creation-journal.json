@@ -59524,7 +59524,7 @@
           "start_time": "2026-12-04T01:00:05-08:00",
           "end_time": "2026-12-04T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3tnQhCmXoXNEVJuOoSza4q",
         "desired_uris": [
@@ -59568,8 +59568,104 @@
           "spotify:track:7gVaf6eZDV1oQdGwvDYfmU"
         ],
         "listing": {
+          "broadcast_end": "2026-12-04T05:00:00-08:00",
+          "broadcast_start": "2026-12-04T01:00:05-08:00",
+          "imported_at": "2026-12-07T18:46:18.443620284+00:00",
+          "last_updated": "2026-12-07 18:46 UTC",
           "name": "KEXP - Variety Mix - 2026-12-04",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Herbie Hancock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738591d298903829504160f493",
+              "name": "Maiden Voyage"
+            },
+            {
+              "artists": [
+                "Ahamefule J. Oluo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a06207cf66550aae11aca4b",
+              "name": "Touch"
+            },
+            {
+              "artists": [
+                "Overmono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ea9ab92eb5a980f0699aff9",
+              "name": "Welcome to Leonida"
+            },
+            {
+              "artists": [
+                "Art d'Ecco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae72ad76b3e13b14cbd5ec45",
+              "name": "The Death of Indie"
+            },
+            {
+              "artists": [
+                "John Glacier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5332e86ab4be006e49a1eea",
+              "name": "Bond Girl"
+            },
+            {
+              "artists": [
+                "Jel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273813805a68aea27c0a3b08b59",
+              "name": "All Around"
+            },
+            {
+              "artists": [
+                "Shabazz Palaces"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eeeeb22c9e71adc45bc6bd9",
+              "name": "From One Future To Another"
+            },
+            {
+              "artists": [
+                "Isaiah Collier & the Chosen Few",
+                "Isaiah Collier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273256b1bd95e5b5f5d7af8102c",
+              "name": "The Time Is Now"
+            },
+            {
+              "artists": [
+                "Bazaazal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273308e1d433455ec214f8acfef",
+              "name": "Step Into Your Shadow"
+            },
+            {
+              "artists": [
+                "Fela Kuti",
+                "Afrika 70"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4caa4a8be20112c3735967e",
+              "name": "Expensive Shit"
+            },
+            {
+              "artists": [
+                "Equipto",
+                "Opio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300c8d670e443fa23530a1ff7",
+              "name": "Buildin"
+            },
+            {
+              "artists": [
+                "Boy Katindig"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f7b390b8c9fd3b06bb5d51e",
+              "name": "Just The Way You Are"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68488/",
+          "station": "KEXP",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/3tnQhCmXoXNEVJuOoSza4q"
         }
       },
       "needs_reconciliation": false
