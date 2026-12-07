@@ -482,7 +482,7 @@
           "start_time": "2026-12-07T00:00:00-0800",
           "end_time": "2026-12-07T01:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4epRRcG0xdfp40K7ba0bWT",
         "desired_uris": [
@@ -498,8 +498,60 @@
           "4": "USXQS1618719"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T01:00:00-0800",
+          "broadcast_start": "2026-12-07T00:00:00-0800",
+          "imported_at": "2026-12-07T18:19:03.464820949+00:00",
+          "last_updated": "2026-12-07 18:19 UTC",
           "name": "KALX - Yo! KALX Raps - 2026-12-07",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Spoonie Gee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e5a4f7cb1b9662e64c5b8d3",
+              "name": "Spoonie Gee"
+            },
+            {
+              "artists": [
+                "Run–D.M.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a3e7e3c62707049922a581cf",
+              "name": "You Be Illin' - Remix"
+            },
+            {
+              "artists": [
+                "3rd Bass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734af599004d82c595ebfd8481",
+              "name": "Pop Goes The Weasel - Radio Edit"
+            },
+            {
+              "artists": [
+                "Raheem"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ab440fbf2881e9edbdfdf11",
+              "name": "Dance Floor"
+            },
+            {
+              "artists": [
+                "Dimples D.",
+                "Ben Liebrand"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dbd90cce1b87bbfd46e3d3d6",
+              "name": "Sucker DJ - Radio Edit"
+            },
+            {
+              "artists": [
+                "Biz Markie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731960be23ca49f8e0639000ca",
+              "name": "This Is Something for the Radio (Best Of)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23041242/Yo-KALX-Raps",
+          "station": "KALX",
+          "track_count": 6,
+          "url": "https://open.spotify.com/playlist/4epRRcG0xdfp40K7ba0bWT"
         }
       },
       "needs_reconciliation": false
