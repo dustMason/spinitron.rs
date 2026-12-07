@@ -56800,7 +56800,7 @@
           "start_time": "2026-12-01T19:01:53-08:00",
           "end_time": "2026-12-01T22:00:04-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2woYF3frEKA795CVbCAVxv",
         "desired_uris": [
@@ -56825,8 +56825,105 @@
           "spotify:track:7gy5uATfdSCFbiwXkeHR4q"
         ],
         "listing": {
+          "broadcast_end": "2026-12-01T22:00:04-08:00",
+          "broadcast_start": "2026-12-01T19:01:53-08:00",
+          "imported_at": "2026-12-07T18:33:26.821381921+00:00",
+          "last_updated": "2026-12-07 18:33 UTC",
           "name": "KEXP - Wo' Pop - 2026-12-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Al-Qasar",
+                "Sibel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b2d182828312d58f01b1470",
+              "name": "Kişisel İsa (Personal Jesus)"
+            },
+            {
+              "artists": [
+                "Baba Zula"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378a0e2f1e96586221692740f",
+              "name": "Hak Bitmez Güç Bitee"
+            },
+            {
+              "artists": [
+                "Ninos Du Brasil"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735266baaf4e191864c767396b",
+              "name": "Gira Tudo Arig"
+            },
+            {
+              "artists": [
+                "Mitsune"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f6ba8a1e6091bfb9edc1610",
+              "name": "I Dotanba: is it a day before the day?"
+            },
+            {
+              "artists": [
+                "Manhu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305e72c5ed8b098aa2cdc2093",
+              "name": "Daughter's Ballad"
+            },
+            {
+              "artists": [
+                "Shanren"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e515e99b09352a27e94c79ec",
+              "name": "Thirty Years"
+            },
+            {
+              "artists": [
+                "Candura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273284c4e3111bf2645ea9fda50",
+              "name": "Você"
+            },
+            {
+              "artists": [
+                "Rita Lee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2a12e19f6dc724d2e611d33",
+              "name": "Calma"
+            },
+            {
+              "artists": [
+                "Sapta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323856db663f54b764ebdb940",
+              "name": "Future with Madras"
+            },
+            {
+              "artists": [
+                "Ravi Shankar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735267f2b6f9af5ee0ee80b9a7",
+              "name": "Apur Sansar (The World of Apu)"
+            },
+            {
+              "artists": [
+                "Willie Colón",
+                "Rubén Blades"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e646fcd49b6dfc91d1dba2ae",
+              "name": "Dime"
+            },
+            {
+              "artists": [
+                "Ryuichi Sakamoto",
+                "Cesária Evora",
+                "Caetano Veloso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e06d4cab51653934ee6c664",
+              "name": "E Preciso Perdoar"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68470/",
+          "station": "KEXP",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/2woYF3frEKA795CVbCAVxv"
         }
       },
       "needs_reconciliation": false
