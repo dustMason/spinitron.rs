@@ -52828,7 +52828,7 @@
           "start_time": "2026-12-06T06:00:00-0800",
           "end_time": "2026-12-06T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5POcQiQvptJvgvwUWrhRpR",
         "desired_uris": [
@@ -52870,8 +52870,102 @@
           "18": "GBACC1893502"
         },
         "listing": {
+          "broadcast_end": "2026-12-06T08:00:00-0800",
+          "broadcast_start": "2026-12-06T06:00:00-0800",
+          "imported_at": "2026-12-07T18:15:33.134427938+00:00",
+          "last_updated": "2026-12-07 18:15 UTC",
           "name": "KALX - FREEFORM - 2026-12-06 6:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273644aec058f5a108fac6ec0fb",
+              "name": "Christmas Time Is Here - Instrumental"
+            },
+            {
+              "artists": [
+                "Rising Appalachia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8a9078855240b62b5b132d7",
+              "name": "Life is a Poem"
+            },
+            {
+              "artists": [
+                "Rodrigo y Gabriela",
+                "Hiromi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f03b53489dc6f1494634e52",
+              "name": "Akatsuki"
+            },
+            {
+              "artists": [
+                "The Beta Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d6fb5c29ea40185e1fc59bc",
+              "name": "To You Alone"
+            },
+            {
+              "artists": [
+                "Resavoir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735445a405a35653876705a9b9",
+              "name": "Stratosphere"
+            },
+            {
+              "artists": [
+                "Cornelius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c3860d1b87e78a68953f76f6",
+              "name": "Drop"
+            },
+            {
+              "artists": [
+                "Ed Motta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273551ad97242321205d94fa528",
+              "name": "Toc-Toc"
+            },
+            {
+              "artists": [
+                "Autechre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273330499e30669465cbe7863a1",
+              "name": "Cipater"
+            },
+            {
+              "artists": [
+                "Flying Lotus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f0c962b04f02c839726f41f",
+              "name": "Do The Astral Plane"
+            },
+            {
+              "artists": [
+                "Iglooghost"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c67ab993d8e939e97cf7a3f",
+              "name": "Bug Thief"
+            },
+            {
+              "artists": [
+                "Mike & Rich"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27329201507e03fe6b2bef3b3a1",
+              "name": "Mr. Frosty"
+            },
+            {
+              "artists": [
+                "Tyler, The Creator"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27330a635de2bb0caa4e26f6abb",
+              "name": "IGOR'S THEME"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23455091/FREEFORM",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/5POcQiQvptJvgvwUWrhRpR"
         }
       },
       "needs_reconciliation": false
