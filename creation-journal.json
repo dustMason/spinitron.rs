@@ -57713,7 +57713,7 @@
           "start_time": "2026-12-02T12:59:15-08:00",
           "end_time": "2026-12-02T16:00:31-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7aFXlIrhZ0niqNIFMGrVlI",
         "desired_uris": [
@@ -57743,8 +57743,106 @@
           "spotify:track:04YzvZecdZKjBPdxuGzKec"
         ],
         "listing": {
+          "broadcast_end": "2026-12-02T16:00:31-08:00",
+          "broadcast_start": "2026-12-02T12:59:15-08:00",
+          "imported_at": "2026-12-07T18:37:44.179588285+00:00",
+          "last_updated": "2026-12-07 18:37 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-02",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "De La Soul",
+                "Maceo Parker",
+                "Fred Wesley",
+                "Pee Wee Ellis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273425d6882cbb8165986ca7c40",
+              "name": "I Am I Be"
+            },
+            {
+              "artists": [
+                "Jane's Addiction"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273adbee16322d0c9611dc26b12",
+              "name": "My Cat's Name Is Maceo - Demo"
+            },
+            {
+              "artists": [
+                "Keith Richards"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbdb5b1243176ec0b38fb896",
+              "name": "Big Enough (2010 - Remaster)"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273adfbf1495a1dd9f1801482ad",
+              "name": "Pass The Peas - Live in Las Vegas 2007"
+            },
+            {
+              "artists": [
+                "Ani DiFranco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd70b030e33275a8b1b0c949",
+              "name": "What How When Where (Why Who)"
+            },
+            {
+              "artists": [
+                "10,000 Maniacs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f1b39672db011d3d9b9140a1",
+              "name": "Few and Far Between"
+            },
+            {
+              "artists": [
+                "Brooklyn Funk Essentials",
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a25c5510e9aa8026e5544146",
+              "name": "Blow Your Brains Out"
+            },
+            {
+              "artists": [
+                "Deee-Lite"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbcb5083c56df2a557625bca",
+              "name": "Try Me On... I'm Very You"
+            },
+            {
+              "artists": [
+                "Living Colour"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a32e114334fcdefc5c9a1db",
+              "name": "Elvis Is Dead"
+            },
+            {
+              "artists": [
+                "Bryan Ferry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342143a53e5d0b1670a4e80e9",
+              "name": "I Put a Spell On You"
+            },
+            {
+              "artists": [
+                "Material"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273825561a027e4c3e1eb71f750",
+              "name": "Glory"
+            },
+            {
+              "artists": [
+                "Pedro Abrunhosa",
+                "Os Bandemónio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27386c0a53573fc67cc54b0eac2",
+              "name": "Estrada"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68476/",
+          "station": "KEXP",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/7aFXlIrhZ0niqNIFMGrVlI"
         }
       },
       "needs_reconciliation": false
