@@ -55295,7 +55295,7 @@
           "start_time": "2026-11-30T13:01:00-08:00",
           "end_time": "2026-11-30T16:02:04-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1XM5z7AiuqpNC475xO3H9c",
         "desired_uris": [
@@ -55335,8 +55335,104 @@
           "spotify:track:6zLXzBybOOQkA9yloPmpBU"
         ],
         "listing": {
+          "broadcast_end": "2026-11-30T16:02:04-08:00",
+          "broadcast_start": "2026-11-30T13:01:00-08:00",
+          "imported_at": "2026-12-07T18:26:17.978783383+00:00",
+          "last_updated": "2026-12-07 18:26 UTC",
           "name": "KEXP - The Afternoon Show - 2026-11-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Berlin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fff90929f61644405d20cb78",
+              "name": "The Metro"
+            },
+            {
+              "artists": [
+                "Erika de Casier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f8d0856c8b7c5357dbb3bba",
+              "name": "Two Thieves"
+            },
+            {
+              "artists": [
+                "Beastie Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732288f4cd4bf3a8764624a0d2",
+              "name": "Car Thief"
+            },
+            {
+              "artists": [
+                "Goat",
+                "MC Yallah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c184a85195659932a4f03a42",
+              "name": "Nimerudi"
+            },
+            {
+              "artists": [
+                "Bobbyy",
+                "Javier Santiago"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f1ce4cb4d9f3bbf5ee8f844d",
+              "name": "Cosmic Dramas"
+            },
+            {
+              "artists": [
+                "Björk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a865a9acd0169c7a014063b0",
+              "name": "Enjoy"
+            },
+            {
+              "artists": [
+                "Twisted Teens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d3cb1617c4102f951a24e8b",
+              "name": "Be An Angel"
+            },
+            {
+              "artists": [
+                "Milou Moon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb99cfecad59a8c93c866ce9",
+              "name": "Like an Adderall"
+            },
+            {
+              "artists": [
+                "DIIV"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392eb21c31a0d59b7fe4f3483",
+              "name": "Us Against You"
+            },
+            {
+              "artists": [
+                "Aesop Rock",
+                "Blockhead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f422d4f00a6598f569317843",
+              "name": "Buffering"
+            },
+            {
+              "artists": [
+                "Quincy Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352bceb97b928c8933356aee7",
+              "name": "Cast Your Fate To The Wind"
+            },
+            {
+              "artists": [
+                "Shuggie Otis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27360079d49347274db9e6c8155",
+              "name": "Island Letter"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68460/",
+          "station": "KEXP",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/1XM5z7AiuqpNC475xO3H9c"
         }
       },
       "needs_reconciliation": false
