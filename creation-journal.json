@@ -57401,7 +57401,7 @@
           "start_time": "2026-12-02T07:02:44-08:00",
           "end_time": "2026-12-02T10:00:01-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1mbr7TjZ2iItJ8SdwK8kuw",
         "desired_uris": [
@@ -57445,8 +57445,105 @@
           "spotify:track:72qWtVWATU9BIIpdGwAJKl"
         ],
         "listing": {
+          "broadcast_end": "2026-12-02T10:00:01-08:00",
+          "broadcast_start": "2026-12-02T07:02:44-08:00",
+          "imported_at": "2026-12-07T18:36:18.956190744+00:00",
+          "last_updated": "2026-12-07 18:36 UTC",
           "name": "KEXP - The Morning Show - 2026-12-02",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Michael Kiwanuka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731070095e88dce90a090171b5",
+              "name": "Love & Hate"
+            },
+            {
+              "artists": [
+                "Khruangbin",
+                "Leon Bridges"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff26bd277274b27f249cc638",
+              "name": "Texas Sun"
+            },
+            {
+              "artists": [
+                "Skinshape"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fec20a856442eaf79d8bd918",
+              "name": "Spirit"
+            },
+            {
+              "artists": [
+                "The Ironsides"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273170f588176f54326c8e3f792",
+              "name": "Passing Glance"
+            },
+            {
+              "artists": [
+                "Toro y Moi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733df8f8eea7e7fd9494d35bae",
+              "name": "Motive"
+            },
+            {
+              "artists": [
+                "Ahamefule J. Oluo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a06207cf66550aae11aca4b",
+              "name": "Touch"
+            },
+            {
+              "artists": [
+                "Anna Butterss",
+                "John Raymond",
+                "Ben Lumsdaine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362ce947a89cb455fb256cd4f",
+              "name": "Very Large Numbers"
+            },
+            {
+              "artists": [
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ce87128f6d8e1881a6995a2",
+              "name": "Mercy, Mercy, Mercy"
+            },
+            {
+              "artists": [
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273596e5e78c35a885d3fd8af6e",
+              "name": "Soul Power"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273818c45ca29446e7352ba187f",
+              "name": "Papa's Got A Brand New Bag"
+            },
+            {
+              "artists": [
+                "De La Soul",
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273425d6882cbb8165986ca7c40",
+              "name": "I Be Blowin'"
+            },
+            {
+              "artists": [
+                "Parliament"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dadce998f88dba71c98adf88",
+              "name": "Flash Light"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68474/",
+          "station": "KEXP",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/1mbr7TjZ2iItJ8SdwK8kuw"
         }
       },
       "needs_reconciliation": false
