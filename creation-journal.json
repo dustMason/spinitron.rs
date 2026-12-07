@@ -91164,7 +91164,7 @@
           "start_time": "2026-12-06T12:00:00-0800",
           "end_time": "2026-12-06T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3m0b5RkHpUycqgP9gY0MXM",
         "desired_uris": [
@@ -91250,8 +91250,108 @@
           "39": "USUYG1060604"
         },
         "listing": {
+          "broadcast_end": "2026-12-06T15:00:00-0800",
+          "broadcast_start": "2026-12-06T12:00:00-0800",
+          "imported_at": "2026-12-07T18:10:46.579594412+00:00",
+          "last_updated": "2026-12-07 18:10 UTC",
           "name": "KPOO - Hip Hop For The People - 2026-12-06",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "ourlightsaves"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf3dcf12046d873c022d8466",
+              "name": "Savage"
+            },
+            {
+              "artists": [
+                "Lak",
+                "Capone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1ddf2265620a4266f2f7af7",
+              "name": "Black Woman"
+            },
+            {
+              "artists": [
+                "Lak"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b897d4d45008dcbb7481c41",
+              "name": "Black Men Rock (Remix)"
+            },
+            {
+              "artists": [
+                "Casanova Ky"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273850c4ee05beee2075a054079",
+              "name": "Wake Up"
+            },
+            {
+              "artists": [
+                "Liyah Dalani"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee1060715ed5add69117d35f",
+              "name": "Stargaze"
+            },
+            {
+              "artists": [
+                "John Williams",
+                "Boston Pops Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273415362a5f42d8566b69a9832",
+              "name": "Jaws: Theme from \"Jaws\""
+            },
+            {
+              "artists": [
+                "Mani Moe",
+                "Numbers Malone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273193dfd08568f5bf247258ab8",
+              "name": "Haterz"
+            },
+            {
+              "artists": [
+                "Talia Taylor",
+                "Bagir Olu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac5272aa50e66920e6ad2c5b",
+              "name": "Hypnotik vs Ciroc"
+            },
+            {
+              "artists": [
+                "Northcliffe Records"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bfb155668358cfcd249321f",
+              "name": "Limits (Jody4 feat King Styne)"
+            },
+            {
+              "artists": [
+                "Tone Oliver",
+                "bE!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e673261bd0f2f329727dad57",
+              "name": "Sacred Geometry (feat. bE!)"
+            },
+            {
+              "artists": [
+                "Tone Oliver",
+                "Spacedtime",
+                "Joy Post"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c8039f53fc48bfde426675a",
+              "name": "What Am I To Do"
+            },
+            {
+              "artists": [
+                "Khafre Jay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d532d2554708d16f170774a",
+              "name": "Divide And Conquer"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23456418/Hip-Hop-For-The-People",
+          "station": "KPOO",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/3m0b5RkHpUycqgP9gY0MXM"
         }
       },
       "needs_reconciliation": false
