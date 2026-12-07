@@ -58760,7 +58760,7 @@
           "start_time": "2026-12-03T10:00:39-08:00",
           "end_time": "2026-12-03T13:05:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4zCrGJIvfYiIyKfS1oFm67",
         "desired_uris": [
@@ -58800,8 +58800,103 @@
           "spotify:track:6SJU1Tjqldlp3TTXdMACti"
         ],
         "listing": {
+          "broadcast_end": "2026-12-03T13:05:00-08:00",
+          "broadcast_start": "2026-12-03T10:00:39-08:00",
+          "imported_at": "2026-12-07T18:42:44.710936820+00:00",
+          "last_updated": "2026-12-07 18:42 UTC",
           "name": "KEXP - The Midday Show - 2026-12-03",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Hüsker Dü"
+              ],
+              "image_url": "https://i.scdn.co/image/f279592e5945ed4dd3175676cb2de1806ccc934d",
+              "name": "Eight Miles High"
+            },
+            {
+              "artists": [
+                "Dinosaur Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b95fb3415a1651234506ca7",
+              "name": "The Wagon"
+            },
+            {
+              "artists": [
+                "fIREHOSE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b3697e66f443d218ee1a5b8",
+              "name": "Blaze"
+            },
+            {
+              "artists": [
+                "Depeche Mode"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273572699cddec1b88f5f437a28",
+              "name": "In Your Room"
+            },
+            {
+              "artists": [
+                "The Cure"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308d27bfc2ff1a7b11b66c65c",
+              "name": "Burn"
+            },
+            {
+              "artists": [
+                "Sera Cahoone",
+                "Dean Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385702aae0de908ecee546d80",
+              "name": "Problem With It"
+            },
+            {
+              "artists": [
+                "Kevin Morby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273470e488aa6f4be979eefc329",
+              "name": "Junebug"
+            },
+            {
+              "artists": [
+                "Neil Young",
+                "Crazy Horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ccaa7931619cf504014a987",
+              "name": "Cinnamon Girl"
+            },
+            {
+              "artists": [
+                "Greg Freeman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a900283332c7e44e8959ece3",
+              "name": "Decade"
+            },
+            {
+              "artists": [
+                "The War On Drugs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca74e034a90fe5eb152d4e59",
+              "name": "Who's That"
+            },
+            {
+              "artists": [
+                "John Lennon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730488a5c4e21edc24526652ae",
+              "name": "Beautiful Boy (Darling Boy) - Remastered 2010"
+            },
+            {
+              "artists": [
+                "Paul Westerberg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391c7257f306149b8cdec631d",
+              "name": "Things"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68483/",
+          "station": "KEXP",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/4zCrGJIvfYiIyKfS1oFm67"
         }
       },
       "needs_reconciliation": false
