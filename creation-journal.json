@@ -56647,7 +56647,7 @@
           "start_time": "2026-12-01T16:02:46-08:00",
           "end_time": "2026-12-01T19:01:53-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3HrC4MMtrG9d8z1A0gL6Ez",
         "desired_uris": [
@@ -56690,8 +56690,102 @@
           "spotify:track:2LmFeLBe39IfY0XfqJ0vOi"
         ],
         "listing": {
+          "broadcast_end": "2026-12-01T19:01:53-08:00",
+          "broadcast_start": "2026-12-01T16:02:46-08:00",
+          "imported_at": "2026-12-07T18:32:45.099876135+00:00",
+          "last_updated": "2026-12-07 18:32 UTC",
           "name": "KEXP - Drive Time - 2026-12-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Makthaverskan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bde039ed52aa4f39276c5360",
+              "name": "Pity Party"
+            },
+            {
+              "artists": [
+                "hazy waters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a92756dda49ab26c21c408bc",
+              "name": "are you there"
+            },
+            {
+              "artists": [
+                "World News"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273764c81fdbdd1e62eed31d937",
+              "name": "Sidestep"
+            },
+            {
+              "artists": [
+                "Tallies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326eafa7015d7d6ad913541bf",
+              "name": "Trouble"
+            },
+            {
+              "artists": [
+                "Genesis Owusu",
+                "Ladyhawke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370202a53753de37a79b85d4a",
+              "name": "FALLING BOTH WAYS"
+            },
+            {
+              "artists": [
+                "Phoenix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce012bca8ab9182d2dd7d0b5",
+              "name": "Entertainment"
+            },
+            {
+              "artists": [
+                "Fat Dog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e611c4e324d24ab832801826",
+              "name": "Heart of Darkness"
+            },
+            {
+              "artists": [
+                "Talib Kweli"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f99af87e949e0b53c5b26da6",
+              "name": "Get By"
+            },
+            {
+              "artists": [
+                "Os Mutantes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e25f3e044f691f07b958ddd",
+              "name": "Ando Meio Desligado"
+            },
+            {
+              "artists": [
+                "The Bees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736efbf6e6f193faff90257617",
+              "name": "A Minha Menina"
+            },
+            {
+              "artists": [
+                "Tennis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5d129842af9177157b9d20e",
+              "name": "Mean Streets"
+            },
+            {
+              "artists": [
+                "Jeff Buckley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273afc2d1d2c8703a10aeded0af",
+              "name": "Lover, You Should've Come Over"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68469/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/3HrC4MMtrG9d8z1A0gL6Ez"
         }
       },
       "needs_reconciliation": false
