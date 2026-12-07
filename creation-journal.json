@@ -59364,7 +59364,7 @@
           "start_time": "2026-12-03T22:03:49-08:00",
           "end_time": "2026-12-04T01:00:05-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0zFrEZOXwgtRp11qrVcSIx",
         "desired_uris": [
@@ -59405,8 +59405,107 @@
           "spotify:track:1OMHZWLFOjbrDHuBZHTDFN"
         ],
         "listing": {
+          "broadcast_end": "2026-12-04T01:00:05-08:00",
+          "broadcast_start": "2026-12-03T22:03:49-08:00",
+          "imported_at": "2026-12-07T18:45:35.647472347+00:00",
+          "last_updated": "2026-12-07 18:45 UTC",
           "name": "KEXP - Variety Mix - 2026-12-03 10:03pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Tierra Whack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273392f5d72b8ce4dc3d3311356",
+              "name": "SCARECROW"
+            },
+            {
+              "artists": [
+                "Ovrkast.",
+                "Niontay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b10e49a152634806717b315a",
+              "name": "Wata"
+            },
+            {
+              "artists": [
+                "Stoic",
+                "Mick Jenkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365a717f0206121843437c8ed",
+              "name": "HEAT UP"
+            },
+            {
+              "artists": [
+                "FKJ",
+                "Baby Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736e8f00b1e4c6b7f8ffa3a736",
+              "name": "Burst"
+            },
+            {
+              "artists": [
+                "Ochaè"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732f40532219e388e7a0de6912",
+              "name": "Show Me"
+            },
+            {
+              "artists": [
+                "Clairo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273193c2fafdce8f116b5ca0a78",
+              "name": "Juna"
+            },
+            {
+              "artists": [
+                "Thundercat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d6505356d39c9ec421d489b",
+              "name": "A.D.D. Through the Roof"
+            },
+            {
+              "artists": [
+                "UHMEER"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c7551ea6d1735ad29e44a08",
+              "name": "GREAT OUTDOORS"
+            },
+            {
+              "artists": [
+                "Anaïs Cardot"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a780501da5bb489a004459a5",
+              "name": "FOMO"
+            },
+            {
+              "artists": [
+                "Arima Ederra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368a58cffb85e6ddeb85e8afa",
+              "name": "In This Life"
+            },
+            {
+              "artists": [
+                "Willie Green",
+                "PremRock",
+                "E L U C I D",
+                "Cavalier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273462144d9b56ab9b7483bb590",
+              "name": "The Speaking Stone"
+            },
+            {
+              "artists": [
+                "Nourished by Time"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ad4341bf1df7ece0ba08782",
+              "name": "BABY BABY"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68487/",
+          "station": "KEXP",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/0zFrEZOXwgtRp11qrVcSIx"
         }
       },
       "needs_reconciliation": false
