@@ -60564,7 +60564,7 @@
           "start_time": "2026-12-04T22:00:00-08:00",
           "end_time": "2026-12-05T01:00:17-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5uaUxX9YtHC8KCoxALCkCa",
         "desired_uris": [
@@ -60595,8 +60595,109 @@
           "spotify:track:7sZDbHZiuHEzS00vzCuhqS"
         ],
         "listing": {
+          "broadcast_end": "2026-12-05T01:00:17-08:00",
+          "broadcast_start": "2026-12-04T22:00:00-08:00",
+          "imported_at": "2026-12-07T18:51:15.882357452+00:00",
+          "last_updated": "2026-12-07 18:51 UTC",
           "name": "KEXP - Street Sounds - 2026-12-04",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Pharcyde"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ec4abd35652fafe34ee7dfb",
+              "name": "Passin' Me By"
+            },
+            {
+              "artists": [
+                "2Pac"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f6f6c9e4b492a3d7e910d82",
+              "name": "Keep Ya Head Up"
+            },
+            {
+              "artists": [
+                "Black Moon",
+                "Smif-N-Wessun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368c4932485cb24dd7f46a1ed",
+              "name": "I Got Cha Opin"
+            },
+            {
+              "artists": [
+                "Too $hort"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c2acc01f3fce2b41db76c25",
+              "name": "I'm A Player"
+            },
+            {
+              "artists": [
+                "Intelligent Hoodlum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27356066ec4cc529a838ca9312c",
+              "name": "Grand Groove"
+            },
+            {
+              "artists": [
+                "Warren G",
+                "Jeezy",
+                "Bun B",
+                "Nate Dogg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b5a52a14b7f85405f8d10fc",
+              "name": "Keep on Hustlin' (feat. Young Jeezy, Bun B, Nate Dogg)"
+            },
+            {
+              "artists": [
+                "FU-Schnickens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ecc60b5b950e2297fb9a307c",
+              "name": "La Schmoove"
+            },
+            {
+              "artists": [
+                "Q-Tip"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c914bccb7d1e79e60a28d382",
+              "name": "Vivrant Thing"
+            },
+            {
+              "artists": [
+                "Method Man",
+                "Redman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301a8a777b23f311cadada2d1",
+              "name": "Da Rockwilder"
+            },
+            {
+              "artists": [
+                "Grandmaster Flash",
+                "The Furious Five",
+                "The Sugarhill Gang"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273deaf9a9d2374f7f449867265",
+              "name": "The Message"
+            },
+            {
+              "artists": [
+                "LL COOL J",
+                "Leshaun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318a12da5d84a8f12312698ab",
+              "name": "Doin' It"
+            },
+            {
+              "artists": [
+                "Clipse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395bf7f7dac7b61a95d47f07e",
+              "name": "Grindin'"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68497/",
+          "station": "KEXP",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/5uaUxX9YtHC8KCoxALCkCa"
         }
       },
       "needs_reconciliation": false
