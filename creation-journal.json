@@ -60554,6 +60554,52 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68497": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68497,
+          "title": "Street Sounds",
+          "url": "https://api.kexp.org/v2/shows/68497/",
+          "start_time": "2026-12-04T22:00:00-08:00",
+          "end_time": "2026-12-05T01:00:17-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:4G3dZN9o3o2X4VKwt4CLts",
+          "spotify:track:0XRbYXQUymj9SJkrr8YK5B",
+          "spotify:track:5ViJ5BkM8rk6lxDWH4fcqp",
+          "spotify:track:3PL0qOYw0nuOP8dnBPE9vQ",
+          "spotify:track:7fvhynCnOUgRmU4qeWCY1a",
+          "spotify:track:4ESFr6EFK19L20Wfq5hHC2",
+          "spotify:track:2WM2CK6rAf43NvHxGwWUo8",
+          "spotify:track:31KK3pcPclmIt087tPuwMr",
+          "spotify:track:7Gn0S3CpNlLBOZmpNwBwoW",
+          "spotify:track:32X0tTPXoWYNld9y1RRbFI",
+          "spotify:track:4WMBl2wiGUSGa5C7tfQEAo",
+          "spotify:track:3XrvEifl0hIzgBGUa5jBLS",
+          "spotify:track:0ZkTrTaf8J4tQmfx08FSrD",
+          "spotify:track:0lZWjBImx6kNe3WtOA09Xu",
+          "spotify:track:2Y2BMQpevDt8Vr5Cadw4Jn",
+          "spotify:track:02nH7HXbs3i9kdWef9or8E",
+          "spotify:track:4vEWRakctkzouRwOeR6BRQ",
+          "spotify:track:2R6ULqbL5Ook8VQeqXEKLJ",
+          "spotify:track:0W2mz7mvaBaEsC4rmoRNPn",
+          "spotify:track:3jbSkkfiZigzEq4mwGQI2d",
+          "spotify:track:00ReeHCY0FQUyuAUyPJdnk",
+          "spotify:track:7k3sn5TIQ3qRVJ8FPTG9kx",
+          "spotify:track:06NdId7hx4fxPd2ScVZ6ON",
+          "spotify:track:66ZZ9lN9KKiA8zplDXM7GX",
+          "spotify:track:7sZDbHZiuHEzS00vzCuhqS"
+        ],
+        "listing": {
+          "name": "KEXP - Street Sounds - 2026-12-04",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
