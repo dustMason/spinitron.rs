@@ -536,6 +536,7 @@ fn seed_show(client: &mut SpotifyClient, uris: &[String], existing: bool) -> Sho
         episodes: vec![ShowEpisode {
             show: Show {
                 id: 2,
+                additional_ids: Vec::new(),
                 title: "Test".into(),
                 url: String::new(),
                 start_time: String::new(),
@@ -546,7 +547,7 @@ fn seed_show(client: &mut SpotifyClient, uris: &[String], existing: bool) -> Sho
     };
     if existing {
         client.playlist_cache.playlists.insert(
-            "1".into(),
+            "existing".into(),
             SpotifyPlaylist {
                 id: "existing".into(),
                 name: show.playlist_name(),
@@ -1206,7 +1207,7 @@ async fn additions_removals_reordering_and_duplicate_counts_trigger_updates() {
             .contains("2020-01-01"));
         assert_eq!(playlist.track_count, desired.len() as u32);
         assert_eq!(
-            client.playlist_cache.playlists["2"].description,
+            client.playlist_cache.playlists["existing"].description,
             playlist.description
         );
     }

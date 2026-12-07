@@ -66,7 +66,7 @@ class FilingTests(unittest.TestCase):
         actual = filing.candidates(snapshot, {playlist(c) for c in "abcd"})
         self.assertEqual([row["uri"] for row in actual], [playlist("a")])
 
-    def test_catalog_accepts_completed_kalx_kpoo_and_legacy_ids_only(self):
+    def test_catalog_accepts_completed_configured_stations_and_legacy_ids_only(self):
         def entry(c, **kw):
             return {"station": "KALX", "state": "ready", "owner_id": filing.ACCOUNT,
                     "playlist_id": c * 22, **kw}
@@ -74,10 +74,11 @@ class FilingTests(unittest.TestCase):
             "a": entry("a"), "b": entry("b", station="KPOO"),
             "c": entry("c", state="filling"), "d": entry("d", station="KPFA"),
             "e": entry("e", owner_id="other"),
+            "g": entry("g", station="KEXP"),
             "f": {"station": "KALX", "state": "legacy", "listing": {
                 "url": "https://open.spotify.com/playlist/" + "f" * 22}},
         }}
-        self.assertEqual(filing.catalog_ids(catalog), {playlist(c) for c in "abf"})
+        self.assertEqual(filing.catalog_ids(catalog), {playlist(c) for c in "abfg"})
         catalog["entries"]["a"]["listing"] = {"url": "https://open.spotify.com/playlist/" + "z" * 22}
         with self.assertRaises(filing.FilingError):
             filing.catalog_ids(catalog)

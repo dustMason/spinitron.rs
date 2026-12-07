@@ -4,6 +4,9 @@ use serde::{Deserialize, Serialize};
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Show {
     pub id: u64,
+    /// Additional source records carrying spins from the same broadcast.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub additional_ids: Vec<u64>,
     pub title: String,
     pub url: String,
     pub start_time: String,
@@ -51,9 +54,11 @@ pub struct ShowEpisode {
 
 impl ShowGroup {
     pub fn playlist_name(&self) -> String {
-        // Sanitize show name to remove problematic characters
-        let sanitized_show_name = self
-            .show_name
+        format!("{} - {}", self.station, self.sanitized_title())
+    }
+
+    fn sanitized_title(&self) -> String {
+        self.show_name
             .replace("(((∞)))", "Infinity")
             .replace("&amp;", "&")
             .replace("&lt;", "<")
@@ -63,9 +68,7 @@ impl ShowGroup {
             .filter(|c| c.is_ascii() || c.is_whitespace())
             .collect::<String>()
             .trim()
-            .to_string();
-
-        format!("{} - {}", self.station, sanitized_show_name)
+            .to_string()
     }
 
     pub fn all_tracks(&self) -> Vec<Track> {
@@ -89,44 +92,22 @@ impl ShowGroup {
         all_tracks
     }
 
-    pub fn spinitron_ids(&self) -> Vec<u64> {
-        self.episodes.iter().map(|ep| ep.show.id).collect()
+    fn latest_episode_id(&self) -> u64 {
+        self.episodes
+            .iter()
+            .map(|episode| episode.show.id)
+            .max()
+            .unwrap_or_default()
     }
 
     pub fn description(&self) -> String {
-        // Get the highest Spinitron ID (most recent episode)
-        let mut ids = self.spinitron_ids();
-        ids.sort();
-        ids.dedup(); // Remove duplicates
-        let latest_id = ids.last().unwrap_or(&0);
-
-        let sanitized_show_name = self
-            .show_name
-            .replace("(((∞)))", "Infinity")
-            .replace("&amp;", "&")
-            .replace("&lt;", "<")
-            .replace("&gt;", ">")
-            .replace("&quot;", "\"")
-            .chars()
-            .filter(|c| c.is_ascii() || c.is_whitespace())
-            .collect::<String>()
-            .trim()
-            .to_string();
-
         format!(
-            "Generated from Spinitron playlists. Station: {} Show: {} Episodes: {} Latest ID: {} Last updated: {}",
+            "Generated from radio playlists. Station: {} Show: {} Episodes: {} Latest ID: {} Last updated: {}",
             self.station,
-            sanitized_show_name,
+            self.sanitized_title(),
             self.episodes.len(),
-            latest_id,
+            self.latest_episode_id(),
             chrono::Utc::now().format("%Y-%m-%d %H:%M UTC")
         )
-    }
-
-    pub fn latest_spinitron_id(&self) -> u64 {
-        let mut ids = self.spinitron_ids();
-        ids.sort();
-        ids.dedup();
-        *ids.last().unwrap_or(&0)
     }
 }

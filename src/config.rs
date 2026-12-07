@@ -1,4 +1,5 @@
-use anyhow::Result;
+use anyhow::{Context, Result};
+use chrono::NaiveDate;
 use regex::Regex;
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
@@ -6,28 +7,30 @@ use std::fs;
 use std::path::Path;
 
 use crate::models::Show;
+use crate::source::Source;
 
-#[derive(Debug)]
 pub struct AppConfig {
     pub stations: HashMap<String, StationConfig>,
 }
 
-#[derive(Debug)]
 pub struct StationConfig {
+    pub source: Source,
     pub ignore_patterns: Vec<Regex>,
 }
 
 #[derive(Debug, Deserialize, Serialize)]
 struct StationConfigRaw {
+    source: Option<String>,
     #[serde(default)]
     pub ignores: Vec<String>,
 }
 
 impl StationConfig {
-    pub fn new(ignores: Vec<String>) -> Result<Self> {
+    fn new(raw: &StationConfigRaw) -> Result<Self> {
+        let source = Source::new(raw.source.as_deref().unwrap_or("spinitron"))?;
         let mut ignore_patterns = Vec::new();
 
-        for pattern in &ignores {
+        for pattern in &raw.ignores {
             match Regex::new(pattern) {
                 Ok(regex) => ignore_patterns.push(regex),
                 Err(e) => {
@@ -36,23 +39,21 @@ impl StationConfig {
             }
         }
 
-        Ok(StationConfig { ignore_patterns })
+        Ok(StationConfig {
+            source,
+            ignore_patterns,
+        })
     }
 
-    pub fn filter_shows(&self, shows: Vec<Show>) -> Vec<Show> {
-        if !self.ignore_patterns.is_empty() {
-            shows
-                .into_iter()
-                .filter(|show| {
-                    !self
-                        .ignore_patterns
-                        .iter()
-                        .any(|regex| regex.is_match(&show.title))
-                })
-                .collect()
-        } else {
-            shows
-        }
+    pub async fn shows(&self, station: &str, date: NaiveDate) -> Result<Vec<Show>> {
+        let mut shows = self.source.shows(station, date).await?;
+        shows.retain(|show| {
+            !self
+                .ignore_patterns
+                .iter()
+                .any(|pattern| pattern.is_match(&show.title))
+        });
+        Ok(shows)
     }
 }
 
@@ -66,20 +67,29 @@ impl AppConfig {
 
         if let Some(stations_raw) = raw_config.get("stations") {
             for (station_name, station_raw) in stations_raw {
-                match StationConfig::new(station_raw.ignores.clone()) {
-                    Ok(station_config) => {
-                        stations.insert(station_name.clone(), station_config);
-                    }
-                    Err(e) => {
-                        eprintln!(
-                            "Warning: Failed to create config for station {}: {}",
-                            station_name, e
-                        );
-                    }
-                }
+                let settings = StationConfig::new(station_raw)
+                    .with_context(|| format!("Invalid station {station_name}"))?;
+                stations.insert(station_name.clone(), settings);
             }
         }
 
         Ok(AppConfig { stations })
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn config_defaults_to_spinitron_and_rejects_unknown_sources() {
+        let config = AppConfig::load("config.toml").unwrap();
+        assert!(matches!(
+            config.stations["KALX"].source,
+            Source::Spinitron(_)
+        ));
+        assert!(matches!(config.stations["KEXP"].source, Source::Kexp(_)));
+        let bad = toml::from_str("source = 'typo'").unwrap();
+        assert!(StationConfig::new(&bad).is_err());
     }
 }
