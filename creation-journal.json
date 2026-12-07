@@ -91568,7 +91568,7 @@
           "start_time": "2026-12-06T19:00:00-0800",
           "end_time": "2026-12-06T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0VDhloL3jWG9QBC7KXtvig",
         "desired_uris": [
@@ -91626,8 +91626,103 @@
           "25": "USQX90900738"
         },
         "listing": {
+          "broadcast_end": "2026-12-06T22:00:00-0800",
+          "broadcast_start": "2026-12-06T19:00:00-0800",
+          "imported_at": "2026-12-07T18:12:12.164355215+00:00",
+          "last_updated": "2026-12-07 18:12 UTC",
           "name": "KPOO - Sounds of the City - 2026-12-06",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Charles Mingus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed205df0a37cfd8d127c299d",
+              "name": "Pithecanthropus Erectus"
+            },
+            {
+              "artists": [
+                "Kim Nalley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273094aceecf8b3594febae19ef",
+              "name": "Hanukkah in Santa Monica"
+            },
+            {
+              "artists": [
+                "Kim Nalley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273094aceecf8b3594febae19ef",
+              "name": "The Man with the Bag"
+            },
+            {
+              "artists": [
+                "Kim Nalley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273094aceecf8b3594febae19ef",
+              "name": "Santa Baby"
+            },
+            {
+              "artists": [
+                "Miles Davis",
+                "Gil Evans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f99fc516540540a9c2d0d830",
+              "name": "Blue Xmas (To Whom It May Concern)"
+            },
+            {
+              "artists": [
+                "Colossus Brass Band",
+                "John Boutté"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361d9044cdc635309a59c0697",
+              "name": "Auld Lang Syne (Chorale)"
+            },
+            {
+              "artists": [
+                "Colossus Brass Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361d9044cdc635309a59c0697",
+              "name": "Deck the Halls"
+            },
+            {
+              "artists": [
+                "Colossus Brass Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361d9044cdc635309a59c0697",
+              "name": "Jingle Bells"
+            },
+            {
+              "artists": [
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd0069b3e02e49852c694fa7",
+              "name": "Funky Christmas"
+            },
+            {
+              "artists": [
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd0069b3e02e49852c694fa7",
+              "name": "Children´s World"
+            },
+            {
+              "artists": [
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd0069b3e02e49852c694fa7",
+              "name": "Up And Down East Street"
+            },
+            {
+              "artists": [
+                "Bobby Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273380bbbce94f0e915bad8936e",
+              "name": "Don't Be Cruel - Single Version"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23458054/Sounds-of-the-City",
+          "station": "KPOO",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/0VDhloL3jWG9QBC7KXtvig"
         }
       },
       "needs_reconciliation": false
