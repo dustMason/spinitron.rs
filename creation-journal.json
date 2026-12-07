@@ -61431,7 +61431,7 @@
           "start_time": "2026-12-05T12:00:00-08:00",
           "end_time": "2026-12-05T15:00:42-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2TvppA1iI7wCGhJ8I6HXEd",
         "desired_uris": [
@@ -61479,8 +61479,106 @@
           "spotify:track:2BndJYJQ17UcEeUFJP5JmY"
         ],
         "listing": {
+          "broadcast_end": "2026-12-05T15:00:42-08:00",
+          "broadcast_start": "2026-12-05T12:00:00-08:00",
+          "imported_at": "2026-12-07T18:55:31.273025835+00:00",
+          "last_updated": "2026-12-07 18:55 UTC",
           "name": "KEXP - Variety Mix - 2026-12-05 12:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Hercules & Love Affair",
+                "Hips & Lips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7e63e01b516e464bd382eeb",
+              "name": "The Eyes of Love"
+            },
+            {
+              "artists": [
+                "Avalon Emerson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317012ffa2fd2e418939fa7b5",
+              "name": "Happy Birthday"
+            },
+            {
+              "artists": [
+                "Justice",
+                "Tame Impala",
+                "SZA",
+                "Grand Theft Auto VI",
+                "King Gizzard & The Lizard Wizard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c4af9f49f2c276dca687ced",
+              "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]"
+            },
+            {
+              "artists": [
+                "Fat Dog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e611c4e324d24ab832801826",
+              "name": "Call It What You Want"
+            },
+            {
+              "artists": [
+                "Modern English"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273277f9005d9c9475965086560",
+              "name": "I Melt with You"
+            },
+            {
+              "artists": [
+                "Shuttle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9c7784fce27492f05a9a4cd",
+              "name": "Dopamine"
+            },
+            {
+              "artists": [
+                "Grapetooth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c0e70463924699d29191f86",
+              "name": "Trouble"
+            },
+            {
+              "artists": [
+                "Nilüfer Yanya"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb53aff3036cf65df48f50f6",
+              "name": "Like I Say (I runaway)"
+            },
+            {
+              "artists": [
+                "Morphine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9f780a9c4c69d657b187f56",
+              "name": "Wig"
+            },
+            {
+              "artists": [
+                "MorMor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399c2dc2967ec2efffd3c0337",
+              "name": "Hurt You"
+            },
+            {
+              "artists": [
+                "Teenage Fanclub"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316337a06cf1ad7e22969b4b7",
+              "name": "Nowhere"
+            },
+            {
+              "artists": [
+                "Soft Loft"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9827fcd30d8d288493964c5",
+              "name": "Wednesdays"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68503/",
+          "station": "KEXP",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/2TvppA1iI7wCGhJ8I6HXEd"
         }
       },
       "needs_reconciliation": false
