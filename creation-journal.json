@@ -53149,7 +53149,7 @@
           "start_time": "2026-12-06T10:00:00-0800",
           "end_time": "2026-12-06T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4EHHpzemilozJGwlKsOWAJ",
         "desired_uris": [
@@ -53209,8 +53209,101 @@
           "26": "USSM16601253"
         },
         "listing": {
+          "broadcast_end": "2026-12-06T12:00:00-0800",
+          "broadcast_start": "2026-12-06T10:00:00-0800",
+          "imported_at": "2026-12-07T18:16:56.547112261+00:00",
+          "last_updated": "2026-12-07 18:16 UTC",
           "name": "KALX - FREEFORM - 2026-12-06 10:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ryan Adams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6aa9685bbf5e3e3c7bd8eff",
+              "name": "To Be Young (Is to Be Sad, Is to Be High)"
+            },
+            {
+              "artists": [
+                "This Is Lorelei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c456875e0df6d8195f4b5545",
+              "name": "I Will Eat My Heart in the Morning Light"
+            },
+            {
+              "artists": [
+                "Hayes Carll"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273466904e90099218c1ee86429",
+              "name": "Bad Liver And A Broken Heart"
+            },
+            {
+              "artists": [
+                "Bruce Springsteen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ebb7aaf3e19a51782ba1d27",
+              "name": "Hungry Heart"
+            },
+            {
+              "artists": [
+                "Wilco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea90c1bb00b6982764849ff5",
+              "name": "Kingpin"
+            },
+            {
+              "artists": [
+                "Kurt Vile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736fc26b002a2cf7d25f90cd72",
+              "name": "You don’t know cuz it’s my life"
+            },
+            {
+              "artists": [
+                "Steely Dan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ddd7e736f870994f4707947",
+              "name": "Do It Again"
+            },
+            {
+              "artists": [
+                "Twisted Teens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273598156fd8aad93595aa63a99",
+              "name": "Is It Real?"
+            },
+            {
+              "artists": [
+                "Westside Cowboy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c47bc6b78c668cd0e62d09a1",
+              "name": "Well Done Kid, You Did It"
+            },
+            {
+              "artists": [
+                "Leonard Cohen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c40449eb2aec3ba919e13d7",
+              "name": "Iodine"
+            },
+            {
+              "artists": [
+                "Lou Reed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273461a4d2b608b24ac977cdd5b",
+              "name": "Berlin"
+            },
+            {
+              "artists": [
+                "MJ Lenderman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b18fae872e1700b83e72a15b",
+              "name": "She's Leaving You"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23456033/FREEFORM",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/4EHHpzemilozJGwlKsOWAJ"
         }
       },
       "needs_reconciliation": false
