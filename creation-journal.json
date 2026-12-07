@@ -62359,7 +62359,7 @@
           "start_time": "2026-12-06T06:01:58-08:00",
           "end_time": "2026-12-06T08:58:22-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3Do1G0P1g2FbL7XwgPcqnA",
         "desired_uris": [
@@ -62387,8 +62387,106 @@
           "spotify:track:3XJg3ppl5xZrqdVbi4M9XQ"
         ],
         "listing": {
+          "broadcast_end": "2026-12-06T08:58:22-08:00",
+          "broadcast_start": "2026-12-06T06:01:58-08:00",
+          "imported_at": "2026-12-07T18:59:54.316627432+00:00",
+          "last_updated": "2026-12-07 18:59 UTC",
           "name": "KEXP - Pacific Notions - 2026-12-06",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Jogging House"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c60fa3f7cfa5cf293f12e24",
+              "name": "Wayfarers"
+            },
+            {
+              "artists": [
+                "Glacis",
+                "James Osland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d093904fa92dc274b61ab84a",
+              "name": "Gather Landscapes"
+            },
+            {
+              "artists": [
+                "Takiaya Reed",
+                "Divide And Dissolve"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273239b366514ef77fb1b92cf11",
+              "name": "BEAUTY"
+            },
+            {
+              "artists": [
+                "Pureunsaemi Jin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738af222f534a1bd160aafed88",
+              "name": "First snow"
+            },
+            {
+              "artists": [
+                "Dominique Charpentier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec86dce9b60f193693c8cb60",
+              "name": "Sacrifice"
+            },
+            {
+              "artists": [
+                "Kilometre Club"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de9ea15fafc2f7c0ebafd7dc",
+              "name": "Sleeper Hit"
+            },
+            {
+              "artists": [
+                "hiroaki yamamoto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a90ad8ad005cce688bcf3e3e",
+              "name": "Bamboo Grove"
+            },
+            {
+              "artists": [
+                "'•. ¸¸ .•´¯data cluster ¯'•. ¸¸ .•´"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735530214079ded583cdb20dca",
+              "name": "In Cycles"
+            },
+            {
+              "artists": [
+                "TVAM",
+                "Warrington-Runcorn New Town Development Plan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5d9794faf87f20a3a9ca74a",
+              "name": "The Circular - Warrington-Runcorn New Town Development Plan Remix"
+            },
+            {
+              "artists": [
+                "Roberto Di Gioia",
+                "Tim Lefebvre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737631abdef4254cc54c8d12bf",
+              "name": "Electric Orchids"
+            },
+            {
+              "artists": [
+                "mega:oba",
+                "eleu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362aa7515b28cf7dffaa9dc56",
+              "name": "Pearl - eleu's hard drive mix"
+            },
+            {
+              "artists": [
+                "Overmono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ea9ab92eb5a980f0699aff9",
+              "name": "Granforma"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68510/",
+          "station": "KEXP",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/3Do1G0P1g2FbL7XwgPcqnA"
         }
       },
       "needs_reconciliation": false
