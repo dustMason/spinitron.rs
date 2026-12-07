@@ -59206,6 +59206,58 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68486": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68486,
+          "title": "Eastern Echoes",
+          "url": "https://api.kexp.org/v2/shows/68486/",
+          "start_time": "2026-12-03T19:01:38-08:00",
+          "end_time": "2026-12-03T22:03:49-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:7pFndiVnXlen6um84NYa3E",
+          "spotify:track:1oZJpYVEhYQhQHTKKYSAUs",
+          "spotify:track:0XWT5klFT8Yf9ELeOOsa4p",
+          "spotify:track:6D3RkpuqTO4DyFvrN4VfPO",
+          "spotify:track:0nUdjHZl87z3iGCmJycors",
+          "spotify:track:5v0ZsEVtXlRaHrl2BMRXPe",
+          "spotify:track:06XCQPECz8LEoNyPUedsp3",
+          "spotify:track:17XZ4ZkNqpkSQlPeiOE9ZT",
+          "spotify:track:4Xxsc2pcYCULmsJUUIVm1q",
+          "spotify:track:5ypaZzzhcVYoy8BYSkbfih",
+          "spotify:track:2oo0unCfU1gHgpAxph1E6N",
+          "spotify:track:0ztTUXDLxVE1pLnuCvOFHK",
+          "spotify:track:0SLEFfAyNlJz3GUabfCOXB",
+          "spotify:track:4CwGmNXIrcp04sjG3pajXY",
+          "spotify:track:37rvHZ1cC81YZfgJaJf7CW",
+          "spotify:track:5ICYQLvSh6QjXF8Gz0kn0A",
+          "spotify:track:0wb3PXLcaKa6Ta87CCR0BK",
+          "spotify:track:6iEwuf43iqOiF3DJbtRAEh",
+          "spotify:track:2Yn2a8sgxEJqYTupKGySeM",
+          "spotify:track:0naPBG0h0mTQpYpsEueaDh",
+          "spotify:track:7iN4TXD1qsjIDHwoHzqvaj",
+          "spotify:track:4wUQvovMEkByMvZNCecZ9v",
+          "spotify:track:14DdS54bUcjV1OVkTi07cg",
+          "spotify:track:4xu0gZ96zx1G7UdajUGDqD",
+          "spotify:track:2zefbtYiu2oZ8edRYzRIlL",
+          "spotify:track:7GqIHBjvPt2EQrb7UhNTXP",
+          "spotify:track:6JopxyAa1Hkke1lHAx62id",
+          "spotify:track:4YqtVYpvqGLh8K24vk2Yn0",
+          "spotify:track:2a0AMARO4oq3ZVfper8YLL",
+          "spotify:track:24s2RDSgmwBuMmJ8dfJWz6",
+          "spotify:track:2IcYP7eoIXIFl40sm7kujG"
+        ],
+        "listing": {
+          "name": "KEXP - Eastern Echoes - 2026-12-03",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
