@@ -55884,7 +55884,7 @@
           "start_time": "2026-12-01T01:00:00-08:00",
           "end_time": "2026-12-01T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6Mkar4D64B3GxAQT3ip3Ys",
         "desired_uris": [
@@ -55932,8 +55932,103 @@
           "spotify:track:1dF5Y2dd7Wm4wZKvVjWBpr"
         ],
         "listing": {
+          "broadcast_end": "2026-12-01T05:00:00-08:00",
+          "broadcast_start": "2026-12-01T01:00:00-08:00",
+          "imported_at": "2026-12-07T18:29:08.864214109+00:00",
+          "last_updated": "2026-12-07 18:29 UTC",
           "name": "KEXP - Variety Mix - 2026-12-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Tom Shorterz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375afe5a3da3dc966c2accd99",
+              "name": "Bump (No Way)"
+            },
+            {
+              "artists": [
+                "Daniel Avery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273658816be822b8a49c88b1413",
+              "name": "He Walked Until He Couldn’t"
+            },
+            {
+              "artists": [
+                "Jazzy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733417fc70ee4b8d7c370cbb73",
+              "name": "Get This Started"
+            },
+            {
+              "artists": [
+                "Tom Jarmey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399153f94f56e2a353e564c34",
+              "name": "Hadal Pressure"
+            },
+            {
+              "artists": [
+                "DJ Seinfeld",
+                "Peter Xan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300ec47ad2eeb7c3e39574eba",
+              "name": "Modern Dystopia"
+            },
+            {
+              "artists": [
+                "Jacques Greene",
+                "crushed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f8848aac92ccf33249d65bb",
+              "name": "Breathe - ft crushed"
+            },
+            {
+              "artists": [
+                "Dismantle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273244a25f90edf5e53abd38635",
+              "name": "Blam"
+            },
+            {
+              "artists": [
+                "IFULKI"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732f7d19ed67e4617e7049f156",
+              "name": "Eyes On Us"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "Leave Me Alone"
+            },
+            {
+              "artists": [
+                "Party Dozen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334671880be8a3e299d95d2f4",
+              "name": "PMFD"
+            },
+            {
+              "artists": [
+                "Comeback Kid"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739de0e6c6fa5b6175907e5f76",
+              "name": "Changing Face"
+            },
+            {
+              "artists": [
+                "Initiate"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372b0f7f63fa9067607a5c664",
+              "name": "Delusions"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68464/",
+          "station": "KEXP",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/6Mkar4D64B3GxAQT3ip3Ys"
         }
       },
       "needs_reconciliation": false
