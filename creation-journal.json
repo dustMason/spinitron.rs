@@ -60702,6 +60702,53 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68498": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68498,
+          "title": "Mechanical Breakdown",
+          "url": "https://api.kexp.org/v2/shows/68498/",
+          "start_time": "2026-12-05T01:00:17-08:00",
+          "end_time": "2026-12-05T03:02:58-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:7Fqg7ACEEzSK119y9q8mN6",
+          "spotify:track:4AWkOxMtJmBNutOyTA51VG",
+          "spotify:track:7gToDu4o1qla7SZPF270jR",
+          "spotify:track:6hZlvOrSSquPmmPK51Ju29",
+          "spotify:track:4vXl1GRKrJWcftfNapbO8t",
+          "spotify:track:4ZY4oGQmro2iCkGLI96TYp",
+          "spotify:track:042szCKsqPFc0bQhJwphPY",
+          "spotify:track:0NNX5leXi5vdM4qJfu8HdQ",
+          "spotify:track:7cHBJNPu8RT8w7CUBfvBdq",
+          "spotify:track:67BZyeZ2cosOJa7h7Y0s8u",
+          "spotify:track:1vrwSi7FuHfauXGoD9AAVN",
+          "spotify:track:4P8j4U3zxT7kA36ikbfQnq",
+          "spotify:track:5meWcMsZW5ITzDpVKvf1HD",
+          "spotify:track:6q6AtoCTM7i0SWgP6c8UKu",
+          "spotify:track:39GbTFgCHLgkn10iTb6g66",
+          "spotify:track:40I0erV5caofECjjUhQM6k",
+          "spotify:track:1rlZwUW8e6HjLWnMr29FLq",
+          "spotify:track:2GIgBM5AQFz5bhU2WD9BPf",
+          "spotify:track:5cLcCFkP9t9r9E8VG5tkhi",
+          "spotify:track:4Iic05l8lm8BOhjxBPZu66",
+          "spotify:track:1ZTFcywHkSpbQQT9uKBL5t",
+          "spotify:track:1H7eGn1igQyRSzKFyfNa76",
+          "spotify:track:7cusjDG0BuYowOY8ZRX9ij",
+          "spotify:track:3tTY6blVQbF6R9bzvQu9en",
+          "spotify:track:1YzklEUTy4PmeGZeV3YFSK",
+          "spotify:track:2aEHdmQ3sTKjNidCExKPtT"
+        ],
+        "listing": {
+          "name": "KEXP - Mechanical Breakdown - 2026-12-05",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
