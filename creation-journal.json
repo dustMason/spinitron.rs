@@ -56493,7 +56493,7 @@
           "start_time": "2026-12-01T13:01:25-08:00",
           "end_time": "2026-12-01T16:02:46-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3UYM3HdTFPGi4UJOtqvUPX",
         "desired_uris": [
@@ -56537,8 +56537,102 @@
           "spotify:track:7uB9OS6cimepO37Pqf8Nzs"
         ],
         "listing": {
+          "broadcast_end": "2026-12-01T16:02:46-08:00",
+          "broadcast_start": "2026-12-01T13:01:25-08:00",
+          "imported_at": "2026-12-07T18:32:02.407394387+00:00",
+          "last_updated": "2026-12-07 18:32 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Fine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9726801e71a6899eb01bfac",
+              "name": "Goodbye brain"
+            },
+            {
+              "artists": [
+                "The Jesus and Mary Chain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396b9ca333a3f4db20b95d963",
+              "name": "Perfume"
+            },
+            {
+              "artists": [
+                "King Midas Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731dd5b2560e9170143335010d",
+              "name": "Meltdown"
+            },
+            {
+              "artists": [
+                "Massive Attack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730419e9dd4a91cd0b6f7c9425",
+              "name": "Karmacoma"
+            },
+            {
+              "artists": [
+                "Bad Brains"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e96f71f07a181b5f740acfca",
+              "name": "Stay Close to Me"
+            },
+            {
+              "artists": [
+                "Fugazi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f18ce5dc5f6b0843d3acb3a1",
+              "name": "Waiting Room"
+            },
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90986196d15b366f05a844",
+              "name": "The Same Old Place"
+            },
+            {
+              "artists": [
+                "Belle and Sebastian"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324d963f06793c3cdcb12c290",
+              "name": "Perfect Couples"
+            },
+            {
+              "artists": [
+                "Shabazz Palaces"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eeeeb22c9e71adc45bc6bd9",
+              "name": "Jheri Curl Jump"
+            },
+            {
+              "artists": [
+                "Erykah Badu",
+                "The Alchemist"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309f94e5a4dce3beb3c27c4f1",
+              "name": "Love Me Not"
+            },
+            {
+              "artists": [
+                "Tierra Whack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e48abf1eeb5487ee399e455",
+              "name": "WAX PAPER"
+            },
+            {
+              "artists": [
+                "SALIMATA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325eb334d586a7078a1fbffeb",
+              "name": "it's like dat"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68468/",
+          "station": "KEXP",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/3UYM3HdTFPGi4UJOtqvUPX"
         }
       },
       "needs_reconciliation": false
