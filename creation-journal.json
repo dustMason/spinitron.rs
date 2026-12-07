@@ -59818,7 +59818,7 @@
           "start_time": "2026-12-04T07:03:08-08:00",
           "end_time": "2026-12-04T10:02:07-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6X9fsqsGFn0wGqwfa1wcB6",
         "desired_uris": [
@@ -59858,8 +59858,101 @@
           "spotify:track:2YPP52aPZiFUxTmbQTUiR6"
         ],
         "listing": {
+          "broadcast_end": "2026-12-04T10:02:07-08:00",
+          "broadcast_start": "2026-12-04T07:03:08-08:00",
+          "imported_at": "2026-12-07T18:47:43.656134113+00:00",
+          "last_updated": "2026-12-07 18:47 UTC",
           "name": "KEXP - The Morning Show - 2026-12-04",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Interpol"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358e444706a30b99f8d5fd8c9",
+              "name": "Pioneer To The Falls"
+            },
+            {
+              "artists": [
+                "Jawbox"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4d57ac1e1d492eaa2daaf25",
+              "name": "Savory"
+            },
+            {
+              "artists": [
+                "Asobi Seksu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd6cbd81eb61c0e037167bdf",
+              "name": "Strawberries"
+            },
+            {
+              "artists": [
+                "hazy waters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a92756dda49ab26c21c408bc",
+              "name": "are you there"
+            },
+            {
+              "artists": [
+                "Nabihah Iqbal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f7bc1c9543f011ad82a661b",
+              "name": "Heaven Can Wait"
+            },
+            {
+              "artists": [
+                "Vince Staples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f0258c0a34f6a5b6c4d992c",
+              "name": "Only In America"
+            },
+            {
+              "artists": [
+                "Tunde Adebimpe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e57d5895cb0d081b5db8a7bb",
+              "name": "People"
+            },
+            {
+              "artists": [
+                "Francis of Delirium"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273978ddc98145b2d3c5ac640d3",
+              "name": "Little Black Dress"
+            },
+            {
+              "artists": [
+                "Gen and the Degenerates"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391178e7e9322f5afcf3b369f",
+              "name": "Hotter On The Internet"
+            },
+            {
+              "artists": [
+                "Jack White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e0e873e5b2878a26796cbdd",
+              "name": "That's How I'm Feeling"
+            },
+            {
+              "artists": [
+                "GWEN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300bb47ec23f5cf792e7648bc",
+              "name": "POP!"
+            },
+            {
+              "artists": [
+                "Placebo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324db8967084faee797326f78",
+              "name": "Pure Morning - Radio Edit"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68492/",
+          "station": "KEXP",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/6X9fsqsGFn0wGqwfa1wcB6"
         }
       },
       "needs_reconciliation": false
