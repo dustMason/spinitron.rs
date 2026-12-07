@@ -53514,7 +53514,7 @@
           "start_time": "2026-12-06T15:00:00-0800",
           "end_time": "2026-12-06T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2zwXatraJL1UCLLHUqyT1O",
         "desired_uris": [
@@ -53575,8 +53575,101 @@
           "30": "QM6P42676035"
         },
         "listing": {
+          "broadcast_end": "2026-12-06T18:00:00-0800",
+          "broadcast_start": "2026-12-06T15:00:00-0800",
+          "imported_at": "2026-12-07T18:18:21.587997662+00:00",
+          "last_updated": "2026-12-07 18:18 UTC",
           "name": "KALX - FREEFORM - 2026-12-06 3:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Deux"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273796e1aa271dbbed7fa539982",
+              "name": "Game And Performance"
+            },
+            {
+              "artists": [
+                "Silver Convention"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae3a576849a108021c7ef9a6",
+              "name": "No No Joe"
+            },
+            {
+              "artists": [
+                "Renaldo Domino"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739833c205e8002fe3f2f28cff",
+              "name": "Nevermore"
+            },
+            {
+              "artists": [
+                "Alwin Nikolais"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd2e0dacfa202136fcd80a2b",
+              "name": "MECHANICAL ORGAN: Dance 2"
+            },
+            {
+              "artists": [
+                "Sisters of Mercy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325a0bf458b6b880eafef419f",
+              "name": "Long Train (1984)"
+            },
+            {
+              "artists": [
+                "Sevil & Ayla"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304a1fb9768370cd3b9c75db8",
+              "name": "Bebek"
+            },
+            {
+              "artists": [
+                "Xasthur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d3fcfc98e404bad8c012c4e",
+              "name": "Death Can Heal"
+            },
+            {
+              "artists": [
+                "Shit Coffins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301cf50be8adfee7493fe858c",
+              "name": "Curated Life"
+            },
+            {
+              "artists": [
+                "Station Model Violence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732f79e3ce2c77c90db574b185",
+              "name": "Heat - Single Version"
+            },
+            {
+              "artists": [
+                "Severed Heads"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273062fbd70450074ad4df95f83",
+              "name": "Elephant Decibels"
+            },
+            {
+              "artists": [
+                "Non Plus Temps"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731231dfe75a101bbc0125649c",
+              "name": "Specks"
+            },
+            {
+              "artists": [
+                "Blurt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f065572b0755c8d47f54ed2c",
+              "name": "Poppycock"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23457103/FREEFORM",
+          "station": "KALX",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/2zwXatraJL1UCLLHUqyT1O"
         }
       },
       "needs_reconciliation": false
