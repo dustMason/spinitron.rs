@@ -92199,7 +92199,7 @@
           "start_time": "2026-12-07T05:00:00-0800",
           "end_time": "2026-12-07T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7D0tl8now6OOPSOjuXwUho",
         "desired_uris": [
@@ -92332,8 +92332,101 @@
           "63": "QMGXA1601946"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T09:00:00-0800",
+          "broadcast_start": "2026-12-07T05:00:00-0800",
+          "imported_at": "2026-12-07T18:14:50.517799352+00:00",
+          "last_updated": "2026-12-07 18:14 UTC",
           "name": "KPOO - Record Shop Oldies - Variety Oldies - 2026-12-07",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Peppermint Harris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8b18afa5ca489646af41201",
+              "name": "She's My Baby"
+            },
+            {
+              "artists": [
+                "Louis Armstrong"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a11c39d4d29e2aa2917a6300",
+              "name": "Blueberry Hill"
+            },
+            {
+              "artists": [
+                "John Fred and The Playboys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b84255045cf49819999684c8",
+              "name": "Shirley"
+            },
+            {
+              "artists": [
+                "The Du Droppers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b685dc634fa0bbf6eada91b1",
+              "name": "I Wanna Know"
+            },
+            {
+              "artists": [
+                "The Shirelles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca8fc7381eb9640c00dccdb9",
+              "name": "Dedicated To The One I Love"
+            },
+            {
+              "artists": [
+                "Dinah Washington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326a079f57aaf5bbf8e23e17a",
+              "name": "I Cried For You"
+            },
+            {
+              "artists": [
+                "Smokey Robinson & The Miracles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfaf3482e36bab631fdc45f5",
+              "name": "Christmas Everyday"
+            },
+            {
+              "artists": [
+                "Chad & Jeremy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735225ef7de363ce2851d71b34",
+              "name": "A Summer Song"
+            },
+            {
+              "artists": [
+                "The Shangri-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389c6b3bdbe1e96c447b9f3be",
+              "name": "Leader Of The Pack - Single Version"
+            },
+            {
+              "artists": [
+                "Sammy Davis Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317ba11934b81e33c593e2804",
+              "name": "Mr. Bojangles - Live"
+            },
+            {
+              "artists": [
+                "The Cuff Links"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fea5f5bda16833a5dd7088b9",
+              "name": "Guided Missiles"
+            },
+            {
+              "artists": [
+                "The Keynotes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d8974c8b7e0a290b857de94",
+              "name": "A Star"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23460065/Record-Shop-Oldies-Variety-Oldies",
+          "station": "KPOO",
+          "track_count": 63,
+          "url": "https://open.spotify.com/playlist/7D0tl8now6OOPSOjuXwUho"
         }
       },
       "needs_reconciliation": false
