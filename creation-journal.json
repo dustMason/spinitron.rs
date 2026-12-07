@@ -62501,7 +62501,7 @@
           "start_time": "2026-12-06T08:58:22-08:00",
           "end_time": "2026-12-06T12:00:35-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4Ir9ICGa6R09x05bWzKooB",
         "desired_uris": [
@@ -62547,8 +62547,103 @@
           "spotify:track:3kGEzVNvgUCaHS1QiAHxXs"
         ],
         "listing": {
+          "broadcast_end": "2026-12-06T12:00:35-08:00",
+          "broadcast_start": "2026-12-06T08:58:22-08:00",
+          "imported_at": "2026-12-07T19:00:40.730337950+00:00",
+          "last_updated": "2026-12-07 19:00 UTC",
           "name": "KEXP - The Roadhouse - 2026-12-06",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "ROY"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2859ca220c4bd3ef876646a",
+              "name": "Cold Water In My Tea"
+            },
+            {
+              "artists": [
+                "Spencer Cullum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273611fefda632a64edb053bc68",
+              "name": "Rowan Tree"
+            },
+            {
+              "artists": [
+                "The Bures Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aef629e4b7f4a0e9dc1a8242",
+              "name": "High Tide"
+            },
+            {
+              "artists": [
+                "Pokey LaFarge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273afacf8f317e416069f6850f1",
+              "name": "Stick Together"
+            },
+            {
+              "artists": [
+                "Connor Jay Liess"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa97dcf7e2ac1533107d2314",
+              "name": "I'll Write a Letter"
+            },
+            {
+              "artists": [
+                "Spencer Cullum",
+                "Hollow Hand",
+                "Erin Rae"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fd19dcf26fe3d3c3057fcc4",
+              "name": "Red Paper Chains"
+            },
+            {
+              "artists": [
+                "Widowspeak"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec4a0035f59e7554233df65e",
+              "name": "If You Change"
+            },
+            {
+              "artists": [
+                "The Cat's Miaow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27387dc5c7a58db2b5154848562",
+              "name": "Journey's End"
+            },
+            {
+              "artists": [
+                "Lael Neale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b559de099ad5c718df236f0",
+              "name": "We Can Go Far Out"
+            },
+            {
+              "artists": [
+                "Mozart Gabriel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273600cd5e896c852453059479b",
+              "name": "Road Drum"
+            },
+            {
+              "artists": [
+                "Big Thief"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a9109a9eea979b562879518",
+              "name": "Los Angeles"
+            },
+            {
+              "artists": [
+                "Blaine Todd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd0bfe10653e43d7b4adc3d5",
+              "name": "Packin Up"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68511/",
+          "station": "KEXP",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/4Ir9ICGa6R09x05bWzKooB"
         }
       },
       "needs_reconciliation": false
