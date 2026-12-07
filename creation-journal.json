@@ -55587,7 +55587,7 @@
           "start_time": "2026-11-30T18:59:48-08:00",
           "end_time": "2026-11-30T22:00:59-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1D4ueoxTo2rPOn52IP4IZ0",
         "desired_uris": [
@@ -55628,8 +55628,102 @@
           "spotify:track:4BpAoeK0xQcYofOLYG62wV"
         ],
         "listing": {
+          "broadcast_end": "2026-11-30T22:00:59-08:00",
+          "broadcast_start": "2026-11-30T18:59:48-08:00",
+          "imported_at": "2026-12-07T18:27:41.918466184+00:00",
+          "last_updated": "2026-12-07 18:27 UTC",
           "name": "KEXP - El Sonido - 2026-11-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Carmen Burguess"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b5a9944d7feb6ac58cedfca",
+              "name": "El Mar"
+            },
+            {
+              "artists": [
+                "Luisa Almaguer",
+                "Nick Zinner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b21bcaf5b8c222ad2e1489e4",
+              "name": "Un espejo"
+            },
+            {
+              "artists": [
+                "Margarita Siempre Viva"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273baa31d005867022cea63b798",
+              "name": "Refugio"
+            },
+            {
+              "artists": [
+                "Prayers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27356069094dac671d9df62d1eb",
+              "name": "Noche de Guerra"
+            },
+            {
+              "artists": [
+                "Malcriada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8ed9e8948f7f395cf4ab3d3",
+              "name": "MIÉNTEME"
+            },
+            {
+              "artists": [
+                "Dark Chisme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369441de351338dad79257594",
+              "name": "Suffer Like Me"
+            },
+            {
+              "artists": [
+                "Girl Ultra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27354e6a5a0a43dc7b283f2ca45",
+              "name": "RRRomeo"
+            },
+            {
+              "artists": [
+                "La 126"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef3f68b3c1dfc9ed94c78fca",
+              "name": "Alguien especial"
+            },
+            {
+              "artists": [
+                "La Paloma"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fa0791e66a1a932e062f1cc",
+              "name": "Sale El Sol"
+            },
+            {
+              "artists": [
+                "Carolina Durante"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e47eff8fe74b683062ac10f8",
+              "name": "Al Cielo, Devil May Cry"
+            },
+            {
+              "artists": [
+                "Aiko el grupo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af19b6ea1c3c9fa1a8194ab0",
+              "name": "césped falso"
+            },
+            {
+              "artists": [
+                "Los Punsetes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273647904219fa3aa39b445e59f",
+              "name": "ESTÁN LAS TUMBAS LLENAS"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68462/",
+          "station": "KEXP",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/1D4ueoxTo2rPOn52IP4IZ0"
         }
       },
       "needs_reconciliation": false
