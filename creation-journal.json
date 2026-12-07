@@ -62970,7 +62970,7 @@
           "start_time": "2026-12-06T18:00:04-08:00",
           "end_time": "2026-12-06T21:01:30-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "05OWvVLolhyxqXEPxmEBXg",
         "desired_uris": [
@@ -63012,8 +63012,107 @@
           "spotify:track:3dY5LWWS0gqGPB81JY2fRh"
         ],
         "listing": {
+          "broadcast_end": "2026-12-06T21:01:30-08:00",
+          "broadcast_start": "2026-12-06T18:00:04-08:00",
+          "imported_at": "2026-12-07T19:02:49.920380692+00:00",
+          "last_updated": "2026-12-07 19:02 UTC",
           "name": "KEXP - Sunday Soul - 2026-12-06",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "MFSB"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273637b7cbb77ad02171457dbff",
+              "name": "Love Is the Message"
+            },
+            {
+              "artists": [
+                "Ike & Tina Turner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6e2c9e8bb9de748198cef20",
+              "name": "Walk With Me (I Need You Lord To Be My Friend)"
+            },
+            {
+              "artists": [
+                "Andrae Crouch & The Disciples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d990f5a3e5c482b8d7af1dee",
+              "name": "Soon And Very Soon"
+            },
+            {
+              "artists": [
+                "Take 6"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d6a4cd772a027ff37bc2331",
+              "name": "Come Unto Me"
+            },
+            {
+              "artists": [
+                "Jabneel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27366e3fa7bd840bdd28933fd77",
+              "name": "I Believe Lord"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b1804895a3ce499c4212bca",
+              "name": "In Time"
+            },
+            {
+              "artists": [
+                "Teddy Pendergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7adee46c3fd7c385edb30cf",
+              "name": "You're My Choice Tonight (Choose Me)"
+            },
+            {
+              "artists": [
+                "CHIC"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a91eb5177590f00b0ebef1ca",
+              "name": "Open Up"
+            },
+            {
+              "artists": [
+                "Mariah Carey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce054b531bc886e762dc5d90",
+              "name": "Make It Happen"
+            },
+            {
+              "artists": [
+                "Atlantic Starr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d294b5333c6907287c10e647",
+              "name": "Touch A Four Leaf Clover"
+            },
+            {
+              "artists": [
+                "Toi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273459b77fad0237e7cc4e5da49",
+              "name": "Everytime"
+            },
+            {
+              "artists": [
+                "Terrace Martin",
+                "Robert Glasper",
+                "9th Wonder",
+                "Kamasi Washington",
+                "Dinner Party",
+                "Tarriona 'Tank' Ball",
+                "Phoelix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273448f76ef5c377b531cdec9d8",
+              "name": "From My Heart And My Soul (feat. Tarriona Tank Ball & Phoelix)"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68514/",
+          "station": "KEXP",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/05OWvVLolhyxqXEPxmEBXg"
         }
       },
       "needs_reconciliation": false
