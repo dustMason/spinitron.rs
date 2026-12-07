@@ -60269,7 +60269,7 @@
           "start_time": "2026-12-04T16:02:20-08:00",
           "end_time": "2026-12-04T19:00:02-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3cqI9wdPPJZcZqCwkezxED",
         "desired_uris": [
@@ -60309,8 +60309,102 @@
           "spotify:track:7utN3Kyukx1irFCajPrrjC"
         ],
         "listing": {
+          "broadcast_end": "2026-12-04T19:00:02-08:00",
+          "broadcast_start": "2026-12-04T16:02:20-08:00",
+          "imported_at": "2026-12-07T18:49:50.612941148+00:00",
+          "last_updated": "2026-12-07 18:49 UTC",
           "name": "KEXP - Drive Time - 2026-12-04",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Blackwater Holylight"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ae15664d8f47e24fc1639de",
+              "name": "Heavy, Why?"
+            },
+            {
+              "artists": [
+                "The Jesus and Mary Chain",
+                "Shane MacGowan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318a189fe4d34dd7cb401f042",
+              "name": "I'll Be Your Handbag"
+            },
+            {
+              "artists": [
+                "Friedberg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317f5fa287dc4e2ac4b0219ed",
+              "name": "Goodwife"
+            },
+            {
+              "artists": [
+                "The Human League"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735579d8a505c727349a203074",
+              "name": "Don't You Want Me"
+            },
+            {
+              "artists": [
+                "Robyn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395462e3fa8aca9db0fdd8c19",
+              "name": "Talk To Me"
+            },
+            {
+              "artists": [
+                "Warpaint"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfc10046fcc0913e6eb13b08",
+              "name": "New Song"
+            },
+            {
+              "artists": [
+                "Bazaazal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273308e1d433455ec214f8acfef",
+              "name": "Hercules Child"
+            },
+            {
+              "artists": [
+                "Sampa the Great"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319c8cdb7769bbfd66587f26f",
+              "name": "Location"
+            },
+            {
+              "artists": [
+                "Goat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273158177a1a96d47c04897aab8",
+              "name": "Fill My Mouth"
+            },
+            {
+              "artists": [
+                "Justice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314a99b6cf89499f1c4ca200c",
+              "name": "Genesis x Phantom (WWW)"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "Omen Globe"
+            },
+            {
+              "artists": [
+                "Automatic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305caa622dbfc1f44bf8d7455",
+              "name": "Country Song"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68495/",
+          "station": "KEXP",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/3cqI9wdPPJZcZqCwkezxED"
         }
       },
       "needs_reconciliation": false
