@@ -62054,6 +62054,43 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68508": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68508,
+          "title": "Seek & Destroy",
+          "url": "https://api.kexp.org/v2/shows/68508/",
+          "start_time": "2026-12-06T00:00:00-08:00",
+          "end_time": "2026-12-06T02:02:00-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:10eyeJsKDh26SKEBvSfuBG",
+          "spotify:track:47RtPN1CBlD6LkKDBNkgSa",
+          "spotify:track:5un3ht5gi3e1zGUrtMjS2c",
+          "spotify:track:4PlL7qLHEiHeuH1ZsgKoG8",
+          "spotify:track:3O5YqPMqStilr6UeHQcnaz",
+          "spotify:track:09hvc3yqvnT1YaBPtVxhh5",
+          "spotify:track:75t3tMgEvaXDHhvRlTUSl7",
+          "spotify:track:2fP6Z1TrzNueFQAt96jHKv",
+          "spotify:track:34fjO1lUFsaMfQeECooOoU",
+          "spotify:track:5EPNACCsz2hkNex8NWp3gc",
+          "spotify:track:3ZXiFoZHrGFrjxzgzKsJmA",
+          "spotify:track:2oyacPMFsUKukbxb2YU0GD",
+          "spotify:track:75FA2W7QsmlJ1bgqPk10Np",
+          "spotify:track:1BMmkEMdvf1m1m6yQ6s9U7",
+          "spotify:track:6LiTFNWOaAgP5f6UNvhZUC",
+          "spotify:track:7GBOmTV3eb5NY4YFBWQGML"
+        ],
+        "listing": {
+          "name": "KEXP - Seek & Destroy - 2026-12-06",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
