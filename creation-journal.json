@@ -57558,7 +57558,7 @@
           "start_time": "2026-12-02T10:00:01-08:00",
           "end_time": "2026-12-02T12:59:15-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "019SQ8yxF6QmNfHvH4MCUP",
         "desired_uris": [
@@ -57604,8 +57604,101 @@
           "spotify:track:4Zmb0Rz1kKDdmT4rXTBiBt"
         ],
         "listing": {
+          "broadcast_end": "2026-12-02T12:59:15-08:00",
+          "broadcast_start": "2026-12-02T10:00:01-08:00",
+          "imported_at": "2026-12-07T18:37:01.414461929+00:00",
+          "last_updated": "2026-12-07 18:37 UTC",
           "name": "KEXP - The Midday Show - 2026-12-02",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Isaac Hayes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c3db7e63a6f392a678635ba",
+              "name": "Hyperbolicsyllabicsesquedalymistic"
+            },
+            {
+              "artists": [
+                "The Neville Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273195965997cc0bc0d5b981eae",
+              "name": "Yellow Moon"
+            },
+            {
+              "artists": [
+                "Widespread Panic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fd7b99964a4a907ed7d83a9",
+              "name": "Pleas"
+            },
+            {
+              "artists": [
+                "Greg Freeman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a900283332c7e44e8959ece3",
+              "name": "Hail Mary"
+            },
+            {
+              "artists": [
+                "Party Dozen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334671880be8a3e299d95d2f4",
+              "name": "Mad Rooter"
+            },
+            {
+              "artists": [
+                "Dinosaur Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d0440608c09e550faea0ef90",
+              "name": "Little Fury Things"
+            },
+            {
+              "artists": [
+                "Death Cab for Cutie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273112e9569016043f023fe7726",
+              "name": "Pictures In an Exhibition"
+            },
+            {
+              "artists": [
+                "Star's Revenge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c2d36f46be16dcd3dc22d52",
+              "name": "Clean"
+            },
+            {
+              "artists": [
+                "This Is Lorelei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c456875e0df6d8195f4b5545",
+              "name": "Hey Sarah Is It Gonna Rain Forever"
+            },
+            {
+              "artists": [
+                "Bodywash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd9d72ef164b9266d1b37d3b",
+              "name": "Bliss"
+            },
+            {
+              "artists": [
+                "Mother Soki"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273862198f753b6fcab5a232f63",
+              "name": "Mussel"
+            },
+            {
+              "artists": [
+                "Hannah Lew"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739bf345fe8e0947765571e8fa",
+              "name": "Move In Silence"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68475/",
+          "station": "KEXP",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/019SQ8yxF6QmNfHvH4MCUP"
         }
       },
       "needs_reconciliation": false
