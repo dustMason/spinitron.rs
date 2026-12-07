@@ -472,6 +472,37 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23041242": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23041242,
+          "title": "Yo! KALX Raps",
+          "url": "https://spinitron.com/KALX/pl/23041242/Yo-KALX-Raps",
+          "start_time": "2026-12-07T00:00:00-0800",
+          "end_time": "2026-12-07T01:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:50sh9Q0yBzT4jJPLjcw4d5",
+          "spotify:track:1zeERJJhiMN3rPz3mwjMBF",
+          "spotify:track:3JX8r2ZjIEJNsNIZJBz6Nl",
+          "spotify:track:7MutC4cbFgC5bbpD42947v",
+          "spotify:track:5HBc1VOi4e7nRK4MTGUGHj",
+          "spotify:track:0OR4AV4QKSvTkERQ8ayixx"
+        ],
+        "source_isrcs": {
+          "1": "QMZ961123095",
+          "4": "USXQS1618719"
+        },
+        "listing": {
+          "name": "KALX - Yo! KALX Raps - 2026-12-07",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KALX:23043221": {
       "entry": {
         "station": "KALX",
