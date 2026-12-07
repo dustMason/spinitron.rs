@@ -54697,7 +54697,7 @@
           "start_time": "2026-11-30T03:00:01-08:00",
           "end_time": "2026-11-30T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2mZtXvqdri1jPxDuBCyweH",
         "desired_uris": [
@@ -54725,8 +54725,104 @@
           "spotify:track:3MWToltSqef5lgDt0pO16p"
         ],
         "listing": {
+          "broadcast_end": "2026-11-30T05:00:00-08:00",
+          "broadcast_start": "2026-11-30T03:00:01-08:00",
+          "imported_at": "2026-12-07T18:23:23.371973440+00:00",
+          "last_updated": "2026-12-07 18:23 UTC",
           "name": "KEXP - Variety Mix - 2026-11-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Laurence Pike"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384578229b6f3d2799cafdf0d",
+              "name": "Guardians of Memory"
+            },
+            {
+              "artists": [
+                "Jeremiah Chiu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337baadc9ae36e14b953e09b3",
+              "name": "Non-narrative"
+            },
+            {
+              "artists": [
+                "Marla Kether",
+                "Sofia Grant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd8bba7dbca1d375c2d7eaaa",
+              "name": "Reverse"
+            },
+            {
+              "artists": [
+                "St. Panther"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d47d415ff1969fb770835e0b",
+              "name": "OUT ON THE CORNER"
+            },
+            {
+              "artists": [
+                "Atlas Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350883e12ee4cafcaa63bd2a1",
+              "name": "This Property Is Condemned"
+            },
+            {
+              "artists": [
+                "The Field Mice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fad1c4b023d2c517b94e7bb8",
+              "name": "Couldn't Feel Safer"
+            },
+            {
+              "artists": [
+                "Heavenly",
+                "Calvin Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734089a2e81820c287d2e1c366",
+              "name": "C Is The Heavenly Option"
+            },
+            {
+              "artists": [
+                "Wishy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273654e48d684f793d62201e0ef",
+              "name": "Party World"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "Touch the Perfect Speed"
+            },
+            {
+              "artists": [
+                "Plixid",
+                "Maria Minerva"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9d2e9ab806378bc83f60fd2",
+              "name": "Lifestyle - Maria Minerva Remix"
+            },
+            {
+              "artists": [
+                "Jean-Michel Jarre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b7ea8113377e3271b32febe82d",
+              "name": "Zoolook"
+            },
+            {
+              "artists": [
+                "Wallace"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381de5c2bfc184f560621332a",
+              "name": "I Need to Freak"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68456/",
+          "station": "KEXP",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/2mZtXvqdri1jPxDuBCyweH"
         }
       },
       "needs_reconciliation": false
