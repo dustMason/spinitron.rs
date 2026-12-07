@@ -59967,7 +59967,7 @@
           "start_time": "2026-12-04T10:02:07-08:00",
           "end_time": "2026-12-04T13:07:15-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7ESs75HELb83xIrJPrs8dO",
         "desired_uris": [
@@ -60010,8 +60010,102 @@
           "spotify:track:3f3HHRPF5vAo90GwdpDMaQ"
         ],
         "listing": {
+          "broadcast_end": "2026-12-04T13:07:15-08:00",
+          "broadcast_start": "2026-12-04T10:02:07-08:00",
+          "imported_at": "2026-12-07T18:48:25.797161490+00:00",
+          "last_updated": "2026-12-07 18:48 UTC",
           "name": "KEXP - The Midday Show - 2026-12-04",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "New Radicals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfdedd4553b40bbaab342dae",
+              "name": "You Get What You Give"
+            },
+            {
+              "artists": [
+                "Crate"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317d8233ef7f280a450bd5768",
+              "name": "Over Before The Start"
+            },
+            {
+              "artists": [
+                "Ride"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b7875681fe7ad9a0ca8ddc8cad",
+              "name": "Taste"
+            },
+            {
+              "artists": [
+                "The Jesus and Mary Chain",
+                "Shane MacGowan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318a189fe4d34dd7cb401f042",
+              "name": "I'll Be Your Handbag"
+            },
+            {
+              "artists": [
+                "Adorable"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b7ad090a2bd8477d46f9a00831",
+              "name": "Homeboy"
+            },
+            {
+              "artists": [
+                "hazy waters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a92756dda49ab26c21c408bc",
+              "name": "are you there"
+            },
+            {
+              "artists": [
+                "Wishy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273654e48d684f793d62201e0ef",
+              "name": "All The Rage"
+            },
+            {
+              "artists": [
+                "Fever Ray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b9515e7293b08af5cb7138b",
+              "name": "I'm Not Done - Therapy Session"
+            },
+            {
+              "artists": [
+                "Dark Chisme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9e19e135c1891b918b5b1c5",
+              "name": "Raw"
+            },
+            {
+              "artists": [
+                "Friedberg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317f5fa287dc4e2ac4b0219ed",
+              "name": "Goodwife"
+            },
+            {
+              "artists": [
+                "L'Eclair"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316f2db3bc2538bcd79f264d3",
+              "name": "Slick"
+            },
+            {
+              "artists": [
+                "Electronic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bacf6b7f430c9b31a84e7efb",
+              "name": "Getting Away with It"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68493/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/7ESs75HELb83xIrJPrs8dO"
         }
       },
       "needs_reconciliation": false
