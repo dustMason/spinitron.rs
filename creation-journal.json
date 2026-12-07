@@ -58008,7 +58008,7 @@
           "start_time": "2026-12-02T19:00:15-08:00",
           "end_time": "2026-12-02T22:00:01-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "16udnoK7NaDKIYv3yvmuCW",
         "desired_uris": [
@@ -58046,8 +58046,104 @@
           "spotify:track:4CYIKKAhWxXlaUe2YOZYLZ"
         ],
         "listing": {
+          "broadcast_end": "2026-12-02T22:00:01-08:00",
+          "broadcast_start": "2026-12-02T19:00:15-08:00",
+          "imported_at": "2026-12-07T18:39:08.233879054+00:00",
+          "last_updated": "2026-12-07 18:39 UTC",
           "name": "KEXP - Astral Plane - 2026-12-02",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Ten Years After"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734aa7956a8d5742ac762699b2",
+              "name": "I'd Love to Change the World - 2004 Remaster"
+            },
+            {
+              "artists": [
+                "Dead Meadow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397f63eff9e8c25737f645cf4",
+              "name": "Nobody Home"
+            },
+            {
+              "artists": [
+                "Elephant Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e666a8096e3ce5d3e97c37cd",
+              "name": "Christmas Time (Is Here Again)"
+            },
+            {
+              "artists": [
+                "Dean & Britta",
+                "Sonic Boom",
+                "Dean Wareham",
+                "Britta Phillips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5e495832ca30fee5f654876",
+              "name": "Christmas Can't Be Far Away"
+            },
+            {
+              "artists": [
+                "Rotary Connection"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8c9f7e3f40afdf0f4e82520",
+              "name": "Last Call For Peace"
+            },
+            {
+              "artists": [
+                "Young Senators"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c07621a8f86d9cd6135766a",
+              "name": "Ringing Bells (Sweet Music), Pt. 1"
+            },
+            {
+              "artists": [
+                "L'Eclair"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316f2db3bc2538bcd79f264d3",
+              "name": "Slick"
+            },
+            {
+              "artists": [
+                "Mirager"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d710bdbb73137a8baac8a30",
+              "name": "Karmic Disco"
+            },
+            {
+              "artists": [
+                "Mildlife"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273876466abf00738cd4fc670b4",
+              "name": "Musica"
+            },
+            {
+              "artists": [
+                "Temples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d227aac8a805c0afcfaa807f",
+              "name": "Revelations"
+            },
+            {
+              "artists": [
+                "Le Bien"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b906fedc9cf07c1abfcd11b9",
+              "name": "Lucy"
+            },
+            {
+              "artists": [
+                "Goblyns"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b90655af2053c04402065e63",
+              "name": "Last Time"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68478/",
+          "station": "KEXP",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/16udnoK7NaDKIYv3yvmuCW"
         }
       },
       "needs_reconciliation": false
