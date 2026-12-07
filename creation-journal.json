@@ -52980,7 +52980,7 @@
           "start_time": "2026-12-06T08:00:00-0800",
           "end_time": "2026-12-06T10:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3EzgRyfsl6lMIQhFvnORHY",
         "desired_uris": [
@@ -53039,8 +53039,102 @@
           "26": "USMC17447196"
         },
         "listing": {
+          "broadcast_end": "2026-12-06T10:00:00-0800",
+          "broadcast_start": "2026-12-06T08:00:00-0800",
+          "imported_at": "2026-12-07T18:16:14.615874761+00:00",
+          "last_updated": "2026-12-07 18:16 UTC",
           "name": "KALX - FREEFORM - 2026-12-06 8:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "American Football",
+                "Elizabeth Powell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731389f62f86777759eed1ab6e",
+              "name": "Every Wave To Ever Rise (feat. Elizabeth Powell)"
+            },
+            {
+              "artists": [
+                "Kristin Hersh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739393ff5495048605ce1daee6",
+              "name": "Sundial"
+            },
+            {
+              "artists": [
+                "Glass Animals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a293e6787c6d200c5077cd0",
+              "name": "Gooey"
+            },
+            {
+              "artists": [
+                "Some Velvet Sidewalk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d81ab10310b03aa1c7a075f",
+              "name": "Is Damaged"
+            },
+            {
+              "artists": [
+                "\"Weird Al\" Yankovic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c696470ebbe79c63bd4cdf2",
+              "name": "My Bologna"
+            },
+            {
+              "artists": [
+                "Solomon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b7205d4caeabf8667800d17",
+              "name": "Batteries & Glue"
+            },
+            {
+              "artists": [
+                "Sairie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ce458fc01e74ca856016c52",
+              "name": "How Many"
+            },
+            {
+              "artists": [
+                "Young the Giant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d1a1b0e0f3e0fc586393092",
+              "name": "Mind Over Matter"
+            },
+            {
+              "artists": [
+                "Cream"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273389b913c29b0d8ad0590d776",
+              "name": "White Room"
+            },
+            {
+              "artists": [
+                "beabadoobee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d9a2e7835a178df7b0153aa",
+              "name": "Ever Seen"
+            },
+            {
+              "artists": [
+                "colonel macabre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273246017529a392806d2f8889c",
+              "name": "desolation"
+            },
+            {
+              "artists": [
+                "Shocking Blue"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314644d2d7cf2d09bf288ffee",
+              "name": "Venus"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23455581/FREEFORM",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/3EzgRyfsl6lMIQhFvnORHY"
         }
       },
       "needs_reconciliation": false
