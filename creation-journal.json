@@ -57703,6 +57703,51 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68476": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68476,
+          "title": "The Afternoon Show",
+          "url": "https://api.kexp.org/v2/shows/68476/",
+          "start_time": "2026-12-02T12:59:15-08:00",
+          "end_time": "2026-12-02T16:00:31-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:4JtyhaCvPL7fSXuUoQ1Xsj",
+          "spotify:track:64evVMjyow5mvSOtqNGUZY",
+          "spotify:track:1eugtjh2AqFhgzKwqR7O3x",
+          "spotify:track:27xtjuG7lwL08AT80Mw9LH",
+          "spotify:track:3k1AqWTCWkBWGd1PiMHHjL",
+          "spotify:track:5KqINh56tApMe4LDMfLwOp",
+          "spotify:track:2d1v6DGRnHWiA2NIUuABKV",
+          "spotify:track:0IhZeb2CoLpcIz7OgHUf31",
+          "spotify:track:5HYi4Ksou6qOAYjGsRQcS5",
+          "spotify:track:3fD3M2Nkc7gs2vvVBsYlpf",
+          "spotify:track:4xrQ29P2yORMALjUiFo6uE",
+          "spotify:track:2X6jpNSo0uemm74zlITBIl",
+          "spotify:track:1RTnm3X7m7ugfVYIDIlAho",
+          "spotify:track:6KN5Y3QsyMBaRHLGwGSEfi",
+          "spotify:track:1cbEdomUDwbBWt9dSrHsQF",
+          "spotify:track:0yjQIehlyo8bm8U8RcbVUm",
+          "spotify:track:7dB5lbgGtFjHSrygWhm4f5",
+          "spotify:track:3Dr84xcQwCHsMQhwKgwrbc",
+          "spotify:track:1cilqkUNVny7cD9jzp5SU0",
+          "spotify:track:2Gfml1UE7lalYUaduGlM8y",
+          "spotify:track:0nHON7MMhQjMT9votPLUvz",
+          "spotify:track:6dRyrDagxNICHXKXoKd8RQ",
+          "spotify:track:7bAHiMaNxOXkjCAu26ATtT",
+          "spotify:track:04YzvZecdZKjBPdxuGzKec"
+        ],
+        "listing": {
+          "name": "KEXP - The Afternoon Show - 2026-12-02",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
