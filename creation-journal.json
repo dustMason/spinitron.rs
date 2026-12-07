@@ -61741,7 +61741,7 @@
           "start_time": "2026-12-05T18:00:12-08:00",
           "end_time": "2026-12-05T21:00:04-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3idKsoybo56wlm0UfK6f1q",
         "desired_uris": [
@@ -61783,8 +61783,103 @@
           "spotify:track:5Au77CKyZnl3WnopMx6QdM"
         ],
         "listing": {
+          "broadcast_end": "2026-12-05T21:00:04-08:00",
+          "broadcast_start": "2026-12-05T18:00:12-08:00",
+          "imported_at": "2026-12-07T18:56:54.976509578+00:00",
+          "last_updated": "2026-12-07 18:56 UTC",
           "name": "KEXP - Audioasis - 2026-12-05",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "XOË"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730fc62f2fc243d29683831cba",
+              "name": "Honey"
+            },
+            {
+              "artists": [
+                "Night Heron"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318d53cf57a0c2644736f2917",
+              "name": "WANNA GO"
+            },
+            {
+              "artists": [
+                "Day Soul Exquisite"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f016b2ad6e3e044e6a847b8c",
+              "name": "Mosaic"
+            },
+            {
+              "artists": [
+                "R E P O S A D O",
+                "Jimmy James",
+                "Alex Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ff529e50f5948c003b75022",
+              "name": "All You Got To Do"
+            },
+            {
+              "artists": [
+                "Midpak"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735122276f2d24bd3a6bc940b9",
+              "name": "Stampede"
+            },
+            {
+              "artists": [
+                "Lucha Luna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273470dc2bb2cd746c03f4468f6",
+              "name": "Ritmo Eterno"
+            },
+            {
+              "artists": [
+                "Polyrhythmics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733603ed5e2a10648fa5db146e",
+              "name": "Yeti, Set, Go"
+            },
+            {
+              "artists": [
+                "Mirager"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d710bdbb73137a8baac8a30",
+              "name": "Karmic Disco"
+            },
+            {
+              "artists": [
+                "Sera Cahoone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378e44e5319ce456beb38afb0",
+              "name": "Say Something"
+            },
+            {
+              "artists": [
+                "Ray Wolff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b0e17b0589d5de6cf02792a",
+              "name": "Blood Money"
+            },
+            {
+              "artists": [
+                "Perfume Genius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf45a5ab83413129001f0052",
+              "name": "My Place - Bonus Track"
+            },
+            {
+              "artists": [
+                "Carissa's Wierd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e24c4e08f50b2a84a53849d",
+              "name": "Necklaces Exploding"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68506/",
+          "station": "KEXP",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/3idKsoybo56wlm0UfK6f1q"
         }
       },
       "needs_reconciliation": false
