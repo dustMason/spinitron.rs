@@ -59059,7 +59059,7 @@
           "start_time": "2026-12-03T16:00:57-08:00",
           "end_time": "2026-12-03T19:01:38-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3rZF08Z2AUl79Vo4udiLZj",
         "desired_uris": [
@@ -59103,8 +59103,105 @@
           "spotify:track:3kKVqFF4pv4EXeQe428zl2"
         ],
         "listing": {
+          "broadcast_end": "2026-12-03T19:01:38-08:00",
+          "broadcast_start": "2026-12-03T16:00:57-08:00",
+          "imported_at": "2026-12-07T18:44:10.245512462+00:00",
+          "last_updated": "2026-12-07 18:44 UTC",
           "name": "KEXP - Drive Time - 2026-12-03",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Massive Attack",
+                "Elizabeth Fraser"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732fcb0a3c7a66e516b11cd26e",
+              "name": "Teardrop"
+            },
+            {
+              "artists": [
+                "Now Always Fades",
+                "Lili Hall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273422ba56edc4b1f24717be66d",
+              "name": "Dummy"
+            },
+            {
+              "artists": [
+                "Mono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c920c0e14e7dba82af97f9e",
+              "name": "Life in Mono"
+            },
+            {
+              "artists": [
+                "Björk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bd598408bc507d070b7ba4c",
+              "name": "Come to Me"
+            },
+            {
+              "artists": [
+                "Garbage",
+                "Nellee Hooper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da79cbc3b29d31b96ee3fc3d",
+              "name": "#1 Crush - Nellee Hooper Mix"
+            },
+            {
+              "artists": [
+                "John Beltran",
+                "Placid Angles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e1a13c83c4ebc9fc49094dd",
+              "name": "Hands of Love"
+            },
+            {
+              "artists": [
+                "UNKLE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef7a0e5fe792c4310fdeed3f",
+              "name": "U.N.K.L.E. Main Title Theme"
+            },
+            {
+              "artists": [
+                "Ed O'Brien"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c408a82f600f91aec07a3c9",
+              "name": "Teachers"
+            },
+            {
+              "artists": [
+                "Esthero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273456b5c223b220f3bbbe9fa9f",
+              "name": "Breath From Another"
+            },
+            {
+              "artists": [
+                "Morcheeba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d5ec8a174143df031e962e9",
+              "name": "The Sea"
+            },
+            {
+              "artists": [
+                "Primal Scream"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a70136f85f390b276fa817ba",
+              "name": "Trainspotting"
+            },
+            {
+              "artists": [
+                "FKA twigs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ea443f7a8512680563ce75d",
+              "name": "Girl Feels Good"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68485/",
+          "station": "KEXP",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/3rZF08Z2AUl79Vo4udiLZj"
         }
       },
       "needs_reconciliation": false
