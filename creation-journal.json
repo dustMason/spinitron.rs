@@ -57093,7 +57093,7 @@
           "start_time": "2026-12-02T01:00:03-08:00",
           "end_time": "2026-12-02T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1DCXwn01iwJHOwEcsSBvr4",
         "desired_uris": [
@@ -57148,8 +57148,105 @@
           "spotify:track:6dXpsEYr02Hb6paNj851y1"
         ],
         "listing": {
+          "broadcast_end": "2026-12-02T05:00:00-08:00",
+          "broadcast_start": "2026-12-02T01:00:03-08:00",
+          "imported_at": "2026-12-07T18:34:53.571185763+00:00",
+          "last_updated": "2026-12-07 18:34 UTC",
           "name": "KEXP - Variety Mix - 2026-12-02",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Lime Garden"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273382dbbd508faccc79abac094",
+              "name": "Always Talking About You"
+            },
+            {
+              "artists": [
+                "Atlas Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350883e12ee4cafcaa63bd2a1",
+              "name": "This Property Is Condemned"
+            },
+            {
+              "artists": [
+                "Clinic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c4890aa77f74980d7db76c3",
+              "name": "Energies"
+            },
+            {
+              "artists": [
+                "The Black Tones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27371d52989e497a70fba2c543d",
+              "name": "Bombs"
+            },
+            {
+              "artists": [
+                "The Black Keys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6b648147df2f34d39fc1e14",
+              "name": "Strange Times"
+            },
+            {
+              "artists": [
+                "Black Ends"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6ec67816520a64b2cf9098f",
+              "name": "All I'm Bone"
+            },
+            {
+              "artists": [
+                "The Clash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273280b72ca76b4734debfc190e",
+              "name": "Straight to Hell - Remastered"
+            },
+            {
+              "artists": [
+                "Mei Semones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b00a16bae8acc888ce64c9d",
+              "name": "2 Hands"
+            },
+            {
+              "artists": [
+                "Local H"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfe2820bbad5c12eb13f28f3",
+              "name": "Wolf Like Me"
+            },
+            {
+              "artists": [
+                "GENA",
+                "Liv.e",
+                "Karriem Riggins",
+                "KAYTRANADA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273913a66048d775e5b2bb35a16",
+              "name": "Lead It Up - KAYTRANADA Remix"
+            },
+            {
+              "artists": [
+                "Appleseed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733575196e1c5e1a187754075f",
+              "name": "Lipstick"
+            },
+            {
+              "artists": [
+                "Asha Puthli",
+                "Say She She"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbdf770674835de763ab4a90",
+              "name": "Pawa!"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68472/",
+          "station": "KEXP",
+          "track_count": 49,
+          "url": "https://open.spotify.com/playlist/1DCXwn01iwJHOwEcsSBvr4"
         }
       },
       "needs_reconciliation": false
