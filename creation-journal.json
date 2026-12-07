@@ -60409,6 +60409,56 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68496": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68496,
+          "title": "The Continent",
+          "url": "https://api.kexp.org/v2/shows/68496/",
+          "start_time": "2026-12-04T19:00:02-08:00",
+          "end_time": "2026-12-04T22:00:00-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3eGtq5RPLXV9XsV51yod6u",
+          "spotify:track:0TvTlguvpXe3h3RCiekArA",
+          "spotify:track:3YBkEOALP2x87s81HJxgsJ",
+          "spotify:track:3YVet92ERXrh3fDvnc0NfT",
+          "spotify:track:1ETZhP9orTkDclKEyt0xqm",
+          "spotify:track:0YLdjia2pEIPBdz3lEoM3a",
+          "spotify:track:4xttQeedAMRUgqpLk3drPM",
+          "spotify:track:0vlOOlNikdtQBkI1Ju1KjP",
+          "spotify:track:56AE1Xk5nLXNd2S2kMQoo6",
+          "spotify:track:5JfvXFNABme6onXGTavmbk",
+          "spotify:track:4a6MI1fN42fwoyFVWRxrBM",
+          "spotify:track:0wK8ZH0T9lvGiM3AaQDoah",
+          "spotify:track:4nmmDqv4HlXW0SqxBQepXG",
+          "spotify:track:7c5uGV9Rys18JP2570ykTu",
+          "spotify:track:5UwxpuGHkwiojKDaPC5ZNu",
+          "spotify:track:2W56m0KKnGC9qlBzoJrMQ8",
+          "spotify:track:0tY0DSIGsYHHKHFbQ0ZJwS",
+          "spotify:track:1xSp8X0HPAOtvwIPaosL5I",
+          "spotify:track:6rOqLUy3kp0PVQQEtNPpbQ",
+          "spotify:track:7IAzRTQQz6Aoywj0R1Qce5",
+          "spotify:track:1136eJrkWsDvReASbjLTaU",
+          "spotify:track:6JvWMLscnWYkgX1zPufIGT",
+          "spotify:track:1hsFJ92y0FU2cFOOLkEFVr",
+          "spotify:track:54seQV7MCcppBrznALCdlT",
+          "spotify:track:0yfeVj1PT3ZbM16eF12dN1",
+          "spotify:track:6yM82PxMywRHehdoQgQT8p",
+          "spotify:track:3i8ac6KmUQB6FW2bEtiTHu",
+          "spotify:track:5ww9r75Y8JPRgAAc3qJPms",
+          "spotify:track:4SnMDKZEBTZs33cPj58PES"
+        ],
+        "listing": {
+          "name": "KEXP - The Continent - 2026-12-04",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
