@@ -200,6 +200,7 @@ impl Drop for Fixture {
 fn show(id: u64) -> Show {
     Show {
         id,
+        additional_ids: Vec::new(),
         title: "Don't Stop — 音楽".into(),
         url: format!("https://spinitron.com/KALX/pl/{id}"),
         start_time: "2026-01-01T12:00:00-0800".into(),
@@ -1251,4 +1252,38 @@ async fn archiving_without_attaching_journal_stops_before_spotify_requests() {
     assert_eq!(spotify.creates, 0);
     assert_eq!(spotify.inventories, 0);
     assert_eq!(spotify.fills.get(), 0);
+}
+
+#[tokio::test]
+async fn equal_source_ids_are_independent_across_stations() {
+    let mut f = Fixture::new();
+    let mut spotify = FakeSpotify::default();
+    let mut kexp = show(68488);
+    kexp.url = "https://api.kexp.org/v2/shows/68488/".into();
+    kexp.additional_ids = vec![68489, 68490];
+    for (station, broadcast) in [("KALX", &show(68488)), ("KEXP", &kexp)] {
+        assert!(f
+            .catalog
+            .archive(&f.path(), &mut spotify, station, broadcast, &tracks())
+            .await
+            .unwrap());
+    }
+    f.reload();
+    let entry = &f.catalog.entries["KEXP:68488"];
+    assert_eq!(entry.listing["source_url"], kexp.url);
+    assert_eq!(
+        entry.broadcast.as_ref().unwrap().additional_ids,
+        [68489, 68490]
+    );
+    assert_eq!(entry.listing["track_count"], 3);
+    assert_ne!(
+        entry.playlist_id,
+        f.catalog.entries["KALX:68488"].playlist_id
+    );
+    assert!(!f
+        .catalog
+        .archive(&f.path(), &mut spotify, "KEXP", &kexp, &tracks())
+        .await
+        .unwrap());
+    assert_eq!(spotify.creates, 2);
 }

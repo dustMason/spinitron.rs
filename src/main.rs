@@ -7,7 +7,7 @@ mod catalog;
 mod config;
 mod creation_journal;
 mod models;
-mod scraper;
+mod source;
 mod spotify;
 
 use catalog::Catalog;
@@ -202,8 +202,7 @@ async fn main() -> Result<()> {
     };
 
     // Collect all episodes across the 7-day period
-    let mut all_episodes: HashMap<String, Vec<ShowEpisode>> = HashMap::new();
-    let spinitron = scraper::SpinitronClient::new();
+    let mut all_episodes: HashMap<(String, String), Vec<ShowEpisode>> = HashMap::new();
 
     // Process each station
     for (station_name, station_config) in &config.stations {
@@ -214,30 +213,15 @@ async fn main() -> Result<()> {
         while current_date <= end_date {
             println!("  Fetching shows for {}", current_date);
 
-            match scraper::fetch_shows_for_date(station_name, current_date).await {
+            match station_config.shows(station_name, current_date).await {
                 Ok(shows) => {
-                    let shows_to_process = station_config.filter_shows(shows);
-
-                    // Process each show
-                    for show in shows_to_process {
-                        let scraped = if args.spotify {
-                            spinitron.fetch_playlist_fresh(&show.url).await
-                        } else {
-                            scraper::fetch_playlist(&show.url).await
-                        };
-                        match scraped {
+                    for show in shows {
+                        match station_config.source.tracks(&show, args.spotify).await {
                             Ok(tracks) => {
-                                let episode = ShowEpisode {
-                                    show: show.clone(),
-                                    tracks,
-                                };
-
-                                // Group by station + show name
-                                let group_key = format!("{}-{}", station_name, show.title);
                                 all_episodes
-                                    .entry(group_key)
-                                    .or_insert_with(Vec::new)
-                                    .push(episode);
+                                    .entry((station_name.clone(), show.title.clone()))
+                                    .or_default()
+                                    .push(ShowEpisode { show, tracks });
                             }
                             Err(e) => {
                                 eprintln!(
@@ -268,65 +252,58 @@ async fn main() -> Result<()> {
 
     // Create ShowGroups and process playlists
     println!("\n=== Creating Spotify playlists ===");
-    for (group_key, episodes) in all_episodes {
-        if let Some(_first_episode) = episodes.first() {
-            // Extract station from the group key
-            let parts: Vec<&str> = group_key.split('-').collect();
-            let station = parts[0].to_string();
-            let show_name = parts[1..].join("-"); // Rejoin in case show name has dashes
+    for ((station, show_name), episodes) in all_episodes {
+        let show_group = ShowGroup {
+            station,
+            show_name,
+            episodes,
+        };
 
-            let show_group = ShowGroup {
-                station,
-                show_name,
-                episodes,
-            };
+        let playlist_name = show_group.playlist_name();
+        if pending_playlists
+            .as_ref()
+            .is_some_and(|names| !names.contains(&playlist_name))
+        {
+            continue;
+        }
 
-            let playlist_name = show_group.playlist_name();
-            if pending_playlists
-                .as_ref()
-                .is_some_and(|names| !names.contains(&playlist_name))
-            {
-                continue;
-            }
+        let all_tracks = show_group.all_tracks();
+        println!(
+            "\n📺 Show Group: {} ({} episodes, {} total tracks)",
+            show_group.playlist_name(),
+            show_group.episodes.len(),
+            all_tracks.len()
+        );
 
-            let all_tracks = show_group.all_tracks();
-            println!(
-                "\n📺 Show Group: {} ({} episodes, {} total tracks)",
-                show_group.playlist_name(),
-                show_group.episodes.len(),
-                all_tracks.len()
-            );
-
-            // Create/update Spotify playlist if requested
-            if let Some(ref mut spotify) = spotify_client {
-                match spotify.create_or_update_show_playlist(&show_group).await {
-                    Ok(Some(result)) => {
-                        let (status, playlist) = match result {
-                            PlaylistUpdate::Created(playlist) => ("Created", playlist),
-                            PlaylistUpdate::Updated(playlist) => ("Updated", playlist),
-                            PlaylistUpdate::Unchanged(playlist) => ("Unchanged", playlist),
-                        };
-                        if let Some(names) = pending_playlists.as_mut() {
-                            names.remove(&playlist_name);
-                        }
-                        println!("✅ {} Spotify playlist: {}\n", status, playlist.name);
-                        if let Some(url) = playlist.external_url {
-                            println!("  🔗 Share: {}", url);
-                        }
+        // Create/update Spotify playlist if requested
+        if let Some(ref mut spotify) = spotify_client {
+            match spotify.create_or_update_show_playlist(&show_group).await {
+                Ok(Some(result)) => {
+                    let (status, playlist) = match result {
+                        PlaylistUpdate::Created(playlist) => ("Created", playlist),
+                        PlaylistUpdate::Updated(playlist) => ("Updated", playlist),
+                        PlaylistUpdate::Unchanged(playlist) => ("Unchanged", playlist),
+                    };
+                    if let Some(names) = pending_playlists.as_mut() {
+                        names.remove(&playlist_name);
                     }
-                    Ok(None) => {
-                        println!(
-                            "⚠️  Skipped playlist for '{}' - no tracks found",
-                            show_group.playlist_name()
-                        );
+                    println!("✅ {} Spotify playlist: {}\n", status, playlist.name);
+                    if let Some(url) = playlist.external_url {
+                        println!("  🔗 Share: {}", url);
                     }
-                    Err(e) => {
-                        eprintln!(
-                            "❌ Failed to create/update Spotify playlist for '{}': {}",
-                            show_group.playlist_name(),
-                            e
-                        );
-                    }
+                }
+                Ok(None) => {
+                    println!(
+                        "⚠️  Skipped playlist for '{}' - no tracks found",
+                        show_group.playlist_name()
+                    );
+                }
+                Err(e) => {
+                    eprintln!(
+                        "❌ Failed to create/update Spotify playlist for '{}': {}",
+                        show_group.playlist_name(),
+                        e
+                    );
                 }
             }
         }
@@ -380,7 +357,6 @@ async fn archive_broadcasts(
         initialize_creation_journal,
     )?;
     catalog.attach_journal(catalog_path, journal)?;
-    let scraper = scraper::SpinitronClient::new();
     let mut failures = Vec::new();
     let mut created = 0;
     let mut attempted = std::collections::HashSet::new();
@@ -402,9 +378,9 @@ async fn archive_broadcasts(
     for (station, settings) in &config.stations {
         let mut date = start;
         while date <= end {
-            match scraper::fetch_shows_for_date(station, date).await {
+            match settings.shows(station, date).await {
                 Ok(shows) => {
-                    for show in settings.filter_shows(shows) {
+                    for show in shows {
                         let key = Catalog::key(station, &show);
                         if catalog.finished(&key) || !attempted.insert(key) {
                             continue;
@@ -417,7 +393,7 @@ async fn archive_broadcasts(
                             continue;
                         }
                         let result = async {
-                            let tracks = scraper.fetch_playlist_fresh(&show.url).await?;
+                            let tracks = settings.source.tracks(&show, true).await?;
                             if tracks.is_empty() {
                                 eprintln!("No music listed for {} ({})", show.title, show.id);
                                 return Ok(false);

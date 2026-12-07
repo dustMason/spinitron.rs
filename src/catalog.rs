@@ -15,7 +15,7 @@ pub fn broadcast_time(value: &str) -> Result<DateTime<chrono::FixedOffset>> {
     // Spinitron uses offsets such as -0700; RFC3339 requires -07:00.
     DateTime::parse_from_rfc3339(value)
         .or_else(|_| DateTime::parse_from_str(value, "%Y-%m-%dT%H:%M:%S%z"))
-        .context("Invalid Spinitron broadcast timestamp")
+        .context("Invalid broadcast timestamp")
 }
 
 #[cfg(test)]

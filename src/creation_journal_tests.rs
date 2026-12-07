@@ -50,6 +50,7 @@ fn entry() -> Entry {
         station: "KALX".into(),
         broadcast: Some(Show {
             id: 1,
+            additional_ids: Vec::new(),
             title: "Radio".into(),
             url: "https://spinitron.com/KALX/pl/1".into(),
             start_time: "2026-01-01T12:00:00-0800".into(),

@@ -16,7 +16,14 @@ pub struct SpinitronClient {
 impl SpinitronClient {
     /// Fetch current contents for Spotify syncs and new archives; cached pages
     /// may describe an unfinished broadcast or predate a corrected track list.
-    pub async fn fetch_playlist_fresh(&self, url: &str) -> Result<Vec<Track>> {
+    pub async fn tracks(&self, url: &str, fresh: bool) -> Result<Vec<Track>> {
+        if !fresh {
+            let name = url.rsplit('/').next().unwrap_or("playlist");
+            let html = self
+                .fetch_with_cache(url, &format!("playlist for {name}"))
+                .await?;
+            return parse_playlist_html(&html);
+        }
         let html = self
             .client
             .get(url)
@@ -71,66 +78,54 @@ impl SpinitronClient {
 
         Ok(content)
     }
-}
 
-pub async fn fetch_shows_for_date(station: &str, date: NaiveDate) -> Result<Vec<Show>> {
-    let client = SpinitronClient::new();
+    pub async fn shows(&self, station: &str, date: NaiveDate) -> Result<Vec<Show>> {
+        // Format the date for the API call
+        let start_date = format!("{}T00:00:00", date.format("%Y-%m-%d"));
+        let end_date = format!("{}T23:59:59", date.format("%Y-%m-%d"));
 
-    // Format the date for the API call
-    let start_date = format!("{}T00:00:00", date.format("%Y-%m-%d"));
-    let end_date = format!("{}T23:59:59", date.format("%Y-%m-%d"));
+        // Build the calendar feed URL
+        let url = format!(
+            "https://spinitron.com/{}/calendar-feed?timeslot=15&start={}&end={}&_={}",
+            station,
+            urlencoding::encode(&start_date),
+            urlencoding::encode(&end_date),
+            chrono::Utc::now().timestamp_millis()
+        );
 
-    // Build the calendar feed URL
-    let url = format!(
-        "https://spinitron.com/{}/calendar-feed?timeslot=15&start={}&end={}&_={}",
-        station,
-        urlencoding::encode(&start_date),
-        urlencoding::encode(&end_date),
-        chrono::Utc::now().timestamp_millis()
-    );
+        let content = self
+            .fetch_with_cache(&url, &format!("{} shows for {}", station, date))
+            .await?;
+        let json: Value = serde_json::from_str(&content)?;
 
-    let content = client
-        .fetch_with_cache(&url, &format!("{} shows for {}", station, date))
-        .await?;
-    let json: Value = serde_json::from_str(&content)?;
+        let mut shows = Vec::new();
 
-    let mut shows = Vec::new();
+        if let Some(array) = json.as_array() {
+            for item in array {
+                if let (Some(id), Some(title), Some(url_path), Some(start), Some(end)) = (
+                    item["id"].as_u64(),
+                    item["title"].as_str(),
+                    item["url"].as_str(),
+                    item["start"].as_str(),
+                    item["end"].as_str(),
+                ) {
+                    // Build full URL for the playlist
+                    let full_url = format!("https://spinitron.com{}", url_path);
 
-    if let Some(array) = json.as_array() {
-        for item in array {
-            if let (Some(id), Some(title), Some(url_path), Some(start), Some(end)) = (
-                item["id"].as_u64(),
-                item["title"].as_str(),
-                item["url"].as_str(),
-                item["start"].as_str(),
-                item["end"].as_str(),
-            ) {
-                // Build full URL for the playlist
-                let full_url = format!("https://spinitron.com{}", url_path);
-
-                shows.push(Show {
-                    id,
-                    title: title.to_string(),
-                    url: full_url,
-                    start_time: start.to_string(),
-                    end_time: end.to_string(),
-                });
+                    shows.push(Show {
+                        id,
+                        additional_ids: Vec::new(),
+                        title: title.to_string(),
+                        url: full_url,
+                        start_time: start.to_string(),
+                        end_time: end.to_string(),
+                    });
+                }
             }
         }
+
+        Ok(shows)
     }
-
-    Ok(shows)
-}
-
-pub async fn fetch_playlist(url: &str) -> Result<Vec<Track>> {
-    let client = SpinitronClient::new();
-    // Extract show name from URL for better logging
-    let show_name = url.split('/').last().unwrap_or("playlist");
-    let html_content = client
-        .fetch_with_cache(url, &format!("playlist for {}", show_name))
-        .await?;
-
-    parse_playlist_html(&html_content)
 }
 
 pub fn parse_playlist_html(html: &str) -> Result<Vec<Track>> {

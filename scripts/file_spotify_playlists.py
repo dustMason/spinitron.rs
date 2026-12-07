@@ -229,7 +229,7 @@ def catalog_ids(catalog):
         raise FilingError("Unsupported catalog format.")
     ids = set()
     for entry in catalog["entries"].values():
-        if (entry.get("station") not in {"KALX", "KPOO"}
+        if (entry.get("station") not in {"KALX", "KPOO", "KEXP"}
                 or entry.get("state") not in COMPLETED_STATES
                 or entry.get("owner_id") not in (None, ACCOUNT)):
             continue

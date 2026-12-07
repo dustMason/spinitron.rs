@@ -1,10 +1,10 @@
 # Spinitron Scraper
 
-A Rust application that scrapes radio station playlists from Spinitron and creates Spotify playlists from them.
+A Rust application that turns radio broadcasts from Spinitron and KEXP into Spotify playlists.
 
 I made it because I love listening to KALX and wanted an easy way to pull music that i hear on the air into my Spotify library. I discovered that Spinitron powers their radio playlists feature, so I'm using that as the source of data to power this app.
 
-The daily job checks the past seven days for completed broadcasts. Each broadcast gets its own Spotify playlist, preserving the original order and repeated tracks that Spotify can match. Once published, its tracks are never rewritten by the archive job. Broadcasts are identified by station and Spinitron episode ID, so title changes do not create replacements.
+The daily job checks the past seven days for completed broadcasts. Each broadcast gets its own Spotify playlist, preserving the original order and repeated tracks that Spotify can match. Once published, its tracks are never rewritten by the archive job. Broadcasts are identified by station and source broadcast ID, so title changes do not create replacements.
 
 New playlists are named **"Station - Broadcast title - YYYY-MM-DD"**. Duplicate show names on the same date add a time such as **5:00pm**. The date and time come from the station's broadcast timestamp. The job waits until an episode has finished, plus a one-hour buffer, and fetches fresh track data before archiving it.
 
@@ -102,7 +102,7 @@ Use Settings to change the default station or include older collections.
 
 The daily GitHub job can move saved Spinitron playlists into the existing **KALX**
 folder immediately after importing. It runs on GitHub, so the laptop and Spotify
-app can stay closed. Both KALX and KPOO broadcasts go into that folder.
+app can stay closed. KALX, KPOO and KEXP broadcasts go into that folder.
 
 This uses Spotify's undocumented web-player rootlist API. It selects only
 completed catalog IDs that are saved at the library root and owned by `dustmason`.
@@ -220,11 +220,27 @@ Edit `config.toml` to specify which stations to scrape and which shows to ignore
 # Ignore those generic KPOO San Francisco shows
 ignores = ["KPOO San Francisco .*"]
 
-[stations.KPFA]
-# No ignores - scrape all shows
+[stations.KEXP]
+source = "kexp"
 ```
 
-The `ignores` field accepts regex patterns to filter out unwanted shows. Shows matching any ignore pattern will be skipped during scraping.
+Stations default to `source = "spinitron"`. Their section name is the Spinitron
+station slug. The `ignores` field accepts regular expressions against program
+titles for either source.
+
+KEXP uses its [Seattle schedule](https://api.kexp.org/v2/shows/?playlist_location=3)
+and [play log](https://api.kexp.org/v2/plays/?playlist_location=3). The next
+show's start confirms the previous show's end. Simultaneous logs with matching
+program and host IDs form one broadcast keyed by the lowest show ID. The importer
+keeps songs in airtime order, including repeats, and skips airbreaks. Spotify
+matching uses artist, title and album because KEXP supplies MusicBrainz IDs
+instead of ISRCs.
+
+Each provider under `src/source/` supplies a daily schedule and a track lookup
+through `Source` in `src/source.rs`. The archive checks its catalog before
+fetching tracks. The website and companion apps discover stations from the
+published catalog. Spotify folder filing has its own station allowlist in
+`scripts/file_spotify_playlists.py`.
 
 ## Spotify Setup
 

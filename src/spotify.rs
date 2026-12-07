@@ -234,7 +234,7 @@ struct TrackSearchCache {
 
 #[derive(Debug, Serialize, Deserialize)]
 struct PlaylistCache {
-    playlists: HashMap<String, SpotifyPlaylist>, // Key is spinitron_id
+    playlists: HashMap<String, SpotifyPlaylist>, // Keyed by Spotify playlist ID across all sources.
 }
 
 struct ArchiveInventory {
@@ -538,7 +538,6 @@ impl SpotifyClient {
     ) -> Result<Option<PlaylistUpdate>> {
         let playlist_name = show_group.playlist_name();
         let description = show_group.description();
-        let latest_id = show_group.latest_spinitron_id();
         let all_tracks = show_group.all_tracks();
 
         // Skip creating playlist if no tracks
@@ -592,7 +591,7 @@ impl SpotifyClient {
             // Update in-memory cache
             self.playlist_cache
                 .playlists
-                .insert(latest_id.to_string(), updated_existing.clone());
+                .insert(updated_existing.id.clone(), updated_existing.clone());
 
             Some(PlaylistUpdate::Updated(updated_existing))
         } else {
@@ -646,7 +645,7 @@ impl SpotifyClient {
             // Cache the playlist in memory
             self.playlist_cache
                 .playlists
-                .insert(latest_id.to_string(), updated_playlist.clone());
+                .insert(updated_playlist.id.clone(), updated_playlist.clone());
 
             Some(PlaylistUpdate::Created(updated_playlist))
         };
@@ -921,7 +920,7 @@ impl SpotifyClient {
     pub async fn refresh_playlist_cache(&mut self) -> Result<()> {
         let mut offset = 0;
         let limit = 50;
-        let mut all_playlists = Vec::new();
+        let mut all_playlists = HashMap::new();
 
         loop {
             let url = format!(
@@ -953,7 +952,6 @@ impl SpotifyClient {
 
             if let Some(items) = json["items"].as_array() {
                 for item in items {
-                    // Skip playlists without proper names to avoid hash collisions
                     let Some(playlist_name) = item["name"].as_str() else {
                         continue;
                     };
@@ -964,23 +962,13 @@ impl SpotifyClient {
                         let has_latest_id = description.contains("Latest ID:");
 
                         if has_generated || has_latest_id {
-                            // Extract ID from "Latest ID: " format
-                            let spinitron_id =
-                                if let Some(id_str) = description.split("Latest ID: ").nth(1) {
-                                    id_str.split_whitespace().next().unwrap_or("0").to_string()
-                                } else {
-                                    // Fallback: use a hash of the playlist name for unique identification
-                                    use std::collections::hash_map::DefaultHasher;
-                                    use std::hash::{Hash, Hasher};
-                                    let mut hasher = DefaultHasher::new();
-                                    playlist_name.hash(&mut hasher);
-                                    hasher.finish().to_string()
-                                };
-
+                            let Some(id) = item["id"].as_str().filter(|s| !s.is_empty()) else {
+                                continue;
+                            };
                             let track_count = item["tracks"]["total"].as_u64().unwrap_or(0) as u32;
 
                             let playlist = SpotifyPlaylist {
-                                id: item["id"].as_str().unwrap_or("").to_string(),
+                                id: id.to_owned(),
                                 name: playlist_name.to_string(),
                                 description: Some(description.to_string()),
                                 uri: item["uri"].as_str().unwrap_or("").to_string(),
@@ -989,7 +977,7 @@ impl SpotifyClient {
                                     .map(|s| s.to_string()),
                                 track_count,
                             };
-                            all_playlists.push((spinitron_id, playlist));
+                            all_playlists.insert(id.to_owned(), playlist);
                         }
                     }
                 }
@@ -1004,10 +992,7 @@ impl SpotifyClient {
         }
 
         // Update cache
-        self.playlist_cache.playlists.clear();
-        for (spinitron_id, playlist) in all_playlists {
-            self.playlist_cache.playlists.insert(spinitron_id, playlist);
-        }
+        self.playlist_cache.playlists = all_playlists;
 
         Ok(())
     }
@@ -1591,6 +1576,7 @@ mod tests {
             episodes: vec![ShowEpisode {
                 show: Show {
                     id: 1,
+                    additional_ids: Vec::new(),
                     title: "Test Show".into(),
                     url: String::new(),
                     start_time: String::new(),
