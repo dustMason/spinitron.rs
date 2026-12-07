@@ -54388,7 +54388,7 @@
           "start_time": "2026-12-07T07:00:00-0800",
           "end_time": "2026-12-07T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5z1dHKQ3Z88LFXke7auuyv",
         "desired_uris": [
@@ -54441,8 +54441,104 @@
           "23": "UK6822609005"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T09:00:00-0800",
+          "broadcast_start": "2026-12-07T07:00:00-0800",
+          "imported_at": "2026-12-07T18:21:59.428434165+00:00",
+          "last_updated": "2026-12-07 18:21 UTC",
           "name": "KALX - Old & New Dreams - 2026-12-07",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Klaus Schønning"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736845b80f8db549f81183c853",
+              "name": "Calliope"
+            },
+            {
+              "artists": [
+                "Chris Stamey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397c8aa5623560f1fc7c20c70",
+              "name": "Winter of Love"
+            },
+            {
+              "artists": [
+                "Marina Herlop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c83d8f230414d764b19ac92",
+              "name": "Flor de los precipicios"
+            },
+            {
+              "artists": [
+                "Unspecified"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326d29a79beb982dbdc0c7e95",
+              "name": "Membranophones and Idiophones: Inverted Bells"
+            },
+            {
+              "artists": [
+                "Mike Cooper",
+                "Pierre Bastien",
+                "Mark Cunningham"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fe3d442a0d7a83d30821077",
+              "name": "PERNAMBUCO"
+            },
+            {
+              "artists": [
+                "Hailu Mergia",
+                "The Walias"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317734eeb912b943112ef461a",
+              "name": "Endegena"
+            },
+            {
+              "artists": [
+                "Orkes Sendja Meraju"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f577a4601f2ddf0e38abc48",
+              "name": "Bubuj Bulan"
+            },
+            {
+              "artists": [
+                "Betty Davis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a80110c2b8957bc8caadff29",
+              "name": "Special People"
+            },
+            {
+              "artists": [
+                "Índio da Cuíca"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcbdd93c77d0b791f7556145",
+              "name": "Cuíca Maluca"
+            },
+            {
+              "artists": [
+                "R. Mutt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273061239d19c7e5a9b2bd5b9b4",
+              "name": "Esmague o Infame"
+            },
+            {
+              "artists": [
+                "Bridget St John"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273151a82a714a65bb09ad3966d",
+              "name": "Curious & Wooly"
+            },
+            {
+              "artists": [
+                "Jake Holmes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1dec7cf8d5bce10be5146c7",
+              "name": "Dazed and Confused"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23460434/Old-New-Dreams",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/5z1dHKQ3Z88LFXke7auuyv"
         }
       },
       "needs_reconciliation": false
