@@ -59680,7 +59680,7 @@
           "start_time": "2026-12-04T05:00:00-08:00",
           "end_time": "2026-12-04T07:03:08-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1qXVgSqwzYX6Hhnrga1oOe",
         "desired_uris": [
@@ -59708,8 +59708,102 @@
           "spotify:track:6pY88I8vkB0sY3Za4LuTYE"
         ],
         "listing": {
+          "broadcast_end": "2026-12-04T07:03:08-08:00",
+          "broadcast_start": "2026-12-04T05:00:00-08:00",
+          "imported_at": "2026-12-07T18:47:01.330051018+00:00",
+          "last_updated": "2026-12-07 18:47 UTC",
           "name": "KEXP - Early - 2026-12-04",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Tears For Fears"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739565c4df27be4aee5edc8009",
+              "name": "Shout"
+            },
+            {
+              "artists": [
+                "Fontaines D.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbecc7ddcbffd09181ce01ba",
+              "name": "Six Shot Morning"
+            },
+            {
+              "artists": [
+                "The Prodigy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bb4dd1d02346ec2321a41d6",
+              "name": "Firestarter"
+            },
+            {
+              "artists": [
+                "Kraftwerk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fccab622f52f8808ecb654d3",
+              "name": "Music Non Stop"
+            },
+            {
+              "artists": [
+                "Kraftwerk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372bd5d848dbf5bfd1bd5c752",
+              "name": "Sex Object"
+            },
+            {
+              "artists": [
+                "SOFI TUKKER"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ecf172ab9ad04250a3a92db3",
+              "name": "Purple Hat"
+            },
+            {
+              "artists": [
+                "Talking Heads"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db235438dec463340d52bf79",
+              "name": "This Must Be the Place (Naive Melody)"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "Full Spectrum Dominance"
+            },
+            {
+              "artists": [
+                "Russian Blue"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734467851b1a01671b6eceb709",
+              "name": "Patience"
+            },
+            {
+              "artists": [
+                "Donna Summer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfda0715a34f49501dfc97a0",
+              "name": "I Feel Love"
+            },
+            {
+              "artists": [
+                "Yukimi",
+                "Little Dragon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388b96077771ba9d06cd1f39b",
+              "name": "Solen"
+            },
+            {
+              "artists": [
+                "Christine and the Queens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c726506523679c5abbd9cc04",
+              "name": "Freedom"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68491/",
+          "station": "KEXP",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/1qXVgSqwzYX6Hhnrga1oOe"
         }
       },
       "needs_reconciliation": false
