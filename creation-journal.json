@@ -54553,7 +54553,7 @@
           "start_time": "2026-11-30T01:00:00-08:00",
           "end_time": "2026-11-30T03:00:01-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "03QTJmLqAFsSags2mQ9pqC",
         "desired_uris": [
@@ -54575,8 +54575,114 @@
           "spotify:track:0h0IXLdvrOneaVRJJkaQEG"
         ],
         "listing": {
+          "broadcast_end": "2026-11-30T03:00:01-08:00",
+          "broadcast_start": "2026-11-30T01:00:00-08:00",
+          "imported_at": "2026-12-07T18:22:41.404420330+00:00",
+          "last_updated": "2026-12-07 18:22 UTC",
           "name": "KEXP - Jazz Theatre - 2026-11-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Lourenço Rebetez",
+                "Grupo Ofa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b07e8fe2d8aa5165c3bb62c",
+              "name": "Maestro"
+            },
+            {
+              "artists": [
+                "Eivind Aarset"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348525e5ded77fbb72c1d99d7",
+              "name": "Pearl Hunter"
+            },
+            {
+              "artists": [
+                "Wayne Horvitz",
+                "Geoff Harper",
+                "Eric Eagle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fa6dc7e0b2dd01585060523",
+              "name": "55 6 (21) Variations"
+            },
+            {
+              "artists": [
+                "Christian Sands",
+                "Marvin Sewell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273273da9235a64d0fb584fa6f1",
+              "name": "Still"
+            },
+            {
+              "artists": [
+                "Omar Sosa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ee6132435645b67d22d0077",
+              "name": "A Love Lost"
+            },
+            {
+              "artists": [
+                "David Williams",
+                "Ben Riley",
+                "Charles Davis",
+                "Dick Griffin",
+                "Ricky Ford",
+                "Abdullah Ibrahim",
+                "Carlos Ward"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734edc41e41abac0fa4257781d",
+              "name": "Manenberg Revisited"
+            },
+            {
+              "artists": [
+                "James Brandon Lewis",
+                "Red Lily"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734776a524f260fae90beabf02",
+              "name": "Going Home"
+            },
+            {
+              "artists": [
+                "Kahil El'Zabar",
+                "Isaiah Collier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736756e94fd849bf56af93283b",
+              "name": "Up 'Gainst the Wall"
+            },
+            {
+              "artists": [
+                "Paul r. Harding",
+                "Michael Bisio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d80efb3b4a0c82d6e480fa4",
+              "name": "On a Train Through Oregon"
+            },
+            {
+              "artists": [
+                "Thelonious Monk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4fbf9bb5c13e22636ae2919",
+              "name": "Ruby My Dear"
+            },
+            {
+              "artists": [
+                "Geri Allen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319b800efbbf7a29d950cfb45",
+              "name": "That Girl"
+            },
+            {
+              "artists": [
+                "Ahamefule J. Oluo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a06207cf66550aae11aca4b",
+              "name": "Susan in the Dosewallips"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68455/",
+          "station": "KEXP",
+          "track_count": 16,
+          "url": "https://open.spotify.com/playlist/03QTJmLqAFsSags2mQ9pqC"
         }
       },
       "needs_reconciliation": false
