@@ -61593,7 +61593,7 @@
           "start_time": "2026-12-05T15:00:42-08:00",
           "end_time": "2026-12-05T18:00:12-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "625zEZNBeJNXJZ20ckjsX0",
         "desired_uris": [
@@ -61630,8 +61630,103 @@
           "spotify:track:33fdsT0aOPGhHe3YUaWQz4"
         ],
         "listing": {
+          "broadcast_end": "2026-12-05T18:00:12-08:00",
+          "broadcast_start": "2026-12-05T15:00:42-08:00",
+          "imported_at": "2026-12-07T18:56:12.961338368+00:00",
+          "last_updated": "2026-12-07 18:56 UTC",
           "name": "KEXP - Variety Mix - 2026-12-05 3:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Nada Surf"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af01617e24d88a6359eb33fd",
+              "name": "Popular"
+            },
+            {
+              "artists": [
+                "binki"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c362e1a2e40bec3eef0d87c",
+              "name": "Clay Pigeon"
+            },
+            {
+              "artists": [
+                "Delivery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b4c91be6cbf36558029a2fb",
+              "name": "Measuring Cup"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "Full Spectrum Dominance"
+            },
+            {
+              "artists": [
+                "Clinic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c4890aa77f74980d7db76c3",
+              "name": "Energies"
+            },
+            {
+              "artists": [
+                "Moon Duo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c637a047bcdf4c4da20a2ba",
+              "name": "Jukebox Babe"
+            },
+            {
+              "artists": [
+                "Q-Tip"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edcc6ab4e4e7a324b4ed89b5",
+              "name": "Johnny Is Dead"
+            },
+            {
+              "artists": [
+                "Talib Kweli",
+                "DJ Quik"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f99af87e949e0b53c5b26da6",
+              "name": "Put It In The Air"
+            },
+            {
+              "artists": [
+                "Milou Moon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb99cfecad59a8c93c866ce9",
+              "name": "Like an Adderall"
+            },
+            {
+              "artists": [
+                "Soft Loft"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733249fd6e7c4fbf75b9837ef0",
+              "name": "Gravity's Pull"
+            },
+            {
+              "artists": [
+                "New Constellations",
+                "STRFKR"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c6681f7f862877fa31a673d",
+              "name": "Hot Blooded - Rose City Rework"
+            },
+            {
+              "artists": [
+                "Frankie Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737053889cd8c62760be8106bf",
+              "name": "A Forest"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68504/",
+          "station": "KEXP",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/625zEZNBeJNXJZ20ckjsX0"
         }
       },
       "needs_reconciliation": false
