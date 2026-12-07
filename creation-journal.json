@@ -58911,7 +58911,7 @@
           "start_time": "2026-12-03T13:05:00-08:00",
           "end_time": "2026-12-03T16:00:57-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7vi3sIy1dOGhqQgGwGCdiA",
         "desired_uris": [
@@ -58950,8 +58950,101 @@
           "spotify:track:6lkAoFkfbG18GSOqxW50Ar"
         ],
         "listing": {
+          "broadcast_end": "2026-12-03T16:00:57-08:00",
+          "broadcast_start": "2026-12-03T13:05:00-08:00",
+          "imported_at": "2026-12-07T18:43:27.198218742+00:00",
+          "last_updated": "2026-12-07 18:43 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-03",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "J-Live"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea009ab429e351f2ee378cee",
+              "name": "MCee"
+            },
+            {
+              "artists": [
+                "Heavy D & The Boyz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd74f68682370e83a9845dca",
+              "name": "Cuz He'z Alwayz Around"
+            },
+            {
+              "artists": [
+                "Beastie Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d524bd8dd1ea53b9a0e1dd9e",
+              "name": "Finger Lickin' Good - Remastered 2009"
+            },
+            {
+              "artists": [
+                "Pete Rock & C.L. Smooth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f1da7722c2c3673759a6a4d",
+              "name": "Ghettos of the Mind"
+            },
+            {
+              "artists": [
+                "Maceo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273295b8bf53cdc58944e7cd49c",
+              "name": "Future Shock (Dance Your Pants Off)"
+            },
+            {
+              "artists": [
+                "ICE-T"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc4874df7ad7fcbe118e649a",
+              "name": "Home of the Bodybag"
+            },
+            {
+              "artists": [
+                "Dr. Octagon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273290a9d9531e5cfac3d618ec0",
+              "name": "Wild And Crazy"
+            },
+            {
+              "artists": [
+                "Tim Dog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b5a6f6785186c36b77814e8",
+              "name": "I Ain't Takin' No Shorts"
+            },
+            {
+              "artists": [
+                "Maceo And The Macks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273295b8bf53cdc58944e7cd49c",
+              "name": "Cross The Tracks (We Better Go Back)"
+            },
+            {
+              "artists": [
+                "The Last Word"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273295b8bf53cdc58944e7cd49c",
+              "name": "Keep On Bumpin' Before You Give Out Of Gas"
+            },
+            {
+              "artists": [
+                "Kid 'N Play"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27312f96940703b7acbd531045e",
+              "name": "Do This My Way"
+            },
+            {
+              "artists": [
+                "Stetsasonic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273947b2df58bb53f8c4334ccca",
+              "name": "DBC Let The Music Play"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68484/",
+          "station": "KEXP",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/7vi3sIy1dOGhqQgGwGCdiA"
         }
       },
       "needs_reconciliation": false
