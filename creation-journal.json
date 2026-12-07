@@ -61138,7 +61138,7 @@
           "start_time": "2026-12-05T07:02:31-08:00",
           "end_time": "2026-12-05T09:00:57-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0GdD3OlM3aPX1Osi0rHS86",
         "desired_uris": [
@@ -61167,8 +61167,104 @@
           "spotify:track:7LMCKHlXiL72wsuaJj7yAQ"
         ],
         "listing": {
+          "broadcast_end": "2026-12-05T09:00:57-08:00",
+          "broadcast_start": "2026-12-05T07:02:31-08:00",
+          "imported_at": "2026-12-07T18:54:04.910057493+00:00",
+          "last_updated": "2026-12-07 18:54 UTC",
           "name": "KEXP - Sounds of Survivance - 2026-12-05",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Takiaya Reed",
+                "Divide And Dissolve"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273239b366514ef77fb1b92cf11",
+              "name": "BEAUTY"
+            },
+            {
+              "artists": [
+                "Taylah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af940b0bf9c8efa5c30801a0",
+              "name": "Loved"
+            },
+            {
+              "artists": [
+                "Tuurikarhu",
+                "Torbjörn Ömalm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735730d15433c1f21cd6e54798",
+              "name": "Madet"
+            },
+            {
+              "artists": [
+                "Squash Blossoms"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e2a11abe0ed6e1693f94798",
+              "name": "You Got A Way"
+            },
+            {
+              "artists": [
+                "Hun Lynch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d511b6f7543c8027523fe60b",
+              "name": "Loloma"
+            },
+            {
+              "artists": [
+                "WAARI"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734825bacca231d08d73e074e7",
+              "name": "The Light"
+            },
+            {
+              "artists": [
+                "Boox Kid"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d695a9d28c84fbb3ac696c0",
+              "name": "Dabarkan Koorliny (Go slow)"
+            },
+            {
+              "artists": [
+                "ÑAWPA ÑAN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ebea3f7f1e28efcc560698b",
+              "name": "Achi Mamita Puñullay Wawa (Cañar)"
+            },
+            {
+              "artists": [
+                "Midnight Stew"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a169dc9611091c12b93ecdbb",
+              "name": "NDN Country"
+            },
+            {
+              "artists": [
+                "Mic Jordan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734cf71f84a023099a2ffd7787",
+              "name": "Spirits"
+            },
+            {
+              "artists": [
+                "Romi Wrights"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739551962f4907d5484f810161",
+              "name": "Rain Or Shine"
+            },
+            {
+              "artists": [
+                "Taiwu Ancient Ballads Troupe",
+                "佳興古謠傳唱"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0b1d8e9f82d30ff013ab837",
+              "name": "Luljemai 祭典歌 (feat. 佳興古謠傳唱)"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68501/",
+          "station": "KEXP",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/0GdD3OlM3aPX1Osi0rHS86"
         }
       },
       "needs_reconciliation": false
