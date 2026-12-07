@@ -61008,7 +61008,7 @@
           "start_time": "2026-12-05T06:01:33-08:00",
           "end_time": "2026-12-05T07:02:31-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4bgcNpRHTQBs0vBjbHd6JI",
         "desired_uris": [
@@ -61028,8 +61028,102 @@
           "spotify:track:2VGDntFPvgvqSiUf9ITEfW"
         ],
         "listing": {
+          "broadcast_end": "2026-12-05T07:02:31-08:00",
+          "broadcast_start": "2026-12-05T06:01:33-08:00",
+          "imported_at": "2026-12-07T18:53:22.510704733+00:00",
+          "last_updated": "2026-12-07 18:53 UTC",
           "name": "KEXP - 90.TEEN - 2026-12-05",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Wednesday"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2adbcd227b4e6eea8923b71",
+              "name": "How Can You Live If You Can’t Love How Can You If You Do"
+            },
+            {
+              "artists": [
+                "villagerrr",
+                "Merce Lemon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f0e81e8385bc68e0892fa96f",
+              "name": "Neverrr Everrr"
+            },
+            {
+              "artists": [
+                "mildred"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361278f0d0dbea8a346cfb9ce",
+              "name": "Bird Laugh"
+            },
+            {
+              "artists": [
+                "Boyish"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735bba03a33f23b3fbfa601255",
+              "name": "Prom"
+            },
+            {
+              "artists": [
+                "Blondshell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e992eda3bc64b59979db7ca4",
+              "name": "Fur Elise"
+            },
+            {
+              "artists": [
+                "Slow Pulp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d1274a8274ff426c48e95e6",
+              "name": "Better Man"
+            },
+            {
+              "artists": [
+                "Death Cab for Cutie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac5899ddc449d1e54a1b8880",
+              "name": "Tiny Vessels"
+            },
+            {
+              "artists": [
+                "Spiral XP"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b646a62d40df8bd0de0cb806",
+              "name": "Blue Earth"
+            },
+            {
+              "artists": [
+                "Pretty Sick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b7bcd301200a2a73dda5bd5",
+              "name": "Anarchy"
+            },
+            {
+              "artists": [
+                "Magdalena Bay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ecbdac77e72dc16719a3e89",
+              "name": "You Lose!"
+            },
+            {
+              "artists": [
+                "Ms. Lauryn Hill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e08b1250db5f75643f1508c9",
+              "name": "When It Hurts so Bad"
+            },
+            {
+              "artists": [
+                "Björk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f11c9a8ad1171690a975a26",
+              "name": "It's Not up to You"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68500/",
+          "station": "KEXP",
+          "track_count": 14,
+          "url": "https://open.spotify.com/playlist/4bgcNpRHTQBs0vBjbHd6JI"
         }
       },
       "needs_reconciliation": false
