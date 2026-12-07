@@ -56336,7 +56336,7 @@
           "start_time": "2026-12-01T10:00:24-08:00",
           "end_time": "2026-12-01T13:01:25-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7wTThSR7hVAOFepOq7jH8k",
         "desired_uris": [
@@ -56381,8 +56381,104 @@
           "spotify:track:56rf6DuAv3AGpLIhXVagTM"
         ],
         "listing": {
+          "broadcast_end": "2026-12-01T13:01:25-08:00",
+          "broadcast_start": "2026-12-01T10:00:24-08:00",
+          "imported_at": "2026-12-07T18:31:18.649488073+00:00",
+          "last_updated": "2026-12-07 18:31 UTC",
           "name": "KEXP - The Midday Show - 2026-12-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Whitney's Playland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a52c8ef5b503e37f666ba54",
+              "name": "Find and Seek"
+            },
+            {
+              "artists": [
+                "Miki Berenyi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369c0136596a62d1fde99b855",
+              "name": "Island Of One"
+            },
+            {
+              "artists": [
+                "Kishi Bashi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c3f7f5abcc43a90cb884fff0",
+              "name": "It All Began With a Burst"
+            },
+            {
+              "artists": [
+                "Worldpeace DMT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a78b5a1a7a8fd1751b53792",
+              "name": "Gabriel"
+            },
+            {
+              "artists": [
+                "Yeasayer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378642d9c73a5bee71c68e039",
+              "name": "O.N.E."
+            },
+            {
+              "artists": [
+                "Mei Semones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399785c83c8b61c71f8da91c2",
+              "name": "Kira Kira"
+            },
+            {
+              "artists": [
+                "Deltron 3030",
+                "Del The Funky Homosapien",
+                "Dan The Automator",
+                "Kid Koala"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273210c8f856757abec0806209c",
+              "name": "3030"
+            },
+            {
+              "artists": [
+                "The Magnetic Fields"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273858d2c3ba7c0e3bf663e038f",
+              "name": "I'll Dream Alone"
+            },
+            {
+              "artists": [
+                "DIIV"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392eb21c31a0d59b7fe4f3483",
+              "name": "Dare Me"
+            },
+            {
+              "artists": [
+                "Psychedelic Porn Crumpets"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eed9c61486331f130e44ff78",
+              "name": "The Real Contra Band"
+            },
+            {
+              "artists": [
+                "GWEN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300bb47ec23f5cf792e7648bc",
+              "name": "Achub Yr Iaith"
+            },
+            {
+              "artists": [
+                "Library Card"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738dc2a4db934441442f03d724",
+              "name": "People Pleaser"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68467/",
+          "station": "KEXP",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/7wTThSR7hVAOFepOq7jH8k"
         }
       },
       "needs_reconciliation": false
