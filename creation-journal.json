@@ -55738,7 +55738,7 @@
           "start_time": "2026-11-30T22:00:59-08:00",
           "end_time": "2026-12-01T01:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3VBwuFaX8MxuS9FdBUQB3c",
         "desired_uris": [
@@ -55773,8 +55773,103 @@
           "spotify:track:6ndychpSxWxol8EvE1iYdJ"
         ],
         "listing": {
+          "broadcast_end": "2026-12-01T01:00:00-08:00",
+          "broadcast_start": "2026-11-30T22:00:59-08:00",
+          "imported_at": "2026-12-07T18:28:24.473084583+00:00",
+          "last_updated": "2026-12-07 18:28 UTC",
           "name": "KEXP - Variety Mix - 2026-11-30 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Balvanera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c521549e96fec27f36881ed6",
+              "name": "Un nuevo frío"
+            },
+            {
+              "artists": [
+                "Björk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bd598408bc507d070b7ba4c",
+              "name": "Crying"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "Song of Mana"
+            },
+            {
+              "artists": [
+                "TR/ST"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf81c972f819b1020967677d",
+              "name": "Boys Of LA"
+            },
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396465a44ab5a0fc6e5c32a38",
+              "name": "Obsessed"
+            },
+            {
+              "artists": [
+                "Pearson Sound",
+                "Marie Davidson",
+                "Autumns"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377d18ba3781945f29b6959c8",
+              "name": "Heat - Autumns Remix"
+            },
+            {
+              "artists": [
+                "Atlas Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350883e12ee4cafcaa63bd2a1",
+              "name": "Kora"
+            },
+            {
+              "artists": [
+                "@"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c5a4e456d268a2f5abd1de6",
+              "name": "Autosmile"
+            },
+            {
+              "artists": [
+                "Yo La Tengo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367d0f432a4ab06f902fb3eba",
+              "name": "By the Time It Gets Dark"
+            },
+            {
+              "artists": [
+                "Life Without Buildings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f557471eedfbd9a7ab55d75b",
+              "name": "Envoys"
+            },
+            {
+              "artists": [
+                "Chastity Belt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308046179412e6e836de6e3de",
+              "name": "Pavement"
+            },
+            {
+              "artists": [
+                "Purple Pilgrims"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f2eb70c63061fa960caf8be",
+              "name": "Windows"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68463/",
+          "station": "KEXP",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/3VBwuFaX8MxuS9FdBUQB3c"
         }
       },
       "needs_reconciliation": false
