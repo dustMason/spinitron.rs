@@ -59216,7 +59216,7 @@
           "start_time": "2026-12-03T19:01:38-08:00",
           "end_time": "2026-12-03T22:03:49-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6aUGGi2UFTmuPDU8r2FvYG",
         "desired_uris": [
@@ -59253,8 +59253,103 @@
           "spotify:track:2IcYP7eoIXIFl40sm7kujG"
         ],
         "listing": {
+          "broadcast_end": "2026-12-03T22:03:49-08:00",
+          "broadcast_start": "2026-12-03T19:01:38-08:00",
+          "imported_at": "2026-12-07T18:44:52.997743758+00:00",
+          "last_updated": "2026-12-07 18:44 UTC",
           "name": "KEXP - Eastern Echoes - 2026-12-03",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Mndsgn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ba4a2d280c191b89217c7c6",
+              "name": "SIXUNDRGROUND"
+            },
+            {
+              "artists": [
+                "MYXA",
+                "Iain S. Thomas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273251b28f2503b24fe28852699",
+              "name": "Memories of Summer Sunburns"
+            },
+            {
+              "artists": [
+                "HYUKOH",
+                "Yaeji"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a2166c710b16c03de41570a",
+              "name": "ICICIC"
+            },
+            {
+              "artists": [
+                "Yaeji"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e2bb003f9317aad1bae9e7e",
+              "name": "ddr"
+            },
+            {
+              "artists": [
+                "Helena Gao"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d61651dcf2006b4fa3669d4",
+              "name": "bi bu shang ni"
+            },
+            {
+              "artists": [
+                "Kiss Nuka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff84434bda7601bd19788c06",
+              "name": "Serpentine"
+            },
+            {
+              "artists": [
+                "Naga Kirana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce0d197fb597c53d98ac9dda",
+              "name": "Jalma Dengki"
+            },
+            {
+              "artists": [
+                "YAMANTAKA // SONIC TITAN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273533fe81b4321f1eb40570cc7",
+              "name": "Hoshi Neko"
+            },
+            {
+              "artists": [
+                "KyoYoko"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731162343d55cf5f89d0431549",
+              "name": "Post-man"
+            },
+            {
+              "artists": [
+                "Yeah Yeah Yeahs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368a3c69afbca8014ed4a80cd",
+              "name": "Maps"
+            },
+            {
+              "artists": [
+                "THAO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731fe69c3cdc754450cb3d3817",
+              "name": "Fossils"
+            },
+            {
+              "artists": [
+                "moonsomoon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734de762a4c4860eadd9e170b8",
+              "name": "A hound barking into forever"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68486/",
+          "station": "KEXP",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/6aUGGi2UFTmuPDU8r2FvYG"
         }
       },
       "needs_reconciliation": false
