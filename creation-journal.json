@@ -56790,6 +56790,46 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68470": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68470,
+          "title": "Wo' Pop",
+          "url": "https://api.kexp.org/v2/shows/68470/",
+          "start_time": "2026-12-01T19:01:53-08:00",
+          "end_time": "2026-12-01T22:00:04-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3wmNNz7TeLnHdkHUN1bFd8",
+          "spotify:track:2RfMeuRhX8aY9sTat4mOEB",
+          "spotify:track:7jr0fIRxEJF53BWdtGslzH",
+          "spotify:track:450ifyZo6WpteFbI7t9AAW",
+          "spotify:track:6aP3Z9p1sIEAhjup3PkYKh",
+          "spotify:track:5O6M4z1HJI7ObXpknGVN8r",
+          "spotify:track:4ej8flc7BS5ODGxEZKKgN6",
+          "spotify:track:50EFI62jwT8UQ5WXjb8l6F",
+          "spotify:track:6aad10hU7jxHDYaEiU8C74",
+          "spotify:track:2eBvSeWkHqmqjxjCDUmLGX",
+          "spotify:track:43Ste93jKi3inP498OAXP8",
+          "spotify:track:4BUaH8RQ7Gn0w5UCrUP1Kd",
+          "spotify:track:482oqgEb9JXKv14b3Muqib",
+          "spotify:track:2QCFdfNAnNSVzbnRZkL89p",
+          "spotify:track:1aJAYA5sL8l9fFZPHbW0H0",
+          "spotify:track:751hQrVTDOYfBHcaispRjH",
+          "spotify:track:6sU10KGSJh0Ss3YGaZY2e9",
+          "spotify:track:0R4lBjMPMw9PuwLJpabIds",
+          "spotify:track:7gy5uATfdSCFbiwXkeHR4q"
+        ],
+        "listing": {
+          "name": "KEXP - Wo' Pop - 2026-12-01",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
