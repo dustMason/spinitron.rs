@@ -54982,7 +54982,7 @@
           "start_time": "2026-11-30T07:02:38-08:00",
           "end_time": "2026-11-30T10:00:51-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6ZSbF8cgela9nL7hE5Xyy4",
         "desired_uris": [
@@ -55029,8 +55029,101 @@
           "spotify:track:39Cf9Aoml1bpaQVIbjy6MO"
         ],
         "listing": {
+          "broadcast_end": "2026-11-30T10:00:51-08:00",
+          "broadcast_start": "2026-11-30T07:02:38-08:00",
+          "imported_at": "2026-12-07T18:24:51.933166523+00:00",
+          "last_updated": "2026-12-07 18:24 UTC",
           "name": "KEXP - The Morning Show - 2026-11-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Duran Duran"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27311eb8a300048cd9f87345b31",
+              "name": "Save a Prayer"
+            },
+            {
+              "artists": [
+                "Duran Duran"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316c75e2dd2654d7d03f2c556",
+              "name": "The Chauffeur - 2009 Remaster"
+            },
+            {
+              "artists": [
+                "Duran Duran"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f94d8df3eae0d0510fc0cf1b",
+              "name": "Careless Memories"
+            },
+            {
+              "artists": [
+                "Kevin Morby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273470e488aa6f4be979eefc329",
+              "name": "All Sinners"
+            },
+            {
+              "artists": [
+                "World News"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273764c81fdbdd1e62eed31d937",
+              "name": "Everything Is Coming up Roses"
+            },
+            {
+              "artists": [
+                "The War On Drugs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca74e034a90fe5eb152d4e59",
+              "name": "Who's That"
+            },
+            {
+              "artists": [
+                "The Sundays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273441242b353fc7449f60599c6",
+              "name": "Here's Where The Story Ends"
+            },
+            {
+              "artists": [
+                "Let Your Hair Down"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733179eb3c7475c09808db0f3f",
+              "name": "Love In The Time Of"
+            },
+            {
+              "artists": [
+                "Chris Isaak"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad0e25c1c366d63bcbae4073",
+              "name": "Wicked Game"
+            },
+            {
+              "artists": [
+                "The Verve"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c038b03e66fb6de76a5b3904",
+              "name": "Lucky Man"
+            },
+            {
+              "artists": [
+                "Radio Free Alice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737712f902e8199721643451b0",
+              "name": "What's In Between"
+            },
+            {
+              "artists": [
+                "Julien Baker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273436ba386e03b1d3f4151de09",
+              "name": "Hound"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68458/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/6ZSbF8cgela9nL7hE5Xyy4"
         }
       },
       "needs_reconciliation": false
