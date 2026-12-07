@@ -61279,7 +61279,7 @@
           "start_time": "2026-12-05T09:00:57-08:00",
           "end_time": "2026-12-05T12:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3gaBXFR18wQ4SERWlKbisJ",
         "desired_uris": [
@@ -61319,8 +61319,104 @@
           "spotify:track:3B2H4mWFUzm1110FtBdZdx"
         ],
         "listing": {
+          "broadcast_end": "2026-12-05T12:00:00-08:00",
+          "broadcast_start": "2026-12-05T09:00:57-08:00",
+          "imported_at": "2026-12-07T18:54:48.429159273+00:00",
+          "last_updated": "2026-12-07 18:54 UTC",
           "name": "KEXP - Positive Vibrations - 2026-12-05",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Horace Andy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ddf1762d8c79514aaf317af",
+              "name": "Stop the Fuss"
+            },
+            {
+              "artists": [
+                "Love Joys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378ceb9e2ffd513e709cb026c",
+              "name": "Let Me Rock You Now"
+            },
+            {
+              "artists": [
+                "Sugar Minott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff9569ee0057291a5f22e7b8",
+              "name": "Give Me Jah"
+            },
+            {
+              "artists": [
+                "Sugar Minott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308c4b55a0badc74ed593d00b",
+              "name": "I'm Still Here"
+            },
+            {
+              "artists": [
+                "Jackie Mittoo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273882d8e402cf799f6fdfcd4cd",
+              "name": "Wall Street Edit"
+            },
+            {
+              "artists": [
+                "Macka B"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e79a3353633eecdd5a8fdea2",
+              "name": "Memories"
+            },
+            {
+              "artists": [
+                "Cedric Im Brooks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f6e87cd92e33435c09db035",
+              "name": "Blackness of Darkness"
+            },
+            {
+              "artists": [
+                "Naomi Cowan",
+                "Toddla T",
+                "Runkus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369925af073ad84a95ee98826",
+              "name": "Lonely Love (with Runkus)"
+            },
+            {
+              "artists": [
+                "Marcus Gad",
+                "Tamal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323d5595eedc87868eb5f3255",
+              "name": "Where Mi Come From"
+            },
+            {
+              "artists": [
+                "Royal Blu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273930f5b6a3130ec72ee3ed916",
+              "name": "Spain Root"
+            },
+            {
+              "artists": [
+                "Popcaan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f3827ae627e831883bf0f7f",
+              "name": "Everything Nice"
+            },
+            {
+              "artists": [
+                "Runkus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a9a8fe9c450cf5bbd1a752f",
+              "name": "3310"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68502/",
+          "station": "KEXP",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/3gaBXFR18wQ4SERWlKbisJ"
         }
       },
       "needs_reconciliation": false
