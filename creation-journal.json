@@ -92004,7 +92004,7 @@
           "start_time": "2026-12-07T02:00:00-0800",
           "end_time": "2026-12-07T05:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3IkVy7LnRTJEN99gHf0fKh",
         "desired_uris": [
@@ -92090,8 +92090,101 @@
           "40": "QMXSL1504126"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T05:00:00-0800",
+          "broadcast_start": "2026-12-07T02:00:00-0800",
+          "imported_at": "2026-12-07T18:13:52.505661368+00:00",
+          "last_updated": "2026-12-07 18:13 UTC",
           "name": "KPOO - Music Variety - 2026-12-07",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "B.B. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a04649cc2ddb348a9e08f23",
+              "name": "The Thrill Is Gone"
+            },
+            {
+              "artists": [
+                "War"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362f7c579da4d8219a0f81bf1",
+              "name": "The World Is A Ghetto"
+            },
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b36949bee43217351961ffbc",
+              "name": "Inner City Blues (Make Me Wanna Holler)"
+            },
+            {
+              "artists": [
+                "Earth, Wind & Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e716266190c38e929f209cf",
+              "name": "Yearnin' Learnin'"
+            },
+            {
+              "artists": [
+                "Luther Vandross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273217ffeb63978da112c071845",
+              "name": "I Gave It Up (When I Fell in Love)"
+            },
+            {
+              "artists": [
+                "Teddy Pendergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e14a3911d18c14f86285c6c5",
+              "name": "You're My Latest, My Greatest Inspiration"
+            },
+            {
+              "artists": [
+                "Curtis Mayfield"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273844c8bafeb35bf1c274d86c1",
+              "name": "Superfly"
+            },
+            {
+              "artists": [
+                "Mr Bigz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1a5f4568a9b97c25fad1e2e",
+              "name": "Fly Beef Raps"
+            },
+            {
+              "artists": [
+                "Faze-O"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb8af69ae1c850f6a56b061e",
+              "name": "Riding High"
+            },
+            {
+              "artists": [
+                "George Duke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4dc2dec8cc8aac2e5a00391",
+              "name": "Dukey Stick"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730641344ff7a0966710bf43c8",
+              "name": "Chain of Fools - 2018 Mono Remaster"
+            },
+            {
+              "artists": [
+                "Barry White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7bfd1f47a4afd9b4b0caed5",
+              "name": "I'm Gonna Love You Just A Little More Baby"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23459490/Music-Variety",
+          "station": "KPOO",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/3IkVy7LnRTJEN99gHf0fKh"
         }
       },
       "needs_reconciliation": false
