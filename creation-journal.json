@@ -60712,7 +60712,7 @@
           "start_time": "2026-12-05T01:00:17-08:00",
           "end_time": "2026-12-05T03:02:58-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6uvy9ehvOSRTfC5KX7jmOi",
         "desired_uris": [
@@ -60744,8 +60744,103 @@
           "spotify:track:2aEHdmQ3sTKjNidCExKPtT"
         ],
         "listing": {
+          "broadcast_end": "2026-12-05T03:02:58-08:00",
+          "broadcast_start": "2026-12-05T01:00:17-08:00",
+          "imported_at": "2026-12-07T18:51:58.738249971+00:00",
+          "last_updated": "2026-12-07 18:51 UTC",
           "name": "KEXP - Mechanical Breakdown - 2026-12-05",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Dyr Faser"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cdfc43f7713281cc222d0278",
+              "name": "His Dreams Are Connected"
+            },
+            {
+              "artists": [
+                "ALIEN TEARS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730223edd42520744c9cf3f505",
+              "name": "Plague"
+            },
+            {
+              "artists": [
+                "Kriistal Ann",
+                "Twins Natalia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308555e21cb4ab1f62b023c64",
+              "name": "Find Me In A Fantasy"
+            },
+            {
+              "artists": [
+                "Suzi Sabotage"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382fa8ac655523ce496d480c3",
+              "name": "Sacrifice"
+            },
+            {
+              "artists": [
+                "LADIVINA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb64cf49122f592bd24be47b",
+              "name": "Órbita"
+            },
+            {
+              "artists": [
+                "Hard Corps"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac9e9ee64f0592a96d531282",
+              "name": "Tu Te Trompes"
+            },
+            {
+              "artists": [
+                "DD40"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff8cd65555f9442b39655112",
+              "name": "Gelato Meccanico"
+            },
+            {
+              "artists": [
+                "Glymps",
+                "altan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733141bc9263f80d731b84b685",
+              "name": "Taş ve Sopa"
+            },
+            {
+              "artists": [
+                "Скубут"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c1fbe4db11bfa0938dc5df5",
+              "name": "Signal"
+            },
+            {
+              "artists": [
+                "The Ultimate Dreamers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1b88127a902b287534d9f15",
+              "name": "Lie Factory"
+            },
+            {
+              "artists": [
+                "Cold Contrast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e7c49b31e3609be2608bf64",
+              "name": "Way Too Far"
+            },
+            {
+              "artists": [
+                "Anton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305a3499e284be234e5d8ba58",
+              "name": "Serpent Des Villes"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68498/",
+          "station": "KEXP",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/6uvy9ehvOSRTfC5KX7jmOi"
         }
       },
       "needs_reconciliation": false
