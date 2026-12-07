@@ -62349,6 +62349,49 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68510": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68510,
+          "title": "Pacific Notions",
+          "url": "https://api.kexp.org/v2/shows/68510/",
+          "start_time": "2026-12-06T06:01:58-08:00",
+          "end_time": "2026-12-06T08:58:22-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1VksTf572YBuu0bJNCD3tS",
+          "spotify:track:6clVEPO07Sdhwejya1PoFh",
+          "spotify:track:5z9XktYwxAuwvFlMGDSoSO",
+          "spotify:track:2ruKVfJp8ljXVqOI09ou0b",
+          "spotify:track:3gKiI3tSx8kuO4PCfXoY6P",
+          "spotify:track:1PDGNZYRa06OzFbcwd69A8",
+          "spotify:track:510769Fy1BOorWRgpMrVDB",
+          "spotify:track:5uttZOx61nncOedZUXW6X0",
+          "spotify:track:0O6E2hUNVUQrv1fwZ8opEU",
+          "spotify:track:0x3cQuybKzYd0UsxfQd1Uu",
+          "spotify:track:6g9AWYAxaHVKrF0PyGZDai",
+          "spotify:track:59RZALeMFV4BryjznfJQYs",
+          "spotify:track:5M3AOgtrE8p0H1Hg2Ha8EW",
+          "spotify:track:7Lk3k6r3qAnjDuDF5mBb13",
+          "spotify:track:6Y55XrHLZxBf2BWxBdMJ0w",
+          "spotify:track:65qe87YGn5uQm4BBMUEZJk",
+          "spotify:track:0Es5IFlc0dGaq1qpN9wLrx",
+          "spotify:track:25l9RzgXDbrXkFCNHyVhM2",
+          "spotify:track:6P81dfk5EUxXq49rJ0keH1",
+          "spotify:track:2otzjYa1yYBS9JjaRY2Jm6",
+          "spotify:track:65lb2fSTET6ffhiYWHMVmI",
+          "spotify:track:3XJg3ppl5xZrqdVbi4M9XQ"
+        ],
+        "listing": {
+          "name": "KEXP - Pacific Notions - 2026-12-06",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
