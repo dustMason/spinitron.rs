@@ -53951,7 +53951,7 @@
           "start_time": "2026-12-06T21:00:00-0800",
           "end_time": "2026-12-07T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3M4cZvKvb6UwD9MBG9KaId",
         "desired_uris": [
@@ -54032,8 +54032,102 @@
           "37": "GBE8H2620001"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T00:00:00-0800",
+          "broadcast_start": "2026-12-06T21:00:00-0800",
+          "imported_at": "2026-12-07T18:20:27.881332451+00:00",
+          "last_updated": "2026-12-07 18:20 UTC",
           "name": "KALX - Office Hours - 2026-12-06",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mary Gauthier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fea455859319568d794642a2",
+              "name": "Alcohol and Adderall"
+            },
+            {
+              "artists": [
+                "Michael Hurley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd7d6de4be15128a70586805",
+              "name": "Captain Kidd"
+            },
+            {
+              "artists": [
+                "Bill Neely"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344b77d5858b0ec511717dc8a",
+              "name": "Satan's Burning Hell"
+            },
+            {
+              "artists": [
+                "Michael Hurley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd7d6de4be15128a70586805",
+              "name": "Fat Mama"
+            },
+            {
+              "artists": [
+                "Waylon Jennings",
+                "Willie Nelson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273280d6a361098589217395a00",
+              "name": "Mammas Don't Let Your Babies Grow up to Be Cowboys"
+            },
+            {
+              "artists": [
+                "David Allan Coe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731bcce670f784583a43d6f7c9",
+              "name": "If This Is Just a Game"
+            },
+            {
+              "artists": [
+                "Johnny Paycheck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27356f8f962fd8f8347d051db60",
+              "name": "Take This Job And Shove It"
+            },
+            {
+              "artists": [
+                "Mesh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c0cf5d9858a862bf4b0a376",
+              "name": "Quit My Job"
+            },
+            {
+              "artists": [
+                "The Smiths"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b771bb66f406edf6e510028113",
+              "name": "Heaven Knows I'm Miserable Now"
+            },
+            {
+              "artists": [
+                "Frank Sinatra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c21d73934bb9760a2f791a2",
+              "name": "That's Life"
+            },
+            {
+              "artists": [
+                "Paula Cole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273859e9469ec0618de2593cc82",
+              "name": "Where Have All the Cowboys Gone ? - Remastered Version"
+            },
+            {
+              "artists": [
+                "CocoRosie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306c5e454d70aadd2e55a65a6",
+              "name": "By Your Side"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23458472/Office-Hours",
+          "station": "KALX",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/3M4cZvKvb6UwD9MBG9KaId"
         }
       },
       "needs_reconciliation": false
