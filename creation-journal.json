@@ -55138,7 +55138,7 @@
           "start_time": "2026-11-30T10:00:51-08:00",
           "end_time": "2026-11-30T13:01:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1qAjZvWiWJ5rDo7gB7FYq0",
         "desired_uris": [
@@ -55186,8 +55186,101 @@
           "spotify:track:1ik5Mqzru96GIntDaFEWjw"
         ],
         "listing": {
+          "broadcast_end": "2026-11-30T13:01:00-08:00",
+          "broadcast_start": "2026-11-30T10:00:51-08:00",
+          "imported_at": "2026-12-07T18:25:35.122578990+00:00",
+          "last_updated": "2026-12-07 18:25 UTC",
           "name": "KEXP - The Midday Show - 2026-11-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Blondshell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e992eda3bc64b59979db7ca4",
+              "name": "New Age Trojan Horse"
+            },
+            {
+              "artists": [
+                "Hatchie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba8cfa0912d3ce0b674c8f5f",
+              "name": "Someone Else's News"
+            },
+            {
+              "artists": [
+                "Suki Waterhouse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9b6153a531deea48b17b26b",
+              "name": "Supersad"
+            },
+            {
+              "artists": [
+                "This Is Lorelei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c456875e0df6d8195f4b5545",
+              "name": "Billy Came Back"
+            },
+            {
+              "artists": [
+                "Wolf Parade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733674bf46d2590883b6adf1f8",
+              "name": "Modern World"
+            },
+            {
+              "artists": [
+                "Wolf Parade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733674bf46d2590883b6adf1f8",
+              "name": "Dear Sons and Daughters of Hungry Ghosts"
+            },
+            {
+              "artists": [
+                "Lex Walton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ebca125e12390615f8a725ac",
+              "name": "Ultimate Love 4Ever"
+            },
+            {
+              "artists": [
+                "Brandi Carlile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7581f8c4df217c8378aa26f",
+              "name": "Life On The Run"
+            },
+            {
+              "artists": [
+                "Kacey Musgraves"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b598ad81e340f28f8b523c41",
+              "name": "Cardinal"
+            },
+            {
+              "artists": [
+                "Shygirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273386f243bc8f40a2669ba7aa6",
+              "name": "Lucky[Hymn]"
+            },
+            {
+              "artists": [
+                "Miki Berenyi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27360b994d344a14d49f0aef1a1",
+              "name": "Expect To Believe"
+            },
+            {
+              "artists": [
+                "Kraftwerk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273099b987bb4f869cd3c5daf6c",
+              "name": "Dentaku - 1991 Remix; 2009 Remaster"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68459/",
+          "station": "KEXP",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/1qAjZvWiWJ5rDo7gB7FYq0"
         }
       },
       "needs_reconciliation": false
