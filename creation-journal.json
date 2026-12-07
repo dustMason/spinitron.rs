@@ -53318,7 +53318,7 @@
           "start_time": "2026-12-06T12:00:00-0800",
           "end_time": "2026-12-06T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1owLBvmGPlUUdr9EyZAIMf",
         "desired_uris": [
@@ -53404,8 +53404,102 @@
           "40": "CBEYJ2615003"
         },
         "listing": {
+          "broadcast_end": "2026-12-06T15:00:00-0800",
+          "broadcast_start": "2026-12-06T12:00:00-0800",
+          "imported_at": "2026-12-07T18:17:39.616638272+00:00",
+          "last_updated": "2026-12-07 18:17 UTC",
           "name": "KALX - please save my earth radio - 2026-12-06",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Nightmare Of You"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b29cc3bd56e05b03f97a2b1",
+              "name": "My Name Is Trouble"
+            },
+            {
+              "artists": [
+                "ZAZEN BOYS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8af4246a0cdec63e5a6da19",
+              "name": "HARAHETTA"
+            },
+            {
+              "artists": [
+                "Strawberry Panic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f3896f47a58a79f31740b08",
+              "name": "Warewolf RIP"
+            },
+            {
+              "artists": [
+                "ulyssescfm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731361602935699534229e27ee",
+              "name": "it's what you know"
+            },
+            {
+              "artists": [
+                "Weezer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273583d37d9a9b85c975d62b7df",
+              "name": "December"
+            },
+            {
+              "artists": [
+                "Ninajirachi",
+                "Porter Robinson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4cd3b67b8747f787068b366",
+              "name": "WannaCry"
+            },
+            {
+              "artists": [
+                "2hollis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db3c4c37735a6bd7fcadbc33",
+              "name": "Pressure"
+            },
+            {
+              "artists": [
+                "Natasha Sandworms"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ebc31a6c0f4dc44d56ad718",
+              "name": "Cashing Out"
+            },
+            {
+              "artists": [
+                "Sincerely Yours"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ae5be20b6503d05e4988124",
+              "name": "I Don't Wanna Die"
+            },
+            {
+              "artists": [
+                "Ira Mato"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379efb02fd0c3d5d1bd35084f",
+              "name": "Old Joe Clark"
+            },
+            {
+              "artists": [
+                "Basement Jaxx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bafb7763507cb58d37c774c0",
+              "name": "Where's Your Head At"
+            },
+            {
+              "artists": [
+                "Set Your Goals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de89795304f83803df634d5c",
+              "name": "Mutiny!"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23456417/please-save-my-earth-radio",
+          "station": "KALX",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/1owLBvmGPlUUdr9EyZAIMf"
         }
       },
       "needs_reconciliation": false
