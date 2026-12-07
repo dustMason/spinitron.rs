@@ -91366,7 +91366,7 @@
           "start_time": "2026-12-06T15:00:00-0800",
           "end_time": "2026-12-06T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "17BZhOTAbpJvmTAYxdAqQl",
         "desired_uris": [
@@ -91458,8 +91458,102 @@
           "42": "USSM19803523"
         },
         "listing": {
+          "broadcast_end": "2026-12-06T18:00:00-0800",
+          "broadcast_start": "2026-12-06T15:00:00-0800",
+          "imported_at": "2026-12-07T18:11:30.419137251+00:00",
+          "last_updated": "2026-12-07 18:11 UTC",
           "name": "KPOO - Weekend Soul sounds - 2026-12-06",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Sylvers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734993e35475bd81635ebad16f",
+              "name": "Boogie Fever"
+            },
+            {
+              "artists": [
+                "LaBelle",
+                "Patti LaBelle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390252671b4dada6883d396aa",
+              "name": "Lady Marmalade (feat. Patti LaBelle)"
+            },
+            {
+              "artists": [
+                "Lighter Shade Of Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316c64c43d760dd3a21bd0061",
+              "name": "On A Sunday Afternoon"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3aafdfb2ae9f0f537253e0d",
+              "name": "I Wanna Be Your Lover - Single Version"
+            },
+            {
+              "artists": [
+                "Helen Reddy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273526f0de4b7108b7b1a0d05b5",
+              "name": "Don't You Mess With A Woman"
+            },
+            {
+              "artists": [
+                "Johnny Nash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273702689066bc17ee67203c2bc",
+              "name": "I Can See Clearly Now - Edit"
+            },
+            {
+              "artists": [
+                "The Jackson 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316aaf05fe82237576a7d0e38",
+              "name": "I Want You Back"
+            },
+            {
+              "artists": [
+                "Roberta Flack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273416aa48f5c6e2515bf8f3813",
+              "name": "Killing Me Softly With His Song - 2006 Remaster"
+            },
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7d69f48b104003377bf6984",
+              "name": "Let's Get It On"
+            },
+            {
+              "artists": [
+                "Gladys Knight & The Pips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305eb9ae04c8a69ef2371189b",
+              "name": "Midnight Train to Georgia"
+            },
+            {
+              "artists": [
+                "Wild Cherry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a8ff6e8800e09881c49ce31",
+              "name": "Play That Funky Music - Single Version"
+            },
+            {
+              "artists": [
+                "Grand Funk Railroad"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c9cfb5c3f8890dfd417922b",
+              "name": "We're An American Band - Remastered 2002"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23457192/Weekend-Soul-sounds",
+          "station": "KPOO",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/17BZhOTAbpJvmTAYxdAqQl"
         }
       },
       "needs_reconciliation": false
