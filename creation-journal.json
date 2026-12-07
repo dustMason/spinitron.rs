@@ -61894,7 +61894,7 @@
           "start_time": "2026-12-05T21:00:04-08:00",
           "end_time": "2026-12-06T00:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "09djymx3dObD4iXeEukzUv",
         "desired_uris": [
@@ -61955,8 +61955,101 @@
           "spotify:track:4DkLP74nKhgeEHFu1c9QrI"
         ],
         "listing": {
+          "broadcast_end": "2026-12-06T00:00:00-08:00",
+          "broadcast_start": "2026-12-05T21:00:04-08:00",
+          "imported_at": "2026-12-07T18:57:45.066720705+00:00",
+          "last_updated": "2026-12-07 18:57 UTC",
           "name": "KEXP - Sonic Reducer - 2026-12-05",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Television Personalities"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737131ddb6d387343b4952fc4c",
+              "name": "14th Floor"
+            },
+            {
+              "artists": [
+                "Three Penny Riot"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe0928077dc9227d1a73efbf",
+              "name": "Great American Robbery"
+            },
+            {
+              "artists": [
+                "Stepmothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27393d1c8e8a5124902567b7572",
+              "name": "Push Comes to Shove"
+            },
+            {
+              "artists": [
+                "The New Heads"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccd4b7260a725dce832416bf",
+              "name": "Medley New Heads on the Block: Vanna Song / Whites with Attitude / I Hate Rap / W.W.A. (Reprise)"
+            },
+            {
+              "artists": [
+                "Clutter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddd1c8cba42663c42d9d66b6",
+              "name": "Pop Rock Sugar Rush"
+            },
+            {
+              "artists": [
+                "The Vicious"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d6849f68615e718a8b958f9",
+              "name": "I Don’t Believe in Christ"
+            },
+            {
+              "artists": [
+                "Baby Tyler"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336709ddb75c05cb2ac38f3a7",
+              "name": "Cheap Plastic Coffin"
+            },
+            {
+              "artists": [
+                "Raw Power"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f28b3c86cb720cccb6fcc14",
+              "name": "After Your Brain - After Your Brain"
+            },
+            {
+              "artists": [
+                "U-Men"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339471b6bc8d80e240a45542f",
+              "name": "Last Lunch"
+            },
+            {
+              "artists": [
+                "Tyvek"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d17df4f045c867b42126e8eb",
+              "name": "Michael Caine"
+            },
+            {
+              "artists": [
+                "D.I."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a610c47ecee2ce74f533f285",
+              "name": "They Lie, You Die / Fatso Nero"
+            },
+            {
+              "artists": [
+                "The Pandoras"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273731dff26e0bb600b869bd511",
+              "name": "Love Them Leave Them - Demo"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68507/",
+          "station": "KEXP",
+          "track_count": 55,
+          "url": "https://open.spotify.com/playlist/09djymx3dObD4iXeEukzUv"
         }
       },
       "needs_reconciliation": false
