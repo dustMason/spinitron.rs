@@ -55447,7 +55447,7 @@
           "start_time": "2026-11-30T16:02:04-08:00",
           "end_time": "2026-11-30T18:59:48-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3X2wjqfRJrlBjtHQrNQ7a0",
         "desired_uris": [
@@ -55476,8 +55476,103 @@
           "spotify:track:2DTwpxUHRd4x3dUBOggd5i"
         ],
         "listing": {
+          "broadcast_end": "2026-11-30T18:59:48-08:00",
+          "broadcast_start": "2026-11-30T16:02:04-08:00",
+          "imported_at": "2026-12-07T18:26:59.709538942+00:00",
+          "last_updated": "2026-12-07 18:26 UTC",
           "name": "KEXP - Drive Time - 2026-11-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Jazzy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733417fc70ee4b8d7c370cbb73",
+              "name": "Peace & Patience"
+            },
+            {
+              "artists": [
+                "Space Ghost"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c531dd30d5267737664b5a08",
+              "name": "Motion"
+            },
+            {
+              "artists": [
+                "The Emotions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8acc1226eeed09d738ed91b",
+              "name": "Where Is Your Love"
+            },
+            {
+              "artists": [
+                "The Womack Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273359d25b180ae95c95cde86b8",
+              "name": "I Am Your Season"
+            },
+            {
+              "artists": [
+                "The Black Tones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27371d52989e497a70fba2c543d",
+              "name": "Bombs"
+            },
+            {
+              "artists": [
+                "The Runaways"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1c553575418ca43404cb48b",
+              "name": "Cherry Bomb"
+            },
+            {
+              "artists": [
+                "King Crimson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0d2d12a833288b2ecc09c9d",
+              "name": "21st Century Schizoid Man"
+            },
+            {
+              "artists": [
+                "Mama Cass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f80cab6be8eb70e4bc267b3",
+              "name": "Dream A Little Dream Of Me"
+            },
+            {
+              "artists": [
+                "Jordan Rakei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327937a406e42a0671bf5ee14",
+              "name": "Paradise"
+            },
+            {
+              "artists": [
+                "Guazuncho",
+                "Gal Go"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392c3e28d3d25c7b7f6ae337e",
+              "name": "Al Borde del Silencio"
+            },
+            {
+              "artists": [
+                "Guazuncho",
+                "Augusto Peloso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392c3e28d3d25c7b7f6ae337e",
+              "name": "La Ventana"
+            },
+            {
+              "artists": [
+                "Shabazz Palaces"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eeeeb22c9e71adc45bc6bd9",
+              "name": "Show Me Missouri In Mink"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68461/",
+          "station": "KEXP",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/3X2wjqfRJrlBjtHQrNQ7a0"
         }
       },
       "needs_reconciliation": false
