@@ -58309,7 +58309,7 @@
           "start_time": "2026-12-03T01:00:01-08:00",
           "end_time": "2026-12-03T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7FhsXy0hi2hu6y3dG3z2Ta",
         "desired_uris": [
@@ -58352,8 +58352,107 @@
           "spotify:track:6KN5Y3QsyMBaRHLGwGSEfi"
         ],
         "listing": {
+          "broadcast_end": "2026-12-03T05:00:00-08:00",
+          "broadcast_start": "2026-12-03T01:00:01-08:00",
+          "imported_at": "2026-12-07T18:40:35.525845599+00:00",
+          "last_updated": "2026-12-07 18:40 UTC",
           "name": "KEXP - Variety Mix - 2026-12-03",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "De La Soul",
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273425d6882cbb8165986ca7c40",
+              "name": "I Be Blowin'"
+            },
+            {
+              "artists": [
+                "Common"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c1e31e10c7a5b2ed2258e29",
+              "name": "Be (Intro)"
+            },
+            {
+              "artists": [
+                "Tierra Whack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273392f5d72b8ce4dc3d3311356",
+              "name": "BET HER"
+            },
+            {
+              "artists": [
+                "Devin The Dude"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273952a03ede0c574c484ba1462",
+              "name": "Doobie Ashtray"
+            },
+            {
+              "artists": [
+                "Blue Scholars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d748faeacb455785a8fe966",
+              "name": "The Inkwell"
+            },
+            {
+              "artists": [
+                "Wyclef Jean",
+                "Jean Caze",
+                "Godwin Louis",
+                "Weedie Braimah",
+                "Axel Tosca"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6c47b4f17cafb6a55998401",
+              "name": "Silk & Sand (feat. Jean Caze, Godwin Louis, Weedie Braimah and Axel Tosca)"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273818c45ca29446e7352ba187f",
+              "name": "Cold Sweat"
+            },
+            {
+              "artists": [
+                "James Brown",
+                "The James Brown Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273818c45ca29446e7352ba187f",
+              "name": "Mother Popcorn"
+            },
+            {
+              "artists": [
+                "Fred Wesley & The J.B.'s"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273818c45ca29446e7352ba187f",
+              "name": "Doing It To Death"
+            },
+            {
+              "artists": [
+                "The J.B.'s"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308f61e901ab38b40a485884a",
+              "name": "More Peas"
+            },
+            {
+              "artists": [
+                "Parliament"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273777c5fdae315d921a3784f21",
+              "name": "P-Funk (Wants To Get Funked Up)"
+            },
+            {
+              "artists": [
+                "Damon Locks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e62ecf19173e9779a4d72a03",
+              "name": "Click"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68480/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/7FhsXy0hi2hu6y3dG3z2Ta"
         }
       },
       "needs_reconciliation": false
