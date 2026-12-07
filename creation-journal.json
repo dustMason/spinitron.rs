@@ -56938,7 +56938,7 @@
           "start_time": "2026-12-01T22:00:04-08:00",
           "end_time": "2026-12-02T01:00:03-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4GSSdPmUJJ4LU35wW7y0j0",
         "desired_uris": [
@@ -56981,8 +56981,104 @@
           "spotify:track:48MwQbaGtmx4RWwOIf4xq4"
         ],
         "listing": {
+          "broadcast_end": "2026-12-02T01:00:03-08:00",
+          "broadcast_start": "2026-12-01T22:00:04-08:00",
+          "imported_at": "2026-12-07T18:34:09.520649685+00:00",
+          "last_updated": "2026-12-07 18:34 UTC",
           "name": "KEXP - Variety Mix - 2026-12-01 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Tony Allen",
+                "Hugh Masekela"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea92095599507f2b3959521f",
+              "name": "Never (Lagos Never Gonna Be the Same)"
+            },
+            {
+              "artists": [
+                "Ezra Collective",
+                "Kojey Radical"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e73e717b9ae9e903c2dafa0",
+              "name": "No Confusion (feat. Kojey Radical)"
+            },
+            {
+              "artists": [
+                "Alabaster DePlume"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f457913b56e22d81054e0d5",
+              "name": "A Gente Acaba (Vento Em Rosa)"
+            },
+            {
+              "artists": [
+                "En Attendant Ana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b6fee2251828e137e45a2d6",
+              "name": "Wonder"
+            },
+            {
+              "artists": [
+                "Magic Wands"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1a63160399305881b75f23c",
+              "name": "Space"
+            },
+            {
+              "artists": [
+                "Nabihah Iqbal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f7bc1c9543f011ad82a661b",
+              "name": "Heaven Can Wait"
+            },
+            {
+              "artists": [
+                "DIIV"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392eb21c31a0d59b7fe4f3483",
+              "name": "Evangelizer"
+            },
+            {
+              "artists": [
+                "Gelli Haha"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef40c5a5ba44efaad81098ae",
+              "name": "Klouds Will Carry Me To Sleep"
+            },
+            {
+              "artists": [
+                "Olivia Rodrigo",
+                "Chappell Roan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273706ab55cf3e8cb64efb0ccba",
+              "name": "expectations (feat. Chappell Roan)"
+            },
+            {
+              "artists": [
+                "@"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c5a4e456d268a2f5abd1de6",
+              "name": "Autosmile"
+            },
+            {
+              "artists": [
+                "Atlas Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350883e12ee4cafcaa63bd2a1",
+              "name": "This Property Is Condemned"
+            },
+            {
+              "artists": [
+                "feeble little horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b89878a9b4cf4b7b71625711",
+              "name": "Dior"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68471/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/4GSSdPmUJJ4LU35wW7y0j0"
         }
       },
       "needs_reconciliation": false
