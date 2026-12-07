@@ -60419,7 +60419,7 @@
           "start_time": "2026-12-04T19:00:02-08:00",
           "end_time": "2026-12-04T22:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1Iq7PQb0axW2KDlhpe2QEu",
         "desired_uris": [
@@ -60454,8 +60454,102 @@
           "spotify:track:4SnMDKZEBTZs33cPj58PES"
         ],
         "listing": {
+          "broadcast_end": "2026-12-04T22:00:00-08:00",
+          "broadcast_start": "2026-12-04T19:00:02-08:00",
+          "imported_at": "2026-12-07T18:50:32.455158394+00:00",
+          "last_updated": "2026-12-07 18:50 UTC",
           "name": "KEXP - The Continent - 2026-12-04",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Alaska"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b909b1672562941458ed10be",
+              "name": "Accuse"
+            },
+            {
+              "artists": [
+                "Ntombi Ndaba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a443458c3278d54282c729a7",
+              "name": "Tomorrow"
+            },
+            {
+              "artists": [
+                "Penny Penny",
+                "Dr Moruti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739866b0bc92bc6d9fae25cae2",
+              "name": "Milandu Bhe (Dr Moruti Remix)"
+            },
+            {
+              "artists": [
+                "Tony Allen & His Afro Messengers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338535bfd0b125be236a99e03",
+              "name": "No Discrimination"
+            },
+            {
+              "artists": [
+                "William Onyeabor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730306cdd60cf3c84ceee37ace",
+              "name": "Fantastic Man"
+            },
+            {
+              "artists": [
+                "Oumou Sangaré"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273899a95f6030b1c7b00eff67e",
+              "name": "Sarama"
+            },
+            {
+              "artists": [
+                "Yoruba Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce1ab7b7b10d4561a30681a5",
+              "name": "Black Pepper"
+            },
+            {
+              "artists": [
+                "Kiki Gyan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc97e2dacbc79dbacc660f25",
+              "name": "Keep On Dancing"
+            },
+            {
+              "artists": [
+                "Ofege"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f1ab66f70f0788ff369ea0e9",
+              "name": "Burning Jungle"
+            },
+            {
+              "artists": [
+                "Alafia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d0d6f6d9bbfdc6320b7e1178",
+              "name": "Assanssan"
+            },
+            {
+              "artists": [
+                "Souley Kanté"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738cd5bc51b2a62dce9f5e2b67",
+              "name": "Bi Magni"
+            },
+            {
+              "artists": [
+                "Burna Boy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4bc09332c8bf159dc4937cb",
+              "name": "Bigger"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68496/",
+          "station": "KEXP",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/1Iq7PQb0axW2KDlhpe2QEu"
         }
       },
       "needs_reconciliation": false
