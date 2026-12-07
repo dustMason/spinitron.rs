@@ -61128,6 +61128,50 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68501": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68501,
+          "title": "Sounds of Survivance",
+          "url": "https://api.kexp.org/v2/shows/68501/",
+          "start_time": "2026-12-05T07:02:31-08:00",
+          "end_time": "2026-12-05T09:00:57-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5z9XktYwxAuwvFlMGDSoSO",
+          "spotify:track:0FA83yzjhy3LyUonFz9IB3",
+          "spotify:track:2cuJvtWVeA0QlfZKcXqzAi",
+          "spotify:track:4kgU9oX1MNpHgoyGUZs3sX",
+          "spotify:track:5DbrdlHmdqFf4jp32Rnu93",
+          "spotify:track:5j0J7hrsrXMz2FPxG6ZNfg",
+          "spotify:track:5p1cNOQpC25aYSUpuoNG0q",
+          "spotify:track:7hdHOIQEMuSAoFGKQoNzW3",
+          "spotify:track:06rrYLndTVdIbRlDr61Dpt",
+          "spotify:track:3SJH3hIp8dmVzPN9hk1PKV",
+          "spotify:track:7cTrCxxFp2aGD7LB6a2ewy",
+          "spotify:track:0WYIKDL6e8PgHE4pkIQYVB",
+          "spotify:track:0Kcv7NcDj3WMQukZFI41Mw",
+          "spotify:track:2AmFWICrnMw2cEKsrIyFcZ",
+          "spotify:track:6HLdPn8OCLjHpBDBiyltGA",
+          "spotify:track:0rpXDjvKxW7MKQY4zkBwrl",
+          "spotify:track:1aABlZdKc2OIsakPFVXsu9",
+          "spotify:track:6rYZcx9uyuwyMJQJpDOqBH",
+          "spotify:track:1e286RYYPOt1aODSF1m6kt",
+          "spotify:track:6x5X63nDOq7usJN1Ktlj5l",
+          "spotify:track:0jZNWlG4G6NF8QyvLAKiT1",
+          "spotify:track:7EqgzXgyYLjAGRh6FtDsvN",
+          "spotify:track:7LMCKHlXiL72wsuaJj7yAQ"
+        ],
+        "listing": {
+          "name": "KEXP - Sounds of Survivance - 2026-12-05",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
