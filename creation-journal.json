@@ -54543,6 +54543,43 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68455": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68455,
+          "title": "Jazz Theatre",
+          "url": "https://api.kexp.org/v2/shows/68455/",
+          "start_time": "2026-11-30T01:00:00-08:00",
+          "end_time": "2026-11-30T03:00:01-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5uwNjAsyJN2km9ewYGCZL7",
+          "spotify:track:4dURy4ZLToGF8bQq49JPAz",
+          "spotify:track:7vHuaHxyLnZ2HcE28pgVA8",
+          "spotify:track:06Ormjc45sU8eMTsez2tv3",
+          "spotify:track:5jkfxXSvbtA52j7DfTE3cF",
+          "spotify:track:2MfEvcJtWevl7BhoO7uHNb",
+          "spotify:track:0gTtMA9VyUKbTRKmGDvHmV",
+          "spotify:track:6n6dRKj3qR76qY5SfP3ECG",
+          "spotify:track:5STBEZJSFO3XtDxrQFclSh",
+          "spotify:track:54HTEX3jH20v7rVLCVPEVC",
+          "spotify:track:5pAHX8YAJS7Jxrtrn8diLJ",
+          "spotify:track:3Zumqb0gK8vruyzVCEx52p",
+          "spotify:track:4lFOM1AhoNYNMRWlAEazTf",
+          "spotify:track:2OQcerTiLE8ede12vywEc6",
+          "spotify:track:5Yrh5vdmsPNlULKPh7VNZa",
+          "spotify:track:0h0IXLdvrOneaVRJJkaQEG"
+        ],
+        "listing": {
+          "name": "KEXP - Jazz Theatre - 2026-11-30",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
