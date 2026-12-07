@@ -58605,7 +58605,7 @@
           "start_time": "2026-12-03T07:00:16-08:00",
           "end_time": "2026-12-03T10:00:39-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "05vozobM3h23Dc1xRW5vyz",
         "desired_uris": [
@@ -58651,8 +58651,101 @@
           "spotify:track:2CGvPiXhxUola2lgK2CsYH"
         ],
         "listing": {
+          "broadcast_end": "2026-12-03T10:00:39-08:00",
+          "broadcast_start": "2026-12-03T07:00:16-08:00",
+          "imported_at": "2026-12-07T18:42:02.306466065+00:00",
+          "last_updated": "2026-12-07 18:42 UTC",
           "name": "KEXP - The Morning Show - 2026-12-03",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Lost Under Heaven"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739bb45420c41be15202dac7aa",
+              "name": "I&I"
+            },
+            {
+              "artists": [
+                "The Beatles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6275471a517fc2399054f2c",
+              "name": "A Day In The Life"
+            },
+            {
+              "artists": [
+                "The Cure"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735eaaa770d39591fd91b2b03b",
+              "name": "Plainsong - 2010 Remaster"
+            },
+            {
+              "artists": [
+                "M83"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb1ed9d614dc2fa4d5ead013",
+              "name": "We Own the Sky"
+            },
+            {
+              "artists": [
+                "hazy waters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273482681b440a57b68a7dba49b",
+              "name": "blue"
+            },
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273712c76b4152918fb8d37c53d",
+              "name": "Chicago"
+            },
+            {
+              "artists": [
+                "Fontaines D.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbecc7ddcbffd09181ce01ba",
+              "name": "Six Shot Morning"
+            },
+            {
+              "artists": [
+                "Stone Temple Pilots"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377696910e15c42a5e37636e5",
+              "name": "Plush"
+            },
+            {
+              "artists": [
+                "Hurray For The Riff Raff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7efdb70514b19a2bf2402a7",
+              "name": "Utopian Impulse"
+            },
+            {
+              "artists": [
+                "Caroline Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392dac5b7002b6da9ba53159c",
+              "name": "Calm"
+            },
+            {
+              "artists": [
+                "Gen and the Degenerates"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391178e7e9322f5afcf3b369f",
+              "name": "Hotter On The Internet"
+            },
+            {
+              "artists": [
+                "Wet Leg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ce49e09e09c4f4f54533a1e",
+              "name": "Chaise Longue"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68482/",
+          "station": "KEXP",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/05vozobM3h23Dc1xRW5vyz"
         }
       },
       "needs_reconciliation": false
