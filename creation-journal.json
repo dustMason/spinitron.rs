@@ -58158,7 +58158,7 @@
           "start_time": "2026-12-02T22:00:01-08:00",
           "end_time": "2026-12-03T01:00:01-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2tsoCPgJKUKhYYq02f0W8S",
         "desired_uris": [
@@ -58200,8 +58200,101 @@
           "spotify:track:1yVMAQujs7SQv14utgQ0JI"
         ],
         "listing": {
+          "broadcast_end": "2026-12-03T01:00:01-08:00",
+          "broadcast_start": "2026-12-02T22:00:01-08:00",
+          "imported_at": "2026-12-07T18:39:50.583887754+00:00",
+          "last_updated": "2026-12-07 18:39 UTC",
           "name": "KEXP - Variety Mix - 2026-12-02 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Gianni Brezzo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377a0e0eb445e7899db6a8510",
+              "name": "Nuova Magia"
+            },
+            {
+              "artists": [
+                "Let Your Hair Down"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733179eb3c7475c09808db0f3f",
+              "name": "Gronk"
+            },
+            {
+              "artists": [
+                "Maceo And All The King's Men"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1100366daa750fa3c53047b",
+              "name": "Got to Get'cha"
+            },
+            {
+              "artists": [
+                "Ibibio Sound Machine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738377ac5fbafebad9549413c8",
+              "name": "Love"
+            },
+            {
+              "artists": [
+                "Pale Jay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b128ea3a01bce894d2ee504",
+              "name": "Rodeo"
+            },
+            {
+              "artists": [
+                "Hermanos Gutiérrez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f3a9cedd778597ac88c73e5",
+              "name": "Los Ojos Del Cóndor"
+            },
+            {
+              "artists": [
+                "Purple Pilgrims"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f2eb70c63061fa960caf8be",
+              "name": "Wherever You Go, There You Are"
+            },
+            {
+              "artists": [
+                "Cocteau Twins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d2fbff666bf6a9997787214",
+              "name": "Cico Buff"
+            },
+            {
+              "artists": [
+                "Still Ruins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d00c04610cfa1ce2ce3b9d39",
+              "name": "Armor Of Mourning"
+            },
+            {
+              "artists": [
+                "Alcalá Norte"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739eb072b9137337f066d2756b",
+              "name": "Los Llamados Pitagóricos"
+            },
+            {
+              "artists": [
+                "The Chameleons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735afd1a9e9be964296fc9e9d6",
+              "name": "Up the Down Escalator"
+            },
+            {
+              "artists": [
+                "Whitney's Playland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a52c8ef5b503e37f666ba54",
+              "name": "Find and Seek"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68479/",
+          "station": "KEXP",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/2tsoCPgJKUKhYYq02f0W8S"
         }
       },
       "needs_reconciliation": false
