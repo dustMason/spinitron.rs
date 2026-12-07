@@ -62819,7 +62819,7 @@
           "start_time": "2026-12-06T15:00:42-08:00",
           "end_time": "2026-12-06T18:00:04-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3oOta5lA2utj9qHZBaSqBn",
         "desired_uris": [
@@ -62860,8 +62860,102 @@
           "spotify:track:6SgchVrNlA3k5HXQ8IkRFv"
         ],
         "listing": {
+          "broadcast_end": "2026-12-06T18:00:04-08:00",
+          "broadcast_start": "2026-12-06T15:00:42-08:00",
+          "imported_at": "2026-12-07T19:02:05.422610419+00:00",
+          "last_updated": "2026-12-07 19:02 UTC",
           "name": "KEXP - Variety Mix - 2026-12-06 3:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Art Of Noise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e14857f3ed3aa6e8bd818b3",
+              "name": "Moments In Love"
+            },
+            {
+              "artists": [
+                "Lowly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a2794fbd733979a9e7f7527",
+              "name": "Liminal Space"
+            },
+            {
+              "artists": [
+                "Low"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e623d924c7d54a98e97e0898",
+              "name": "Days Like These"
+            },
+            {
+              "artists": [
+                "Greg Freeman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a900283332c7e44e8959ece3",
+              "name": "Loser's Prize"
+            },
+            {
+              "artists": [
+                "Ratboys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a30f02057109e64ad9bad6d",
+              "name": "Light Night Mountains All That"
+            },
+            {
+              "artists": [
+                "Pearl Jam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ccbe4584f7827e66fa2ab3a",
+              "name": "Not for You"
+            },
+            {
+              "artists": [
+                "Tolstoys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736fbf8dcb6f614c262364f684",
+              "name": "Naked"
+            },
+            {
+              "artists": [
+                "Los Bitchos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328cbc4f36ceed27dfbf90dac",
+              "name": "Cross"
+            },
+            {
+              "artists": [
+                "THAO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731fe69c3cdc754450cb3d3817",
+              "name": "Fossils"
+            },
+            {
+              "artists": [
+                "Agnes Obel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c34bf09fe2f2369180efd46",
+              "name": "Laymelli"
+            },
+            {
+              "artists": [
+                "DJ Shadow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c02294cf9b5ec88cd939a8a6",
+              "name": "Midnight In A Perfect World"
+            },
+            {
+              "artists": [
+                "Massive Attack",
+                "Shara Nelson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fe10624b6df7fc90ee199dc",
+              "name": "Safe From Harm"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68513/",
+          "station": "KEXP",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/3oOta5lA2utj9qHZBaSqBn"
         }
       },
       "needs_reconciliation": false
