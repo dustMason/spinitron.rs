@@ -56043,7 +56043,7 @@
           "start_time": "2026-12-01T05:00:00-08:00",
           "end_time": "2026-12-01T07:02:04-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2aQUy99MJyrtJNwAAfKOC5",
         "desired_uris": [
@@ -56073,8 +56073,101 @@
           "spotify:track:5HNCy40Ni5BZJFw1TKzRsC"
         ],
         "listing": {
+          "broadcast_end": "2026-12-01T07:02:04-08:00",
+          "broadcast_start": "2026-12-01T05:00:00-08:00",
+          "imported_at": "2026-12-07T18:29:51.882113664+00:00",
+          "last_updated": "2026-12-07 18:29 UTC",
           "name": "KEXP - Early - 2026-12-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Legendary Pink Dots"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9aa9fb25dd5eaf28d319ccf",
+              "name": "Zero Zero"
+            },
+            {
+              "artists": [
+                "Phil Collins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327204297f593e27659596ae7",
+              "name": "The Roof Is Leaking"
+            },
+            {
+              "artists": [
+                "Font"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b00c0a69f8a4ef4c3b7e75e",
+              "name": "Cling"
+            },
+            {
+              "artists": [
+                "Party Dozen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334671880be8a3e299d95d2f4",
+              "name": "Age Of Fools"
+            },
+            {
+              "artists": [
+                "Francis Bebey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731349a3003a52e46068493450",
+              "name": "Bissau"
+            },
+            {
+              "artists": [
+                "Sergio Mendes & Brasil '66"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273669997c50e4896d14c469a02",
+              "name": "Mas Que Nada"
+            },
+            {
+              "artists": [
+                "TRÍADA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5c311d72ee73e4ca16dc716",
+              "name": "Mañaka"
+            },
+            {
+              "artists": [
+                "Aili & Orson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e8873a02b14eb29cbd5a17d",
+              "name": "Keitai"
+            },
+            {
+              "artists": [
+                "Q-Tip"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c914bccb7d1e79e60a28d382",
+              "name": "Vivrant Thing"
+            },
+            {
+              "artists": [
+                "Vince Staples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f66ba1e9dc850969f65ce5a5",
+              "name": "Tulsa, OK"
+            },
+            {
+              "artists": [
+                "Shuggie Otis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27360079d49347274db9e6c8155",
+              "name": "Inspiration Information"
+            },
+            {
+              "artists": [
+                "St. Yuma"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6350dbecd19399195a44f07",
+              "name": "Alone the Walrus"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68465/",
+          "station": "KEXP",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/2aQUy99MJyrtJNwAAfKOC5"
         }
       },
       "needs_reconciliation": false
