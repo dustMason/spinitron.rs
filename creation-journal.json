@@ -55728,6 +55728,56 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68463": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68463,
+          "title": "Variety Mix",
+          "url": "https://api.kexp.org/v2/shows/68463/",
+          "start_time": "2026-11-30T22:00:59-08:00",
+          "end_time": "2026-12-01T01:00:00-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:24aDb6hMSQxOlXWxFVFKdm",
+          "spotify:track:2r2po2XXRmk9zgiFYHcHNZ",
+          "spotify:track:5PDQhxCd6HR91tU5PUP5Ls",
+          "spotify:track:6ZGpJz89nQQNX7uWPhK6xw",
+          "spotify:track:7FNIpX6HAjhn5jhQ3mt6Zn",
+          "spotify:track:7H89VOS4R7tg8Ed67n8pyI",
+          "spotify:track:5ebJjpu1MpReZJsaunHHGL",
+          "spotify:track:74wiS51Xagi78GpoStA7hr",
+          "spotify:track:0qpJrxojU0V3JGdzafwiwK",
+          "spotify:track:5qzowJ27vfQlvokeCmIkMt",
+          "spotify:track:2sPOzLmbll9d6pTgQOdBbq",
+          "spotify:track:5e4GpqKPwo7Mc8DuFmRjMn",
+          "spotify:track:2dnj6VLyfi7Xzv3DF52g99",
+          "spotify:track:4bdsbXbn4UHWfCr37log02",
+          "spotify:track:3OAYRPacpRffCic92S3Xr6",
+          "spotify:track:7HHhHOWdqb76dU9F1KoOVU",
+          "spotify:track:2Ec8tMagaqEEsvPeEEzOjU",
+          "spotify:track:2DKsVTy8CiMKVJThKfXzjB",
+          "spotify:track:3gfv6UQsQGbkP4GQtrewjB",
+          "spotify:track:2BGJhi2rf9VZTrwgIUY4kN",
+          "spotify:track:4e8uEYoirQhrQ8uDs8S5Pn",
+          "spotify:track:0Vi0ZnIN11Ni2JD4QH2M5i",
+          "spotify:track:5NgXM6plD4LNLwZeIRhNuD",
+          "spotify:track:0qc3xCuuhhatiruUegOU28",
+          "spotify:track:2oZbGB2AYSb1APE6EwCVMP",
+          "spotify:track:7oaKY4NbwHWk9wBeYJ9UWD",
+          "spotify:track:1b1Yjnuj7R3b8R5pXSIo2w",
+          "spotify:track:6JjorZ3sTB1AwK60cmNLSl",
+          "spotify:track:6ndychpSxWxol8EvE1iYdJ"
+        ],
+        "listing": {
+          "name": "KEXP - Variety Mix - 2026-11-30 10:00pm",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
