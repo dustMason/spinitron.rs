@@ -53768,7 +53768,7 @@
           "start_time": "2026-12-06T18:00:00-0800",
           "end_time": "2026-12-06T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7EEhfomIRlKtO9DvhjmnAQ",
         "desired_uris": [
@@ -53842,8 +53842,101 @@
           "34": "USUM71705231"
         },
         "listing": {
+          "broadcast_end": "2026-12-06T21:00:00-0800",
+          "broadcast_start": "2026-12-06T18:00:00-0800",
+          "imported_at": "2026-12-07T18:19:45.417222557+00:00",
+          "last_updated": "2026-12-07 18:19 UTC",
           "name": "KALX - pookie prints - 2026-12-06",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Lounge Lizards"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367f90da315c1041c8b8750e8",
+              "name": "Do The Wrong Thing"
+            },
+            {
+              "artists": [
+                "Angine de Poitrine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea5142aaaa1bc63e7ec7f715",
+              "name": "Fabienk"
+            },
+            {
+              "artists": [
+                "Turning Point"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3b95bb6d3fe336c32ec2b81",
+              "name": "Broken"
+            },
+            {
+              "artists": [
+                "Slint"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca727fc0809fb501506ce413",
+              "name": "Nosferatu Man"
+            },
+            {
+              "artists": [
+                "Everyone Asked About You"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7a749aa319cf8e2b9ddc059",
+              "name": "Paper Airplanes, Paper Hearts"
+            },
+            {
+              "artists": [
+                "American Football"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9c6c2c9e047a2963aae3565",
+              "name": "For Sure"
+            },
+            {
+              "artists": [
+                "Duster"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732241587c8ce3d9051f4d4f74",
+              "name": "Gold Dust"
+            },
+            {
+              "artists": [
+                "Alison's Halo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e11496075ffb7b2b510faf9",
+              "name": "Slowbleed"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27380734c9726b817b1a30d538e",
+              "name": "Nine Clean Nails"
+            },
+            {
+              "artists": [
+                "The Clientele"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390aa559f53968f26766bf632",
+              "name": "Losing Haringey"
+            },
+            {
+              "artists": [
+                "The 1975"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c582022e90b11f0da287a9a",
+              "name": "The Man Who Married A Robot / Love Theme"
+            },
+            {
+              "artists": [
+                "@"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a215cc8fa651a6c5dd0c33a8",
+              "name": "Bird"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23457797/pookie-prints",
+          "station": "KALX",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/7EEhfomIRlKtO9DvhjmnAQ"
         }
       },
       "needs_reconciliation": false
