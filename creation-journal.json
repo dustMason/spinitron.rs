@@ -60855,7 +60855,7 @@
           "start_time": "2026-12-05T03:02:58-08:00",
           "end_time": "2026-12-05T06:01:33-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4pw3HbcY5NTcIqWSe6fxm1",
         "desired_uris": [
@@ -60897,8 +60897,103 @@
           "spotify:track:1gnZ2VCdVUHSgiBKrzdeK8"
         ],
         "listing": {
+          "broadcast_end": "2026-12-05T06:01:33-08:00",
+          "broadcast_start": "2026-12-05T03:02:58-08:00",
+          "imported_at": "2026-12-07T18:52:40.831954291+00:00",
+          "last_updated": "2026-12-07 18:52 UTC",
           "name": "KEXP - Variety Mix - 2026-12-05",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "'Til Tuesday"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322dc4d39d74c4c541f495103",
+              "name": "Love in a Vacuum"
+            },
+            {
+              "artists": [
+                "Frankie Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273181e0564f1411898ffd1f276",
+              "name": "Return To Dust"
+            },
+            {
+              "artists": [
+                "Bibi Club"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273273d45cb15063a97ebb2585e",
+              "name": "A Different Light"
+            },
+            {
+              "artists": [
+                "The Cure",
+                "Four Tet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd9e605cd514f92d5e3610e6",
+              "name": "Alone - Four Tet Remix"
+            },
+            {
+              "artists": [
+                "Deki Alem"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27353bc4ccae3c9a9035be00a9c",
+              "name": "Pretty Toes"
+            },
+            {
+              "artists": [
+                "Tierra Whack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273392f5d72b8ce4dc3d3311356",
+              "name": "SCARECROW"
+            },
+            {
+              "artists": [
+                "Kendrick Lamar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732171b967bef683ab0eaf12e9",
+              "name": "HUMBLE."
+            },
+            {
+              "artists": [
+                "Mobb Deep",
+                "Nas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cdaa24bda2c79a74324dd825",
+              "name": "Pour The Henny"
+            },
+            {
+              "artists": [
+                "Throwing Muses"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a1307a666fe1fa7391efe44",
+              "name": "Red Shoes"
+            },
+            {
+              "artists": [
+                "Belly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273691d02fa08b536f93ee9a363",
+              "name": "Gepetto"
+            },
+            {
+              "artists": [
+                "Mother Soki"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273862198f753b6fcab5a232f63",
+              "name": "Much Cry, Little Wool"
+            },
+            {
+              "artists": [
+                "IFULKI"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732f7d19ed67e4617e7049f156",
+              "name": "Moment"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68499/",
+          "station": "KEXP",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/4pw3HbcY5NTcIqWSe6fxm1"
         }
       },
       "needs_reconciliation": false
