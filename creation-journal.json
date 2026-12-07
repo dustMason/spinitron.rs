@@ -91737,7 +91737,7 @@
           "start_time": "2026-12-06T22:00:00-0800",
           "end_time": "2026-12-07T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4r5BBSjClbxajmT1XjvaYW",
         "desired_uris": [
@@ -91891,8 +91891,105 @@
           "73": "USDY42396842"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T02:00:00-0800",
+          "broadcast_start": "2026-12-06T22:00:00-0800",
+          "imported_at": "2026-12-07T18:13:10.561706872+00:00",
+          "last_updated": "2026-12-07 18:13 UTC",
           "name": "KPOO - From The Vaults Record Shop Oldies - 2026-12-06",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Clovers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c4161332425c93f887c2ba8",
+              "name": "Middle of the Night"
+            },
+            {
+              "artists": [
+                "The Ravens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27360c558f420735de072242311",
+              "name": "Mahzel (Means Good Luck)"
+            },
+            {
+              "artists": [
+                "The Beach Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e2d86193360aed125035217",
+              "name": "California Girls - Remix/Remastered 2001"
+            },
+            {
+              "artists": [
+                "The Beach Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27387ff937488599a929a5bfff5",
+              "name": "Surfin' Safari - Mono/Remastered 2012"
+            },
+            {
+              "artists": [
+                "The Beach Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c5634c0532097e175199f07e",
+              "name": "Kokomo"
+            },
+            {
+              "artists": [
+                "Allan Sherman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e594a5af9250639adb146a1",
+              "name": "Hello Muddah Hello Fadduh (A Funny Letter from Camp Granada) - Live"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ae30006dceee5bb851de0d6",
+              "name": "Hey, Good Lookin' - 2024 Remaster"
+            },
+            {
+              "artists": [
+                "Chuck Berry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f0028276a55283a4305a6ce0",
+              "name": "Havana Moon"
+            },
+            {
+              "artists": [
+                "King Radio",
+                "The Counts",
+                "Roaring Lion",
+                "The Tiger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f00b39bf66a0468a3745a550",
+              "name": "Hot Tamales"
+            },
+            {
+              "artists": [
+                "The Drifters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737cd830532dea9e3ceb56e8fc",
+              "name": "Ruby Baby"
+            },
+            {
+              "artists": [
+                "The Tokens",
+                "Mitch Margo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273898117696df43c2195bbb44c",
+              "name": "Doo Wopp, Doo Wah: Silhouettes / Oh, What A Night / The Closer You Are / Sincerely / Tonight, Tonight / Dedicated To The One I Love / Goodnight Sweetheart (feat. Mitch Margo)"
+            },
+            {
+              "artists": [
+                "Rosanne Cash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a6d0968a34e6f1510c7cd86",
+              "name": "Then You Can Tell Me Goodbye"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23458756/From-The-Vaults-Record-Shop-Oldies",
+          "station": "KPOO",
+          "track_count": 73,
+          "url": "https://open.spotify.com/playlist/4r5BBSjClbxajmT1XjvaYW"
         }
       },
       "needs_reconciliation": false
