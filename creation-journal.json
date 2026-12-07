@@ -57857,7 +57857,7 @@
           "start_time": "2026-12-02T16:00:31-08:00",
           "end_time": "2026-12-02T19:00:15-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4cRrQsGv7D1kWJR99lZpMp",
         "desired_uris": [
@@ -57898,8 +57898,102 @@
           "spotify:track:0DoJ1n9s25FPjbjO5EkLsS"
         ],
         "listing": {
+          "broadcast_end": "2026-12-02T19:00:15-08:00",
+          "broadcast_start": "2026-12-02T16:00:31-08:00",
+          "imported_at": "2026-12-07T18:38:26.647573787+00:00",
+          "last_updated": "2026-12-07 18:38 UTC",
           "name": "KEXP - Drive Time - 2026-12-02",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Hot 8 Brass Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d6c1e01bc3951880dd4ba46",
+              "name": "Love Will Tear Us Apart"
+            },
+            {
+              "artists": [
+                "Chaka Khan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be09205f91e27097f583f058",
+              "name": "Like Sugar"
+            },
+            {
+              "artists": [
+                "NIJI"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cfea721b8b4d4e91eb9a81a5",
+              "name": "Dalston Dance"
+            },
+            {
+              "artists": [
+                "Fatboy Slim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273735f0edc60dca6bfdceecd49",
+              "name": "Going Out of My Head"
+            },
+            {
+              "artists": [
+                "Getdown Services"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f792df378fd3d1ffaffd5d5",
+              "name": "The Radiator"
+            },
+            {
+              "artists": [
+                "Beck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fa3dee3e3cc0aaef443f8e6e",
+              "name": "Think I'm In Love"
+            },
+            {
+              "artists": [
+                "Vince Staples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f66ba1e9dc850969f65ce5a5",
+              "name": "Tulsa, OK"
+            },
+            {
+              "artists": [
+                "Logic1000",
+                "Jam City"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d55aff1d9660931056bc9288",
+              "name": "Jersey (feat. Jam City)"
+            },
+            {
+              "artists": [
+                "Star's Revenge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c2d36f46be16dcd3dc22d52",
+              "name": "Clean"
+            },
+            {
+              "artists": [
+                "Black Belt Eagle Scout"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e75ebeb3fcec59fc97d7f083",
+              "name": "Fantasy"
+            },
+            {
+              "artists": [
+                "Blondshell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273836c66cf24753c5df45db449",
+              "name": "Heart Has To Work So Hard"
+            },
+            {
+              "artists": [
+                "Alvvays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c026df4196939fd87a2dc6d8",
+              "name": "Adult Diversion"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68477/",
+          "station": "KEXP",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/4cRrQsGv7D1kWJR99lZpMp"
         }
       },
       "needs_reconciliation": false
