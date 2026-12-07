@@ -62195,7 +62195,7 @@
           "start_time": "2026-12-06T02:02:00-08:00",
           "end_time": "2026-12-06T06:01:58-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1qFJ3oLpqspty19scqCd2N",
         "desired_uris": [
@@ -62250,8 +62250,101 @@
           "spotify:track:1hVXZoSAkZ3P5Lp6fKOcgx"
         ],
         "listing": {
+          "broadcast_end": "2026-12-06T06:01:58-08:00",
+          "broadcast_start": "2026-12-06T02:02:00-08:00",
+          "imported_at": "2026-12-07T18:59:12.193323485+00:00",
+          "last_updated": "2026-12-07 18:59 UTC",
           "name": "KEXP - Variety Mix - 2026-12-06",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "GUDSFORLADT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca10cba3fd59711e8cc36701",
+              "name": "Burial and Cremation"
+            },
+            {
+              "artists": [
+                "Ozzy Osbourne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273698c9c30c686012b08bdbf71",
+              "name": "Mr. Crowley"
+            },
+            {
+              "artists": [
+                "Fishbone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739535832024798c7e3561781a",
+              "name": "Swim"
+            },
+            {
+              "artists": [
+                "Wishy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273654e48d684f793d62201e0ef",
+              "name": "Lovesick"
+            },
+            {
+              "artists": [
+                "Ride"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738bae79ccb51dcfed81da1a06",
+              "name": "Vapour Trail"
+            },
+            {
+              "artists": [
+                "This Is Lorelei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c456875e0df6d8195f4b5545",
+              "name": "Billy Came Back"
+            },
+            {
+              "artists": [
+                "Silver Jews"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325191c5b6270c93029d1c896",
+              "name": "Honk If You're Lonely"
+            },
+            {
+              "artists": [
+                "Hannah Jadagu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a96d005b2b869b33bc3b280",
+              "name": "Curse"
+            },
+            {
+              "artists": [
+                "PJ Harvey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ea4af8437d78b607f30c8f0",
+              "name": "Down By The Water"
+            },
+            {
+              "artists": [
+                "hazy waters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273868d91f46514969f101f93ee",
+              "name": "take me home"
+            },
+            {
+              "artists": [
+                "GWEN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300bb47ec23f5cf792e7648bc",
+              "name": "POP!"
+            },
+            {
+              "artists": [
+                "Car Seat Headrest"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc95307a40727813f0ca8752",
+              "name": "Something Soon"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68509/",
+          "station": "KEXP",
+          "track_count": 49,
+          "url": "https://open.spotify.com/playlist/1qFJ3oLpqspty19scqCd2N"
         }
       },
       "needs_reconciliation": false
