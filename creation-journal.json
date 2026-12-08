@@ -104290,7 +104290,7 @@
           "start_time": "2026-12-08T06:00:00-0800",
           "end_time": "2026-12-08T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1AyVtlbA2oGQYfmQxoQZnz",
         "desired_uris": [
@@ -104336,8 +104336,101 @@
           "19": "USSM10025950"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T07:00:00-0800",
+          "broadcast_start": "2026-12-08T06:00:00-0800",
+          "imported_at": "2026-12-08T17:52:40.989292983+00:00",
+          "last_updated": "2026-12-08 17:52 UTC",
           "name": "KPOO - More Overnight - 2026-12-08",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Versatiles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733966b685d4592a6a9ea31dc6",
+              "name": "You're Good Enough For Me"
+            },
+            {
+              "artists": [
+                "The Vows"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733966b685d4592a6a9ea31dc6",
+              "name": "Say You'll Be Mine"
+            },
+            {
+              "artists": [
+                "The Delacardos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733966b685d4592a6a9ea31dc6",
+              "name": "She's The One I Love"
+            },
+            {
+              "artists": [
+                "The Profiles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733966b685d4592a6a9ea31dc6",
+              "name": "Got to Be Your Lover"
+            },
+            {
+              "artists": [
+                "The Pace-Setters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733966b685d4592a6a9ea31dc6",
+              "name": "Victim Of Loneliness"
+            },
+            {
+              "artists": [
+                "The Four Perfections"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733966b685d4592a6a9ea31dc6",
+              "name": "I'm Not Strong Enough"
+            },
+            {
+              "artists": [
+                "Willy Mcdougal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733966b685d4592a6a9ea31dc6",
+              "name": "Don't Turn Away"
+            },
+            {
+              "artists": [
+                "Winfield Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733966b685d4592a6a9ea31dc6",
+              "name": "Mr Clean"
+            },
+            {
+              "artists": [
+                "Candi Staton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733966b685d4592a6a9ea31dc6",
+              "name": "Now You've Got The Upper Hand"
+            },
+            {
+              "artists": [
+                "Jay Wiggins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733966b685d4592a6a9ea31dc6",
+              "name": "Forgive Then Forget"
+            },
+            {
+              "artists": [
+                "Matt \"Ti\" Mattison & The Minit Men"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733966b685d4592a6a9ea31dc6",
+              "name": "Don't Make Me Cry"
+            },
+            {
+              "artists": [
+                "Little Gene Brooks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733966b685d4592a6a9ea31dc6",
+              "name": "The James Brown Boogaloo"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23465673/More-Overnight",
+          "station": "KPOO",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/1AyVtlbA2oGQYfmQxoQZnz"
         }
       },
       "needs_reconciliation": false
