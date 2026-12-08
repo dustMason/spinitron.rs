@@ -55373,7 +55373,7 @@
           "start_time": "2026-12-07T20:00:00-0800",
           "end_time": "2026-12-07T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6YIiFY7tM6vhBBTQq4ENlA",
         "desired_uris": [
@@ -55408,8 +55408,103 @@
           "14": "QZAKB2577667"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T22:00:00-0800",
+          "broadcast_start": "2026-12-07T20:00:00-0800",
+          "imported_at": "2026-12-08T17:57:33.270119110+00:00",
+          "last_updated": "2026-12-08 17:57 UTC",
           "name": "KALX - The Marcy Mayhem Show - 2026-12-07",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sonic Youth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf39299046e82c56f9471245",
+              "name": "The Diamond Sea"
+            },
+            {
+              "artists": [
+                "Hollyfrancis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dde3c32e42c513acc2635f40",
+              "name": "Should I Have Another Beer"
+            },
+            {
+              "artists": [
+                "Cameron Winter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f7045289e0dc19f1d45aa5d",
+              "name": "Cancer of the Skull - Live at Carnegie Hall"
+            },
+            {
+              "artists": [
+                "Hermanos Gutiérrez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f3a9cedd778597ac88c73e5",
+              "name": "Los Ojos Del Cóndor"
+            },
+            {
+              "artists": [
+                "Cibo Matto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf6cc78671fcd1f81aefc02b",
+              "name": "Theme"
+            },
+            {
+              "artists": [
+                "Aesop Rock",
+                "Blockhead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f422d4f00a6598f569317843",
+              "name": "Buffering"
+            },
+            {
+              "artists": [
+                "Blonde Redhead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338e2400d2838fd5972ecfc3e",
+              "name": "My Impure Hair"
+            },
+            {
+              "artists": [
+                "Modest Mouse",
+                "764-Hero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f17af49ad2f84af60c1b738",
+              "name": "Whenever You See Fit"
+            },
+            {
+              "artists": [
+                "The Thugs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c10af806930efbc9ac6e847c",
+              "name": "A Pale Green Island"
+            },
+            {
+              "artists": [
+                "Exploding Zones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f9c8f803df31ec43b9504e7",
+              "name": "Sun Pill"
+            },
+            {
+              "artists": [
+                "Built To Spill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273394d5461e090a1ade16b12ed",
+              "name": "Made-Up Dreams"
+            },
+            {
+              "artists": [
+                "Sparklehorse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce815aa9431b48be230ae599",
+              "name": "Maxine"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23463622/The-Marcy-Mayhem-Show",
+          "station": "KALX",
+          "track_count": 14,
+          "url": "https://open.spotify.com/playlist/6YIiFY7tM6vhBBTQq4ENlA"
         }
       },
       "needs_reconciliation": false
