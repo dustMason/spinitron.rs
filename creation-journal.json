@@ -103335,7 +103335,7 @@
           "start_time": "2026-12-07T15:00:00-0800",
           "end_time": "2026-12-07T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3frupMA43VlLtAAgWnaNFf",
         "desired_uris": [
@@ -103417,8 +103417,102 @@
           "37": "USPR36707298"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T18:00:00-0800",
+          "broadcast_start": "2026-12-07T15:00:00-0800",
+          "imported_at": "2026-12-08T17:49:22.452005574+00:00",
+          "last_updated": "2026-12-08 17:49 UTC",
           "name": "KPOO - Gramophoney Baloney - 2026-12-07",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Salt-N-Pepa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e25a5a85ac6bfb7b688ce6dd",
+              "name": "Push It (Re-Recorded) [Remastered]"
+            },
+            {
+              "artists": [
+                "David Gómez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390ca61362e890acfd2af3dd2",
+              "name": "La Nuit de Déborah"
+            },
+            {
+              "artists": [
+                "Oscar Aleman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27302abb5b78bab64ad6963ca43",
+              "name": "Temptation"
+            },
+            {
+              "artists": [
+                "John Lee Hooker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df4ae91981aa5f99c605c9e7",
+              "name": "Boogie Awhile"
+            },
+            {
+              "artists": [
+                "Billy Bennett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c40374da17511a9d3e12111",
+              "name": "Ogul Mogul (A Kanakanese Love Lyric)"
+            },
+            {
+              "artists": [
+                "John Kirby and His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358746b91d7dfd3a2ab46f6dc",
+              "name": "Milumbu"
+            },
+            {
+              "artists": [
+                "Udi Hrant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d580725e79ae4e07c7228f87",
+              "name": "Huzzam Taksim"
+            },
+            {
+              "artists": [
+                "Johann Sebastian Bach",
+                "Pablo Casals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c35a060825bb5698d5d89f46",
+              "name": "Cello Suite No. 5 in C Minor, BWV 1011: III. Courante"
+            },
+            {
+              "artists": [
+                "Orchestre Créole Delvi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735fd22e4e57d54bf4bad0f4e3",
+              "name": "Belle Madame"
+            },
+            {
+              "artists": [
+                "Liam Walsh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5b3639e3b076c7ff667222c",
+              "name": "The Bucks of Oranmore"
+            },
+            {
+              "artists": [
+                "Markos Vamvakaris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea6e657c302385c9dd9c3d0d",
+              "name": "Ores me threfei o loulas"
+            },
+            {
+              "artists": [
+                "Cleoma Breaux"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f828e2db1ab5e93883acfac",
+              "name": "Le Vieux Soulard Et Sa Femme"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23462568/Gramophoney-Baloney",
+          "station": "KPOO",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/3frupMA43VlLtAAgWnaNFf"
         }
       },
       "needs_reconciliation": false
