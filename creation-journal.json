@@ -65757,7 +65757,7 @@
           "start_time": "2026-12-07T19:00:00-08:00",
           "end_time": "2026-12-07T22:00:11-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6VR1JzHnO5hdRmTZMhNZcN",
         "desired_uris": [
@@ -65800,8 +65800,107 @@
           "spotify:track:3bUYb9ZvxKFiLJHLeA6Od5"
         ],
         "listing": {
+          "broadcast_end": "2026-12-07T22:00:11-08:00",
+          "broadcast_start": "2026-12-07T19:00:00-08:00",
+          "imported_at": "2026-12-08T18:05:15.071695065+00:00",
+          "last_updated": "2026-12-08 18:05 UTC",
           "name": "KEXP - El Sonido - 2026-12-07",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Matias Aguayo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27360b2df2f3d62483ee7368094",
+              "name": "El Internet"
+            },
+            {
+              "artists": [
+                "Fernanda Arrau",
+                "Balam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b69a097ab9f615b19edbed77",
+              "name": "Sabor a Disco"
+            },
+            {
+              "artists": [
+                "Los Eclipses",
+                "Dan Solo",
+                "Eva de Marce"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d752b6ed7344c8e4aed52c1a",
+              "name": "Anaconda"
+            },
+            {
+              "artists": [
+                "Ballet Mecánico",
+                "Italoconnection",
+                "Susana Fátima"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d0fdb3fce08bb11292cbc5fd",
+              "name": "No cederé - Remix"
+            },
+            {
+              "artists": [
+                "El Ruido Inmersivo de los Sueños"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331c97be9afd46e9d53d59166",
+              "name": "Sinmetria"
+            },
+            {
+              "artists": [
+                "Hazy Portraits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d41e28a81d162f7f71aae61e",
+              "name": "There's A Place"
+            },
+            {
+              "artists": [
+                "Zurdok"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c6d923bb974a77aac0af6a7",
+              "name": "Abre Los Ojos"
+            },
+            {
+              "artists": [
+                "Café Tacvba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344fc111787f221cf5629a2b9",
+              "name": "Metamorfosis"
+            },
+            {
+              "artists": [
+                "Los Pao Paos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8bd13d0e4227be8b9ce5ed3",
+              "name": "Quiero Ser Tu Perro"
+            },
+            {
+              "artists": [
+                "Sonido Gallo Negro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e433b4ebbe17c188fc956b59",
+              "name": "WHIP IT"
+            },
+            {
+              "artists": [
+                "Amantes del Futuro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a4d56978d1d1af16750a964",
+              "name": "La Danza de la Araña"
+            },
+            {
+              "artists": [
+                "Soltera",
+                "Sonido Sex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273867df594dbb72ef74583ad27",
+              "name": "Tu Mente"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68524/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/6VR1JzHnO5hdRmTZMhNZcN"
         }
       },
       "needs_reconciliation": false
