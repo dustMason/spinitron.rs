@@ -55111,6 +55111,43 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23462890": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23462890,
+          "title": "Take Five - South African Jazz",
+          "url": "https://spinitron.com/KALX/pl/23462890/Take-Five-South-African-Jazz",
+          "start_time": "2026-12-07T17:00:00-0800",
+          "end_time": "2026-12-07T18:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5SKFd8UC9tFTVYJbTj6hLM",
+          "spotify:track:3p3CTG0Nnxf4x57lb2XKSf",
+          "spotify:track:2W2NTMOK6J7Bt0nmFaF0m2",
+          "spotify:track:4vLzvicEMr4OXgylUf3GfM",
+          "spotify:track:2Tgs1nGSYmt19Fvvk4crqZ",
+          "spotify:track:0GF55FI1fOOXDWMzTt4jOn",
+          "spotify:track:6NcMbYhiqarTZbxH2yBaMJ"
+        ],
+        "source_isrcs": {
+          "1": "ZAC031907205",
+          "2": "GBA2T1100007",
+          "3": "ZAHZA2400081",
+          "4": "ZAHZA2100092",
+          "5": "GBA2T2000010",
+          "6": "ZAC032002068",
+          "7": "TCADQ1847745"
+        },
+        "listing": {
+          "name": "KALX - Take Five - South African Jazz - 2026-12-07",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
