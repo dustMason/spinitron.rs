@@ -103170,6 +103170,65 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23462044": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23462044,
+          "title": "Soul Explosion",
+          "url": "https://spinitron.com/KPOO/pl/23462044/Soul-Explosion",
+          "start_time": "2026-12-07T13:00:00-0800",
+          "end_time": "2026-12-07T15:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:21Zwa4cIGqMUE3kRAhQyFB",
+          "spotify:track:1STbECuTK5RCUXqxhNbblR",
+          "spotify:track:4KA15EfHS6crlc4GK5fiR2",
+          "spotify:track:65vjlFqGeEemZ4pdsA2axD",
+          "spotify:track:7v1858htfU0srTDwhxeka8",
+          "spotify:track:4GhEjgzhQvKlBQOkdnDVVP",
+          "spotify:track:4AexZdq7swmdHbcmFUm52I",
+          "spotify:track:5d18aUKgk4LYx5CW2MM2c7",
+          "spotify:track:7eIsqXSlZsZNjFycE8WbHX",
+          "spotify:track:6wwSUF5lNxKgpqw8PtMwHA",
+          "spotify:track:0WVTQp3SOCuMr08jh1jweV",
+          "spotify:track:2GVp5DFK5qWhyVXCvsTah2",
+          "spotify:track:77fK3Ywkpdc3EBk9mimZiT",
+          "spotify:track:4QgwAu6f0kmF3ST3ixpkIy",
+          "spotify:track:2ahrpJthnktE4rbKG286p3",
+          "spotify:track:7gZS7VI2hlFXOLRIINrVUP",
+          "spotify:track:0I4NtUAd4xsQBOdeByOkAj",
+          "spotify:track:7gZYZLDbTggaNjGAr1rAzk"
+        ],
+        "source_isrcs": {
+          "1": "USWB11700635",
+          "2": "USJ5G2022005",
+          "3": "USUM70600481",
+          "4": "USAT20003359",
+          "5": "BEDO61507329",
+          "6": "GBSUW0725668",
+          "7": "USC4R0817279",
+          "8": "USARL8775410",
+          "9": "AUXN21409406",
+          "10": "USMC16419942",
+          "11": "USRC16206739",
+          "12": "ES64A1004203",
+          "13": "FR96X2240240",
+          "14": "USSM10017721",
+          "15": "USHM91604357",
+          "16": "QMDA61467623",
+          "17": "USSM10203611",
+          "18": "TCAAS1036483"
+        },
+        "listing": {
+          "name": "KPOO - Soul Explosion - 2026-12-07",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
