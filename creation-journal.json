@@ -54909,7 +54909,7 @@
           "start_time": "2026-12-07T15:00:00-0800",
           "end_time": "2026-12-07T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5J7apKQaXPF213fhqSNJOE",
         "desired_uris": [
@@ -54949,8 +54949,104 @@
           "16": "QM6DR1900005"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T17:00:00-0800",
+          "broadcast_start": "2026-12-07T15:00:00-0800",
+          "imported_at": "2026-12-08T17:54:46.449433622+00:00",
+          "last_updated": "2026-12-08 17:54 UTC",
           "name": "KALX - No Motion Picture - 2026-12-07",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Babe Rainbow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273727dfede767d13b22241bfd2",
+              "name": "Acid and Honey"
+            },
+            {
+              "artists": [
+                "Babe Rainbow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317f839370b6035d0e7ed858c",
+              "name": "Amsterdam"
+            },
+            {
+              "artists": [
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341cd72d03e2d066417262b70",
+              "name": "Pass the Peas - Live"
+            },
+            {
+              "artists": [
+                "Ardeshir",
+                "Cory Weeds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394194eacdc4c5c483524f51c",
+              "name": "Blues Up and Down (feat. Cory Weeds)"
+            },
+            {
+              "artists": [
+                "David Murphy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc086630b3d14a11287c23dc",
+              "name": "The March of the King of Laois"
+            },
+            {
+              "artists": [
+                "Antibalas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273435e6f17bc36621c0d067270",
+              "name": "Escape"
+            },
+            {
+              "artists": [
+                "Pearl Harbor and the Explosions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732459c883b65d0d7749535de5",
+              "name": "Drivin'"
+            },
+            {
+              "artists": [
+                "David Bowie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7ca36f6a58a6f173cad4992",
+              "name": "Weeping Wall - Instrumental; 1999 Remaster"
+            },
+            {
+              "artists": [
+                "Allah-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273328432b10017c1747ff69129",
+              "name": "Vini da Gama"
+            },
+            {
+              "artists": [
+                "Miles Davis",
+                "Michel Legrand"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1e5f6bd5c45bb4b28c8ca88",
+              "name": "The Arrival - 2015 Remaster"
+            },
+            {
+              "artists": [
+                "Andre Mateo",
+                "Anthony Ferraro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b09fdd82eb1a821d8bb2bf54",
+              "name": "Mirror Liquid"
+            },
+            {
+              "artists": [
+                "Tom Waits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734086bfd5a1fd8b5afc9aee4e",
+              "name": "Gun Street Girl"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23462410/No-Motion-Picture",
+          "station": "KALX",
+          "track_count": 16,
+          "url": "https://open.spotify.com/playlist/5J7apKQaXPF213fhqSNJOE"
         }
       },
       "needs_reconciliation": false
