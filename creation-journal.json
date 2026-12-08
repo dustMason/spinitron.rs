@@ -54553,7 +54553,7 @@
           "start_time": "2026-12-07T09:00:00-0800",
           "end_time": "2026-12-07T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6ZuPnP63umE1qqxq77P8uf",
         "desired_uris": [
@@ -54625,8 +54625,102 @@
           "34": "GBHCD1153674"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T12:00:00-0800",
+          "broadcast_start": "2026-12-07T09:00:00-0800",
+          "imported_at": "2026-12-08T17:53:23.511222352+00:00",
+          "last_updated": "2026-12-08 17:53 UTC",
           "name": "KALX - Monday Morning Sludge - 2026-12-07",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Mars Volta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6fb6a5868d334326c641fa4",
+              "name": "Cygnus...Vismund Cygnus"
+            },
+            {
+              "artists": [
+                "Hiroshi Yoshimura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b2475b6ad8902ecf55ebb0e",
+              "name": "Deep Echoes"
+            },
+            {
+              "artists": [
+                "Mastodon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f3da21da9d30c4e776fc8d4",
+              "name": "All the Heavy Lifting"
+            },
+            {
+              "artists": [
+                "upsammy",
+                "Valentina Magaletti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338159d4e18e0242c157241a0",
+              "name": "Hyperlocalize"
+            },
+            {
+              "artists": [
+                "The Odyssey Cult"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfd2f22be6caba30918dd9cc",
+              "name": "Back To The Cave"
+            },
+            {
+              "artists": [
+                "Six Organs Of Admittance"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dbb6d9eadb482c6e69fee090",
+              "name": "Coming To Get You"
+            },
+            {
+              "artists": [
+                "Rrose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731dda78bcb4882aed777c83d7",
+              "name": "Spore"
+            },
+            {
+              "artists": [
+                "Xasthur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d3fcfc98e404bad8c012c4e",
+              "name": "Put You Out Of Your Misery"
+            },
+            {
+              "artists": [
+                "Fumi Tomita"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eaf52af696eb0e4807257f9a",
+              "name": "Okiku"
+            },
+            {
+              "artists": [
+                "trentemøller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323678170d562b9396b28c289",
+              "name": "Shades of Marble"
+            },
+            {
+              "artists": [
+                "Gomorrah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d244181e5f912f04fee63af",
+              "name": "Fireball"
+            },
+            {
+              "artists": [
+                "George Harrison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f42a91d0db1ea64bde01189",
+              "name": "Isn't It a Pity - 2009 Remaster"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23460908/Monday-Morning-Sludge",
+          "station": "KALX",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/6ZuPnP63umE1qqxq77P8uf"
         }
       },
       "needs_reconciliation": false
