@@ -103181,7 +103181,7 @@
           "start_time": "2026-12-07T13:00:00-0800",
           "end_time": "2026-12-07T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6MFHfcQpOKOe7KFesPVLTb",
         "desired_uris": [
@@ -103225,8 +103225,102 @@
           "18": "TCAAS1036483"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T15:00:00-0800",
+          "broadcast_start": "2026-12-07T13:00:00-0800",
+          "imported_at": "2026-12-08T17:48:36.188807862+00:00",
+          "last_updated": "2026-12-08 17:48 UTC",
           "name": "KPOO - Soul Explosion - 2026-12-07",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2829416e5011fb749cc3fde",
+              "name": "Let's Go Crazy - 7\" Single Edit; 2017 Remaster"
+            },
+            {
+              "artists": [
+                "Aaron Frazer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f1111b4b0a9f611b0838053b",
+              "name": "Have Mercy"
+            },
+            {
+              "artists": [
+                "Tommy Good"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342c9af519f537370a84e4718",
+              "name": "Leaving Here"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736bec7da09a98d2bd54690a24",
+              "name": "Baby, I Love You"
+            },
+            {
+              "artists": [
+                "Sam Cooke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3fc921fb2f9884430aaf621",
+              "name": "Chain Gang"
+            },
+            {
+              "artists": [
+                "Ike & Tina Turner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318a511b4fb9e643ed9c6e6c3",
+              "name": "Rock Me Baby"
+            },
+            {
+              "artists": [
+                "Little Richard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc56fe656df9b9e70290c2f9",
+              "name": "Good Golly Miss Molly"
+            },
+            {
+              "artists": [
+                "Koko Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370cd8cebf3f982db0179a3a4",
+              "name": "Wang Dang Doodle"
+            },
+            {
+              "artists": [
+                "Magic Sam",
+                "Eddie Shaw"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a3d7d4982e1779cd2d3c32b",
+              "name": "I Just Want a Little Bit - Alternate"
+            },
+            {
+              "artists": [
+                "The Impressions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730899f9d274f9365a3c1df9f5",
+              "name": "Amen"
+            },
+            {
+              "artists": [
+                "Sam Cooke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cdea00c6905f588e1f72ccad",
+              "name": "Bring It On Home to Me"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ea1ea869de6ec9be2dc597f",
+              "name": "My Baby Don't Dig Me - 2025 Remaster"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23462044/Soul-Explosion",
+          "station": "KPOO",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/6MFHfcQpOKOe7KFesPVLTb"
         }
       },
       "needs_reconciliation": false
