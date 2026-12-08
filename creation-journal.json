@@ -104279,6 +104279,67 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23465673": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23465673,
+          "title": "More Overnight",
+          "url": "https://spinitron.com/KPOO/pl/23465673/More-Overnight",
+          "start_time": "2026-12-08T06:00:00-0800",
+          "end_time": "2026-12-08T07:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6uZs6sFrcYhArh0NNJK4Zp",
+          "spotify:track:42H8TSpzYjmXMjMNEwFyKB",
+          "spotify:track:1QvOE6V6e7wdtDufXuDtbr",
+          "spotify:track:3Cj4hIEOsaCS7q5a3VPZEc",
+          "spotify:track:2gekkTal5d1XeP75VcvtDK",
+          "spotify:track:17K6d8b9WQD0FVnQjalsX0",
+          "spotify:track:33Z49ilGSqOYeKGkx5SM5P",
+          "spotify:track:507BZi4ixdBAQ7sKjCOfAx",
+          "spotify:track:3vJ2inVuj01kdwTx0hY429",
+          "spotify:track:3HclVukQkbtYzlFpYIC2ea",
+          "spotify:track:5rnrT1z1dtjsJCD2zb7Oz1",
+          "spotify:track:7hd1P73bGiC1VSfK936BAY",
+          "spotify:track:7d1hzlgMF7eQLQukxA5faa",
+          "spotify:track:3CB2TzcvID6plYTPkVoDzH",
+          "spotify:track:0Thn4Gh9m3lgJWMIYnorMg",
+          "spotify:track:1Jg7t5CUS6qCZ3MgxZixBG",
+          "spotify:track:3iAFRATLbxWXH9LqAYzs2J",
+          "spotify:track:3VygPXPvweu6TP7wUZC4Za",
+          "spotify:track:3tRW6b0mZdgs1LcNefRiqd"
+        ],
+        "source_isrcs": {
+          "1": "QMXSL1503653",
+          "2": "QMXSL1503654",
+          "3": "QMXSL1503655",
+          "4": "QMXSL1503657",
+          "5": "QMXSL1503658",
+          "6": "QMXSL1503659",
+          "7": "USA561393015",
+          "8": "QMXSL1503661",
+          "9": "QMXSL1503662",
+          "10": "QMXSL1503663",
+          "11": "QMXSL1503664",
+          "12": "QMXSL1503665",
+          "13": "USCW60701704",
+          "14": "QMXSL1503667",
+          "15": "QMXSL1503668",
+          "16": "QMXSL1503669",
+          "17": "QMXSL1503670",
+          "18": "QMXSL1503672",
+          "19": "USSM10025950"
+        },
+        "listing": {
+          "name": "KPOO - More Overnight - 2026-12-08",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
