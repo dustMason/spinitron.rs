@@ -55218,7 +55218,7 @@
           "start_time": "2026-12-07T18:00:00-0800",
           "end_time": "2026-12-07T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "44ntjBeXYGSqO3eVWmiChP",
         "desired_uris": [
@@ -55263,8 +55263,102 @@
           "19": "FIUM71001439"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T20:00:00-0800",
+          "broadcast_start": "2026-12-07T18:00:00-0800",
+          "imported_at": "2026-12-08T17:56:51.371577867+00:00",
+          "last_updated": "2026-12-08 17:56 UTC",
           "name": "KALX - FREEFORM - 2026-12-07 6:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Fall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bc4855a529008e82defd827",
+              "name": "Fantastic Life (Live)"
+            },
+            {
+              "artists": [
+                "Station Model Violence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c35d95e9007ae98dead80464",
+              "name": "Learn To Hate"
+            },
+            {
+              "artists": [
+                "Crying Laughing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e2b1d75f557e45a125c1709",
+              "name": "Tato"
+            },
+            {
+              "artists": [
+                "The League of Gentlemen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738058297de02ace34f0f376f9",
+              "name": "Inductive Resonance"
+            },
+            {
+              "artists": [
+                "Duds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305017f6b52d74bf804d7374c",
+              "name": "No Remark"
+            },
+            {
+              "artists": [
+                "Iannis Xenakis",
+                "Groupe de recherches musicales de l'ORTF"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ee6b202d924e3f3e1ca7700",
+              "name": "Xenakis: Diamorphoses"
+            },
+            {
+              "artists": [
+                "Angine de Poitrine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ea9af7c269110150db22afd",
+              "name": "Mata Zyklek"
+            },
+            {
+              "artists": [
+                "Nomeansno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac1e77cc7f0610ff4c84a2fc",
+              "name": "Obsessed"
+            },
+            {
+              "artists": [
+                "Rush"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273abebd4d9947e535ab56572fc",
+              "name": "The Analog Kid"
+            },
+            {
+              "artists": [
+                "Cardiacs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735bfbfaae1a5deef223f1964e",
+              "name": "Ditzy Scene"
+            },
+            {
+              "artists": [
+                "Hal Russell NRG Ensemble"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730058f012b4e9ac481bc7b7e5",
+              "name": "Monica's Having A Baby"
+            },
+            {
+              "artists": [
+                "BLARF"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273308b6e0f29848474bf8a3d1a",
+              "name": "Run For Your Death"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23463139/FREEFORM",
+          "station": "KALX",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/44ntjBeXYGSqO3eVWmiChP"
         }
       },
       "needs_reconciliation": false
