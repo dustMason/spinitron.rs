@@ -103527,7 +103527,7 @@
           "start_time": "2026-12-07T18:00:00-0800",
           "end_time": "2026-12-07T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5886NCR2M08IkeopXEtFcM",
         "desired_uris": [
@@ -103617,8 +103617,115 @@
           "41": "USSM10202945"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T21:00:00-0800",
+          "broadcast_start": "2026-12-07T18:00:00-0800",
+          "imported_at": "2026-12-08T17:50:06.346418114+00:00",
+          "last_updated": "2026-12-08 17:50 UTC",
           "name": "KPOO - Wheels - 2026-12-07",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Postmodern Jukebox",
+                "Morgan James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306851a751c422828b47e4fa0",
+              "name": "Dream On"
+            },
+            {
+              "artists": [
+                "Ed Sheeran",
+                "Beyoncé"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af6b2fca3b6e24612a5fe5d8",
+              "name": "Perfect Duet (Ed Sheeran & Beyoncé)"
+            },
+            {
+              "artists": [
+                "Postmodern Jukebox",
+                "Vonzell Solomon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce9021cd66632743fa8b4b59",
+              "name": "Every Breath You Take"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fa8c5838215b2a5600da994c",
+              "name": "Eleanor Rigby"
+            },
+            {
+              "artists": [
+                "Christina Aguilera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e86d1964047c965af2e4d35a",
+              "name": "Mercy on Me"
+            },
+            {
+              "artists": [
+                "Amy Winehouse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335584aedc061de5ba20040ca",
+              "name": "Wake Up Alone"
+            },
+            {
+              "artists": [
+                "Ipo Crita"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c28e3af18ef52f9614afa9e",
+              "name": "Chillaxin"
+            },
+            {
+              "artists": [
+                "The Andrews Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d2e27d5a01016b8f9f7cb37",
+              "name": "Bei Mir Bist Du Schoen - 1937 Single Version"
+            },
+            {
+              "artists": [
+                "Original Broadway Cast of Hamilton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733743f2dba9dde74bf4338540",
+              "name": "Satisfied - Instrumental"
+            },
+            {
+              "artists": [
+                "Marvin Hamlisch",
+                "Carole Bishop",
+                "Nancy Lane",
+                "Kay Cole",
+                "Don Pippin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ec90b4d5dc5131198aeaa65",
+              "name": "At the Ballet"
+            },
+            {
+              "artists": [
+                "Stephen Schwartz",
+                "Idina Menzel",
+                "Stephen Oremus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf59cb30bae10663d53298fc",
+              "name": "No Good Deed"
+            },
+            {
+              "artists": [
+                "Andrew Lloyd Webber",
+                "Brian Keith",
+                "Victor Brox",
+                "Murray Head",
+                "\"Jesus Christ Superstar\" Apostles - Original Studio Cast",
+                "Tim Rice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e55094e4c2ce0599f12fda94",
+              "name": "Damned For All Time / Blood Money"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23463226/Wheels",
+          "station": "KPOO",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/5886NCR2M08IkeopXEtFcM"
         }
       },
       "needs_reconciliation": false
