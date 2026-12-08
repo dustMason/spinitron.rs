@@ -64622,7 +64622,7 @@
           "start_time": "2026-12-07T00:00:06-08:00",
           "end_time": "2026-12-07T00:59:29-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6czCCpvpoFiLDA12NpM33L",
         "desired_uris": [
@@ -64641,8 +64641,101 @@
           "spotify:track:2iG3k3Xd7mlatWOVvH7HqE"
         ],
         "listing": {
+          "broadcast_end": "2026-12-07T00:59:29-08:00",
+          "broadcast_start": "2026-12-07T00:00:06-08:00",
+          "imported_at": "2026-12-08T17:59:38.739244899+00:00",
+          "last_updated": "2026-12-08 17:59 UTC",
           "name": "KEXP - Midnight in a Perfect World - 2026-12-07",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Forever Overhead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccc6ad825370c656902faa56",
+              "name": "123Forever"
+            },
+            {
+              "artists": [
+                "Aria Yunior"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732985e18d3649a022ad9b3392",
+              "name": "Salah Tingkah"
+            },
+            {
+              "artists": [
+                "Snoh Aalegra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376f43fb861247fec28b3d7a9",
+              "name": "I Love You"
+            },
+            {
+              "artists": [
+                "Monument"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4b163483a6ff2946f9e4986",
+              "name": "Extricate"
+            },
+            {
+              "artists": [
+                "Stelios Kazantzidis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27347a70bbc568b5772e4cf7ebc",
+              "name": "Efyge Efyge - Remastered 2011"
+            },
+            {
+              "artists": [
+                "Peki Momés"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273985f3a73b053b54702973581",
+              "name": "Masmavi"
+            },
+            {
+              "artists": [
+                "Kronk Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732aced2a27ff545857cd96de9",
+              "name": "Things Wide Open"
+            },
+            {
+              "artists": [
+                "Taeko Onuki"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273867f9c4d0391216d4e3d132b",
+              "name": "Kusuri o Takusan"
+            },
+            {
+              "artists": [
+                "Koushik"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ead5fb746185c20c7dd9d3a1",
+              "name": "In A Green Space"
+            },
+            {
+              "artists": [
+                "Bébé Manga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b0794ced6391d8e47678357",
+              "name": "Lokognolo"
+            },
+            {
+              "artists": [
+                "Y-Bayani and Baby Naa & their Band of Enlightenment Reason and Love"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a03bfda8090e78c09feb0ec",
+              "name": "Rehwe Mie Enyim"
+            },
+            {
+              "artists": [
+                "Rare Silk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f2b6590be072f0f8aba7a4ca",
+              "name": "Storm"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68516/",
+          "station": "KEXP",
+          "track_count": 13,
+          "url": "https://open.spotify.com/playlist/6czCCpvpoFiLDA12NpM33L"
         }
       },
       "needs_reconciliation": false
