@@ -102896,7 +102896,7 @@
           "start_time": "2026-12-07T09:00:00-0800",
           "end_time": "2026-12-07T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1VE0gYZmJ6fjboJysvM081",
         "desired_uris": [
@@ -102984,8 +102984,102 @@
           "41": "USSM19930926"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T12:00:00-0800",
+          "broadcast_start": "2026-12-07T09:00:00-0800",
+          "imported_at": "2026-12-08T17:47:13.026815253+00:00",
+          "last_updated": "2026-12-08 17:47 UTC",
           "name": "KPOO - The Power of Blues Compels You - 2026-12-07",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Joe Tex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328ae5294f821220af1e01df5",
+              "name": "I Want to Do Everything for You"
+            },
+            {
+              "artists": [
+                "Stéphane Huguenin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc338435fe080a5d3f127424",
+              "name": "I Want You To Be My Man"
+            },
+            {
+              "artists": [
+                "Big Bill Broonzy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0c99758292da334d330e8a2",
+              "name": "I Want My Hands on It"
+            },
+            {
+              "artists": [
+                "Fontella Bass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273acd72bfeb9f388660bdc4e00",
+              "name": "I Want Everyone to Know"
+            },
+            {
+              "artists": [
+                "Bessie Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b006133a38a533530c157b9e",
+              "name": "I Want Every Bit of It"
+            },
+            {
+              "artists": [
+                "Bull Moose Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399d46b4516dd5aa7c9d03ff0",
+              "name": "I Want A Bowlegged Woman"
+            },
+            {
+              "artists": [
+                "Sister Rosetta Tharpe",
+                "Lucky Millinder & His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0b607732ea53edd33831f30",
+              "name": "I Want A Tall Skinny Papa"
+            },
+            {
+              "artists": [
+                "Eartha Kitt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5cc21e13142e3fd6d8f9bae",
+              "name": "I Want to Be Evil"
+            },
+            {
+              "artists": [
+                "Sugar Pie DeSanto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352e1252cd5e7b5553fc10fe0",
+              "name": "I Want to Know"
+            },
+            {
+              "artists": [
+                "Willie Tee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735cfd65925457c90fda05885e",
+              "name": "I Want Somebody (To Show Me The Way Back Home)"
+            },
+            {
+              "artists": [
+                "Dinah Washington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731417090f36789f611efe1397",
+              "name": "I Wanna Be Around - 1990 Remaster"
+            },
+            {
+              "artists": [
+                "Etta James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dbe323706c65949e50663dd3",
+              "name": "I Want to Ta Ta You, Baby"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23461057/The-Power-of-Blues-Compels-You",
+          "station": "KPOO",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/1VE0gYZmJ6fjboJysvM081"
         }
       },
       "needs_reconciliation": false
