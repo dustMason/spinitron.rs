@@ -65326,7 +65326,7 @@
           "start_time": "2026-12-07T10:02:56-08:00",
           "end_time": "2026-12-07T13:05:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6MotyrPKwa1mR0ZpbWnbx6",
         "desired_uris": [
@@ -65361,8 +65361,101 @@
           "spotify:track:2jzdxxtPk8hI5AlVJMI1dh"
         ],
         "listing": {
+          "broadcast_end": "2026-12-07T13:05:00-08:00",
+          "broadcast_start": "2026-12-07T10:02:56-08:00",
+          "imported_at": "2026-12-08T18:03:10.068739885+00:00",
+          "last_updated": "2026-12-08 18:03 UTC",
           "name": "KEXP - The Midday Show - 2026-12-07",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Patti Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbab74c35a2a9f51af127037",
+              "name": "Ain't It Strange"
+            },
+            {
+              "artists": [
+                "R.E.M."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cac5a75373b7b8fd879dea9f",
+              "name": "E-Bow The Letter"
+            },
+            {
+              "artists": [
+                "Kristin Hersh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfe86c8a822c42ec9f69386e",
+              "name": "Your Ghost"
+            },
+            {
+              "artists": [
+                "Belly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273691d02fa08b536f93ee9a363",
+              "name": "Feed the Tree"
+            },
+            {
+              "artists": [
+                "The Breeders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fba193475f38ae5e4ffc5220",
+              "name": "Doe"
+            },
+            {
+              "artists": [
+                "The Amps"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326d1aa938873d585863d3733",
+              "name": "Tipp City"
+            },
+            {
+              "artists": [
+                "The Dandy Warhols"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c189f8b3de0176433e2389a8",
+              "name": "Cool As Kim Deal"
+            },
+            {
+              "artists": [
+                "Heatmiser"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735287d6042c480fe8048cc646",
+              "name": "Get Lucky"
+            },
+            {
+              "artists": [
+                "Elliott Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273169a2393509223c26e4eedc5",
+              "name": "Stupidity Tries"
+            },
+            {
+              "artists": [
+                "Quasi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b335b892d05162c11b6ce48c",
+              "name": "Repulsion"
+            },
+            {
+              "artists": [
+                "Stephen Malkmus & The Jicks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fe569d218afeb1119ded46f",
+              "name": "Stick Figures In Love"
+            },
+            {
+              "artists": [
+                "Beck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5cd7c19ca49e0875c4d05b1",
+              "name": "Modern Guilt"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68521/",
+          "station": "KEXP",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/6MotyrPKwa1mR0ZpbWnbx6"
         }
       },
       "needs_reconciliation": false
