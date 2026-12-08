@@ -103094,7 +103094,7 @@
           "start_time": "2026-12-07T12:00:00-0800",
           "end_time": "2026-12-07T13:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5d9U13zDS4O0hDDXvbGpMd",
         "desired_uris": [
@@ -103114,8 +103114,59 @@
           "6": "GBUM70603730"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T13:00:00-0800",
+          "broadcast_start": "2026-12-07T12:00:00-0800",
+          "imported_at": "2026-12-08T17:47:53.988434756+00:00",
+          "last_updated": "2026-12-08 17:47 UTC",
           "name": "KPOO - Let Me Touch Your Mind - 2026-12-07",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Ike & Tina Turner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739415ef0c87009c80f09053e6",
+              "name": "Let Me Touch Your Mind"
+            },
+            {
+              "artists": [
+                "The Maytals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308b5d22aa3ce812be4fd0e3f",
+              "name": "Monkey Man"
+            },
+            {
+              "artists": [
+                "B.B. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335e262d7fcda5ca907d51fc8",
+              "name": "All Over Again - Live at Auditorium Stravinski, 1993"
+            },
+            {
+              "artists": [
+                "Rosin Coven"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd9c220a7bbb47c26e321fb2",
+              "name": "The Zookeeper's Awakening, or, the Remarkable Transgression After Hours At the Zoo (a Drinking Song for Animals)"
+            },
+            {
+              "artists": [
+                "Björk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736150bc266d1c850e1b33a83a",
+              "name": "Human Behaviour"
+            },
+            {
+              "artists": [
+                "Amy Winehouse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376ffb5b5ab045d22c81235c1",
+              "name": "Rehab"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23461702/Let-Me-Touch-Your-Mind",
+          "station": "KPOO",
+          "track_count": 6,
+          "url": "https://open.spotify.com/playlist/5d9U13zDS4O0hDDXvbGpMd"
         }
       },
       "needs_reconciliation": false
