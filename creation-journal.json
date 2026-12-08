@@ -24108,7 +24108,7 @@
           "start_time": "2026-12-08T00:00:00-0800",
           "end_time": "2026-12-08T01:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6LOU7pfAJtKLSufwoWVsku",
         "desired_uris": [
@@ -24122,8 +24122,38 @@
           "3": "GBSUY1300049"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T01:00:00-0800",
+          "broadcast_start": "2026-12-08T00:00:00-0800",
+          "imported_at": "2026-12-08T17:55:28.281371424+00:00",
+          "last_updated": "2026-12-08 17:55 UTC",
           "name": "KALX - Information Overload - 2026-12-08",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Merzbow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739559e4ca9bae687af319bfb5",
+              "name": "Noisembryo - Part 2"
+            },
+            {
+              "artists": [
+                "Jeff Carey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0a3c1a3781864bf54051441",
+              "name": "Node"
+            },
+            {
+              "artists": [
+                "Jeff Carey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0a3c1a3781864bf54051441",
+              "name": "1001"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23359716/Information-Overload",
+          "station": "KALX",
+          "track_count": 3,
+          "url": "https://open.spotify.com/playlist/6LOU7pfAJtKLSufwoWVsku"
         }
       },
       "needs_reconciliation": false
