@@ -65915,7 +65915,7 @@
           "start_time": "2026-12-07T22:00:11-08:00",
           "end_time": "2026-12-08T01:00:55-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "49zMAxVmaPDWFrxEWXc1fy",
         "desired_uris": [
@@ -65954,8 +65954,103 @@
           "spotify:track:3298Ix0AkKdP1ZpxSjZSlq"
         ],
         "listing": {
+          "broadcast_end": "2026-12-08T01:00:55-08:00",
+          "broadcast_start": "2026-12-07T22:00:11-08:00",
+          "imported_at": "2026-12-08T18:05:58.348723995+00:00",
+          "last_updated": "2026-12-08 18:05 UTC",
           "name": "KEXP - Variety Mix - 2026-12-07 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Lulacruza",
+                "Auntie Flo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee579a266edc7fa15881c9a3",
+              "name": "Cucarachero de Niceforo - Auntie Flo Remix"
+            },
+            {
+              "artists": [
+                "Helado Negro",
+                "Sō Percussion"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273532ec64a49cbd1193217cea4",
+              "name": "Mind Moves On"
+            },
+            {
+              "artists": [
+                "Sinéad O'Connor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273401327dd3276d4bacbfac28f",
+              "name": "I Want Your (Hands on Me)"
+            },
+            {
+              "artists": [
+                "Lipsticism"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea5fb70f799506a74123aea7",
+              "name": "Price of Knowing"
+            },
+            {
+              "artists": [
+                "Visit Me"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e74c049ae46d159eba70292",
+              "name": "This Weekend"
+            },
+            {
+              "artists": [
+                "Wendy Eisenberg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273272a63020eaf0549aaec739f",
+              "name": "Meaning Business"
+            },
+            {
+              "artists": [
+                "Luna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732998565592b2aa63223af207",
+              "name": "Lost in Space"
+            },
+            {
+              "artists": [
+                "Atlas Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350883e12ee4cafcaa63bd2a1",
+              "name": "Arcadia"
+            },
+            {
+              "artists": [
+                "Star Moles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f7c12b29541d4d1128f8590",
+              "name": "Skip the Party"
+            },
+            {
+              "artists": [
+                "Prefab Sprout"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b8eb599f24bd3f08df12f64",
+              "name": "Sleeping Rough"
+            },
+            {
+              "artists": [
+                "Anne Clark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4605cfc4eabadfccd58763d",
+              "name": "All We Have to be Thankful for"
+            },
+            {
+              "artists": [
+                "Slowdive"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dacae168c80f791843f52439",
+              "name": "Slomo"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68525/",
+          "station": "KEXP",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/49zMAxVmaPDWFrxEWXc1fy"
         }
       },
       "needs_reconciliation": false
