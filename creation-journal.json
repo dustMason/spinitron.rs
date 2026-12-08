@@ -54735,7 +54735,7 @@
           "start_time": "2026-12-07T12:00:00-0800",
           "end_time": "2026-12-07T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3wtZMj9UXXR5pO3e8NnWRy",
         "desired_uris": [
@@ -54797,8 +54797,104 @@
           "28": "USYBL2600678"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T15:00:00-0800",
+          "broadcast_start": "2026-12-07T12:00:00-0800",
+          "imported_at": "2026-12-08T17:54:05.386140601+00:00",
+          "last_updated": "2026-12-08 17:54 UTC",
           "name": "KALX - Hot Lasagna - 2026-12-07",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Emanuel Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c299462743e1225f821f179c",
+              "name": "You Can Fly ! You Can Fly ! You Can Fly!"
+            },
+            {
+              "artists": [
+                "Pan-American"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273acbc40696ad4eb8b04172aa8",
+              "name": "Heaven's Waiting Room"
+            },
+            {
+              "artists": [
+                "Mike Cooper",
+                "Pierre Bastien",
+                "Mark Cunningham"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fe3d442a0d7a83d30821077",
+              "name": "HAT YAI"
+            },
+            {
+              "artists": [
+                "Holy Wave"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f11f6c94926271a0ea651275",
+              "name": "to the other"
+            },
+            {
+              "artists": [
+                "George Shearing Quintet",
+                "Nancy Wilson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e73bdad0eb66863f190e45b5",
+              "name": "All Night Long"
+            },
+            {
+              "artists": [
+                "Santo & Johnny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736e8b595c73e1eef654eeeb4b",
+              "name": "Old Man River"
+            },
+            {
+              "artists": [
+                "Belly of the Heart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d24870e889814d35569460ba",
+              "name": "High Stakes Joy Ride"
+            },
+            {
+              "artists": [
+                "Angelo Badalamenti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6212adb4de364a1c633582a",
+              "name": "Organ (Version 3) / Mysteries Of Love"
+            },
+            {
+              "artists": [
+                "Albertina Walker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee01a1817875dfd967193191",
+              "name": "Work On Me"
+            },
+            {
+              "artists": [
+                "Citations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e4a155d3350fcde1daf578e",
+              "name": "Moon Race"
+            },
+            {
+              "artists": [
+                "West End Orchestra and Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368b45ea764d087ffd51b208d",
+              "name": "Not Fade Away"
+            },
+            {
+              "artists": [
+                "R. D. Burman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737845c058e8fc19e740c5c033",
+              "name": "Mehbooba Mehbooba - From \"Sholay\""
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23461755/Hot-Lasagna",
+          "station": "KALX",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/3wtZMj9UXXR5pO3e8NnWRy"
         }
       },
       "needs_reconciliation": false
