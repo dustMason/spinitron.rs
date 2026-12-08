@@ -55678,7 +55678,7 @@
           "start_time": "2026-12-08T01:00:00-0800",
           "end_time": "2026-12-08T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3vUvOmixWuXXWJfyDzo0JJ",
         "desired_uris": [
@@ -55781,8 +55781,103 @@
           "47": "USCBL1030309"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T07:00:00-0800",
+          "broadcast_start": "2026-12-08T01:00:00-0800",
+          "imported_at": "2026-12-08T17:58:56.755087823+00:00",
+          "last_updated": "2026-12-08 17:58 UTC",
           "name": "KALX - FREEFORM - 2026-12-08",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Animal Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7f85f2df08fbeb6dac5677c",
+              "name": "In The Flowers"
+            },
+            {
+              "artists": [
+                "driveway ceiling"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb9c506309f6940a77913127",
+              "name": "sleepy river dawn"
+            },
+            {
+              "artists": [
+                "Wishy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273654e48d684f793d62201e0ef",
+              "name": "Covergirl"
+            },
+            {
+              "artists": [
+                "colonel macabre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273246017529a392806d2f8889c",
+              "name": "desolation"
+            },
+            {
+              "artists": [
+                "Tom Morello",
+                "KNEECAP"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef367ddbd61709ac9fa941e0",
+              "name": "Unconquered (feat. KNEECAP)"
+            },
+            {
+              "artists": [
+                "Wolf Alice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bbf5f354fb213e3bf4fa72df",
+              "name": "Formidable Cool - Edit"
+            },
+            {
+              "artists": [
+                "Karen O"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a24c9380866d73f2ce0929f4",
+              "name": "Rapt"
+            },
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f4e05714b5d4d43486f39a8",
+              "name": "Seven Swans"
+            },
+            {
+              "artists": [
+                "Galaxie 500"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bda9406d96383e19ee5dbb73",
+              "name": "Fourth of July"
+            },
+            {
+              "artists": [
+                "Bill Orcutt",
+                "Mabe Fratti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378b9a524f5f90f84c5abffbf",
+              "name": "Todo puede ser error"
+            },
+            {
+              "artists": [
+                "Galaxie 500"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bda9406d96383e19ee5dbb73",
+              "name": "Here She Comes Now"
+            },
+            {
+              "artists": [
+                "Hot Lunch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1ca399f34f0c04d058c9d83",
+              "name": "Human Reissue"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23464795/FREEFORM",
+          "station": "KALX",
+          "track_count": 48,
+          "url": "https://open.spotify.com/playlist/3vUvOmixWuXXWJfyDzo0JJ"
         }
       },
       "needs_reconciliation": false
