@@ -64750,7 +64750,7 @@
           "start_time": "2026-12-07T00:59:29-08:00",
           "end_time": "2026-12-07T03:00:13-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2UamLSh4EBOfVgc2CN0MN7",
         "desired_uris": [
@@ -64778,8 +64778,105 @@
           "spotify:track:2kYpq7WJLTzx735pFNRIy9"
         ],
         "listing": {
+          "broadcast_end": "2026-12-07T03:00:13-08:00",
+          "broadcast_start": "2026-12-07T00:59:29-08:00",
+          "imported_at": "2026-12-08T18:00:21.555934812+00:00",
+          "last_updated": "2026-12-08 18:00 UTC",
           "name": "KEXP - Jazz Theatre - 2026-12-07",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Kassa Overall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7b1313613b3e7fcbca7df66",
+              "name": "NUTHIN BUT A “G” THANG"
+            },
+            {
+              "artists": [
+                "Ramsey Lewis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273162f5381bfcfca8f7361d2e1",
+              "name": "Dreams"
+            },
+            {
+              "artists": [
+                "Jasmine Myra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c725c3e745a1fa6c0db80ae",
+              "name": "reverie"
+            },
+            {
+              "artists": [
+                "cosmic collective",
+                "Gates"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273585042cd0eda45029fdfa9aa",
+              "name": "durian"
+            },
+            {
+              "artists": [
+                "Caixa Cubo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e1813b8fcc43807ce91e868",
+              "name": "Marea"
+            },
+            {
+              "artists": [
+                "Chick Corea",
+                "Return To Forever"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4f672078a1e58460b23e1ea",
+              "name": "You're Everything"
+            },
+            {
+              "artists": [
+                "Greg Foat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730fa281c2d558f148c75d673f",
+              "name": "Symphony of the Lakes"
+            },
+            {
+              "artists": [
+                "Ezra Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d02e8be17bfe4eb4afb2141",
+              "name": "The Last Stand"
+            },
+            {
+              "artists": [
+                "Candice Hoyes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfe8329295d59b20929e9da8",
+              "name": "Meant to Be (for Baldwin)"
+            },
+            {
+              "artists": [
+                "Resavoir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fcf1e2c7d165928bec2c453f",
+              "name": "Far Cry"
+            },
+            {
+              "artists": [
+                "Sonny Rollins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7efcbb46d4546b1fa32764f",
+              "name": "He's Younger Than You Are - From \"Alfie\" Score"
+            },
+            {
+              "artists": [
+                "Enemy",
+                "Kit Downes",
+                "Petter Eldh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1d1d32fd4c594e3bcc22d1e",
+              "name": "Neglecting Number One"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68517/",
+          "station": "KEXP",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/2UamLSh4EBOfVgc2CN0MN7"
         }
       },
       "needs_reconciliation": false
