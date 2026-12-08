@@ -55519,7 +55519,7 @@
           "start_time": "2026-12-07T22:00:00-0800",
           "end_time": "2026-12-08T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4xKMyARQZNQzAhLmF1zL3B",
         "desired_uris": [
@@ -55566,8 +55566,104 @@
           "20": "US68F0505012"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T00:00:00-0800",
+          "broadcast_start": "2026-12-07T22:00:00-0800",
+          "imported_at": "2026-12-08T17:58:14.514452293+00:00",
+          "last_updated": "2026-12-08 17:58 UTC",
           "name": "KALX - FREEFORM - 2026-12-07 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "BASIC",
+                "Chris Forsyth",
+                "Douglas McCombs",
+                "Mikel Patrick Avery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737dc13f6495f644e3ae9c3046",
+              "name": "Index of Memories"
+            },
+            {
+              "artists": [
+                "Boards of Canada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0588d9dcd8bd9e7a7845844",
+              "name": "The Word Becomes Flesh"
+            },
+            {
+              "artists": [
+                "Sylvan Esso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb86fe729e5625a8462922e9",
+              "name": "Back Again"
+            },
+            {
+              "artists": [
+                "Jeremiah Chiu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337baadc9ae36e14b953e09b3",
+              "name": "Non-narrative"
+            },
+            {
+              "artists": [
+                "mei ehara"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273276be1f604ff109f14750973",
+              "name": "サイン"
+            },
+            {
+              "artists": [
+                "UNDERGROUND SPIRITUAL GAME"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370a25ed08c83dc256bfe0b10",
+              "name": "Two Bees"
+            },
+            {
+              "artists": [
+                "Lolina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374ec39c2eb247822c199984f",
+              "name": "Penalty"
+            },
+            {
+              "artists": [
+                "AVA RABIAT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735bcb57b5d5eb41cef42055b1",
+              "name": "Error"
+            },
+            {
+              "artists": [
+                "Station Model Violence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c35d95e9007ae98dead80464",
+              "name": "Crepe Throne"
+            },
+            {
+              "artists": [
+                "Opus Kink"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273082773afedbcf9a23c6974bf",
+              "name": "I Have To Shine My Sunday Shoes"
+            },
+            {
+              "artists": [
+                "Lewsberg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7c4fa75712d46bed80c2726",
+              "name": "Six Hills"
+            },
+            {
+              "artists": [
+                "Buttechno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fccdaf82a9092c2927389ba9",
+              "name": "Yalta Digger"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23464076/FREEFORM",
+          "station": "KALX",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/4xKMyARQZNQzAhLmF1zL3B"
         }
       },
       "needs_reconciliation": false
