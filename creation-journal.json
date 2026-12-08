@@ -65616,7 +65616,7 @@
           "start_time": "2026-12-07T16:02:05-08:00",
           "end_time": "2026-12-07T19:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0qUCJTfFT4E9V1vz2wZfC3",
         "desired_uris": [
@@ -65646,8 +65646,103 @@
           "spotify:track:6ZRICQw6eWMRMqTyrSsXRS"
         ],
         "listing": {
+          "broadcast_end": "2026-12-07T19:00:00-08:00",
+          "broadcast_start": "2026-12-07T16:02:05-08:00",
+          "imported_at": "2026-12-08T18:04:33.765923941+00:00",
+          "last_updated": "2026-12-08 18:04 UTC",
           "name": "KEXP - Drive Time - 2026-12-07",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "George Benson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27330cbedde3451551223efa47a",
+              "name": "Here Comes The Sun"
+            },
+            {
+              "artists": [
+                "The Beatles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27330503dbc30e621c96913379b",
+              "name": "Because"
+            },
+            {
+              "artists": [
+                "10cc"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3e47e52f8f218c9ba12b8eb",
+              "name": "I'm Not In Love"
+            },
+            {
+              "artists": [
+                "The Orb"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273900eadaf9ce2d7a4b0b78d5a",
+              "name": "Little Fluffy Clouds"
+            },
+            {
+              "artists": [
+                "Steve Reich",
+                "Mats Bergström"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730327a5e7a7622d596919e6cd",
+              "name": "Godspeed Remix (Nagoya Guitars remix)"
+            },
+            {
+              "artists": [
+                "Minnie Riperton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d3aab58dd4e235e7059b6a1",
+              "name": "Lovin' You"
+            },
+            {
+              "artists": [
+                "Minnie Riperton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d3aab58dd4e235e7059b6a1",
+              "name": "Take A Little Trip"
+            },
+            {
+              "artists": [
+                "Stevie Wonder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f1fe539dd4b582349e39e4c",
+              "name": "Another Star"
+            },
+            {
+              "artists": [
+                "George Benson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a3c381f6910a4fe51c2640b",
+              "name": "On Broadway"
+            },
+            {
+              "artists": [
+                "George Benson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739877c2b01fca3367809f9e27",
+              "name": "Give Me the Night"
+            },
+            {
+              "artists": [
+                "Ivan Lins",
+                "Erasmo Carlos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1345a1ac1b08b10878720ca",
+              "name": "Dinorah, Dinorah"
+            },
+            {
+              "artists": [
+                "Sérgio Mendes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b415fc6505fe00219d017df4",
+              "name": "Lua Soberana"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68523/",
+          "station": "KEXP",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/0qUCJTfFT4E9V1vz2wZfC3"
         }
       },
       "needs_reconciliation": false
