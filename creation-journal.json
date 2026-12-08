@@ -64740,6 +64740,49 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68517": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68517,
+          "title": "Jazz Theatre",
+          "url": "https://api.kexp.org/v2/shows/68517/",
+          "start_time": "2026-12-07T00:59:29-08:00",
+          "end_time": "2026-12-07T03:00:13-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:2bnWiqPqZM80JiXz0n3hUK",
+          "spotify:track:1TzF9zFN2vP0v4cCXe48b2",
+          "spotify:track:62LdlnyFZH1ybvQbsU2SLP",
+          "spotify:track:40ipDJsETg93GcnI6DOMPR",
+          "spotify:track:6sqAnNgG0hai9LgrHbIS3J",
+          "spotify:track:1ezz4zLDNIrtjul2PnWf46",
+          "spotify:track:2wmWsAVj9FyAwsGYISy3n2",
+          "spotify:track:1PgTS6hksh5zdWXEtUrYkm",
+          "spotify:track:6uPH9WkLd9lmMcrRLZjiYy",
+          "spotify:track:6j3t9M16Q10kIGyM0cK2ER",
+          "spotify:track:11vaRXRIFXJTRr3BuzNbk5",
+          "spotify:track:2gUMSiawzPyMHqyKnQO45e",
+          "spotify:track:39fEpZmoXZClmP3cyRapYW",
+          "spotify:track:050zOesMR7YEZvrTsl0yOZ",
+          "spotify:track:75EASLlwZxdG0kfEyewEx5",
+          "spotify:track:3maOEqyMVU4V9m1lx1zN6H",
+          "spotify:track:0AViwLVlolp0EwQAIOuI2u",
+          "spotify:track:6XgFdmolxw7DgvNQIiCNVB",
+          "spotify:track:41g3If77daL3mPp9QdyyLX",
+          "spotify:track:6q8gq4f3FPJiSmGWoFbWLv",
+          "spotify:track:2uzFEEq6wNyDMLvL2TrlZw",
+          "spotify:track:2kYpq7WJLTzx735pFNRIy9"
+        ],
+        "listing": {
+          "name": "KEXP - Jazz Theatre - 2026-12-07",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
