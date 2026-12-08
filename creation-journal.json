@@ -65316,6 +65316,56 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68521": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68521,
+          "title": "The Midday Show",
+          "url": "https://api.kexp.org/v2/shows/68521/",
+          "start_time": "2026-12-07T10:02:56-08:00",
+          "end_time": "2026-12-07T13:05:00-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:4Q0gexDyqLyLHmnktsn0KQ",
+          "spotify:track:2S3wW83zk0CosLGYN7jfor",
+          "spotify:track:7flhYNX52JINLLIcJ4BTBH",
+          "spotify:track:3L19vBWH4jTHNXbuBaHbUN",
+          "spotify:track:06QU2gNnrfU6PaGu2Hiji8",
+          "spotify:track:7nEA1AJtP9GNoQeqa4Inmq",
+          "spotify:track:4iN0KFp1BhZbYfJgQu02EP",
+          "spotify:track:5PKjC9aNg0d15j8oft8Dbi",
+          "spotify:track:4ggVOqzCnaK9vFXAuvxUeM",
+          "spotify:track:4NJiYLtyU1F6YNINhUjmSx",
+          "spotify:track:1syaUq1xCO63WhA77eaw3q",
+          "spotify:track:4gT8lyyMbQGPl7DXZCq5Pn",
+          "spotify:track:4H8HyHyHqUBHMg8ih2xJ1Y",
+          "spotify:track:1LM6EReMkAxuDXDF26ekl2",
+          "spotify:track:7otmKWoMlpWkrMnnIQHXEg",
+          "spotify:track:69kOkLUCkxIZYexIgSG8rq",
+          "spotify:track:5fqcIHU6DhQtFKVO5XSdQs",
+          "spotify:track:05Umbh1rVwvTUWHnhRcENn",
+          "spotify:track:0Yp603BgzIKDDcSUBrYYba",
+          "spotify:track:1TycxSppuyhz7NVbiOs870",
+          "spotify:track:1ux778Ljln0QEitz2fB4PH",
+          "spotify:track:3KK6ciUEwaqe6LqN5yj8sy",
+          "spotify:track:2yBVeksU2EtrPJbTu4ZslK",
+          "spotify:track:0fWZShTIdo7f9ywGSDOxee",
+          "spotify:track:7nYvUtkQMx1v80S2FH2s9J",
+          "spotify:track:7rLAPi81R7qlVqgXfykdEL",
+          "spotify:track:5lc9L9FeLBwlJPgEbq9uEw",
+          "spotify:track:62swKfU8FW7mUMjsYzX7O4",
+          "spotify:track:2jzdxxtPk8hI5AlVJMI1dh"
+        ],
+        "listing": {
+          "name": "KEXP - The Midday Show - 2026-12-07",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
