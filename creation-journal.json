@@ -64891,7 +64891,7 @@
           "start_time": "2026-12-07T03:00:13-08:00",
           "end_time": "2026-12-07T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5OHyBGDKavFNZecVrdK0xp",
         "desired_uris": [
@@ -64929,8 +64929,104 @@
           "spotify:track:7rLAPi81R7qlVqgXfykdEL"
         ],
         "listing": {
+          "broadcast_end": "2026-12-07T05:00:00-08:00",
+          "broadcast_start": "2026-12-07T03:00:13-08:00",
+          "imported_at": "2026-12-08T18:01:03.745102909+00:00",
+          "last_updated": "2026-12-08 18:01 UTC",
           "name": "KEXP - Variety Mix - 2026-12-07",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Erykah Badu",
+                "The Alchemist",
+                "Kamasi Washington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309f94e5a4dce3beb3c27c4f1",
+              "name": "Black Box - feat. Kamasi Washington"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "In The Ranks Of Death Pt 2"
+            },
+            {
+              "artists": [
+                "El Michels Affair"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738606d3ac3fad7fd04c0b6752",
+              "name": "Nettle Leaves"
+            },
+            {
+              "artists": [
+                "Menahan Street Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a65a8ef711234cd2a8ca4b4",
+              "name": "Aurora Was Her Name"
+            },
+            {
+              "artists": [
+                "Aviad"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736311d134858184d65fb37da1",
+              "name": "the best in me"
+            },
+            {
+              "artists": [
+                "Varra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a06ac9aa2b7c4b46a459bf9a",
+              "name": "Volleyball"
+            },
+            {
+              "artists": [
+                "Morphine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9f780a9c4c69d657b187f56",
+              "name": "Justine"
+            },
+            {
+              "artists": [
+                "Sofie Birch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737683ae8a6bd9d124830d026d",
+              "name": "Sefirot Surfa"
+            },
+            {
+              "artists": [
+                "The Sweet Enoughs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273306353e2b74a9f1cc3b46a5d",
+              "name": "Strollin"
+            },
+            {
+              "artists": [
+                "Amo Amo",
+                "Nico Georis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350fefb2d0382c8caeafd865a",
+              "name": "Wildwife Wildlife"
+            },
+            {
+              "artists": [
+                "Sampa the Great"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319c8cdb7769bbfd66587f26f",
+              "name": "Can't Quit Music"
+            },
+            {
+              "artists": [
+                "Larry Young"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385928677aacd66e54a8b1058",
+              "name": "Monk's Dream"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68518/",
+          "station": "KEXP",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/5OHyBGDKavFNZecVrdK0xp"
         }
       },
       "needs_reconciliation": false
