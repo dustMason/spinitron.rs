@@ -65470,7 +65470,7 @@
           "start_time": "2026-12-07T13:05:00-08:00",
           "end_time": "2026-12-07T16:02:05-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3md4ijL1PoMJr49qK47OU4",
         "desired_uris": [
@@ -65503,8 +65503,105 @@
           "spotify:track:7t3QDBNnVJJTVTN8E6q6Ro"
         ],
         "listing": {
+          "broadcast_end": "2026-12-07T16:02:05-08:00",
+          "broadcast_start": "2026-12-07T13:05:00-08:00",
+          "imported_at": "2026-12-08T18:03:50.970829102+00:00",
+          "last_updated": "2026-12-08 18:03 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-07",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8f0a26e4100c490bc384003",
+              "name": "Come Get To This"
+            },
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddd7819cc9b95172548f5b2a",
+              "name": "I've Got My Music - Original Vocal Version of \"Turn On Some Music\""
+            },
+            {
+              "artists": [
+                "Erick Sermon",
+                "Redman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f1293a80cbbfa8c1c6a40110",
+              "name": "Time 4 Sum Aksion Remix"
+            },
+            {
+              "artists": [
+                "Jay Dee",
+                "J Dilla"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce9c35737e224ac86d68602b",
+              "name": "Think Twice"
+            },
+            {
+              "artists": [
+                "Erykah Badu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6fe6a77e190c664573d4b41",
+              "name": "Think Twice"
+            },
+            {
+              "artists": [
+                "José James",
+                "Ebban Dorsey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730cc8b3b747ce7f6d43ba563e",
+              "name": "Didn't Cha Know"
+            },
+            {
+              "artists": [
+                "Black Star"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3f907e70bc502a263ee1bc0",
+              "name": "Brown Skin Lady"
+            },
+            {
+              "artists": [
+                "The Isley Brothers",
+                "Mos Def"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e294092bcd0e5b34462ea487",
+              "name": "Beauty In The Dark (Groove With You) - Mos Def"
+            },
+            {
+              "artists": [
+                "The Isley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273909aebcb90706329a98b5819",
+              "name": "It's Too Late"
+            },
+            {
+              "artists": [
+                "Carole King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308fe0c9b647742b06d3b9f87",
+              "name": "I Feel the Earth Move"
+            },
+            {
+              "artists": [
+                "Martika"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a132ffd26cb17016e70dc911",
+              "name": "I Feel the Earth Move"
+            },
+            {
+              "artists": [
+                "Martika"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d6cb7cacffafda3602f0233",
+              "name": "Love...Thy Will Be Done"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68522/",
+          "station": "KEXP",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/3md4ijL1PoMJr49qK47OU4"
         }
       },
       "needs_reconciliation": false
