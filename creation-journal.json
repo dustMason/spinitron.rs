@@ -55121,7 +55121,7 @@
           "start_time": "2026-12-07T17:00:00-0800",
           "end_time": "2026-12-07T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4xBvzWUndCQNNFhlwc4Nxt",
         "desired_uris": [
@@ -55143,8 +55143,67 @@
           "7": "TCADQ1847745"
         },
         "listing": {
+          "broadcast_end": "2026-12-07T18:00:00-0800",
+          "broadcast_start": "2026-12-07T17:00:00-0800",
+          "imported_at": "2026-12-08T17:56:09.921903350+00:00",
+          "last_updated": "2026-12-08 17:56 UTC",
           "name": "KALX - Take Five - South African Jazz - 2026-12-07",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mankunku Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b207062e0b6737caccbdb3d",
+              "name": "Yakhal' Inkomo"
+            },
+            {
+              "artists": [
+                "Batsumi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332285e2e94887b306667d967",
+              "name": "Emampondweni"
+            },
+            {
+              "artists": [
+                "Themba",
+                "Themba Mokoena"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba3128bfe8f69390b642cf32",
+              "name": "Fana Fana"
+            },
+            {
+              "artists": [
+                "Tete Mbambisa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc7f7eae7fc57771a1bcf160",
+              "name": "Unity"
+            },
+            {
+              "artists": [
+                "Dudu Pukwana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733bab49a7900346e07a4c3e2e",
+              "name": "Phola"
+            },
+            {
+              "artists": [
+                "Malombo Jazz Makers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de4da0e8348049ac011a7ae3",
+              "name": "Lullaby for Angels"
+            },
+            {
+              "artists": [
+                "The Soul Jazzmen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e06182cc75c7eb2d7f5cf92a",
+              "name": "Relaxin'"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23462890/Take-Five-South-African-Jazz",
+          "station": "KALX",
+          "track_count": 7,
+          "url": "https://open.spotify.com/playlist/4xBvzWUndCQNNFhlwc4Nxt"
         }
       },
       "needs_reconciliation": false
