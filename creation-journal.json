@@ -65181,7 +65181,7 @@
           "start_time": "2026-12-07T07:01:39-08:00",
           "end_time": "2026-12-07T10:02:56-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5VdXz7VOM6nH2ptVXalJAH",
         "desired_uris": [
@@ -65216,8 +65216,102 @@
           "spotify:track:272Z4tzaSMMcgrZ0R494S2"
         ],
         "listing": {
+          "broadcast_end": "2026-12-07T10:02:56-08:00",
+          "broadcast_start": "2026-12-07T07:01:39-08:00",
+          "imported_at": "2026-12-08T18:02:27.985195753+00:00",
+          "last_updated": "2026-12-08 18:02 UTC",
           "name": "KEXP - The Morning Show - 2026-12-07",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Run–D.M.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315cfde01c2c08b28edbb4b4f",
+              "name": "Christmas In Hollis"
+            },
+            {
+              "artists": [
+                "Rev Run"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300c3c8a81471f83f42124eaa",
+              "name": "Mind On The Road"
+            },
+            {
+              "artists": [
+                "Joan Jett & the Blackhearts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d931a490797521a395708e8",
+              "name": "I Love Rock 'N Roll"
+            },
+            {
+              "artists": [
+                "Tommy James & The Shondells"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7b368aa94a35780870b61a0",
+              "name": "Crimson and Clover"
+            },
+            {
+              "artists": [
+                "Billy Idol"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379bf56705099fae45a3c6bed",
+              "name": "Mony Mony - Live"
+            },
+            {
+              "artists": [
+                "Generation X"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378463c1e4266d996dbb3505d",
+              "name": "Your Generation"
+            },
+            {
+              "artists": [
+                "Sigue Sigue Sputnik"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273523acbad59b61df56e425706",
+              "name": "Dancerama - 7'' Mix"
+            },
+            {
+              "artists": [
+                "Queen",
+                "David Bowie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344c0a9843fac69db4d56d14e",
+              "name": "Under Pressure (feat. David Bowie)"
+            },
+            {
+              "artists": [
+                "Duran Duran"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394b793c0a503427c2a31b4c1",
+              "name": "FIVE YEARS"
+            },
+            {
+              "artists": [
+                "10cc"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3e47e52f8f218c9ba12b8eb",
+              "name": "I'm Not In Love"
+            },
+            {
+              "artists": [
+                "The Police"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8e97cafeb2acb85b21a777e",
+              "name": "Every Breath You Take"
+            },
+            {
+              "artists": [
+                "Peter Gabriel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395b771c3cc3ba97eba419640",
+              "name": "Biko"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68520/",
+          "station": "KEXP",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/5VdXz7VOM6nH2ptVXalJAH"
         }
       },
       "needs_reconciliation": false
