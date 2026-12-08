@@ -65747,6 +65747,64 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68524": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68524,
+          "title": "El Sonido",
+          "url": "https://api.kexp.org/v2/shows/68524/",
+          "start_time": "2026-12-07T19:00:00-08:00",
+          "end_time": "2026-12-07T22:00:11-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6BOlL4OuJjkZYQuQMhnzT0",
+          "spotify:track:6Cex0sfMMYwarQWCx2Hrip",
+          "spotify:track:5a0HvikGOWpFfot2BADbeg",
+          "spotify:track:1ZOyk5VCDLLvZRydcI8uzz",
+          "spotify:track:2toD4eNZI2VLE3wn2JHh8Y",
+          "spotify:track:5GD6Nak7v5Uf6FfLVMlgmg",
+          "spotify:track:0x4Ys4iOm14ZnQN8cR7yuL",
+          "spotify:track:3n8UBrt2dpMAPMkemE1FrM",
+          "spotify:track:66ddGwLll2veLOkqEDqqp5",
+          "spotify:track:0jbautzWUNWhHjhI1me9td",
+          "spotify:track:0zbZ1HWuqkIsEkH5UxCSpI",
+          "spotify:track:4xwI57tZNtISbr5K85RnPx",
+          "spotify:track:7B2gLupDwMtH3TMUIxoz5G",
+          "spotify:track:2oOGgqVQDA9cvkFb04B3T8",
+          "spotify:track:1JIjxDenfJH0faBe1PgVQS",
+          "spotify:track:04vz25NeqrGvqqL219tlhM",
+          "spotify:track:2f2OW8dep8F7tzC0yVqCF1",
+          "spotify:track:4ICZTXChim4Px2Wx80GBEG",
+          "spotify:track:1QajFCWeI5AYTcux7qYkxR",
+          "spotify:track:1fZrIYPRKoQ0DSlpMiV8j5",
+          "spotify:track:4fnQiRTk4JSh1JCiiO1BFJ",
+          "spotify:track:7w1eYgHNs1tjtnnOu6H0f5",
+          "spotify:track:0OtgCksrB9Ivb1yf5YcfL0",
+          "spotify:track:0gcP9NuauYDnzE85BOBbCd",
+          "spotify:track:7aoVKAerf2ie4Vxg8BU2t1",
+          "spotify:track:7a4fdnIEEwQpqrp39clRzK",
+          "spotify:track:4qGfJb2KByjvzrwo8HNibg",
+          "spotify:track:1kEuSL2kUYWMqJiW87cdt1",
+          "spotify:track:58zB7AczXbwRfmPmiVjeqh",
+          "spotify:track:21So9oInW8TsoixnfptrXw",
+          "spotify:track:27zmdmNd6EnJW5xlow3E8c",
+          "spotify:track:2teaCi68bPHGor9YHDwnFP",
+          "spotify:track:2nxL1USlDRnIqjG8bAIbh9",
+          "spotify:track:1p4TNNLc2IAlffeGWjTzVO",
+          "spotify:track:2GqBmbhfO1T8hfKn8BATGB",
+          "spotify:track:1fXC2QBW3v05Kw1dSRZXZO",
+          "spotify:track:3bUYb9ZvxKFiLJHLeA6Od5"
+        ],
+        "listing": {
+          "name": "KEXP - El Sonido - 2026-12-07",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
