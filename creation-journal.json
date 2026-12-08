@@ -103948,7 +103948,7 @@
           "start_time": "2026-12-07T23:00:00-0800",
           "end_time": "2026-12-08T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3SRTzGVuOd07qN9YE5L3Tp",
         "desired_uris": [
@@ -104180,8 +104180,102 @@
           "112": "ITDD81907768"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T06:00:00-0800",
+          "broadcast_start": "2026-12-07T23:00:00-0800",
+          "imported_at": "2026-12-08T17:52:00.168952053+00:00",
+          "last_updated": "2026-12-08 17:52 UTC",
           "name": "KPOO - Over Nite Sounds - 2026-12-07",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Charles Mingus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273474447a4f4d63d952111a3ba",
+              "name": "Mood Indigo"
+            },
+            {
+              "artists": [
+                "Lambert, Hendricks & Ross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b42600448633e61af40fe729",
+              "name": "Midnight Indigo"
+            },
+            {
+              "artists": [
+                "Duke Ellington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730405b7489c772ff3158eff6f",
+              "name": "Polly - aka Grace Valse, Haupe, Low Key Lightly, Midnight Indigo"
+            },
+            {
+              "artists": [
+                "Billie Holiday"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b917d120363bb90f578cf02",
+              "name": "Violets for Your Furs"
+            },
+            {
+              "artists": [
+                "Eddie Chamblee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731381ed70d4506e7837093844",
+              "name": "Rhapsody in Purple"
+            },
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bfdcc5707e04f9418d2b69d",
+              "name": "Purple Haze"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273daa60e47efb2ec905d72a363",
+              "name": "My Coloring Book"
+            },
+            {
+              "artists": [
+                "Chicago"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ac413b28547dbc45412a3ce",
+              "name": "Colour My World"
+            },
+            {
+              "artists": [
+                "Disjam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737109560851fe6ed60e5eeb1e",
+              "name": "Colorful"
+            },
+            {
+              "artists": [
+                "Patti LaBelle",
+                "The Bluebelles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd746a8a8f667dbad671a87e",
+              "name": "Over the Rainbow"
+            },
+            {
+              "artists": [
+                "The Impressions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b67c38900dbef0db210f00b",
+              "name": "Choice of Colors - Single Version"
+            },
+            {
+              "artists": [
+                "Frank Bey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273981bd51325d9e5edcd332187",
+              "name": "Midnight & Day"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23464534/Over-Nite-Sounds",
+          "station": "KPOO",
+          "track_count": 112,
+          "url": "https://open.spotify.com/playlist/3SRTzGVuOd07qN9YE5L3Tp"
         }
       },
       "needs_reconciliation": false
