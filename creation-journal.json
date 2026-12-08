@@ -65171,6 +65171,56 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68520": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68520,
+          "title": "The Morning Show",
+          "url": "https://api.kexp.org/v2/shows/68520/",
+          "start_time": "2026-12-07T07:01:39-08:00",
+          "end_time": "2026-12-07T10:02:56-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:41onDks2UPbyjer5fMeUWf",
+          "spotify:track:4HBIxWMZTiy8Ifupbd5cMg",
+          "spotify:track:4jTqsgDaffdNH0BMBwhjFv",
+          "spotify:track:29C01kOfS1QGLu80cF9FJb",
+          "spotify:track:34g39urr0UaTMVltUI9jp4",
+          "spotify:track:3XQDHnyBn8Wy7YItjWdCa0",
+          "spotify:track:3VRoFn3qjhLr2zDtPHKqfS",
+          "spotify:track:2nrG5UtAcqXbYttu7MXP1p",
+          "spotify:track:30nehKU6KhTT030MWQUip8",
+          "spotify:track:5HQEmiV2lKnSO6qa2fsR7x",
+          "spotify:track:1JSTJqkT5qHq8MDJnJbRE1",
+          "spotify:track:1F7qoI3nYzwQPetGjyK2W4",
+          "spotify:track:1fAgQxNa31NtikQz7L91Rr",
+          "spotify:track:3DwpGQVgNbjl9W6Wngidln",
+          "spotify:track:5HoQfHZ2xfiJfTpYIHTKi4",
+          "spotify:track:3dVJzKritJbZArbz4uOLEa",
+          "spotify:track:4egudl5I2eeFeCn0PBZxZb",
+          "spotify:track:2YqC9Ka3oCTTNFcLcn1GMF",
+          "spotify:track:608bylbJXF0rI3pPeypyB7",
+          "spotify:track:1IYeYU3r8CkP9ECrhdX9en",
+          "spotify:track:0cfqYhY6B8PbGF9vaVNUeG",
+          "spotify:track:5x6MLzwruLYyUiaeYct5Io",
+          "spotify:track:124Y9LPRCAz3q2OP0iCvcJ",
+          "spotify:track:4gTMIyJJlSuB5BOhbMri6B",
+          "spotify:track:3qiyyUfYe7CRYLucrPmulD",
+          "spotify:track:0im7UU71hGL0xvehl0WEdS",
+          "spotify:track:2rs6UMzlu1pMGGVw60tiHm",
+          "spotify:track:3mi127LX5PWsLydEBYCRBG",
+          "spotify:track:272Z4tzaSMMcgrZ0R494S2"
+        ],
+        "listing": {
+          "name": "KEXP - The Morning Show - 2026-12-07",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
