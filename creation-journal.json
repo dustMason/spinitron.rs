@@ -56231,6 +56231,31 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23466464": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23466464,
+          "title": "Fiat Lux Redux",
+          "url": "https://spinitron.com/KALX/pl/23466464/Fiat-Lux-Redux",
+          "start_time": "2026-12-08T09:00:00-0800",
+          "end_time": "2026-12-08T09:30:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5CKHhg31HcYYhwUeeGqvhq"
+        ],
+        "source_isrcs": {
+          "1": "USRC10503463"
+        },
+        "listing": {
+          "name": "KALX - Fiat Lux Redux - 2026-12-08",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
