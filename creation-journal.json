@@ -55892,7 +55892,7 @@
           "start_time": "2026-12-08T07:00:00-0800",
           "end_time": "2026-12-08T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "13xSv2VwfSLIOAKlaERqaq",
         "desired_uris": [
@@ -55956,8 +55956,106 @@
           "28": "QZ3DS2600055"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T09:00:00-0800",
+          "broadcast_start": "2026-12-08T07:00:00-0800",
+          "imported_at": "2026-12-09T20:15:48.616453678+00:00",
+          "last_updated": "2026-12-09 20:15 UTC",
           "name": "KALX - Maltodextrin's Fantastic Contraption - 2026-12-08",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Emily A. Sprague",
+                "Andras"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737232c29611538f95107bb743",
+              "name": "Double Moon - Andras Dub"
+            },
+            {
+              "artists": [
+                "Jeremiah Chiu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337baadc9ae36e14b953e09b3",
+              "name": "Night Fog"
+            },
+            {
+              "artists": [
+                "Anna Butterss",
+                "John Raymond",
+                "Ben Lumsdaine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362ce947a89cb455fb256cd4f",
+              "name": "Serene"
+            },
+            {
+              "artists": [
+                "Visible Cloaks",
+                "Motion Graphics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2d419750ae6691b9a6b7301",
+              "name": "Disque"
+            },
+            {
+              "artists": [
+                "Resavoir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273763725716304cadbf068e255",
+              "name": "Above the Clouds"
+            },
+            {
+              "artists": [
+                "Gregory Uhlmann"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b6aba1434488b32f979955c",
+              "name": "Dottie"
+            },
+            {
+              "artists": [
+                "Karate Boogaloo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0e0e9e7d8eabdc14eccd6f7",
+              "name": "Small Business"
+            },
+            {
+              "artists": [
+                "The Flying Hats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273172798acb57b380de9fc5614",
+              "name": "Pinball"
+            },
+            {
+              "artists": [
+                "Keith Mansfield",
+                "The KPM Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5b853a0cb8a0125729b8f05",
+              "name": "Morning Broadway"
+            },
+            {
+              "artists": [
+                "Keith Mansfield"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739746e949ac87d2283fd31496",
+              "name": "Funky Fanfare (Small Group)"
+            },
+            {
+              "artists": [
+                "Haruomi Hosono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733af48613b19da7eb6758d587",
+              "name": "Anemo Wheel"
+            },
+            {
+              "artists": [
+                "Allah-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fe822f5868d8a310d28d4e0",
+              "name": "Snakes of Hydra"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23465795/Maltodextrin-s-Fantastic-Contraption",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/13xSv2VwfSLIOAKlaERqaq"
         }
       },
       "needs_reconciliation": false
