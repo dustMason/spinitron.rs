@@ -109495,7 +109495,7 @@
           "start_time": "2026-12-09T00:00:00-0800",
           "end_time": "2026-12-09T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4FXP2RK2YIsO0ouYSj6ouY",
         "desired_uris": [
@@ -109581,8 +109581,107 @@
           "39": "ZA0191500026"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T06:00:00-0800",
+          "broadcast_start": "2026-12-09T00:00:00-0800",
+          "imported_at": "2026-12-09T20:15:05.752850014+00:00",
+          "last_updated": "2026-12-09 20:15 UTC",
           "name": "KPOO - Over Nite Sounds - 2026-12-09",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Ralf Gum",
+                "Lady Alma"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27353e0f0d562a070c4c019e316",
+              "name": "A Time and a Place - Ralf GUM Radio Edit"
+            },
+            {
+              "artists": [
+                "Quentin Harris",
+                "Cordell McClary"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e5194caec41d28a3e581f98",
+              "name": "Traveling - Big Room Mix"
+            },
+            {
+              "artists": [
+                "Cody Currie",
+                "Eliza Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f58004ddffb4480c8f581dc",
+              "name": "Flame"
+            },
+            {
+              "artists": [
+                "The Layabouts",
+                "Portia Monique"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273063457c625c0ed0c173ff83f",
+              "name": "Do Better - The Layabouts Vocal Mix"
+            },
+            {
+              "artists": [
+                "Ultra Naté"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3fb4bf0ecb4244373420f4a",
+              "name": "How Long - Fire Island Remix"
+            },
+            {
+              "artists": [
+                "Teddy Pendergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392814491369f15e56003306b",
+              "name": "This Gift of Life - 12\" Version"
+            },
+            {
+              "artists": [
+                "The Anita Lofton Project"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ee827a37b1d6d902671c9b1",
+              "name": "I Wanna Live Forever"
+            },
+            {
+              "artists": [
+                "Burna Boy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735edf362ac1de3e5718382296",
+              "name": "Spiritual"
+            },
+            {
+              "artists": [
+                "Beyoncé",
+                "Kendrick Lamar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304ce4f370b4d11453a82bc4a",
+              "name": "NILE"
+            },
+            {
+              "artists": [
+                "Quincy Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734049ac9c87309c524e6b7b6a",
+              "name": "Nettie Teaches Celie"
+            },
+            {
+              "artists": [
+                "Shirley Bassey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731220cdc40376bd0f8b4c0f1f",
+              "name": "One Less Bell to Answer"
+            },
+            {
+              "artists": [
+                "Black Coffee",
+                "USHER"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2a3c4627d6798019064a6df",
+              "name": "LaLaLa"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23470115/Over-Nite-Sounds",
+          "station": "KPOO",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/4FXP2RK2YIsO0ouYSj6ouY"
         }
       },
       "needs_reconciliation": false
