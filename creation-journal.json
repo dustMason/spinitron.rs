@@ -57108,7 +57108,7 @@
           "start_time": "2026-12-08T22:00:00-0800",
           "end_time": "2026-12-09T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "27lsmwWS3Q6nj6DEcSozxG",
         "desired_uris": [
@@ -57161,8 +57161,103 @@
           "23": "GBDUW0700010"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T00:00:00-0800",
+          "broadcast_start": "2026-12-08T22:00:00-0800",
+          "imported_at": "2026-12-09T20:21:27.945874580+00:00",
+          "last_updated": "2026-12-09 20:21 UTC",
           "name": "KALX - Show 2 <3 - 2026-12-08",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "M.I.A."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9e1ffbc5f4ed5653422133e",
+              "name": "Amazon"
+            },
+            {
+              "artists": [
+                "Maria Minerva"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c3f64e62a5867c181ec31c8",
+              "name": "Runaway"
+            },
+            {
+              "artists": [
+                "Beck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbfb68023efd979aec1cc925",
+              "name": "Hollywood Freaks"
+            },
+            {
+              "artists": [
+                "The Almighty Easter Bunny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a00167c0ef1de77b8f96f6fb",
+              "name": "The Neon Party Is Never As It Seems"
+            },
+            {
+              "artists": [
+                "Fischerspooner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315c45b1baea0a58141fb5032",
+              "name": "The 15th"
+            },
+            {
+              "artists": [
+                "Sneaker Pimps"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273603b5b9743601025e5549455",
+              "name": "Bloodsport"
+            },
+            {
+              "artists": [
+                "Tricky",
+                "Mitch Sanders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273963e8273330c46ac33dc40ce",
+              "name": "Because I Don’t Know"
+            },
+            {
+              "artists": [
+                "King Ayisoba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384b42a846ca1b7f3f8f7b9de",
+              "name": "Leeda-Mampanga"
+            },
+            {
+              "artists": [
+                "Kassav'"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c38cdb5dcd9202fc73f52018",
+              "name": "Soleil"
+            },
+            {
+              "artists": [
+                "DJ Shufflemaster"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc91f60d7bc9b821f59e1b35",
+              "name": "Fourthinter"
+            },
+            {
+              "artists": [
+                "upsammy",
+                "Valentina Magaletti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc8156bb89586af0b830807a",
+              "name": "Collide"
+            },
+            {
+              "artists": [
+                "Pan-American"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273acbc40696ad4eb8b04172aa8",
+              "name": "Silver Tramway (In Snow)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23469432/Show-2-3",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/27lsmwWS3Q6nj6DEcSozxG"
         }
       },
       "needs_reconciliation": false
