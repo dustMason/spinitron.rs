@@ -67213,7 +67213,7 @@
           "start_time": "2026-12-08T22:00:13-08:00",
           "end_time": "2026-12-09T01:00:36-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7hX4JrfE9RXnLhFwdXOAI8",
         "desired_uris": [
@@ -67259,8 +67259,102 @@
           "spotify:track:6CQiD0STiKFsjSdVKtztjJ"
         ],
         "listing": {
+          "broadcast_end": "2026-12-09T01:00:36-08:00",
+          "broadcast_start": "2026-12-08T22:00:13-08:00",
+          "imported_at": "2026-12-09T20:09:55.071889259+00:00",
+          "last_updated": "2026-12-09 20:09 UTC",
           "name": "KEXP - Variety Mix - 2026-12-08 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Jessie Ware"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f276bb51bbeae7fb97852af",
+              "name": "Middle Of The Night"
+            },
+            {
+              "artists": [
+                "U.S. Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8d34511decbfe1d69231a3a",
+              "name": "4 American Dollars"
+            },
+            {
+              "artists": [
+                "Eleanor Friedberger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738bd1a816f90ccbd9faf6bdb3",
+              "name": "He Didn't Mention His Mother"
+            },
+            {
+              "artists": [
+                "Galatée"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b97483a04e5c9e3aa3d16b53",
+              "name": "Vivre Sa Vie (Princess De Suède)"
+            },
+            {
+              "artists": [
+                "Friedberg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273179906bbbe5ef2b7dedda5b6",
+              "name": "Mitsubishi"
+            },
+            {
+              "artists": [
+                "Kassie Krut"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4eb47a59e8e1288e68e5da7",
+              "name": "Reckless"
+            },
+            {
+              "artists": [
+                "June McDoom"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343538c044ebafd7c0640993e",
+              "name": "Without You"
+            },
+            {
+              "artists": [
+                "Small Shake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27393a4826786ea0bdccc5e4fb4",
+              "name": "Daisies"
+            },
+            {
+              "artists": [
+                "Olivia Rodrigo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736949b83f85d782b21ce70583",
+              "name": "the cure"
+            },
+            {
+              "artists": [
+                "The Cure"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f22337546d61faca55e0f4f",
+              "name": "Why Can't I Be You?"
+            },
+            {
+              "artists": [
+                "Waxahatchee",
+                "Kevin Morby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d179996154939493cbbac13",
+              "name": "South On 35"
+            },
+            {
+              "artists": [
+                "beabadoobee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0a694701ef34b3bfb4ab6f0",
+              "name": "No Punctuation"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68534/",
+          "station": "KEXP",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/7hX4JrfE9RXnLhFwdXOAI8"
         }
       },
       "needs_reconciliation": false
