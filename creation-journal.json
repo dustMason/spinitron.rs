@@ -109191,7 +109191,7 @@
           "start_time": "2026-12-08T18:00:00-0800",
           "end_time": "2026-12-08T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "63reHKvo2wnjaKM9aWR2Pq",
         "desired_uris": [
@@ -109213,8 +109213,71 @@
           "7": "QZFYW2114283"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T20:00:00-0800",
+          "broadcast_start": "2026-12-08T18:00:00-0800",
+          "imported_at": "2026-12-09T20:13:34.505817314+00:00",
+          "last_updated": "2026-12-09 20:13 UTC",
           "name": "KPOO - On The Spot - 2026-12-08",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Adonis Rose",
+                "Tia Fuller",
+                "Maurice Mobetta Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273482e069da58448aba63454b9",
+              "name": "Blue Llama Jam - Live"
+            },
+            {
+              "artists": [
+                "Adonis Rose",
+                "Tia Fuller",
+                "Maurice Mobetta Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273009fa501e9e2936d16d6f106",
+              "name": "Piece of Mind - Live"
+            },
+            {
+              "artists": [
+                "Stanley Turrentine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1a3fadc94a04c7447074474",
+              "name": "Storm"
+            },
+            {
+              "artists": [
+                "Randy Weston"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ad19820032405ffa212b0a9",
+              "name": "Night in Medina"
+            },
+            {
+              "artists": [
+                "Booker Ervin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375abf74b7f5546f4a3a716ec",
+              "name": "A Day To Mourn"
+            },
+            {
+              "artists": [
+                "Booker Ervin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375abf74b7f5546f4a3a716ec",
+              "name": "Al's In"
+            },
+            {
+              "artists": [
+                "Sy Smith",
+                "DominiqueXavier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f2be328c59ae270d421ca3d8",
+              "name": "Feeling Good"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23468703/On-The-Spot",
+          "station": "KPOO",
+          "track_count": 7,
+          "url": "https://open.spotify.com/playlist/63reHKvo2wnjaKM9aWR2Pq"
         }
       },
       "needs_reconciliation": false
