@@ -109112,7 +109112,7 @@
           "start_time": "2026-12-08T16:00:00-0800",
           "end_time": "2026-12-08T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3Ysy9kfu3ecFO5OCiexftQ",
         "desired_uris": [
@@ -109130,8 +109130,53 @@
           "5": "USSM13700010"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T18:00:00-0800",
+          "broadcast_start": "2026-12-08T16:00:00-0800",
+          "imported_at": "2026-12-09T20:12:52.204254978+00:00",
+          "last_updated": "2026-12-09 20:12 UTC",
           "name": "KPOO - Wake Up Everybody - 2026-12-08",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dbe3f66c86462bfae1e23eb9",
+              "name": "Top Of The Stack - Instrumental"
+            },
+            {
+              "artists": [
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341cd72d03e2d066417262b70",
+              "name": "Go to Get U - Live"
+            },
+            {
+              "artists": [
+                "Jimmy Smith",
+                "Wes Montgomery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736231ac90676a882ef1769e99",
+              "name": "Baby, It's Cold Outside"
+            },
+            {
+              "artists": [
+                "Cheech & Chong"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c257cc0760239af772cd1f8c",
+              "name": "Santa Claus And His Old Lady"
+            },
+            {
+              "artists": [
+                "Billie Holiday"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d959ef68a66dd3cc9944c5c",
+              "name": "I've Got My Love to Keep Me Warm"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23468124/Wake-Up-Everybody",
+          "station": "KPOO",
+          "track_count": 5,
+          "url": "https://open.spotify.com/playlist/3Ysy9kfu3ecFO5OCiexftQ"
         }
       },
       "needs_reconciliation": false
