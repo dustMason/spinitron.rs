@@ -66755,7 +66755,7 @@
           "start_time": "2026-12-08T13:00:48-08:00",
           "end_time": "2026-12-08T16:01:32-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6aHJuul8cHuxZPIsqIZk0v",
         "desired_uris": [
@@ -66795,8 +66795,104 @@
           "spotify:track:4HCOHRCSQelz2GPX8iTamO"
         ],
         "listing": {
+          "broadcast_end": "2026-12-08T16:01:32-08:00",
+          "broadcast_start": "2026-12-08T13:00:48-08:00",
+          "imported_at": "2026-12-09T20:07:48.608826667+00:00",
+          "last_updated": "2026-12-09 20:07 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-08",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "David Byrne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382dd34c5535050c6b4b37295",
+              "name": "Strange Overtones"
+            },
+            {
+              "artists": [
+                "Brian Eno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732bb53cf37575af8cc5078608",
+              "name": "Third Uncle - Remastered 2004"
+            },
+            {
+              "artists": [
+                "U2"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7bea3d01f04e6d0408d2afe",
+              "name": "Bullet The Blue Sky"
+            },
+            {
+              "artists": [
+                "Kendrick Lamar",
+                "U2"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b52c6b9bc4e43d873869699",
+              "name": "XXX. FEAT. U2."
+            },
+            {
+              "artists": [
+                "Beyoncé"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738db37bc9a58543471bee78c5",
+              "name": "Formation"
+            },
+            {
+              "artists": [
+                "Memphis Bleek",
+                "JAŸ-Z"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739700390e9c33c62cfcd915ce",
+              "name": "It's Alright"
+            },
+            {
+              "artists": [
+                "Talking Heads"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e49a405217bda217816f7bf5",
+              "name": "Once in a Lifetime"
+            },
+            {
+              "artists": [
+                "P.M. Dawn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735423456a99eaf4218893d20a",
+              "name": "Set Adrift On Memory Bliss"
+            },
+            {
+              "artists": [
+                "Spandau Ballet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b7c8eb27eb07fc9c55232d3cfc",
+              "name": "True"
+            },
+            {
+              "artists": [
+                "The Muppets",
+                "Joanna Newsom"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349975a26b5562064db3a552b",
+              "name": "The Muppet Show Theme"
+            },
+            {
+              "artists": [
+                "The Undead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338497e4e35f04fa55b3a3217",
+              "name": "Somebody Super Like You (Beef Constuction Song)"
+            },
+            {
+              "artists": [
+                "Ray Kennedy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338497e4e35f04fa55b3a3217",
+              "name": "Life At Last"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68531/",
+          "station": "KEXP",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/6aHJuul8cHuxZPIsqIZk0v"
         }
       },
       "needs_reconciliation": false
