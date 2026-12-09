@@ -108531,7 +108531,7 @@
           "start_time": "2026-12-08T07:00:00-0800",
           "end_time": "2026-12-08T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0GE1w9Y0qIjuf3jHu5Q3yh",
         "desired_uris": [
@@ -108609,8 +108609,102 @@
           "36": "USPR36960000"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T09:00:00-0800",
+          "broadcast_start": "2026-12-08T07:00:00-0800",
+          "imported_at": "2026-12-09T20:10:39.407620541+00:00",
+          "last_updated": "2026-12-09 20:10 UTC",
           "name": "KPOO - 70's and 60's Soul for Breakfast - 2026-12-08",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Al Wilson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b75078f55f185631d992e069",
+              "name": "Show And Tell"
+            },
+            {
+              "artists": [
+                "The Spinners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a68fdfa471fae05e5c1242ae",
+              "name": "I'll Be Around"
+            },
+            {
+              "artists": [
+                "Wilson Pickett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273620cd9cac4a42e0d62e62fce",
+              "name": "Call My Name, I'll Be There"
+            },
+            {
+              "artists": [
+                "Mel & Tim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aef5da2280ff0ea1958aee03",
+              "name": "Good Guys Only Win in the Movies"
+            },
+            {
+              "artists": [
+                "Santana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273283cccda1ee115b8f44f1c8b",
+              "name": "Black Magic Woman / Gypsy Queen"
+            },
+            {
+              "artists": [
+                "Maceo And All The King's Men"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1100366daa750fa3c53047b",
+              "name": "Got to Get'cha"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f34e4e6a18990ac323fc974",
+              "name": "Booty Butt"
+            },
+            {
+              "artists": [
+                "$heem",
+                "Curtis Mayfield"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5bcc75622a7b3c4bbcc5d8e",
+              "name": "GIVE ME YOUR LOVE"
+            },
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5833ee02b2b4f0e8fd539d2",
+              "name": "Let's Get It On"
+            },
+            {
+              "artists": [
+                "Phoebe Snow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739773d9cd8100588c9a2833a2",
+              "name": "Good Times (Let The Good Times Roll)"
+            },
+            {
+              "artists": [
+                "Maceo And The Macks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273295b8bf53cdc58944e7cd49c",
+              "name": "Soul Power 74"
+            },
+            {
+              "artists": [
+                "Stories"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731379d548defa997b2d932f2f",
+              "name": "Brother Louie"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23465817/70-s-and-60-s-Soul-for-Breakfast",
+          "station": "KPOO",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/0GE1w9Y0qIjuf3jHu5Q3yh"
         }
       },
       "needs_reconciliation": false
