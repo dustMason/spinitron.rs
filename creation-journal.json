@@ -56283,7 +56283,7 @@
           "start_time": "2026-12-08T12:00:00-0800",
           "end_time": "2026-12-08T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7F6PvUQvsVeGczz1nsGe6I",
         "desired_uris": [
@@ -56355,8 +56355,101 @@
           "34": "RUA1D2133620"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T15:00:00-0800",
+          "broadcast_start": "2026-12-08T12:00:00-0800",
+          "imported_at": "2026-12-09T20:17:56.516758722+00:00",
+          "last_updated": "2026-12-09 20:17 UTC",
           "name": "KALX - Deep Beat - 2026-12-08",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Lizzy Mercier Descloux"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320ebb31165b3e2e4ec0ae792",
+              "name": "Mission Impossible"
+            },
+            {
+              "artists": [
+                "J. Bell & the Lazy Susan Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8870d56ec3487a747b974a3",
+              "name": "Little Too Much"
+            },
+            {
+              "artists": [
+                "Floyd Tillman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273037937507c2dabe7c0559575",
+              "name": "I'm Leaving This Old World Someday"
+            },
+            {
+              "artists": [
+                "Angela Autumn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b85760c1bed1bea6c5fc6d4",
+              "name": "Mountain Stream"
+            },
+            {
+              "artists": [
+                "Tom Waits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349ae33612df6358a4e875c35",
+              "name": "Christmas Card From A Hooker In Minneapolis"
+            },
+            {
+              "artists": [
+                "Jonathan Richman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b93f69a4eebc143c2053502",
+              "name": "The Heart Of Saturday Night"
+            },
+            {
+              "artists": [
+                "Dan Hicks & His Hot Licks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a2a73016573c06cd6f3199e",
+              "name": "The Piano Has Been Drinkin' (Not Me)"
+            },
+            {
+              "artists": [
+                "Tom Waits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cdc34d14817a4771010d4afd",
+              "name": "The Fly"
+            },
+            {
+              "artists": [
+                "Jimmy Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273203aff7a9a38e81fc6511e78",
+              "name": "My One And Only Love"
+            },
+            {
+              "artists": [
+                "Hearing Things & Matt Bauder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273277fe432e3f0267d95983d66",
+              "name": "Shadow Shuffle"
+            },
+            {
+              "artists": [
+                "Booker T. & the M.G.'s"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2ea549edaadddba1b825248",
+              "name": "You Keep Me Hanging On"
+            },
+            {
+              "artists": [
+                "Stanley Clarke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c29f1ed9832debba2586faf4",
+              "name": "School Days"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23466988/Deep-Beat",
+          "station": "KALX",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/7F6PvUQvsVeGczz1nsGe6I"
         }
       },
       "needs_reconciliation": false
