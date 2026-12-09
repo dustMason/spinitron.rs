@@ -56946,7 +56946,7 @@
           "start_time": "2026-12-08T20:00:00-0800",
           "end_time": "2026-12-08T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1Xdzs0Ve0EE9rWavuifa3o",
         "desired_uris": [
@@ -56998,8 +56998,102 @@
           "22": "FR9W12625417"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T22:00:00-0800",
+          "broadcast_start": "2026-12-08T20:00:00-0800",
+          "imported_at": "2026-12-09T20:20:45.834153601+00:00",
+          "last_updated": "2026-12-09 20:20 UTC",
           "name": "KALX - Tuesday Night - 2026-12-08",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396465a44ab5a0fc6e5c32a38",
+              "name": "One Trip"
+            },
+            {
+              "artists": [
+                "Laurel Halo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730aa4e8e685e3c88027731bc5",
+              "name": "Public Art - Mixed"
+            },
+            {
+              "artists": [
+                "aya"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e9cf2f96c1d501378eef5b25",
+              "name": "somewhere between the 8th and 9th floor"
+            },
+            {
+              "artists": [
+                "Liv.e"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737342ef3af0c676bfddfd4c91",
+              "name": "Mashed Feelings"
+            },
+            {
+              "artists": [
+                "Mount Kimbie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731653c718ebd546193890f09f",
+              "name": "Four Years and One Day"
+            },
+            {
+              "artists": [
+                "Chino Amobi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a35dc972933732e88383c216",
+              "name": "BLACKOUT"
+            },
+            {
+              "artists": [
+                "A. G. Cook"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273487bfecd06762baec2d11a5b",
+              "name": "Dread"
+            },
+            {
+              "artists": [
+                "Rabit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f9e495e88d995cef7e15006",
+              "name": "Ox"
+            },
+            {
+              "artists": [
+                "Avalon Emerson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad3cb90215c25a038e037aa1",
+              "name": "One More Fluorescent Rush"
+            },
+            {
+              "artists": [
+                "HAAi",
+                "Echonomist"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737367baab27ffb34152c61b84",
+              "name": "Ignition"
+            },
+            {
+              "artists": [
+                "Doss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbd27bd35d69c3dfeffe9334",
+              "name": "Softpretty"
+            },
+            {
+              "artists": [
+                "Arca"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e263ac3c1b968364df1d697",
+              "name": "Urchin"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23468998/Tuesday-Night",
+          "station": "KALX",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/1Xdzs0Ve0EE9rWavuifa3o"
         }
       },
       "needs_reconciliation": false
