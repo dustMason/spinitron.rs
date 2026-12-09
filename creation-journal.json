@@ -66312,7 +66312,7 @@
           "start_time": "2026-12-08T05:00:00-08:00",
           "end_time": "2026-12-08T06:59:59-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7jkgMpH58vNzleY5Xs0IO9",
         "desired_uris": [
@@ -66340,8 +66340,103 @@
           "spotify:track:2mpoL077tfqBaEKZkPUOsM"
         ],
         "listing": {
+          "broadcast_end": "2026-12-08T06:59:59-08:00",
+          "broadcast_start": "2026-12-08T05:00:00-08:00",
+          "imported_at": "2026-12-09T20:05:41.518996732+00:00",
+          "last_updated": "2026-12-09 20:05 UTC",
           "name": "KEXP - Early - 2026-12-08",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Depeche Mode"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273234bbbad4dce31cd2950af3e",
+              "name": "Enjoy the Silence"
+            },
+            {
+              "artists": [
+                "Johnny Cash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f4f62da3d811b6501a69ffa",
+              "name": "Personal Jesus"
+            },
+            {
+              "artists": [
+                "Johnny Cash",
+                "Joe Strummer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b905a2b99e3510c2fd7d07c2",
+              "name": "Redemption Song"
+            },
+            {
+              "artists": [
+                "The Clash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b70c259d791d847f805feb4776",
+              "name": "Should I Stay or Should I Go"
+            },
+            {
+              "artists": [
+                "The Clash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7aa95d985672954e9b5a251",
+              "name": "Red Angel Dragnet (Ranking Roger)"
+            },
+            {
+              "artists": [
+                "Eddie Vedder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735af7982c610a1486553a47f5",
+              "name": "Save It For Later"
+            },
+            {
+              "artists": [
+                "Pearl Jam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d0e5ab5bd2e234fbcffa3e0",
+              "name": "Alive"
+            },
+            {
+              "artists": [
+                "Blind Melon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ed1df1690df31d094d7c2bc",
+              "name": "No Rain"
+            },
+            {
+              "artists": [
+                "Blind Melon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273527ac56efe388376bb069c6f",
+              "name": "Three Is a Magic Number"
+            },
+            {
+              "artists": [
+                "De La Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfaee79b0d53bb8a28f85d0f",
+              "name": "The Magic Number"
+            },
+            {
+              "artists": [
+                "Gorillaz",
+                "De La Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273622aefd794f6fe4d8e714358",
+              "name": "Feel Good Inc."
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf7a144b60b2295a810d945a",
+              "name": "The Fool on the Hill - This Girl's in Love with You Outtake"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68528/",
+          "station": "KEXP",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/7jkgMpH58vNzleY5Xs0IO9"
         }
       },
       "needs_reconciliation": false
