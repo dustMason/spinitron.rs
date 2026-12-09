@@ -56070,7 +56070,7 @@
           "start_time": "2026-12-08T09:30:00-0800",
           "end_time": "2026-12-08T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3YNZeSWIiIG6HAGuBKnfvY",
         "desired_uris": [
@@ -56130,8 +56130,103 @@
           "29": "QM4TW2501827"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T12:00:00-0800",
+          "broadcast_start": "2026-12-08T09:30:00-0800",
+          "imported_at": "2026-12-09T20:16:31.644208324+00:00",
+          "last_updated": "2026-12-09 20:16 UTC",
           "name": "KALX - Minute Intervals - 2026-12-08",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Esther's Mood Ring"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343cf765bde6bb9349d86b25e",
+              "name": "Dome Country"
+            },
+            {
+              "artists": [
+                "Fishdoll"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b58be3cb2caedbff622c6a9",
+              "name": "女皇"
+            },
+            {
+              "artists": [
+                "Ane Brun",
+                "ARY"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7382796b4ab3a7991d0c0dc",
+              "name": "Hold Me"
+            },
+            {
+              "artists": [
+                "David Moore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388a0458624876c2a82d551c0",
+              "name": "Graze the Bell"
+            },
+            {
+              "artists": [
+                "Kitka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e016aaec75c32217e56fbe58",
+              "name": "Oj U Horodi (Ukraine)"
+            },
+            {
+              "artists": [
+                "El Khat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d17b1d27f70f0b778541fa60",
+              "name": "Djaja"
+            },
+            {
+              "artists": [
+                "Axel Moon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9e6a621087ae7fee2f15139",
+              "name": "Orilla Fragmentada"
+            },
+            {
+              "artists": [
+                "lay / lie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392bf19c02dfde9ff52f5dead",
+              "name": "We Were Here"
+            },
+            {
+              "artists": [
+                "The Crooked Jades"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ec1c384da4afb0fe827c4c9",
+              "name": "Elk River Blues"
+            },
+            {
+              "artists": [
+                "The Kossoy Sisters",
+                "Erik Darling"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738afbf919a7c3ced13cf5b878",
+              "name": "Bowling Green"
+            },
+            {
+              "artists": [
+                "Belly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328c225dcbde1360a5a502562",
+              "name": "Red"
+            },
+            {
+              "artists": [
+                "Suver"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dcf0e636463c27dd3e3c7a71",
+              "name": "Star Song"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23466451/Minute-Intervals",
+          "station": "KALX",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/3YNZeSWIiIG6HAGuBKnfvY"
         }
       },
       "needs_reconciliation": false
