@@ -66055,6 +66055,36 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68526": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68526,
+          "title": "Variety Mix",
+          "url": "https://api.kexp.org/v2/shows/68526/",
+          "start_time": "2026-12-08T01:00:55-08:00",
+          "end_time": "2026-12-08T02:45:00-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6sYWGi6BROLveqpqrewu0n",
+          "spotify:track:1HN7goT9IMlYi0E4Ypmoix",
+          "spotify:track:3P4PFBvooKQCnKLml7ekdO",
+          "spotify:track:4n9EUoH8ZAfnA8x3IMXrNn",
+          "spotify:track:2DN5E4hDKt5DdU3FtLXLCz",
+          "spotify:track:07UdiDMCq7W6tF1gFOLYvD",
+          "spotify:track:5y1223VWplDW39cVFXDpzt",
+          "spotify:track:5YFPggqUyW8eIdoZ9aII4V",
+          "spotify:track:613X2LHoDxeZQsp9gNpTcQ"
+        ],
+        "listing": {
+          "name": "KEXP - Variety Mix - 2026-12-08",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
