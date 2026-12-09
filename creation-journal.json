@@ -57272,7 +57272,7 @@
           "start_time": "2026-12-09T00:00:00-0800",
           "end_time": "2026-12-09T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2t3LzZI5axIUW48WxeHgPu",
         "desired_uris": [
@@ -57282,8 +57282,24 @@
           "1": "QM4TX1539197"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T03:00:00-0800",
+          "broadcast_start": "2026-12-09T00:00:00-0800",
+          "imported_at": "2026-12-09T20:22:11.706972103+00:00",
+          "last_updated": "2026-12-09 20:22 UTC",
           "name": "KALX - FREEFORM - 2026-12-09",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Anita Ward"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309a568a18d1a4b77418c83ed",
+              "name": "Ring My Bell"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23470008/FREEFORM",
+          "station": "KALX",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/2t3LzZI5axIUW48WxeHgPu"
         }
       },
       "needs_reconciliation": false
