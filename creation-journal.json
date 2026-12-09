@@ -56780,7 +56780,7 @@
           "start_time": "2026-12-08T18:00:00-0800",
           "end_time": "2026-12-08T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1AJXBzD2UAZuqf94N7zBUU",
         "desired_uris": [
@@ -56830,8 +56830,108 @@
           "23": "USHM82452479"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T20:00:00-0800",
+          "broadcast_start": "2026-12-08T18:00:00-0800",
+          "imported_at": "2026-12-09T20:20:04.134190266+00:00",
+          "last_updated": "2026-12-09 20:20 UTC",
           "name": "KALX - 🐊𓆙CRAWLSPACE𓆙🐊 - 2026-12-08",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ash Room"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273998b4d145504d1fac4eb3e19",
+              "name": "Mizu"
+            },
+            {
+              "artists": [
+                "Space Ghost"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c531dd30d5267737664b5a08",
+              "name": "Visit Water"
+            },
+            {
+              "artists": [
+                "H.Takahashi",
+                "COLA REN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273903f66a181d70a99e3c1c14b",
+              "name": "Drain - COLA REN Remix"
+            },
+            {
+              "artists": [
+                "El Hombre Del Saco",
+                "Felix Lasa (LEIZE)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273055b414b0b69706e8c99aa40",
+              "name": "El Hombre Del Saco ) - Feat Felix Lasa (LEIZE)"
+            },
+            {
+              "artists": [
+                "Bruce",
+                "fka boursin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c215c8d423656d1227f4b506",
+              "name": "The Price - fka boursin's Boomkat Mix"
+            },
+            {
+              "artists": [
+                "Space Ghost"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ca1ded753288ef106ea6073",
+              "name": "Aquatic Speedway"
+            },
+            {
+              "artists": [
+                "Morgan Hislop",
+                "DJ Earl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7f51b61cc2d364aac022abf",
+              "name": "Umbra - DJ Earl Remix"
+            },
+            {
+              "artists": [
+                "Quixosis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273681593502716f05addb068c2",
+              "name": "Chanclas de Mercurio"
+            },
+            {
+              "artists": [
+                "L'Rain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ea5a26ce4370090fc6698f4",
+              "name": "church of no one"
+            },
+            {
+              "artists": [
+                "They Are Gutting a Body of Water",
+                "DJ Manny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af0bd44f39eec2408b132bb1",
+              "name": "5dime (ft. DJ Manny)"
+            },
+            {
+              "artists": [
+                "DJ Swisha",
+                "Kush Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738caa229f8fc0ee57daa366d3",
+              "name": "Andres"
+            },
+            {
+              "artists": [
+                "Jessy Lanza",
+                "Loraine James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab39fad4a7fcfee08e067d83",
+              "name": "Seven 55 - DJ-Kicks"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23468502/%F0%93%86%99CRAWLSPACE%F0%93%86%99",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/1AJXBzD2UAZuqf94N7zBUU"
         }
       },
       "needs_reconciliation": false
