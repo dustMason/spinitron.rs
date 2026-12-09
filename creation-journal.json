@@ -66907,7 +66907,7 @@
           "start_time": "2026-12-08T16:01:32-08:00",
           "end_time": "2026-12-08T19:00:59-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "60bysbFra0L7twmeNKi3et",
         "desired_uris": [
@@ -66942,8 +66942,108 @@
           "spotify:track:5KV0JNg4gG2g0YAYthAi2j"
         ],
         "listing": {
+          "broadcast_end": "2026-12-08T19:00:59-08:00",
+          "broadcast_start": "2026-12-08T16:01:32-08:00",
+          "imported_at": "2026-12-09T20:08:30.113328306+00:00",
+          "last_updated": "2026-12-09 20:08 UTC",
           "name": "KEXP - Drive Time - 2026-12-08",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Amyl and The Sniffers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3805a3d5ca9a5b6bf7bc3f6",
+              "name": "Some Mutts (Can't Be Muzzled)"
+            },
+            {
+              "artists": [
+                "Nick Cave & The Bad Seeds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273534f938018610cc81285a9d2",
+              "name": "Jubilee Street"
+            },
+            {
+              "artists": [
+                "The Wiggles",
+                "triple j"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c9b248c07bc361326bb22a7",
+              "name": "Elephant - triple j Like A Version"
+            },
+            {
+              "artists": [
+                "GUM",
+                "Ambrose Kenny-Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331ac28ab5f5e77fa1e0c8416",
+              "name": "Fool For You"
+            },
+            {
+              "artists": [
+                "Automatic",
+                "GUM",
+                "Ginoli"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a6a468469bdb2dc88de9603",
+              "name": "Skyscraper (GUM & Ginoli Remix)"
+            },
+            {
+              "artists": [
+                "Automatic",
+                "Nick Zinner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730249a03d0fecd02c6abd445e",
+              "name": "Black Box (Nick Zinner Remix)"
+            },
+            {
+              "artists": [
+                "Santigold",
+                "Karen O"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731df652eb00ae939358d8f3b1",
+              "name": "GO! (feat. Karen O)"
+            },
+            {
+              "artists": [
+                "Beastie Boys",
+                "Santigold"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b724913284f8085ed95fc971a9",
+              "name": "Don't Play No Game That I Can't Win - Director's Cut"
+            },
+            {
+              "artists": [
+                "Bob Dylan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273017ebe3583ccc27baf4b9eeb",
+              "name": "Subterranean Homesick Blues"
+            },
+            {
+              "artists": [
+                "Los Bitchos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739488961ae3909d052e314f2e",
+              "name": "Trapdoor"
+            },
+            {
+              "artists": [
+                "ORB"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273240fdf5e53a09fb26fc56f53",
+              "name": "A Man in the Sand"
+            },
+            {
+              "artists": [
+                "Ty Segall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f0c6b55d1dbd64cba26bd5a",
+              "name": "The Main Pretender"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68532/",
+          "station": "KEXP",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/60bysbFra0L7twmeNKi3et"
         }
       },
       "needs_reconciliation": false
