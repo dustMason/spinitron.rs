@@ -57314,7 +57314,7 @@
           "start_time": "2026-12-09T00:00:00-0800",
           "end_time": "2026-12-09T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "20XqMo92AWt0UgvYXUzMYH",
         "desired_uris": [
@@ -57359,8 +57359,103 @@
           "19": "US2U60204810"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T03:00:00-0800",
+          "broadcast_start": "2026-12-09T00:00:00-0800",
+          "imported_at": "2026-12-09T20:22:53.976909260+00:00",
+          "last_updated": "2026-12-09 20:22 UTC",
           "name": "KALX - Show (3)(?) - 2026-12-09",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Anita Ward"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309a568a18d1a4b77418c83ed",
+              "name": "Ring My Bell"
+            },
+            {
+              "artists": [
+                "Portraits Of Tracy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273588603e17ec61c5462a0ca9c",
+              "name": "Caught In A Jam"
+            },
+            {
+              "artists": [
+                "Benjamin Fulwood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e18d9799252fd7fd79bd6279",
+              "name": "The Meadow, Softly Bloomed with Celery & Violets I"
+            },
+            {
+              "artists": [
+                "Fela Kuti",
+                "Armonica",
+                "MoBlack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323f0612eb111e86e0310779c",
+              "name": "International Thief Thief (I.T.T.) - Armonica & MoBlack Dub"
+            },
+            {
+              "artists": [
+                "2hollis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db3c4c37735a6bd7fcadbc33",
+              "name": "Daisy"
+            },
+            {
+              "artists": [
+                "Kristin Hersh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735cd42e7395056e612441df3d",
+              "name": "Dark Eyed Junco"
+            },
+            {
+              "artists": [
+                "Mia Estelle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d913b91eda3fd1b03b72169c",
+              "name": "Sorry Now"
+            },
+            {
+              "artists": [
+                "Actress"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6f7b357a1dcf5b14298aa0c",
+              "name": "Paris"
+            },
+            {
+              "artists": [
+                "Circa Waves"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ffbd1f4aacfb0bb510c01d4",
+              "name": "We Made It"
+            },
+            {
+              "artists": [
+                "Chastity Belt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308046179412e6e836de6e3de",
+              "name": "Designs"
+            },
+            {
+              "artists": [
+                "SOFTJAW"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e008ab49e2c34332ffaf75a",
+              "name": "Sleepy Eyes"
+            },
+            {
+              "artists": [
+                "The Notwist"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc6d429da0ec4e3408753bed",
+              "name": "Red Sun"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23470013/Show-3",
+          "station": "KALX",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/20XqMo92AWt0UgvYXUzMYH"
         }
       },
       "needs_reconciliation": false
