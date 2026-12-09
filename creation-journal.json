@@ -109180,6 +109180,43 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23468703": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23468703,
+          "title": "On The Spot",
+          "url": "https://spinitron.com/KPOO/pl/23468703/On-The-Spot",
+          "start_time": "2026-12-08T18:00:00-0800",
+          "end_time": "2026-12-08T20:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1To4J8xydYZcrELjqf2rqu",
+          "spotify:track:5NXQlN5mGNGU1py83ySKUv",
+          "spotify:track:3ELBPuI6Vv7AVKyZLDm1HI",
+          "spotify:track:0ZtfxdV47mIIC6FQUBswiv",
+          "spotify:track:0JRZ18H4nubeLe9pWlLdys",
+          "spotify:track:6LkB6M5atftGmG1RROOuof",
+          "spotify:track:02zJeu4vyuML1vBjIVEtbM"
+        ],
+        "source_isrcs": {
+          "1": "DKEFA2001108",
+          "2": "DKEFA2001102",
+          "3": "USSM10310949",
+          "4": "USSM11103269",
+          "5": "USFI86400260",
+          "6": "USFI86400261",
+          "7": "QZFYW2114283"
+        },
+        "listing": {
+          "name": "KPOO - On The Spot - 2026-12-08",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
