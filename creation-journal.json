@@ -66441,6 +66441,58 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68529": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68529,
+          "title": "The Morning Show",
+          "url": "https://api.kexp.org/v2/shows/68529/",
+          "start_time": "2026-12-08T06:59:59-08:00",
+          "end_time": "2026-12-08T10:02:01-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5GHY1DFWKz3Prg2V0Iodqo",
+          "spotify:track:3kLwXHrFwp5Eswro4oIj5H",
+          "spotify:track:5IspuO9T7cw3mm1uJGiEow",
+          "spotify:track:66LhCsc06aTa2Ig7iYPDSP",
+          "spotify:track:3BSoskNONnjn05yRO2tYFX",
+          "spotify:track:7DzktdAh3zTT5Li8vam9tt",
+          "spotify:track:1PehfITh0TTRx3LkDdV4h3",
+          "spotify:track:15BQ7vEDv2LJuh8TxWIhtd",
+          "spotify:track:6EZDbjz2X5XzgIZCtbsrXh",
+          "spotify:track:7bnCNRtPeex7J5vU7gWJ7t",
+          "spotify:track:2Typ74EvJ2M9r2i7RjmXIP",
+          "spotify:track:4L2VSFeL0L8wyorMTPI9em",
+          "spotify:track:1ZYYVni68dmk8uwMhrLdC6",
+          "spotify:track:6tZdL3Zp8JgrfDbsSeSV1S",
+          "spotify:track:0upLyFR8Rr52ZpMp5esQoq",
+          "spotify:track:4bjnUgbFPBC7oHFEPz360P",
+          "spotify:track:6cr6UDpkjEaMQ80OjWqEBQ",
+          "spotify:track:3yobZXbEQQJq7wBazWGDVg",
+          "spotify:track:3sqZDdEO5viqNqMCNem5m5",
+          "spotify:track:5Bmc87iF3wRWGyDbzcMrG3",
+          "spotify:track:3sU3PtL4jsyuLnB707qIC7",
+          "spotify:track:4ewwJCjJSdDgfZ1Lu0PTmp",
+          "spotify:track:3jqE8rnI7VxQTUehVOggsa",
+          "spotify:track:3D3fjCGghjB8b8Ygy7ga8R",
+          "spotify:track:6su4BGoEQIhclaNzUosUye",
+          "spotify:track:1GVnAD8Iz45rux6EC657Yv",
+          "spotify:track:6w0A4rf6lIbFeFcIgFL1hV",
+          "spotify:track:50BLjPGDh9DjVp4qwwyG6d",
+          "spotify:track:49zUdbESCRSGaknOJWqnTH",
+          "spotify:track:2n1mjYKiRd6WZ3Vkuvf9OE",
+          "spotify:track:11nWoMn8ZOJ0Y7zgJIyK8z"
+        ],
+        "listing": {
+          "name": "KEXP - The Morning Show - 2026-12-08",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
