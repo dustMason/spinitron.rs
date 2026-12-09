@@ -66897,6 +66897,56 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68532": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68532,
+          "title": "Drive Time",
+          "url": "https://api.kexp.org/v2/shows/68532/",
+          "start_time": "2026-12-08T16:01:32-08:00",
+          "end_time": "2026-12-08T19:00:59-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5PTXSoeCiQXnaRKjURx8m2",
+          "spotify:track:7rbw06Ngndbs8X4iPdepES",
+          "spotify:track:1RXSH93AvEfs2ck4nfTSRm",
+          "spotify:track:6rbd8N98sfXhkvW3m2bL2y",
+          "spotify:track:18ZrkWPlP6knrxOHHqCZJo",
+          "spotify:track:5W7VzZiB3hVx2BVSvnNk3q",
+          "spotify:track:6rx4jBTSagd1W4ZkQI63oK",
+          "spotify:track:7M6nvecANZcMYVPEEfVNks",
+          "spotify:track:6k9DUKMJpWvu6eFG3O64Lg",
+          "spotify:track:7BAa7UK605Y00cFl4TbFvL",
+          "spotify:track:2dKHON9eCSNCXaktkrrV6t",
+          "spotify:track:5r2zLU3RKWvX2NyIY4bUvA",
+          "spotify:track:2fpnTKWnxM18R9JBjcI7LK",
+          "spotify:track:3O2Q78f3IjITZwc7NLq2pp",
+          "spotify:track:4UBIdb16eo8bIykBM6JHE2",
+          "spotify:track:4DZDsmWUiZiCLGOA8H9Ag9",
+          "spotify:track:5lhIY0YgH7JhszpQNUC1dm",
+          "spotify:track:0T7aTl1t15HKHfwep4nANV",
+          "spotify:track:1IKX9kLLO3P9OYJoAJ49RV",
+          "spotify:track:6LzjgzpVl0hB3YrBU1b8Z1",
+          "spotify:track:1kG2PZ8geznbDA8I6iWeDi",
+          "spotify:track:3GIlqOoFRjF29bZHJVPVAS",
+          "spotify:track:01CuCSqlNItevX7F1GcopF",
+          "spotify:track:4Erjz2X8a2kZWpYgIib5TN",
+          "spotify:track:3uE0ByqQqgRKIo51YE4rWC",
+          "spotify:track:3FwtHZLXOSsEt4HBzPgMi1",
+          "spotify:track:1dOXmR1VsGmkM9c72ka0je",
+          "spotify:track:5KhanQYD1j8DVfMVs9rULq",
+          "spotify:track:5KV0JNg4gG2g0YAYthAi2j"
+        ],
+        "listing": {
+          "name": "KEXP - Drive Time - 2026-12-08",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
