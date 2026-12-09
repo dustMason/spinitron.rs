@@ -57470,7 +57470,7 @@
           "start_time": "2026-12-09T03:00:00-0800",
           "end_time": "2026-12-09T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0U10ax3qsud16QM2O8nj7s",
         "desired_uris": [
@@ -57563,8 +57563,102 @@
           "43": "DEAR41334331"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T07:00:00-0800",
+          "broadcast_start": "2026-12-09T03:00:00-0800",
+          "imported_at": "2026-12-09T20:23:37.481467863+00:00",
+          "last_updated": "2026-12-09 20:23 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-09",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mad Professor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7606f6d323d4ad44a351887",
+              "name": "Kunte Kinte"
+            },
+            {
+              "artists": [
+                "Los Orientales de Paramonga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305560d83a74dd60442b523a5",
+              "name": "Guajira Oriental"
+            },
+            {
+              "artists": [
+                "Maya De Vitry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2461a6fa776d8feebc958b6",
+              "name": "Bachelorette Lessons"
+            },
+            {
+              "artists": [
+                "Tom Skinner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273759bd3e78801c76f0af08dd1",
+              "name": "There's Nothing To Be Scared Of"
+            },
+            {
+              "artists": [
+                "Bob Marley & The Wailers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c5b065922d8b4de6e052f15",
+              "name": "Heathen - Live At The Pavillon De Paris, 1977"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333fb5db961f7e9e4a6bb919d",
+              "name": "Still Dreaming"
+            },
+            {
+              "artists": [
+                "Jake Blount"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad59739b51811aba0c800290",
+              "name": "Pork Fat Makes My Chicken Tan"
+            },
+            {
+              "artists": [
+                "Sosyete '25"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d20e59a7ebff5d0ebecfae8",
+              "name": "Bir Anda"
+            },
+            {
+              "artists": [
+                "Prince Fatty",
+                "Nostalgia 77"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb9d1da18e4c121b1ef3a8bb",
+              "name": "Medicine Chest Dub"
+            },
+            {
+              "artists": [
+                "Eje Eje"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733691fc2b289a299d3ad26e76",
+              "name": "Rising Fire From The Liver"
+            },
+            {
+              "artists": [
+                "Danny Schmidt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dbe24cc7609327aed9443d68",
+              "name": "Paper Cranes"
+            },
+            {
+              "artists": [
+                "Fantastic Negrito"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac9d2edfb7049f48928bf0e3",
+              "name": "Son of a Broken Man"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23470406/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 43,
+          "url": "https://open.spotify.com/playlist/0U10ax3qsud16QM2O8nj7s"
         }
       },
       "needs_reconciliation": false
