@@ -108719,7 +108719,7 @@
           "start_time": "2026-12-08T09:00:00-0800",
           "end_time": "2026-12-08T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "70gJBheemEgDgb5yRpHA3A",
         "desired_uris": [
@@ -108819,8 +108819,102 @@
           "46": "USPR36500039"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T12:00:00-0800",
+          "broadcast_start": "2026-12-08T09:00:00-0800",
+          "imported_at": "2026-12-09T20:11:26.304891689+00:00",
+          "last_updated": "2026-12-09 20:11 UTC",
           "name": "KPOO - Grown Folks Music - 2026-12-08",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Lonnie Liston Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a8f88867328fe2e64cd122c",
+              "name": "Quiet Moments"
+            },
+            {
+              "artists": [
+                "Boney James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732baa69f54f435650f6906e09",
+              "name": "Boneyizm"
+            },
+            {
+              "artists": [
+                "Ella Fitzgerald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e31962fe6b633db0d2cab73d",
+              "name": "Time After Time"
+            },
+            {
+              "artists": [
+                "Frank Sinatra",
+                "Count Basie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb81eb3c1238c60f2bbfd3b5",
+              "name": "I Won't Dance"
+            },
+            {
+              "artists": [
+                "Carmen McRae"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344d0dbc94bb055fdb324b4e6",
+              "name": "The Man I Love"
+            },
+            {
+              "artists": [
+                "Lena Horne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c097e8d68ae09850eec1b477",
+              "name": "The Rules of the Road"
+            },
+            {
+              "artists": [
+                "Perry Como"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738996ed54d0409f7393ed9c3a",
+              "name": "And I Love You So"
+            },
+            {
+              "artists": [
+                "The Enchanters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317006ffa1b5c768c8910ee6e",
+              "name": "I Wanna Thank You"
+            },
+            {
+              "artists": [
+                "Jimmy Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f776db211864dd8c4121cb5",
+              "name": "Jingle Bells"
+            },
+            {
+              "artists": [
+                "Earl Grant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732023c4e618b2ce15be936795",
+              "name": "Silver Bells"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381489fd7f30a88adf2256a9b",
+              "name": "God Bless the Child"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fa8c5838215b2a5600da994c",
+              "name": "Eleanor Rigby"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23466362/Grown-Folks-Music",
+          "station": "KPOO",
+          "track_count": 46,
+          "url": "https://open.spotify.com/playlist/70gJBheemEgDgb5yRpHA3A"
         }
       },
       "needs_reconciliation": false
