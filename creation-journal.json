@@ -56241,7 +56241,7 @@
           "start_time": "2026-12-08T09:00:00-0800",
           "end_time": "2026-12-08T09:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "721zjfqJgQzp6AFIDMN9jW",
         "desired_uris": [
@@ -56251,8 +56251,24 @@
           "1": "USRC10503463"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T09:30:00-0800",
+          "broadcast_start": "2026-12-08T09:00:00-0800",
+          "imported_at": "2026-12-09T20:17:14.156602151+00:00",
+          "last_updated": "2026-12-09 20:17 UTC",
           "name": "KALX - Fiat Lux Redux - 2026-12-08",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Nina Simone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730cf2e3d1e85c5bd6d7bedee0",
+              "name": "I Wish I Knew How It Would Feel to Be Free"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23466464/Fiat-Lux-Redux",
+          "station": "KALX",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/721zjfqJgQzp6AFIDMN9jW"
         }
       },
       "needs_reconciliation": false
