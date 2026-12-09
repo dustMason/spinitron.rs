@@ -66065,7 +66065,7 @@
           "start_time": "2026-12-08T01:00:55-08:00",
           "end_time": "2026-12-08T02:45:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3RFMSbFuCAo3MWEphtz3Z7",
         "desired_uris": [
@@ -66080,8 +66080,81 @@
           "spotify:track:613X2LHoDxeZQsp9gNpTcQ"
         ],
         "listing": {
+          "broadcast_end": "2026-12-08T02:45:00-08:00",
+          "broadcast_start": "2026-12-08T01:00:55-08:00",
+          "imported_at": "2026-12-09T20:04:16.091686165+00:00",
+          "last_updated": "2026-12-09 20:04 UTC",
           "name": "KEXP - Variety Mix - 2026-12-08",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Les Rallizes Dénudés"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734612fcd9ec0a09ca4bc6e552",
+              "name": "Enter the Mirror"
+            },
+            {
+              "artists": [
+                "Liz Harris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ca9e774a592c76e745d2cb7",
+              "name": "Untitled - from Constellation"
+            },
+            {
+              "artists": [
+                "Grouper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273763effbf66f2511b6f850de6",
+              "name": "Holding"
+            },
+            {
+              "artists": [
+                "Brian Eno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736fd383a32ba6ad8379a43fd4",
+              "name": "Events In Dense Fog - Remastered 2005"
+            },
+            {
+              "artists": [
+                "Robert Fripp",
+                "Brian Eno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359454724c7283a19523ea016",
+              "name": "Evening Star"
+            },
+            {
+              "artists": [
+                "Antonio Zepeda y Eugenio Toussaint"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369add4456807121c9cefd39f",
+              "name": "Viento De Lluvia"
+            },
+            {
+              "artists": [
+                "Pharoah Sanders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735acae2233c89fb8387c6033b",
+              "name": "Love Is Everywhere"
+            },
+            {
+              "artists": [
+                "Bedouin Ascent"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6bef2719b7ec9790e269005",
+              "name": "He Is She - 2024 Remaster"
+            },
+            {
+              "artists": [
+                "MLO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7bd6ae1e01e2c1bf42101ef",
+              "name": "Wimborne"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68526/",
+          "station": "KEXP",
+          "track_count": 9,
+          "url": "https://open.spotify.com/playlist/3RFMSbFuCAo3MWEphtz3Z7"
         }
       },
       "needs_reconciliation": false
