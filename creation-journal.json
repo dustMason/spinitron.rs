@@ -66169,7 +66169,7 @@
           "start_time": "2026-12-08T02:45:00-08:00",
           "end_time": "2026-12-08T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6Vu8I5skw2cLlXaKFktlQg",
         "desired_uris": [
@@ -66200,8 +66200,104 @@
           "spotify:track:5oASlSVbRc49REbeRtgUrF"
         ],
         "listing": {
+          "broadcast_end": "2026-12-08T05:00:00-08:00",
+          "broadcast_start": "2026-12-08T02:45:00-08:00",
+          "imported_at": "2026-12-09T20:04:58.287256225+00:00",
+          "last_updated": "2026-12-09 20:04 UTC",
           "name": "KEXP - Variety Mix - 2026-12-08 2:45am",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Pantha Du Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da00275805d3290e7fe5ccdf",
+              "name": "Supernova Space Time Drift"
+            },
+            {
+              "artists": [
+                "Aphex Twin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273478bfd5562acad46103b858a",
+              "name": "Windowlicker"
+            },
+            {
+              "artists": [
+                "Takuya Nakamura",
+                "Tim Reaper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273534d134df1d893806866f9c6",
+              "name": "Broken Jazz"
+            },
+            {
+              "artists": [
+                "DJ Sofa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e1b8d22d21f491e76b2a920",
+              "name": "Ten Ton Heavy"
+            },
+            {
+              "artists": [
+                "Calibre",
+                "High Contrast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382abaa222442117b25d9c3c6",
+              "name": "Mr Majestic"
+            },
+            {
+              "artists": [
+                "High Contrast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bbf9999708e1c3957933095b",
+              "name": "Return To Bass"
+            },
+            {
+              "artists": [
+                "Conrad Subs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5a4b01f503f6806539b26cd",
+              "name": "Wanna Rock"
+            },
+            {
+              "artists": [
+                "Kublai"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6cdce8f296d37cd1644d498",
+              "name": "Feel Me - VIP"
+            },
+            {
+              "artists": [
+                "Hoax",
+                "Hugh Hardie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a96900668da622d3713d2a35",
+              "name": "Five Star Funk"
+            },
+            {
+              "artists": [
+                "Jean Deaux"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0b330d5f5b2dc9e329de27d",
+              "name": "JD's Revenge II"
+            },
+            {
+              "artists": [
+                "DJ Manny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd5ac79d3fbd22d4570c3cf7",
+              "name": "Cruising I-90"
+            },
+            {
+              "artists": [
+                "Yaeji"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e2bb003f9317aad1bae9e7e",
+              "name": "ddr"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68527/",
+          "station": "KEXP",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/6Vu8I5skw2cLlXaKFktlQg"
         }
       },
       "needs_reconciliation": false
