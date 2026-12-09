@@ -56637,7 +56637,7 @@
           "start_time": "2026-12-08T17:00:00-0800",
           "end_time": "2026-12-08T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "72RDY81zSaiFikR8pQFodA",
         "desired_uris": [
@@ -56669,8 +56669,103 @@
           "12": "GBHGA1420891"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T18:00:00-0800",
+          "broadcast_start": "2026-12-08T17:00:00-0800",
+          "imported_at": "2026-12-09T20:19:20.723093795+00:00",
+          "last_updated": "2026-12-09 20:19 UTC",
           "name": "KALX - Crossroads & Common Ground - 2026-12-08",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Tom Astor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273929f03037703d0e966e88266",
+              "name": "Hallo, guten Morgen Deutschland"
+            },
+            {
+              "artists": [
+                "Hasse Andersson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c24f165ca51d6f202ec79287",
+              "name": "Änglahund"
+            },
+            {
+              "artists": [
+                "Renée Martel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273babff238c8cd3e4d8ded53cf",
+              "name": "Je reviens"
+            },
+            {
+              "artists": [
+                "Cora Marie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8752557e5c6fec88e887bc4",
+              "name": "Gee Haar 'n Roos"
+            },
+            {
+              "artists": [
+                "潘安邦"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381fbedf9445c8d0f05ddda78",
+              "name": "外婆的澎湖灣"
+            },
+            {
+              "artists": [
+                "Enkh-Erdene"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27354d12d4cd4dd76acfa75d2c6",
+              "name": "Zurkhnii Khair"
+            },
+            {
+              "artists": [
+                "Jaggseer",
+                "Assassyn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273233ecd1ea45ef63c3c1e66dd",
+              "name": "YEEHAA"
+            },
+            {
+              "artists": [
+                "S.E. Rogie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397d051a07fd847fc095fa141",
+              "name": "I Wish I Was A Cowboy"
+            },
+            {
+              "artists": [
+                "Jess Sah Bi",
+                "Peter One"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300523bfdfaf30d738d7f0dcf",
+              "name": "Kango"
+            },
+            {
+              "artists": [
+                "Dusty & Stones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739bc0af01d16c57b79411cb7b",
+              "name": "Mbali Lenhle"
+            },
+            {
+              "artists": [
+                "Charlie Cinelli"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273575de6ad6311a60a728b0059",
+              "name": "Rio Mella"
+            },
+            {
+              "artists": [
+                "Ennio Morricone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ebf8b68362f2de4475bedd10",
+              "name": "The Story of a Soldier - La storia di un soldato (From \"The Good, the Bad and the Ugly\")"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23468336/Crossroads-Common-Ground",
+          "station": "KALX",
+          "track_count": 12,
+          "url": "https://open.spotify.com/playlist/72RDY81zSaiFikR8pQFodA"
         }
       },
       "needs_reconciliation": false
