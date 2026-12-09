@@ -56464,7 +56464,7 @@
           "start_time": "2026-12-08T15:00:00-0800",
           "end_time": "2026-12-08T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1Qvjvn8qrrZ3qUvCfn7Mgd",
         "desired_uris": [
@@ -56525,8 +56525,104 @@
           "27": "GBAJE0506886"
         },
         "listing": {
+          "broadcast_end": "2026-12-08T17:00:00-0800",
+          "broadcast_start": "2026-12-08T15:00:00-0800",
+          "imported_at": "2026-12-09T20:18:38.265353803+00:00",
+          "last_updated": "2026-12-09 20:18 UTC",
           "name": "KALX - queen of the cowbell. - 2026-12-08",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sheila Chandra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732527854b650f8f1d84c361a6",
+              "name": "The Struggle - Slagverks Mix"
+            },
+            {
+              "artists": [
+                "Yardena Arazi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27366f2fd7805aebea671fa768c",
+              "name": "ניגון עתיק"
+            },
+            {
+              "artists": [
+                "Eje Eje"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c041625fd2eb08e42427e01e",
+              "name": "Black Sea Majic (Autumn)"
+            },
+            {
+              "artists": [
+                "Gordan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273418cee85efd8df615b4029d1",
+              "name": "Mara"
+            },
+            {
+              "artists": [
+                "Lee \"Scratch\" Perry",
+                "Mouse On Mars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db7bf6b6361bc3940021568f",
+              "name": "Fire Dali"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Karen O"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc1912e7ba8b9bc68337b5ec",
+              "name": "Blue Shadows (feat. Karen O)"
+            },
+            {
+              "artists": [
+                "Ane Brun",
+                "Röyksopp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7382796b4ab3a7991d0c0dc",
+              "name": "Eat the Fruit"
+            },
+            {
+              "artists": [
+                "Getdown Services"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319b385f688e06bebc7fb54e1",
+              "name": "The Radiator"
+            },
+            {
+              "artists": [
+                "The Smashing Times"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273344d9d02f7c6d4066aacfc97",
+              "name": "Shade, The Changing Man"
+            },
+            {
+              "artists": [
+                "Robyn Hitchcock & The Egyptians"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae01e52f9b03cbca62853011",
+              "name": "I'm Only You"
+            },
+            {
+              "artists": [
+                "The Pastels"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4a3a3e108df9e896413b7ea",
+              "name": "I'm Alright With You"
+            },
+            {
+              "artists": [
+                "The Cleaners From Venus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322b0bb24def9a775badad190",
+              "name": "Living With Victoria Grey"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23467741/queen-of-the-cowbell",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/1Qvjvn8qrrZ3qUvCfn7Mgd"
         }
       },
       "needs_reconciliation": false
