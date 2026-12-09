@@ -66607,7 +66607,7 @@
           "start_time": "2026-12-08T10:02:01-08:00",
           "end_time": "2026-12-08T13:00:48-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0IleaYoNifBjsnNJ4pGl7d",
         "desired_uris": [
@@ -66642,8 +66642,105 @@
           "spotify:track:4tqipsSOnLHM8UbH6kzvXO"
         ],
         "listing": {
+          "broadcast_end": "2026-12-08T13:00:48-08:00",
+          "broadcast_start": "2026-12-08T10:02:01-08:00",
+          "imported_at": "2026-12-09T20:07:06.202432587+00:00",
+          "last_updated": "2026-12-09 20:07 UTC",
           "name": "KEXP - The Midday Show - 2026-12-08",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Yukihiro Takahashi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d028b567f32046dbc4be0e4f",
+              "name": "ドリップ・ドライ・アイズ - 2021 Yoshinori Sunahara Remastering"
+            },
+            {
+              "artists": [
+                "はっぴいえんど"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9ab06698a2ad275c17be689",
+              "name": "抱きしめたい"
+            },
+            {
+              "artists": [
+                "Ryuichi Sakamoto",
+                "Bryce Dessner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b745c41e612e0e4b1b0b8aa",
+              "name": "Final Fight"
+            },
+            {
+              "artists": [
+                "The National"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737fc54f6ac7103c6f43aeb001",
+              "name": "Never Tear Us Apart"
+            },
+            {
+              "artists": [
+                "SANDII"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367f81177e41a9f0d5ecfae9c",
+              "name": "ZOOT KOOK"
+            },
+            {
+              "artists": [
+                "Akiko Yano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d4bc3283a4f9a8855e48671f",
+              "name": "Sleep On My Baby"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Haruomi Hosono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d100df0be7285a2f1176c7a",
+              "name": "The Pavements Light (feat. Haruomi Hosono)"
+            },
+            {
+              "artists": [
+                "Meredith Monk",
+                "Björk With The Brodsky Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc55f5399f1acd5ec0ac5f40",
+              "name": "Gotham Lullaby (feat. Björk With The Brodsky Quartet)"
+            },
+            {
+              "artists": [
+                "Meredith Monk",
+                "Sakamoto Remix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc55f5399f1acd5ec0ac5f40",
+              "name": "Astronaut Anthem (feat. Sakamoto Remix)"
+            },
+            {
+              "artists": [
+                "YELLOW MAGIC ORCHESTRA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e815ce37f1d3311a274817e8",
+              "name": "FIRECRACKER"
+            },
+            {
+              "artists": [
+                "Khruangbin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae220a0d17e67faecb4dad2d",
+              "name": "Firecracker"
+            },
+            {
+              "artists": [
+                "Jennifer Lopez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfa0a1de59696c7a6fe15ebb",
+              "name": "I'm Real"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68530/",
+          "station": "KEXP",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/0IleaYoNifBjsnNJ4pGl7d"
         }
       },
       "needs_reconciliation": false
