@@ -109292,7 +109292,7 @@
           "start_time": "2026-12-08T20:00:00-0800",
           "end_time": "2026-12-09T01:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "189McTkXvcCmqNc3aB3TaQ",
         "desired_uris": [
@@ -109382,8 +109382,105 @@
           "41": "GBWWP1501117"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T01:00:00-0800",
+          "broadcast_start": "2026-12-08T20:00:00-0800",
+          "imported_at": "2026-12-09T20:14:20.480358498+00:00",
+          "last_updated": "2026-12-09 20:14 UTC",
           "name": "KPOO - Fingersnaps Salon...Music & Conversation - 2026-12-08",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Universal Robot Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333f3c0faaa307957c6dbd88d",
+              "name": "Barely Breaking Even - 12\" Vocal Mix"
+            },
+            {
+              "artists": [
+                "Brainstorm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ed080760ed4d40ab2b30a79",
+              "name": "Lovin' Is Really My Game"
+            },
+            {
+              "artists": [
+                "Mood II Swing",
+                "Wall Of Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b382637736764a7d1cbadd76",
+              "name": "Critical - Club Mix - Remastered 2022"
+            },
+            {
+              "artists": [
+                "Ezra Collective",
+                "Yazmin Lacey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a10630394e046a1634ea3994",
+              "name": "God Gave Me Feet For Dancing (feat. Yazmin Lacey)"
+            },
+            {
+              "artists": [
+                "Ten City",
+                "Marshall Jefferson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b15f0f88a841558840dee25",
+              "name": "Love Is Love"
+            },
+            {
+              "artists": [
+                "The Chimes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733260297cc17fdb5ae9289c3f",
+              "name": "Heaven - Heavy Club Mix"
+            },
+            {
+              "artists": [
+                "Janelle Monáe",
+                "DJ Moma"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322ae9914a8bd7278588fb223",
+              "name": "Float - DJ Moma Amapiano Remix"
+            },
+            {
+              "artists": [
+                "The Books"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f7e708503d74df06c13eeeb",
+              "name": "Cello Song Feat. Jose Gonzales"
+            },
+            {
+              "artists": [
+                "Cleo Sol"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738128b3a01e0246795dfab1a2",
+              "name": "Life Will Be"
+            },
+            {
+              "artists": [
+                "Mon Rovîa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d289ac39ad66208e348614d5",
+              "name": "Cleopatra"
+            },
+            {
+              "artists": [
+                "Gwen Guthrie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367aa3c192f1faf7cbaf620a4",
+              "name": "Padlock - Larry Levan Mix / Bonus Track"
+            },
+            {
+              "artists": [
+                "Alicia Keys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273405f6d9827ea4646a93c459a",
+              "name": "Truth Without Love"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23469150/Fingersnaps-Salon-Music-Conversation",
+          "station": "KPOO",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/189McTkXvcCmqNc3aB3TaQ"
         }
       },
       "needs_reconciliation": false
