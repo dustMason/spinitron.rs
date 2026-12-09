@@ -109101,6 +109101,39 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23468124": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23468124,
+          "title": "Wake Up Everybody",
+          "url": "https://spinitron.com/KPOO/pl/23468124/Wake-Up-Everybody",
+          "start_time": "2026-12-08T16:00:00-0800",
+          "end_time": "2026-12-08T18:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:4MHECFrpbHaDPj1M2qxvXJ",
+          "spotify:track:58IwHVlZlWdg11xd3vPqS2",
+          "spotify:track:1zZGu0CZd3Sifl2GNECXWG",
+          "spotify:track:1gkrV18ka10dnfds4FAvca",
+          "spotify:track:4swVkhYwnmA0ls8UWzz5VU"
+        ],
+        "source_isrcs": {
+          "1": "USWWW0135576",
+          "2": "DEA429200004",
+          "3": "USF096600120",
+          "4": "USA370982681",
+          "5": "USSM13700010"
+        },
+        "listing": {
+          "name": "KPOO - Wake Up Everybody - 2026-12-08",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
