@@ -66451,7 +66451,7 @@
           "start_time": "2026-12-08T06:59:59-08:00",
           "end_time": "2026-12-08T10:02:01-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0kmKaSSdaC0RcEeUsFjVD4",
         "desired_uris": [
@@ -66488,8 +66488,111 @@
           "spotify:track:11nWoMn8ZOJ0Y7zgJIyK8z"
         ],
         "listing": {
+          "broadcast_end": "2026-12-08T10:02:01-08:00",
+          "broadcast_start": "2026-12-08T06:59:59-08:00",
+          "imported_at": "2026-12-09T20:06:23.470837930+00:00",
+          "last_updated": "2026-12-09 20:06 UTC",
           "name": "KEXP - The Morning Show - 2026-12-08",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Sinéad O'Connor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273919c02d20d8634f96ccd75ae",
+              "name": "Nothing Compares 2 U"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3aafdfb2ae9f0f537253e0d",
+              "name": "Little Red Corvette"
+            },
+            {
+              "artists": [
+                "Stevie Nicks",
+                "Morgan Page"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b47ccb471164ac0d80ae08c0",
+              "name": "Stand Back"
+            },
+            {
+              "artists": [
+                "Stevie Nicks",
+                "Tom Petty and the Heartbreakers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af14d74d5e308ce2f3ec22f8",
+              "name": "Stop Draggin' My Heart Around (with Tom Petty and The Heartbreakers) - 2016 Remaster"
+            },
+            {
+              "artists": [
+                "Tom Petty and the Heartbreakers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e4ecf4545405fb61706db860",
+              "name": "Don't Come Around Here No More"
+            },
+            {
+              "artists": [
+                "Tom Petty",
+                "Jeff Lynne",
+                "Steve Winwood",
+                "Dhani Harrison",
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0bef299871fe4aceda5c282",
+              "name": "While My Guitar Gently Weeps"
+            },
+            {
+              "artists": [
+                "David Bowie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3bd6493ad6e29dcd2ad5a37",
+              "name": "Fame - 2016 Remaster"
+            },
+            {
+              "artists": [
+                "Iggy Pop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734aa5f679427e35409a06f225",
+              "name": "The Passenger"
+            },
+            {
+              "artists": [
+                "Siouxsie and the Banshees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730db79a3a0711b3e5949cad1a",
+              "name": "The Passenger"
+            },
+            {
+              "artists": [
+                "Siouxsie and the Banshees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398a9b4da7c5cdf6210c36258",
+              "name": "Dazzle"
+            },
+            {
+              "artists": [
+                "Ludwig van Beethoven",
+                "London Symphony Orchestra",
+                "Josef Krips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739882405fd422d146c7395518",
+              "name": "Symphony No. 7 in A Major, Op. 92: II. Allegretto"
+            },
+            {
+              "artists": [
+                "Walter Murphy",
+                "The Walter Murphy Band",
+                "Walter Murphy & The Big Apple Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb093e92d3d5f0ecdc75ea46",
+              "name": "A Fifth of Beethoven"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68529/",
+          "station": "KEXP",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/0kmKaSSdaC0RcEeUsFjVD4"
         }
       },
       "needs_reconciliation": false
