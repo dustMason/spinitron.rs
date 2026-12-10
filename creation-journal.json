@@ -70067,7 +70067,7 @@
           "start_time": "2026-12-09T16:00:50-08:00",
           "end_time": "2026-12-09T19:02:01-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1n7uPAjS9YD6KEgdNwNOw5",
         "desired_uris": [
@@ -70107,8 +70107,105 @@
           "spotify:track:3GxR2rg7Of3bjWJ7ft6bko"
         ],
         "listing": {
+          "broadcast_end": "2026-12-09T19:02:01-08:00",
+          "broadcast_start": "2026-12-09T16:00:50-08:00",
+          "imported_at": "2026-12-10T22:06:41.093150455+00:00",
+          "last_updated": "2026-12-10 22:06 UTC",
           "name": "KEXP - Drive Time - 2026-12-09",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Darkcell",
+                "Jonathan Devoy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f02ca8a84dc2bb0847272fee",
+              "name": "Head Like a Hole"
+            },
+            {
+              "artists": [
+                "DEVO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273640dfa95a72686d5b6624ecf",
+              "name": "Turn Around"
+            },
+            {
+              "artists": [
+                "Nirvana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1f5fcef5fb5f70aa0a717fc",
+              "name": "Turnaround - BBC John Peel Session 1990"
+            },
+            {
+              "artists": [
+                "Nine Inch Nails"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f489b4582e496de8f71e88da",
+              "name": "Every Day Is Exactly The Same"
+            },
+            {
+              "artists": [
+                "my bloody valentine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c3e9c9fed4906712461a35ac",
+              "name": "only shallow"
+            },
+            {
+              "artists": [
+                "The Go! Team"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b41dc77dbb8b8f4f5300f9bc",
+              "name": "Ladyflash"
+            },
+            {
+              "artists": [
+                "Megadeth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732df329bfcee1cbf47dfc7032",
+              "name": "These Boots"
+            },
+            {
+              "artists": [
+                "Megadeth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b178f928742be1492c6fba2",
+              "name": "Symphony Of Destruction"
+            },
+            {
+              "artists": [
+                "Trent Reznor and Atticus Ross",
+                "Karen O",
+                "Trent Reznor",
+                "Atticus Ross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a5a24128f6bcd8125b2f25f",
+              "name": "Immigrant Song"
+            },
+            {
+              "artists": [
+                "Yeah Yeah Yeahs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368a3c69afbca8014ed4a80cd",
+              "name": "Y Control"
+            },
+            {
+              "artists": [
+                "TV On The Radio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273217de86bedd48dfaf5a05167",
+              "name": "Wolf Like Me"
+            },
+            {
+              "artists": [
+                "Slam Bamboo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373034301bf816e29504b4395",
+              "name": "House on Fire"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68540/",
+          "station": "KEXP",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/1n7uPAjS9YD6KEgdNwNOw5"
         }
       },
       "needs_reconciliation": false
