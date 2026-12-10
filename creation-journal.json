@@ -69486,7 +69486,7 @@
           "start_time": "2026-12-09T05:00:00-08:00",
           "end_time": "2026-12-09T07:04:20-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "24OHitjxAt3ZKluk90lYPD",
         "desired_uris": [
@@ -69509,8 +69509,101 @@
           "spotify:track:4jLv3tDBu8ww2R07DvL12s"
         ],
         "listing": {
+          "broadcast_end": "2026-12-09T07:04:20-08:00",
+          "broadcast_start": "2026-12-09T05:00:00-08:00",
+          "imported_at": "2026-12-10T22:03:54.326923542+00:00",
+          "last_updated": "2026-12-10 22:03 UTC",
           "name": "KEXP - Early - 2026-12-09",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Sugarcubes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff043409aedf7addffcda540",
+              "name": "Regina"
+            },
+            {
+              "artists": [
+                "The Sugarcubes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c406b6ff703fc07c16296633",
+              "name": "Coldsweat"
+            },
+            {
+              "artists": [
+                "The Sundays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273441242b353fc7449f60599c6",
+              "name": "Here's Where The Story Ends"
+            },
+            {
+              "artists": [
+                "The Sundays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735daa7512284b0d5ba09beec1",
+              "name": "Wild Horses"
+            },
+            {
+              "artists": [
+                "The Rolling Stones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306b22c84b37f280cbacdeffb",
+              "name": "Start Me Up"
+            },
+            {
+              "artists": [
+                "Pretenders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a189ff95e35136ebc89dc51",
+              "name": "Don't Get Me Wrong - 2025 Remaster"
+            },
+            {
+              "artists": [
+                "Nine Inch Nails"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339461aacb841f16db16bf80d",
+              "name": "Get Down Make Love"
+            },
+            {
+              "artists": [
+                "New Order"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273408739ba1ad5bccbfeda5ae1",
+              "name": "Blue Monday"
+            },
+            {
+              "artists": [
+                "Joy Division"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4bd5e92d66207ec37255902",
+              "name": "Heart and Soul"
+            },
+            {
+              "artists": [
+                "Orchestral Manoeuvres In The Dark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346c913077ad733cf423eab13",
+              "name": "Electricity"
+            },
+            {
+              "artists": [
+                "Orchestral Manoeuvres In The Dark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c1941fec2468cb05ee229da",
+              "name": "Sunday Morning"
+            },
+            {
+              "artists": [
+                "Lou Reed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe5213edd4f8550a8030efcf",
+              "name": "Perfect Day"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68536/",
+          "station": "KEXP",
+          "track_count": 17,
+          "url": "https://open.spotify.com/playlist/24OHitjxAt3ZKluk90lYPD"
         }
       },
       "needs_reconciliation": false
