@@ -69764,7 +69764,7 @@
           "start_time": "2026-12-09T10:08:07-08:00",
           "end_time": "2026-12-09T13:01:15-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7dnfbgfbjhEkW0wR5gdnsx",
         "desired_uris": [
@@ -69802,8 +69802,103 @@
           "spotify:track:4nTYxxF8iWBq54LO3dBUie"
         ],
         "listing": {
+          "broadcast_end": "2026-12-09T13:01:15-08:00",
+          "broadcast_start": "2026-12-09T10:08:07-08:00",
+          "imported_at": "2026-12-10T22:05:17.260854329+00:00",
+          "last_updated": "2026-12-10 22:05 UTC",
           "name": "KEXP - The Midday Show - 2026-12-09",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Meshell Ndegeocello",
+                "Chaka Khan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736cd4a28c470b59f3d07cba39",
+              "name": "Islands In The Stream (with Chaka Khan)"
+            },
+            {
+              "artists": [
+                "Chaka Khan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be09205f91e27097f583f058",
+              "name": "Like Sugar"
+            },
+            {
+              "artists": [
+                "Santigold",
+                "Spank Rock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27383272a60f67c2ef65f5c2c5b",
+              "name": "Shove It (feat. Spank Rock)"
+            },
+            {
+              "artists": [
+                "Spank Rock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ce0ac2fbcad8f81a5d70667",
+              "name": "Bump"
+            },
+            {
+              "artists": [
+                "Amanda Blank"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4d9756867d56159d047bb04",
+              "name": "Make It, Take It"
+            },
+            {
+              "artists": [
+                "Yeah Yeah Yeahs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273667ca33e4b6d8e74b17a6529",
+              "name": "Fleez"
+            },
+            {
+              "artists": [
+                "Scarlett Johansson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7805a4e0a58b253c6581c80",
+              "name": "Song for Jo"
+            },
+            {
+              "artists": [
+                "TV On The Radio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273217de86bedd48dfaf5a05167",
+              "name": "Wolf Like Me"
+            },
+            {
+              "artists": [
+                "Tunde Adebimpe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e57d5895cb0d081b5db8a7bb",
+              "name": "People"
+            },
+            {
+              "artists": [
+                "Nevermen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273133e9cae276ffb4ed5a3fe1d",
+              "name": "Dark Ear"
+            },
+            {
+              "artists": [
+                "Mr. Bungle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c383eff4368b19f5f05b3108",
+              "name": "Sweet Charity"
+            },
+            {
+              "artists": [
+                "Faith No More"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c635a823d54f0119ae04f94",
+              "name": "Midlife Crisis"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68538/",
+          "station": "KEXP",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/7dnfbgfbjhEkW0wR5gdnsx"
         }
       },
       "needs_reconciliation": false
