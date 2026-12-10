@@ -58723,7 +58723,7 @@
           "start_time": "2026-12-09T21:30:00-0800",
           "end_time": "2026-12-09T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1WfagyXUeFKoPCrSF2u6wp",
         "desired_uris": [
@@ -58735,8 +58735,31 @@
           "2": "USUG12607338"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T22:00:00-0800",
+          "broadcast_start": "2026-12-09T21:30:00-0800",
+          "imported_at": "2026-12-10T22:12:58.212315706+00:00",
+          "last_updated": "2026-12-10 22:12 UTC",
           "name": "KALX - Bear Talk - 2026-12-09",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "DJ Clap"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27302347f2cff461a94b1f3e39d",
+              "name": "Don't Tell"
+            },
+            {
+              "artists": [
+                "2hollis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0a95409b65d866718755e49",
+              "name": "Warhorse"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23474698/Bear-Talk",
+          "station": "KALX",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/1WfagyXUeFKoPCrSF2u6wp"
         }
       },
       "needs_reconciliation": false
