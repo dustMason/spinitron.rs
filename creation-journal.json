@@ -58713,6 +58713,33 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23474698": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23474698,
+          "title": "Bear Talk",
+          "url": "https://spinitron.com/KALX/pl/23474698/Bear-Talk",
+          "start_time": "2026-12-09T21:30:00-0800",
+          "end_time": "2026-12-09T22:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1XhhyEtAoggME07KjssZnE",
+          "spotify:track:6QtdNJhSCP7XgTDJL2BlJ7"
+        ],
+        "source_isrcs": {
+          "1": "US25X1084504",
+          "2": "USUG12607338"
+        },
+        "listing": {
+          "name": "KALX - Bear Talk - 2026-12-09",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
