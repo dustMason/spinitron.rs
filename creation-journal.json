@@ -69618,7 +69618,7 @@
           "start_time": "2026-12-09T07:04:20-08:00",
           "end_time": "2026-12-09T10:08:07-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2CoRh7DExsIQzznjDQO9rl",
         "desired_uris": [
@@ -69653,8 +69653,103 @@
           "spotify:track:5HwrbDNLysLnwIgOIDxZvx"
         ],
         "listing": {
+          "broadcast_end": "2026-12-09T10:08:07-08:00",
+          "broadcast_start": "2026-12-09T07:04:20-08:00",
+          "imported_at": "2026-12-10T22:04:35.261695223+00:00",
+          "last_updated": "2026-12-10 22:04 UTC",
           "name": "KEXP - The Morning Show - 2026-12-09",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Robyn Hitchcock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b7becbd952941980dbad357",
+              "name": "Viva! Sea-Tac"
+            },
+            {
+              "artists": [
+                "Bob Dylan",
+                "Johnny Cash",
+                "Royal Philharmonic Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273057bee4e58624dc40bf3183e",
+              "name": "Girl from the North Country - with The Royal Philharmonic Orchestra"
+            },
+            {
+              "artists": [
+                "Johnny Cash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f4f62da3d811b6501a69ffa",
+              "name": "Hurt"
+            },
+            {
+              "artists": [
+                "Nine Inch Nails"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308d27bfc2ff1a7b11b66c65c",
+              "name": "Dead Souls"
+            },
+            {
+              "artists": [
+                "Joy Division"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b7973c70d6b2f8006ad49ffd9f",
+              "name": "Love Will Tear Us Apart"
+            },
+            {
+              "artists": [
+                "New Order"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273408739ba1ad5bccbfeda5ae1",
+              "name": "Ceremony"
+            },
+            {
+              "artists": [
+                "Matt Berninger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c49ab162f48850588c2e6b1",
+              "name": "Blue Monday"
+            },
+            {
+              "artists": [
+                "The Walkmen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6550e6bd76d3cd307d4d218",
+              "name": "The Rat"
+            },
+            {
+              "artists": [
+                "Hamilton Leithauser + Rostam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b719571ed57ff0e323bc143622",
+              "name": "A 1000 Times"
+            },
+            {
+              "artists": [
+                "Hot Chip"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba3ea319042c577b8889bc1e",
+              "name": "Dancing In The Dark"
+            },
+            {
+              "artists": [
+                "Bruce Springsteen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f875b48f79b0e31641112fc8",
+              "name": "Tunnel of Love"
+            },
+            {
+              "artists": [
+                "Nation of Language"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de3fb9414b64fd6bcc1a5a60",
+              "name": "Tougher Than the Rest"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68537/",
+          "station": "KEXP",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/2CoRh7DExsIQzznjDQO9rl"
         }
       },
       "needs_reconciliation": false
