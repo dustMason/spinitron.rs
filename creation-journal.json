@@ -115186,6 +115186,31 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23473751": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23473751,
+          "title": "KPOO  Community News",
+          "url": "https://spinitron.com/KPOO/pl/23473751/KPOO-Community-News",
+          "start_time": "2026-12-09T17:30:00-0800",
+          "end_time": "2026-12-09T18:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:2XToWNS18VIi30Z9wqymDt"
+        ],
+        "source_isrcs": {
+          "1": "USFI88900320"
+        },
+        "listing": {
+          "name": "KPOO - KPOO Community News - 2026-12-09",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
