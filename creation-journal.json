@@ -59121,7 +59121,7 @@
           "start_time": "2026-12-10T03:00:00-0800",
           "end_time": "2026-12-10T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6ZBKU148EIzBaA7AXjo0Uq",
         "desired_uris": [
@@ -59230,8 +59230,105 @@
           "51": "QMBZ92660679"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T07:00:00-0800",
+          "broadcast_start": "2026-12-10T03:00:00-0800",
+          "imported_at": "2026-12-10T22:15:03.445468140+00:00",
+          "last_updated": "2026-12-10 22:15 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-10",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Non Plus Temps"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731231dfe75a101bbc0125649c",
+              "name": "Heads of State Roll"
+            },
+            {
+              "artists": [
+                "Sonic Youth",
+                "Lydia Lunch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273896ba9f44fd8600672ce212b",
+              "name": "Death Valley '69"
+            },
+            {
+              "artists": [
+                "PJ Harvey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735950e19534bed4e25b6048f1",
+              "name": "Ecstasy"
+            },
+            {
+              "artists": [
+                "Sextile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273856054d52966befd61ef2f81",
+              "name": "Contortion"
+            },
+            {
+              "artists": [
+                "ACTORS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384336294893ae21a1d22618f",
+              "name": "Left On Read"
+            },
+            {
+              "artists": [
+                "HAAi",
+                "Kaiden Ford",
+                "ILĀ"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737367baab27ffb34152c61b84",
+              "name": "RE-HUMANiSE"
+            },
+            {
+              "artists": [
+                "Black Cats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b564a3ce9b9bcf9bfbe00630",
+              "name": "Rhythm of Love"
+            },
+            {
+              "artists": [
+                "Léonie Pernet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ce543ec6a7168be83316094",
+              "name": "Butterfly"
+            },
+            {
+              "artists": [
+                "LE SSERAFIM"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ae8d973353277c7dec2c27d",
+              "name": "FEARLESS"
+            },
+            {
+              "artists": [
+                "FKA twigs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da500ca98cc1971375daab32",
+              "name": "lightbeamers"
+            },
+            {
+              "artists": [
+                "Moon Byul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e07c5bb2a5b98b0400897536",
+              "name": "Goodbyes and Sad Eyes"
+            },
+            {
+              "artists": [
+                "Grimes",
+                "潘PAN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f751d4123932ee82e78aae1",
+              "name": "SCREAM"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23475754/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 51,
+          "url": "https://open.spotify.com/playlist/6ZBKU148EIzBaA7AXjo0Uq"
         }
       },
       "needs_reconciliation": false
