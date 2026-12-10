@@ -114682,7 +114682,7 @@
           "start_time": "2026-12-09T09:00:00-0800",
           "end_time": "2026-12-09T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7qzwojR2W63y0EXCmsUBz1",
         "desired_uris": [
@@ -114772,8 +114772,102 @@
           "42": "USRHD0610072"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T12:00:00-0800",
+          "broadcast_start": "2026-12-09T09:00:00-0800",
+          "imported_at": "2026-12-10T22:17:10.531300513+00:00",
+          "last_updated": "2026-12-10 22:17 UTC",
           "name": "KPOO - Tia Carroll's Awesome Radio Show - 2026-12-09",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Jonny Lang"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5ab1616b9356acc6d17d623",
+              "name": "Anything's Possible"
+            },
+            {
+              "artists": [
+                "Kenny G"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384b32323750add5629efd254",
+              "name": "Auld Lang Syne - Freedom Mix"
+            },
+            {
+              "artists": [
+                "Urban Voices Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2b616863a10a5ef4ce6423a",
+              "name": "\"Merry Christmas Baby\""
+            },
+            {
+              "artists": [
+                "John Blues Boyd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e703fa7fc3af73c3358f392b",
+              "name": "The Smoking Pig"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff93f624bdaf64eb3fca0711",
+              "name": "White Christmas"
+            },
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fec6bb271749b854c35e5f5c",
+              "name": "I Can't Get Next to You"
+            },
+            {
+              "artists": [
+                "Janice Maxie Reid"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dcdbc382eef904eda7a02206",
+              "name": "O Holy Night"
+            },
+            {
+              "artists": [
+                "B.T. Express"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730fe44ca3107188f82af72fc1",
+              "name": "Do It [Til You're Satisfied]"
+            },
+            {
+              "artists": [
+                "Various Artists"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7061bd0a1c4cf3169d6953e",
+              "name": "Casanova"
+            },
+            {
+              "artists": [
+                "Heart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735af75e363cb935d1c3cde863",
+              "name": "Barracuda"
+            },
+            {
+              "artists": [
+                "Lester Chambers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cd1695e8ed3f38c1e68e2bd",
+              "name": "Got You On My Mind"
+            },
+            {
+              "artists": [
+                "Bob Corritore",
+                "Carla Denise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccea988c444ac848f6e51560",
+              "name": "Wild As You Can Be"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23471658/Tia-Carroll-s-Awesome-Radio-Show",
+          "station": "KPOO",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/7qzwojR2W63y0EXCmsUBz1"
         }
       },
       "needs_reconciliation": false
