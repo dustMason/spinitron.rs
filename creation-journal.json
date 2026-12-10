@@ -57842,7 +57842,7 @@
           "start_time": "2026-12-09T09:00:00-0800",
           "end_time": "2026-12-09T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7pSvgy3dpgh5My2g7YIuFR",
         "desired_uris": [
@@ -57920,8 +57920,104 @@
           "35": "USQX91501551"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T12:00:00-0800",
+          "broadcast_start": "2026-12-09T09:00:00-0800",
+          "imported_at": "2026-12-10T22:08:49.292830732+00:00",
+          "last_updated": "2026-12-10 22:08 UTC",
           "name": "KALX - FREEFORM - 2026-12-09 9:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Anonymous",
+                "Andrew Parrott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d5385bd85878dabdde4a5e7",
+              "name": "Anonymous: The Coventry Carol"
+            },
+            {
+              "artists": [
+                "22 Brides"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323dc5ccfe2fa754174704053",
+              "name": "A Coventry Christmas Carol"
+            },
+            {
+              "artists": [
+                "Spectrum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736016a326b7cb832d7716d435",
+              "name": "Santa Claus"
+            },
+            {
+              "artists": [
+                "The Fall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730dd60fe90f49f0462edb6a59",
+              "name": "(We Wish You) A Protein Christmas"
+            },
+            {
+              "artists": [
+                "The Knife"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339a2a20d3436f21b6fe4313f",
+              "name": "Reindeer"
+            },
+            {
+              "artists": [
+                "Sonny Boy Williamson II"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273028f63c74e08f4948bb43d03",
+              "name": "Santa Claus"
+            },
+            {
+              "artists": [
+                "John Lee Hooker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372234380fed65a3760af7665",
+              "name": "Blues For Christmas"
+            },
+            {
+              "artists": [
+                "Ralph Willis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273460f7488bd749b9f82c57033",
+              "name": "Christmas Blues"
+            },
+            {
+              "artists": [
+                "Jerry Butler"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fce7645322454719c1f83288",
+              "name": "Oh Holy Night"
+            },
+            {
+              "artists": [
+                "Charles Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fce7645322454719c1f83288",
+              "name": "Joy To The World"
+            },
+            {
+              "artists": [
+                "Claude Goudimel",
+                "Boston Camerata",
+                "Joel Cohen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732758051a24cf14f7e28f63c6",
+              "name": "IV. The Birth of Jesus: Esprits divins"
+            },
+            {
+              "artists": [
+                "The Louvin Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273336287441703f8ded9d98767",
+              "name": "Good Christian Men, Rejoice"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23471605/FREEFORM",
+          "station": "KALX",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/7pSvgy3dpgh5My2g7YIuFR"
         }
       },
       "needs_reconciliation": false
