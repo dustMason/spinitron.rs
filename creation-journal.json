@@ -58481,7 +58481,7 @@
           "start_time": "2026-12-09T18:00:00-0800",
           "end_time": "2026-12-09T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5JtXYOdwhGrm9c5L00iWOO",
         "desired_uris": [
@@ -58499,8 +58499,52 @@
           "5": "USMC16454393"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T20:00:00-0800",
+          "broadcast_start": "2026-12-09T18:00:00-0800",
+          "imported_at": "2026-12-10T22:11:34.713935122+00:00",
+          "last_updated": "2026-12-10 22:11 UTC",
           "name": "KALX - PynoNuggits with Petra Core and Last Will - 2026-12-09",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Bobby Joe Ebola and the Children MacNuggits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316c48cdbab285446ddb378da",
+              "name": "Root Canal"
+            },
+            {
+              "artists": [
+                "Bobby Joe Ebola and the Children MacNuggits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734cf0a48fc89e1e720457f2b6",
+              "name": "Nothing's Off The Table"
+            },
+            {
+              "artists": [
+                "Bobby Joe Ebola and the Children MacNuggits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273994c3cae57ca6ed3a0665d31",
+              "name": "Get Off My Lawn"
+            },
+            {
+              "artists": [
+                "Flipper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730fff505b67046a7b30f5c9ec",
+              "name": "Life"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea42191f549dce4d9c8ecd1a",
+              "name": "A Love Supreme, Pt. IV - Psalm"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23473728/PynoNuggits-with-Petra-Core-and-Last-Will",
+          "station": "KALX",
+          "track_count": 5,
+          "url": "https://open.spotify.com/playlist/5JtXYOdwhGrm9c5L00iWOO"
         }
       },
       "needs_reconciliation": false
