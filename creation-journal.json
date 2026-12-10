@@ -114882,7 +114882,7 @@
           "start_time": "2026-12-09T12:00:00-0800",
           "end_time": "2026-12-09T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1Ygdlp0DLycJ8gYky3KEX2",
         "desired_uris": [
@@ -114941,8 +114941,101 @@
           "26": "USPR36002468"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T15:00:00-0800",
+          "broadcast_start": "2026-12-09T12:00:00-0800",
+          "imported_at": "2026-12-10T22:17:51.825215115+00:00",
+          "last_updated": "2026-12-10 22:17 UTC",
           "name": "KPOO - THE MUSIC FILL SHOW - 2026-12-09",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Herbie Hancock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e28676c1f28d20e23ed42376",
+              "name": "Eye of the Hurricane"
+            },
+            {
+              "artists": [
+                "Miles Davis Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300d566736ffd922886f4f732",
+              "name": "The Theme"
+            },
+            {
+              "artists": [
+                "Joice Walton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cff99b75834fb118e05fbf48",
+              "name": "Be Anything but Darling Be Mine"
+            },
+            {
+              "artists": [
+                "SFJAZZ Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732839f2c376ce073362ae21c1",
+              "name": "A Felicidade - Live"
+            },
+            {
+              "artists": [
+                "Palmetto All Stars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b9ac2bad09cbe594e3df9ec",
+              "name": "Fleurette Africaine"
+            },
+            {
+              "artists": [
+                "Sonny Rollins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7cba7d16656ca98915c5037",
+              "name": "I'm An Old Cowhand"
+            },
+            {
+              "artists": [
+                "Orice Jenkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273750240945ff675d88aaa9c59",
+              "name": "Let There Be Love"
+            },
+            {
+              "artists": [
+                "Orice Jenkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273750240945ff675d88aaa9c59",
+              "name": "The Very Thought of You"
+            },
+            {
+              "artists": [
+                "Nancy Wilson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4b1d3252ca2211a2d62d9bb",
+              "name": "Guess Who I Saw Today - 2007 Digital Remaster"
+            },
+            {
+              "artists": [
+                "Etta James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d4d71de968d36187984eb412",
+              "name": "(I'm Afraid) The Masquerade Is Over"
+            },
+            {
+              "artists": [
+                "Herbie Hancock Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ac8ae4081a5cd03e3663f77",
+              "name": "So What - Live Version"
+            },
+            {
+              "artists": [
+                "Betty Carter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e205cdca18325e14003a911",
+              "name": "'Round Midnight"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23472438/THE-MUSIC-FILL-SHOW",
+          "station": "KPOO",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/1Ygdlp0DLycJ8gYky3KEX2"
         }
       },
       "needs_reconciliation": false
