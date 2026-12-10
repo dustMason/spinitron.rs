@@ -58371,7 +58371,7 @@
           "start_time": "2026-12-09T17:00:00-0800",
           "end_time": "2026-12-09T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4ntCk9FrC1JwYUE08SSFof",
         "desired_uris": [
@@ -58395,8 +58395,78 @@
           "8": "QZHN92446846"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T18:00:00-0800",
+          "broadcast_start": "2026-12-09T17:00:00-0800",
+          "imported_at": "2026-12-10T22:10:53.521151510+00:00",
+          "last_updated": "2026-12-10 22:10 UTC",
           "name": "KALX - Radio Dunya - 2026-12-09",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Shelly Manne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273510bc590f27e6769462ec1a6",
+              "name": "Hava Nagila (Come Let's Be Happy) - Remastered 2004"
+            },
+            {
+              "artists": [
+                "Nefesh Mountain",
+                "Sam Bush",
+                "Jerry Douglas",
+                "Tony Trischka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba9608acd97faa0cc3f4edd4",
+              "name": "Oseh Shalom"
+            },
+            {
+              "artists": [
+                "Jeremiah Lockwood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384be347f9054e6ceafdfbdae",
+              "name": "Ritual"
+            },
+            {
+              "artists": [
+                "Kugelplex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273290ef159349424fa4b7ea1c4",
+              "name": "Grichescher Tantz"
+            },
+            {
+              "artists": [
+                "Daveed Diggs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396680596b4cdeb75a15c0de8",
+              "name": "Puppy for Hanukkah"
+            },
+            {
+              "artists": [
+                "Mostly Kosher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732041c62d49055cf4cdcf6187",
+              "name": "Nafshi"
+            },
+            {
+              "artists": [
+                "Nissim Black",
+                "Simon Benzaquen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300d6878daddae511ed4a8b7f",
+              "name": "Sores (feat. Simon Benzaquen)"
+            },
+            {
+              "artists": [
+                "Charming Hostess",
+                "Jewlia Eisenberg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c9874c3bca9d0e29d72571e",
+              "name": "Klezsex"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23473655/Radio-Dunya",
+          "station": "KALX",
+          "track_count": 8,
+          "url": "https://open.spotify.com/playlist/4ntCk9FrC1JwYUE08SSFof"
         }
       },
       "needs_reconciliation": false
