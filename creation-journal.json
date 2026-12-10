@@ -69913,7 +69913,7 @@
           "start_time": "2026-12-09T13:01:15-08:00",
           "end_time": "2026-12-09T16:00:50-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "12dcDRXPZQWygwV1Ffkwz7",
         "desired_uris": [
@@ -69957,8 +69957,102 @@
           "spotify:track:3ckd4YA4LcD3j50rfIVwUe"
         ],
         "listing": {
+          "broadcast_end": "2026-12-09T16:00:50-08:00",
+          "broadcast_start": "2026-12-09T13:01:15-08:00",
+          "imported_at": "2026-12-10T22:05:59.827397175+00:00",
+          "last_updated": "2026-12-10 22:05 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-09",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a26a9682da4e6c975e0d4dd2",
+              "name": "Thank You (Falettinme Be Mice Elf Agin)"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273147e35fd67f22f92cb587c3b",
+              "name": "You Can Make It If You Try"
+            },
+            {
+              "artists": [
+                "Jungle Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af7d50dbfd861e5359d8bb68",
+              "name": "Because I Got It Like That"
+            },
+            {
+              "artists": [
+                "Jungle Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af7d50dbfd861e5359d8bb68",
+              "name": "Straight Out The Jungle"
+            },
+            {
+              "artists": [
+                "Mandrill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f78a818705d2ed550a6ed58",
+              "name": "Mango Meat"
+            },
+            {
+              "artists": [
+                "Mandrill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f78a818705d2ed550a6ed58",
+              "name": "Fat City Strut"
+            },
+            {
+              "artists": [
+                "The Avalanches"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734cc65c5ce55234c548a79d9d",
+              "name": "Radio"
+            },
+            {
+              "artists": [
+                "The Avalanches"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734cc65c5ce55234c548a79d9d",
+              "name": "Close To You"
+            },
+            {
+              "artists": [
+                "The Moog Machine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348bd2eacf82250df32c4a436",
+              "name": "Aquarius / Let the Sunshine In"
+            },
+            {
+              "artists": [
+                "Beastie Boys",
+                "Q-Tip"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273436a305db8bd85b820da3e5a",
+              "name": "Get It Together"
+            },
+            {
+              "artists": [
+                "Eugene McDaniels"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba428cc4fe8ba577d915ed0f",
+              "name": "Headless Heroes"
+            },
+            {
+              "artists": [
+                "Pete Rock & C.L. Smooth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f1da7722c2c3673759a6a4d",
+              "name": "Soul Brother #1"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68539/",
+          "station": "KEXP",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/12dcDRXPZQWygwV1Ffkwz7"
         }
       },
       "needs_reconciliation": false
