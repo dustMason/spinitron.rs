@@ -115554,7 +115554,7 @@
           "start_time": "2026-12-09T23:00:00-0800",
           "end_time": "2026-12-10T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5BsrKBXVuU4SnDPSLktn9Z",
         "desired_uris": [
@@ -115606,8 +115606,102 @@
           "22": "USGR10400832"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T02:00:00-0800",
+          "broadcast_start": "2026-12-09T23:00:00-0800",
+          "imported_at": "2026-12-10T22:21:21.738671671+00:00",
+          "last_updated": "2026-12-10 22:21 UTC",
           "name": "KPOO - Lover's Lounge - 2026-12-09",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8f0a26e4100c490bc384003",
+              "name": "Please Don’t Stay (Once You Go Away)"
+            },
+            {
+              "artists": [
+                "Lonnie Liston Smith and the Cosmic Echoes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731bd0e9aae1d1c2b7f5666dc3",
+              "name": "Expansions"
+            },
+            {
+              "artists": [
+                "Jam Allstars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734db5796684f59c7f1b4d36c3",
+              "name": "Love Ballard"
+            },
+            {
+              "artists": [
+                "Gladys Knight & The Pips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b3bfae3894cb12e9e026e85",
+              "name": "The Way We Were / Try to Remember"
+            },
+            {
+              "artists": [
+                "Harold Melvin & The Blue Notes",
+                "Teddy Pendergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733deff5d6bfa4a307bc8eb36d",
+              "name": "I Miss You (feat. Teddy Pendergrass)"
+            },
+            {
+              "artists": [
+                "The Intruders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab43458414955175410beb5d",
+              "name": "I Wanna Know Your Name"
+            },
+            {
+              "artists": [
+                "The Delfonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f606a66ae319776c0dc86ce8",
+              "name": "Over and Over"
+            },
+            {
+              "artists": [
+                "Rufus Thomas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738cf0b27efc1217896299eda9",
+              "name": "Sixty Minute Man (Part 2)"
+            },
+            {
+              "artists": [
+                "Telefunk'n"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27329bd8138dd3d3f514d39366a",
+              "name": "Jingle bells - Cover Version"
+            },
+            {
+              "artists": [
+                "The San Francisco TKOs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733eba0f604f02bb480e85c04f",
+              "name": "Herm"
+            },
+            {
+              "artists": [
+                "Dyke & The Blazers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c88438b9798357bb093ae122",
+              "name": "Uhh Parts 1 & 2"
+            },
+            {
+              "artists": [
+                "Sonny Rollins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9b386d8e078976457da6e4b",
+              "name": "I've Found A New Baby - Alternate Take"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23475194/Lover-s-Lounge",
+          "station": "KPOO",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/5BsrKBXVuU4SnDPSLktn9Z"
         }
       },
       "needs_reconciliation": false
