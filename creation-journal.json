@@ -59343,7 +59343,7 @@
           "start_time": "2026-12-10T07:00:00-0800",
           "end_time": "2026-12-10T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "24I13Gi11T3BNs2RYHim7g",
         "desired_uris": [
@@ -59388,8 +59388,107 @@
           "19": "QZWFM2490983"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T09:00:00-0800",
+          "broadcast_start": "2026-12-10T07:00:00-0800",
+          "imported_at": "2026-12-10T22:15:44.637787929+00:00",
+          "last_updated": "2026-12-10 22:15 UTC",
           "name": "KALX - The Garden of Kalx - 2026-12-10",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Hiroshi Yoshimura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9d0d885187cf705bdf6ebe9",
+              "name": "Lullaby of Leaves"
+            },
+            {
+              "artists": [
+                "Cozmic Corridors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d3fa23a5cd75879579a0a6e",
+              "name": "The Summit"
+            },
+            {
+              "artists": [
+                "George Frideric Handel",
+                "Sir Neville Marriner",
+                "Trevor Connah",
+                "Thurston Dart",
+                "Andrew Davis",
+                "Academy of St. Martin in the Fields"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b5bf125c831cd73f3c74783",
+              "name": "Concerto grosso No. 8 in C Minor, Op. 6/8, HWV 326: I. Allemande. Andante"
+            },
+            {
+              "artists": [
+                "Madredeus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c884685daefb81a9a887aee",
+              "name": "Guitarra"
+            },
+            {
+              "artists": [
+                "ELEH"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd9b723f8fd388d3f274b8e7",
+              "name": "Tone Phase 2 for Guitars & 4 Oscillators"
+            },
+            {
+              "artists": [
+                "Tower Recordings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316463c8d8449157a81539034",
+              "name": "Winter Of Frozen Mornings"
+            },
+            {
+              "artists": [
+                "Bülent Ortaçgil"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e2894867258adc2a562384f",
+              "name": "Herşey sevgiyle başlar"
+            },
+            {
+              "artists": [
+                "Richard Thompson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4d507b75e9e2bd01ac1341a",
+              "name": "The Soul In Me"
+            },
+            {
+              "artists": [
+                "Ian McDonald",
+                "Michael Giles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c945baa442de97585c09a8df",
+              "name": "(d) BIRDMAN FLIES!"
+            },
+            {
+              "artists": [
+                "Gordan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273418cee85efd8df615b4029d1",
+              "name": "Koder"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ca2964542a0e053db7f45dc",
+              "name": "Mayahuel"
+            },
+            {
+              "artists": [
+                "Godley & Creme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c3cd0b09359422e48a210247",
+              "name": "Joey's Camel"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23476357/The-Garden-of-Kalx",
+          "station": "KALX",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/24I13Gi11T3BNs2RYHim7g"
         }
       },
       "needs_reconciliation": false
