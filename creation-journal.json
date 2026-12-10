@@ -58215,7 +58215,7 @@
           "start_time": "2026-12-09T15:00:00-0800",
           "end_time": "2026-12-09T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2uwCnwtxwfF4UC36pG1ESI",
         "desired_uris": [
@@ -58261,8 +58261,102 @@
           "19": "FR9W12625423"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T17:00:00-0800",
+          "broadcast_start": "2026-12-09T15:00:00-0800",
+          "imported_at": "2026-12-10T22:10:12.645178502+00:00",
+          "last_updated": "2026-12-10 22:10 UTC",
           "name": "KALX - FREEFORM - 2026-12-09 3:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "This Heat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9929a96acbd6791629f25cd",
+              "name": "Horizontal Hold"
+            },
+            {
+              "artists": [
+                "BLARF"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273730111dc0812d9379f1a835e",
+              "name": "What’s For Dinner"
+            },
+            {
+              "artists": [
+                "The Durutti Column"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306863efd26b96b3d1b7e43eb",
+              "name": "Vapour in a Matchbox"
+            },
+            {
+              "artists": [
+                "The Waitresses"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c879a7828a0e73d1b96ddd7a",
+              "name": "Bruiseology"
+            },
+            {
+              "artists": [
+                "The Cravats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6d350d49f0d687bcb9b7078",
+              "name": "In Your Eyes"
+            },
+            {
+              "artists": [
+                "Pierre Henry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1c77b628de552fbfd103de6",
+              "name": "Voile d'Orphée"
+            },
+            {
+              "artists": [
+                "Cardiacs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d836140b33be4f3fb48e47b",
+              "name": "As Cold As Can Be In An English Sea"
+            },
+            {
+              "artists": [
+                "Soft Palms"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273046641da8bb1f93c25ff193b",
+              "name": "Garbage In The Sand"
+            },
+            {
+              "artists": [
+                "The Blue Orchids"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae7a9a3a56393e9cc05741fd",
+              "name": "Agents of Change"
+            },
+            {
+              "artists": [
+                "Lee Hazlewood",
+                "Suzi Jane Hokon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1e19bea80a26c60cd15ef4d",
+              "name": "Sand"
+            },
+            {
+              "artists": [
+                "Einstürzende Neubauten"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fa275f9c1c16f4f621942ecc",
+              "name": "Sand"
+            },
+            {
+              "artists": [
+                "Crying Laughing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e2b1d75f557e45a125c1709",
+              "name": "Toppled Column"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23473016/FREEFORM",
+          "station": "KALX",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/2uwCnwtxwfF4UC36pG1ESI"
         }
       },
       "needs_reconciliation": false
