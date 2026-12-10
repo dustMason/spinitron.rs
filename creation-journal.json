@@ -115197,7 +115197,7 @@
           "start_time": "2026-12-09T17:30:00-0800",
           "end_time": "2026-12-09T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "45BG2B76QyyDJNRHO4HEd4",
         "desired_uris": [
@@ -115207,8 +115207,24 @@
           "1": "USFI88900320"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T18:00:00-0800",
+          "broadcast_start": "2026-12-09T17:30:00-0800",
+          "imported_at": "2026-12-10T22:19:14.644945155+00:00",
+          "last_updated": "2026-12-10 22:19 UTC",
           "name": "KPOO - KPOO Community News - 2026-12-09",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "McCoy Tyner Big Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325d04755a8da840860e3e81e",
+              "name": "Love Surrounds Us - Live at the Blue Note"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23473751/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/45BG2B76QyyDJNRHO4HEd4"
         }
       },
       "needs_reconciliation": false
