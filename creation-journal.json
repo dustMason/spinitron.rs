@@ -59503,7 +59503,7 @@
           "start_time": "2026-12-10T09:30:00-0800",
           "end_time": "2026-12-10T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "66PYP0S2e7ABwCoiNvYr0j",
         "desired_uris": [
@@ -59559,8 +59559,101 @@
           "24": "USA2Z2201513"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T12:00:00-0800",
+          "broadcast_start": "2026-12-10T09:30:00-0800",
+          "imported_at": "2026-12-10T22:16:26.563560841+00:00",
+          "last_updated": "2026-12-10 22:16 UTC",
           "name": "KALX - Sonic Sounds - 2026-12-10",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "T.O.S.H."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c75fc95acc93463dc7c7c3a",
+              "name": "Aero Space Age Inferno - Live, Winter Gardens, Morecambe, September 2022"
+            },
+            {
+              "artists": [
+                "Straight Up"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d678224bb310bd4754f7d8e",
+              "name": "Fire"
+            },
+            {
+              "artists": [
+                "Eloy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ed15d8cacd100a24ffde8ea",
+              "name": "Floating"
+            },
+            {
+              "artists": [
+                "Exploding Zones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f9c8f803df31ec43b9504e7",
+              "name": "Brighter Space"
+            },
+            {
+              "artists": [
+                "Odd Nosdam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df458c9976de62a96ccd01e6",
+              "name": "Deepsimple"
+            },
+            {
+              "artists": [
+                "10cc"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd4e414e73a35d56f0e0c08d",
+              "name": "Don't Hang Up"
+            },
+            {
+              "artists": [
+                "Godley & Creme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b6d4b48f6695990140c0cef",
+              "name": "Freeze Frame"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "In The Ranks Of Death Pt 1"
+            },
+            {
+              "artists": [
+                "Mavis Staples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735192e5522a338a79a0c0c319",
+              "name": "I Belong To The Band"
+            },
+            {
+              "artists": [
+                "Hot Lunch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1ca399f34f0c04d058c9d83",
+              "name": "Gimme Skelter"
+            },
+            {
+              "artists": [
+                "The Linda Lindas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310fb1010838a88051010df10",
+              "name": "Everybody Told Me"
+            },
+            {
+              "artists": [
+                "Todd Novak's Hamster Ranch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b7223446c89c47113684ff0",
+              "name": "Iron Man"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23477031/Sonic-Sounds",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/66PYP0S2e7ABwCoiNvYr0j"
         }
       },
       "needs_reconciliation": false
