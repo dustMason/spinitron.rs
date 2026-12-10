@@ -115716,7 +115716,7 @@
           "start_time": "2026-12-10T09:00:00-0800",
           "end_time": "2026-12-10T11:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4zBiY2EFPTEFQ5nxDX82d1",
         "desired_uris": [
@@ -115776,8 +115776,102 @@
           "26": "USEG40700630"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T11:00:00-0800",
+          "broadcast_start": "2026-12-10T09:00:00-0800",
+          "imported_at": "2026-12-10T22:22:03.543495253+00:00",
+          "last_updated": "2026-12-10 22:22 UTC",
           "name": "KPOO - JIVIN' AROUND - 2026-12-10",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Stylistics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273287e0c90e4a240209fb6c44b",
+              "name": "I'll Be Home For Christmas"
+            },
+            {
+              "artists": [
+                "Albert King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273599bb610f6243326e6176663",
+              "name": "Crosscut Saw"
+            },
+            {
+              "artists": [
+                "Little Johnny Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db6e9aa7d58b3a8301d4b0c4",
+              "name": "You'll Need Another Favor"
+            },
+            {
+              "artists": [
+                "Smokey Robinson & The Miracles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273306812cf94416003946cf055",
+              "name": "Deck The Halls / Bring A Torch, Jeannette, Isabella - Medley"
+            },
+            {
+              "artists": [
+                "Sam Cooke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27383cdb73c8a7b65ac87053394",
+              "name": "(Ain't That) Good News"
+            },
+            {
+              "artists": [
+                "Chairmen Of The Board",
+                "Tom Moulton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730da8496b9dcad501b092e3ca",
+              "name": "Give Me Just a Little More Time (Tom Moulton Remix)"
+            },
+            {
+              "artists": [
+                "Brook Benton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c90edd44f842bf78e6e0396",
+              "name": "This Time Of The Year - Single Version"
+            },
+            {
+              "artists": [
+                "Bobby \"Blue\" Bland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739199c3208b929f40b718c103",
+              "name": "Gotta Get To Know You - Single Version"
+            },
+            {
+              "artists": [
+                "Booker T. & the M.G.'s"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370b2c230e3f3775e6a79f111",
+              "name": "Soul Limbo"
+            },
+            {
+              "artists": [
+                "The Radiants"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d560ef0c3f2a02606a489a63",
+              "name": "Voice Your Choice"
+            },
+            {
+              "artists": [
+                "Carla Thomas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273368477f04ad70892efc35407",
+              "name": "Gee Whiz, It's Christmas"
+            },
+            {
+              "artists": [
+                "Jr. Walker & The All Stars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9c34d9a8a068fd6b97635d4",
+              "name": "Hip City - Part 2"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23476851/JIVIN-AROUND",
+          "station": "KPOO",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/4zBiY2EFPTEFQ5nxDX82d1"
         }
       },
       "needs_reconciliation": false
