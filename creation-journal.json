@@ -70220,7 +70220,7 @@
           "start_time": "2026-12-09T19:02:01-08:00",
           "end_time": "2026-12-09T22:00:28-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "74kTmMcOKJGIpPcR17ZU8d",
         "desired_uris": [
@@ -70256,8 +70256,101 @@
           "spotify:track:3Fc4vIIfCGcFprg3JXoYWi"
         ],
         "listing": {
+          "broadcast_end": "2026-12-09T22:00:28-08:00",
+          "broadcast_start": "2026-12-09T19:02:01-08:00",
+          "imported_at": "2026-12-10T22:07:23.136548360+00:00",
+          "last_updated": "2026-12-10 22:07 UTC",
           "name": "KEXP - Astral Plane - 2026-12-09",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Cream"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7d3ba2473d4452b83ba61c4",
+              "name": "Sunshine Of Your Love"
+            },
+            {
+              "artists": [
+                "The Mystery Lights"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273879446387aa24a6b3ab7c542",
+              "name": "Cerebral Crack"
+            },
+            {
+              "artists": [
+                "Shocking Blue"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314644d2d7cf2d09bf288ffee",
+              "name": "Love Buzz"
+            },
+            {
+              "artists": [
+                "Goat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a817acd8a008a5bf6fe3328",
+              "name": "Golden Dawn"
+            },
+            {
+              "artists": [
+                "Kikagaku Moyo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd632c6df018130724e2fc57",
+              "name": "Kodama"
+            },
+            {
+              "artists": [
+                "Kit Sebastian"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730229938c8b2c6eeed70c4e7c",
+              "name": "People Are Strange"
+            },
+            {
+              "artists": [
+                "The Doors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300d037dd3dfb578da4692088",
+              "name": "I Looked at You"
+            },
+            {
+              "artists": [
+                "The Gurus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273423c3b55a60a2066393f3a39",
+              "name": "Blue Snow Night"
+            },
+            {
+              "artists": [
+                "Peter, Paul and Mary"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a2f1d92226d90c8fb45b96e",
+              "name": "Light One Candle"
+            },
+            {
+              "artists": [
+                "Yo La Tengo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6949992090ef9dc13bbbb77",
+              "name": "Eight Candles"
+            },
+            {
+              "artists": [
+                "Sharon Jones & The Dap-Kings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fb7f7e288ebdac9df42df91",
+              "name": "8 Days (Of Hannukah)"
+            },
+            {
+              "artists": [
+                "Say She She"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273303f9cdd338a4418492ab999",
+              "name": "Purple Snowflakes"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68541/",
+          "station": "KEXP",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/74kTmMcOKJGIpPcR17ZU8d"
         }
       },
       "needs_reconciliation": false
