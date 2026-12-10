@@ -115543,6 +115543,73 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23475194": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23475194,
+          "title": "Lover's Lounge",
+          "url": "https://spinitron.com/KPOO/pl/23475194/Lover-s-Lounge",
+          "start_time": "2026-12-09T23:00:00-0800",
+          "end_time": "2026-12-10T02:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3bJhVduzDlXCrWYNfZSMGO",
+          "spotify:track:2fUc2hItkc4OJjFRYhoDDw",
+          "spotify:track:1cJcZgJAHkmb4JnpxiIDQi",
+          "spotify:track:0bjLBTsge0KYD47MpydSIC",
+          "spotify:track:2b94ACAjoEyv7NpIJtcih8",
+          "spotify:track:3sAJJewqiwGKo9du51dSWk",
+          "spotify:track:5AXQomuNhUW0iLVkzvyVJ5",
+          "spotify:track:3kVNbQxmxYrFS61GuXmaCm",
+          "spotify:track:1k4jZ7ExX2q6wDf3l1guWL",
+          "spotify:track:6JiiU5DAn1IPPvM7ojeeRW",
+          "spotify:track:416aqb7C2LzjBCkwxvFlp9",
+          "spotify:track:0PTa6t4nXOwufGd0XyPwjn",
+          "spotify:track:4l1Z9L2l0bBSHFxYtReBUk",
+          "spotify:track:1JIBPjrrq6dXQblwbbKDMV",
+          "spotify:track:3Xprr5brSHhNPyFP3Mtyct",
+          "spotify:track:6RzlnAcDVxIxVa5tMLf2lJ",
+          "spotify:track:3GWn4H5mye7gBkfjKFVINO",
+          "spotify:track:6zvRtiO5RHFVHjhOcfdJMM",
+          "spotify:track:3X5lCDg1oKPipImjHBvhE2",
+          "spotify:track:3y8i3WqE21HZvXfUSZ42zM",
+          "spotify:track:1MRzWYjol5UCEYFt9a2jjh",
+          "spotify:track:3EQcLjwS37RkTeWj3OXyx8"
+        ],
+        "source_isrcs": {
+          "1": "USMO17300038",
+          "2": "USBB10500024",
+          "3": "US7071300086",
+          "4": "USBR17600023",
+          "5": "USSM10025951",
+          "6": "USSM10202943",
+          "7": "GBACC2054308",
+          "8": "USFI87000457",
+          "9": "ITDD81918894",
+          "10": "GBBHN0700099",
+          "11": "QMFMK1324002",
+          "12": "USFI88600042",
+          "13": "USFI85500041",
+          "14": "USFI85700032",
+          "15": "USFI85600057",
+          "16": "USFI85500363",
+          "17": "GBHS41204658",
+          "18": "CA6SG1200045",
+          "19": "USFI87800269",
+          "20": "ADA010901427",
+          "21": "US4B90757401",
+          "22": "USGR10400832"
+        },
+        "listing": {
+          "name": "KPOO - Lover's Lounge - 2026-12-09",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
