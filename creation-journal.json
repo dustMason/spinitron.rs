@@ -58935,7 +58935,7 @@
           "start_time": "2026-12-10T00:00:00-0800",
           "end_time": "2026-12-10T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5iQIVY3OIBzceHMWID8QPA",
         "desired_uris": [
@@ -59006,8 +59006,107 @@
           "32": "QMB622516107"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T03:00:00-0800",
+          "broadcast_start": "2026-12-10T00:00:00-0800",
+          "imported_at": "2026-12-10T22:14:21.580896090+00:00",
+          "last_updated": "2026-12-10 22:14 UTC",
           "name": "KALX - Swirls Of Whimsy - 2026-12-10",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "BASIC",
+                "Chris Forsyth",
+                "Douglas McCombs",
+                "Mikel Patrick Avery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737dc13f6495f644e3ae9c3046",
+              "name": "Union Pool Melody"
+            },
+            {
+              "artists": [
+                "Bill Laswell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273426ffbf974ec2fba0ef1801a",
+              "name": "Dread Iternal"
+            },
+            {
+              "artists": [
+                "Miguel Atwood-Ferguson",
+                "Justin Brown",
+                "Devin Daniels",
+                "Javier Santiago"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d8d546ecd0987364cb15bfc",
+              "name": "A Love Supreme, Pt. II – Resolution (feat. Justin Brown, Devin Daniels, Javier Santiago)"
+            },
+            {
+              "artists": [
+                "Otis Rush"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab1295f88a4a9caba709f38d",
+              "name": "You're Breaking My Heart"
+            },
+            {
+              "artists": [
+                "Death Valley Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5657edda8c045744c3fc446",
+              "name": "Sing For Yourself"
+            },
+            {
+              "artists": [
+                "Hound Dog Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273940bc0d46aaa77d87c6dd351",
+              "name": "Phillips Goes Bananas"
+            },
+            {
+              "artists": [
+                "Lou Reed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373cee47f116f0eef3c541891",
+              "name": "Intro / Sweet Jane - Live [1973 Version]"
+            },
+            {
+              "artists": [
+                "Sounds Synonymous"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c49ddb7a7c37d475908e12ea",
+              "name": "Babylon"
+            },
+            {
+              "artists": [
+                "Blue Cheer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fce3ee9645706d64e194c3d",
+              "name": "Feathers From Your Tree"
+            },
+            {
+              "artists": [
+                "Dinosaur Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a17e39798523ee1aaed20d9",
+              "name": "Several Got Away"
+            },
+            {
+              "artists": [
+                "Belly of the Heart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739eb7e4aed1959c72bbf3896c",
+              "name": "Piccadilly"
+            },
+            {
+              "artists": [
+                "The Skatalites"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736644c7e6112c7503894b840d",
+              "name": "Kimble Dub"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23475083/Swirls-Of-Whimsy",
+          "station": "KALX",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/5iQIVY3OIBzceHMWID8QPA"
         }
       },
       "needs_reconciliation": false
