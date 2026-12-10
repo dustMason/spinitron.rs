@@ -115050,7 +115050,7 @@
           "start_time": "2026-12-09T15:00:00-0800",
           "end_time": "2026-12-09T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4Tih3VOTA54QdbSmXYcIwf",
         "desired_uris": [
@@ -115084,8 +115084,105 @@
           "13": "GBHWT0500072"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T17:30:00-0800",
+          "broadcast_start": "2026-12-09T15:00:00-0800",
+          "imported_at": "2026-12-10T22:18:33.141218146+00:00",
+          "last_updated": "2026-12-10 22:18 UTC",
           "name": "KPOO - Wake The Town - 2026-12-09",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Tommy McCook",
+                "The Supersonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e491f841d80129f329319e5a",
+              "name": "Saboo"
+            },
+            {
+              "artists": [
+                "The Diamonds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4390c65a94260513b82d95d",
+              "name": "Look Away"
+            },
+            {
+              "artists": [
+                "Glen Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737db145707545fc59a173c02c",
+              "name": "Collie and Wine"
+            },
+            {
+              "artists": [
+                "The Tennors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273763e3e05d748f5c5259494a1",
+              "name": "Festival Knocks"
+            },
+            {
+              "artists": [
+                "The Bunny Lee All Stars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca257d8c76da28b8c0d08866",
+              "name": "Boss Walk"
+            },
+            {
+              "artists": [
+                "Theophilus Beckford"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382fab3f3b3d0caf7a4932b65",
+              "name": "Walking Down King Street"
+            },
+            {
+              "artists": [
+                "Folkes Brothers",
+                "Count Ossie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ffd6468f9531a18eee08ff43",
+              "name": "Oh Me Ras"
+            },
+            {
+              "artists": [
+                "Lennie Hibbert",
+                "Lyn Taitt",
+                "Count Ossie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7aa7e1eb6f55d863829c55b",
+              "name": "Pure Soul (The Loop)"
+            },
+            {
+              "artists": [
+                "Barry Biggs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef9b5a2b29d85d1a6c95f4bd",
+              "name": "You're Welcome"
+            },
+            {
+              "artists": [
+                "Rachid Taha"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273671f4fb522764279f84987d4",
+              "name": "Ya Rayah"
+            },
+            {
+              "artists": [
+                "Ansel Collins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305237edb67ea0dd73d079997",
+              "name": "Stalag 17"
+            },
+            {
+              "artists": [
+                "Roots"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382e22b1c8c87d1fefca55b91",
+              "name": "Evil That You Do"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23473056/Wake-The-Town",
+          "station": "KPOO",
+          "track_count": 13,
+          "url": "https://open.spotify.com/playlist/4Tih3VOTA54QdbSmXYcIwf"
         }
       },
       "needs_reconciliation": false
