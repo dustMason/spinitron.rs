@@ -58559,7 +58559,7 @@
           "start_time": "2026-12-09T20:00:00-0800",
           "end_time": "2026-12-09T21:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6Vm6tT2c1c3HaShCWWxw64",
         "desired_uris": [
@@ -58609,8 +58609,106 @@
           "21": "GBTZZ2500001"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T21:30:00-0800",
+          "broadcast_start": "2026-12-09T20:00:00-0800",
+          "imported_at": "2026-12-10T22:12:16.216508482+00:00",
+          "last_updated": "2026-12-10 22:12 UTC",
           "name": "KALX - Wide Awake - 2026-12-09",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Black Sabbath"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273012d727b175d4a91c792fb4c",
+              "name": "Snowblind"
+            },
+            {
+              "artists": [
+                "Part Time"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378430c5f2383c25ffe3dccc6",
+              "name": "The Celestial Horizon"
+            },
+            {
+              "artists": [
+                "Zoé"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eada1495a082da8a6c3e516",
+              "name": "Hielo"
+            },
+            {
+              "artists": [
+                "Gordan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273418cee85efd8df615b4029d1",
+              "name": "Two Sisters"
+            },
+            {
+              "artists": [
+                "The Sundays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735daa7512284b0d5ba09beec1",
+              "name": "Goodbye"
+            },
+            {
+              "artists": [
+                "Suver"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dcf0e636463c27dd3e3c7a71",
+              "name": "Luckygirl"
+            },
+            {
+              "artists": [
+                "María Wolff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730324b0179312d9837845626e",
+              "name": "Decírtelo"
+            },
+            {
+              "artists": [
+                "Massage"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d5bdbcdb2b81b183f021a57",
+              "name": "Daffy Duck"
+            },
+            {
+              "artists": [
+                "The Budos Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e015862deaaaa0d47eee1f5f",
+              "name": "The Enchanter"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "In The Ranks Of Death Pt 2"
+            },
+            {
+              "artists": [
+                "Flock",
+                "Bex Burch",
+                "Sarathy Korwar",
+                "Danalogue",
+                "Al MacSween",
+                "Tamar Osborn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6edfc24ac863af7908630c6",
+              "name": "Prepare To Let Go"
+            },
+            {
+              "artists": [
+                "ESG"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273900d98c2bea47af4fbea32fa",
+              "name": "U.F.O"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23474241/Wide-Awake",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/6Vm6tT2c1c3HaShCWWxw64"
         }
       },
       "needs_reconciliation": false
