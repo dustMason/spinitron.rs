@@ -115358,7 +115358,7 @@
           "start_time": "2026-12-09T20:00:00-0800",
           "end_time": "2026-12-10T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4sg21OqrOQXaOlQRQ4CB4o",
         "desired_uris": [
@@ -115445,8 +115445,101 @@
           "39": "TWCT51702056"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T00:00:00-0800",
+          "broadcast_start": "2026-12-09T20:00:00-0800",
+          "imported_at": "2026-12-10T22:20:39.731276488+00:00",
+          "last_updated": "2026-12-10 22:20 UTC",
           "name": "KPOO - LBD - 2026-12-09",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Tierra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d24c37a0127ac9541e86d720",
+              "name": "Together"
+            },
+            {
+              "artists": [
+                "Stephanie Mills"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc475c9f0228c6756b20e219",
+              "name": "Never Knew Love Like This Before"
+            },
+            {
+              "artists": [
+                "Al B. Sure!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273937f3465de9e71cf29930ea0",
+              "name": "Nite and Day - Remastered"
+            },
+            {
+              "artists": [
+                "Barry White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737744cc54ccb28b0b171256f1",
+              "name": "Practice What You Preach"
+            },
+            {
+              "artists": [
+                "Tavares"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c129b7e46bb0d8b054dae51f",
+              "name": "More Than A Woman"
+            },
+            {
+              "artists": [
+                "Average White Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6e1d3d1d4fb896d897ac660",
+              "name": "If I Ever Lose This Heaven - Single Edit"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733443b2f12a45d9a05b0d7c33",
+              "name": "Bridge over Troubled Water"
+            },
+            {
+              "artists": [
+                "The Whispers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273978b0ace2dff9f328c3c391e",
+              "name": "Seems Like I Gotta Do Wrong"
+            },
+            {
+              "artists": [
+                "Diana Ross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf133ccbeb44c7af729056e4",
+              "name": "Touch Me In The Morning"
+            },
+            {
+              "artists": [
+                "The Natural Four"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6dfdb2184938b9bc5e1eb97",
+              "name": "Can This Be Real?"
+            },
+            {
+              "artists": [
+                "Earth, Wind & Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e716266190c38e929f209cf",
+              "name": "Reasons"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f179dbefb5442f76e58e9a8",
+              "name": "Memories"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23474256/LBD",
+          "station": "KPOO",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/4sg21OqrOQXaOlQRQ4CB4o"
         }
       },
       "needs_reconciliation": false
