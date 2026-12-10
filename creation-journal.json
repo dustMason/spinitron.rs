@@ -70365,7 +70365,7 @@
           "start_time": "2026-12-09T22:00:28-08:00",
           "end_time": "2026-12-10T00:59:29-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2Y4YI8N1eAs6Fo3wxswUbn",
         "desired_uris": [
@@ -70415,8 +70415,106 @@
           "spotify:track:66VZ3VlzCsJv2NZbaDlAeG"
         ],
         "listing": {
+          "broadcast_end": "2026-12-10T00:59:29-08:00",
+          "broadcast_start": "2026-12-09T22:00:28-08:00",
+          "imported_at": "2026-12-10T22:08:06.452371515+00:00",
+          "last_updated": "2026-12-10 22:08 UTC",
           "name": "KEXP - Variety Mix - 2026-12-09 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Misha Panfilov"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f199454cd06c848433cc575",
+              "name": "When I See You (It Feels Wonderful)"
+            },
+            {
+              "artists": [
+                "Marco Benevento"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f4a70717c8795494e03b0eb",
+              "name": "Big Top"
+            },
+            {
+              "artists": [
+                "Terror/Cactus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a728eb9d5cfaf14e2a9537dc",
+              "name": "Sabotaje Tropical"
+            },
+            {
+              "artists": [
+                "LEENALCHI"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f504072c7b9423f4a0df2910",
+              "name": "Crying Softshell Turtle"
+            },
+            {
+              "artists": [
+                "Gorillaz",
+                "Bizarrap",
+                "Kara Jackson",
+                "Anoushka Shankar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349da544872f21e12c42841ab",
+              "name": "Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar)"
+            },
+            {
+              "artists": [
+                "Mexican Institute Of Sound",
+                "Meridian Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370ddaea002796dfe4d92e53a",
+              "name": "El campeón (Bienes funerarios)"
+            },
+            {
+              "artists": [
+                "Parlor Greens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb5f82236247a1264cf18132",
+              "name": "Eat Your Greens"
+            },
+            {
+              "artists": [
+                "Ibibio Sound Machine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738377ac5fbafebad9549413c8",
+              "name": "Love"
+            },
+            {
+              "artists": [
+                "Dur-Dur Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff272e1b240fd19b40375048",
+              "name": "Liibaanta (Victory)"
+            },
+            {
+              "artists": [
+                "Brian Noyes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da117416d1bdcc21679cb123",
+              "name": "The Ringing World"
+            },
+            {
+              "artists": [
+                "The Jayhawks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273169f6faf401f831dcc80f579",
+              "name": "It'll Be All Right Tonight"
+            },
+            {
+              "artists": [
+                "Margo Price",
+                "Billy Swan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b55af9d0c3ac049860a31f9",
+              "name": "Long Haired Country Girl [Feat. Billy Swan]"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68542/",
+          "station": "KEXP",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/2Y4YI8N1eAs6Fo3wxswUbn"
         }
       },
       "needs_reconciliation": false
