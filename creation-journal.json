@@ -115228,6 +115228,47 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23473941": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23473941,
+          "title": "Voices of the Native Nations",
+          "url": "https://spinitron.com/KPOO/pl/23473941/Voices-of-the-Native-Nations",
+          "start_time": "2026-12-09T18:00:00-0800",
+          "end_time": "2026-12-09T20:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:4an1G74kjGjcwRvVqg05OG",
+          "spotify:track:48c00Rc4Krzv9Hoa8LSvvy",
+          "spotify:track:2r2ZncTiNqX2CV0zGHQ2j6",
+          "spotify:track:5F5r9nZQhAG1ImM6G6myHT",
+          "spotify:track:4Mt4ZKWk8SAK1JfN6PR3tL",
+          "spotify:track:064FpHkOsPOOaE8Fao176n",
+          "spotify:track:2JNVqA7yzbgEegtjMd6pUs",
+          "spotify:track:1Ifb6Ii6s4uaeTWeTLrmwM",
+          "spotify:track:6Vr09Tb9SbODia4ytTMQHv"
+        ],
+        "source_isrcs": {
+          "1": "US8641250606",
+          "2": "US8641652906",
+          "3": "GBAAA9400370",
+          "4": "US8641471001",
+          "5": "USAKS0800008",
+          "6": "USX9P1015701",
+          "7": "USCGH1734468",
+          "8": "USL4R2055471",
+          "9": "DEAM81600192"
+        },
+        "listing": {
+          "name": "KPOO - Voices of the Native Nations - 2026-12-09",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
