@@ -58032,7 +58032,7 @@
           "start_time": "2026-12-09T12:00:00-0800",
           "end_time": "2026-12-09T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3uaiHJqtxjBCsh20cGjp3k",
         "desired_uris": [
@@ -58105,8 +58105,102 @@
           "33": "USMRG0730807"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T15:00:00-0800",
+          "broadcast_start": "2026-12-09T12:00:00-0800",
+          "imported_at": "2026-12-10T22:09:30.580629289+00:00",
+          "last_updated": "2026-12-10 22:09 UTC",
           "name": "KALX - Maiden Voyage - 2026-12-09",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Pinky & Killers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e3df7bc3135181e94e3edda",
+              "name": "Otemoyan"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "In The Ranks Of Death Pt 2"
+            },
+            {
+              "artists": [
+                "Average White Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6f94db57a638e1d2ff31186",
+              "name": "Stop the Rain"
+            },
+            {
+              "artists": [
+                "Suver"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dcf0e636463c27dd3e3c7a71",
+              "name": "Rain"
+            },
+            {
+              "artists": [
+                "Jeremiah Chiu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737984144a32435fbe23eac1d7",
+              "name": "Seawater Swell"
+            },
+            {
+              "artists": [
+                "Nala Sinephro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399e60c06162fd5cb1ff6d0b8",
+              "name": "Space 2"
+            },
+            {
+              "artists": [
+                "Fumi Tomita"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342b7da5904cb82b6a4135c35",
+              "name": "Amabiko"
+            },
+            {
+              "artists": [
+                "Moriah Plaza"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a1a516c7ddb5d73ac40ad63",
+              "name": "Samba Moosh"
+            },
+            {
+              "artists": [
+                "Max F"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730fbc923211528fe3487e72d8",
+              "name": "Earth Effects"
+            },
+            {
+              "artists": [
+                "Booker Stardrum",
+                "Evan Shornstein"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef3ea0a03969406dc5e0ca0f",
+              "name": "PART ONE"
+            },
+            {
+              "artists": [
+                "Mildlife"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337d240e0ca64a74ab3ad1284",
+              "name": "Memory Palace"
+            },
+            {
+              "artists": [
+                "John Carroll Kirby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee90e6345debfc10cf3432be",
+              "name": "Swallow Tail"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23472248/Maiden-Voyage",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/3uaiHJqtxjBCsh20cGjp3k"
         }
       },
       "needs_reconciliation": false
