@@ -115039,6 +115039,55 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23473056": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23473056,
+          "title": "Wake The Town",
+          "url": "https://spinitron.com/KPOO/pl/23473056/Wake-The-Town",
+          "start_time": "2026-12-09T15:00:00-0800",
+          "end_time": "2026-12-09T17:30:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:4kMNxMqwIudFJycQwTmKQZ",
+          "spotify:track:6JF6SRQ9llEGKdDUm4uO3k",
+          "spotify:track:514BmyQsPoF8ybN1kqLSw6",
+          "spotify:track:1SSzuuD55dRZkKdsOoTu0Y",
+          "spotify:track:7knjicNs2Vaysy1NxUoLqr",
+          "spotify:track:34Uf2KeJS67KCzvrT3gorS",
+          "spotify:track:0FuFE1sdAp716tN19pxdP1",
+          "spotify:track:4TyPdHJjkfz4XtepI6BWlz",
+          "spotify:track:5AqUiVF7Xv8TFG4MzWFYym",
+          "spotify:track:57vLKSsU2gUirCUpUttlX2",
+          "spotify:track:7CIl4SPgTqqm41gX8tvuf2",
+          "spotify:track:2jsOEFmePuFbynWfmjxoXl",
+          "spotify:track:7k7syXYFuHNfY06Z2rftoh"
+        ],
+        "source_isrcs": {
+          "1": "GB5KW1900299",
+          "2": "TCJPP2195661",
+          "3": "GBAJE7000632",
+          "4": "GBAJE6900957",
+          "5": "GBVVQ1900785",
+          "6": "US2391312706",
+          "7": "FR59R1797265",
+          "8": "GBAJE0506069",
+          "9": "GBKYA2403133",
+          "10": "FRZ019203450",
+          "11": "JPR221300441",
+          "12": "USA2P2611774",
+          "13": "GBHWT0500072"
+        },
+        "listing": {
+          "name": "KPOO - Wake The Town - 2026-12-09",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
