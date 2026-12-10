@@ -58774,7 +58774,7 @@
           "start_time": "2026-12-09T22:00:00-0800",
           "end_time": "2026-12-10T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "36liSQQTYM3RcfMetghfTy",
         "desired_uris": [
@@ -58824,8 +58824,103 @@
           "22": "USSM10109107"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T00:00:00-0800",
+          "broadcast_start": "2026-12-09T22:00:00-0800",
+          "imported_at": "2026-12-10T22:13:40.175846872+00:00",
+          "last_updated": "2026-12-10 22:13 UTC",
           "name": "KALX - FREEFORM - 2026-12-09 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Tony! Toni! Toné!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319d70a0d9bd346ae0f837c3d",
+              "name": "Thinking Of You"
+            },
+            {
+              "artists": [
+                "D'Angelo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c9a371de28fc8b2093906d7",
+              "name": "When We Get By"
+            },
+            {
+              "artists": [
+                "Ezra Collective",
+                "Leona Lewis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d02e8be17bfe4eb4afb2141",
+              "name": "All I Need (feat. Leona Lewis)"
+            },
+            {
+              "artists": [
+                "Clarence Hines Jazz Orchestra",
+                "Joshua Bowlus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8a63ee472c96412e4f54f00",
+              "name": "Evening Song"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342466b8003e6be67d839762a",
+              "name": "One Up, One Down - Take 1"
+            },
+            {
+              "artists": [
+                "Group Doueh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389d42e19c2273e24dd061637",
+              "name": "Badbada"
+            },
+            {
+              "artists": [
+                "L'Rain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ea5a26ce4370090fc6698f4",
+              "name": "glass ceiling"
+            },
+            {
+              "artists": [
+                "Faust"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c42b9259f85c569fedc11dc1",
+              "name": "Lauft...Heisst Das Es Lauft Oder Es Kommt Bald..Lauft - 2006 Digital Remaster"
+            },
+            {
+              "artists": [
+                "Chemical Sun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730823025d8b0b86a9a8b9f9b1",
+              "name": "You"
+            },
+            {
+              "artists": [
+                "Rancid"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273280b2395c5e5f6ff8dfda418",
+              "name": "It's Quite Alright"
+            },
+            {
+              "artists": [
+                "DNA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e08f03110a92c7a0d1116840",
+              "name": "Brand New"
+            },
+            {
+              "artists": [
+                "David Bowie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346926e777bd6665f03128d29",
+              "name": "The Width of a Circle - 2015 Remaster"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23474768/FREEFORM",
+          "station": "KALX",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/36liSQQTYM3RcfMetghfTy"
         }
       },
       "needs_reconciliation": false
