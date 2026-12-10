@@ -115239,7 +115239,7 @@
           "start_time": "2026-12-09T18:00:00-0800",
           "end_time": "2026-12-09T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0g19XJWp7Sw18HCySCYBL7",
         "desired_uris": [
@@ -115265,8 +115265,85 @@
           "9": "DEAM81600192"
         },
         "listing": {
+          "broadcast_end": "2026-12-09T20:00:00-0800",
+          "broadcast_start": "2026-12-09T18:00:00-0800",
+          "imported_at": "2026-12-10T22:19:56.715271981+00:00",
+          "last_updated": "2026-12-10 22:19 UTC",
           "name": "KPOO - Voices of the Native Nations - 2026-12-09",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Fawn Wood",
+                "Dallas Waskahat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273826de46791c3c5345b178d5d",
+              "name": "Grandfather Rock"
+            },
+            {
+              "artists": [
+                "Louie Gonnie",
+                "Dewey Gonnie",
+                "Logan Yazzie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f123b78dde003133f9515e6",
+              "name": "A New Dawn"
+            },
+            {
+              "artists": [
+                "Sacred Spirit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739556b3134bd8ceeb6d5ce931",
+              "name": "Tor-Cheney-Nahana (Winter Ceremony)"
+            },
+            {
+              "artists": [
+                "R. Carlos Nakai"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c678c463d86d22c0894c650",
+              "name": "Song for the Morning Star"
+            },
+            {
+              "artists": [
+                "Joanne Shenandoah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273980e62622187705083f4222b",
+              "name": "Peace and Power"
+            },
+            {
+              "artists": [
+                "John Trudell",
+                "Bad Dog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273113559a8ee1b49138c8a8d5b",
+              "name": "These Memories"
+            },
+            {
+              "artists": [
+                "Joanne Shenandoah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8591d3513765b924aca0079",
+              "name": "Heartbeat"
+            },
+            {
+              "artists": [
+                "Brulé",
+                "Robby Bee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e21a73a074bff50d7ee8d907",
+              "name": "And Justice for All"
+            },
+            {
+              "artists": [
+                "Jim Pepper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d6b0e4ba635099f122e609b",
+              "name": "Rainbeaux"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23473941/Voices-of-the-Native-Nations",
+          "station": "KPOO",
+          "track_count": 9,
+          "url": "https://open.spotify.com/playlist/0g19XJWp7Sw18HCySCYBL7"
         }
       },
       "needs_reconciliation": false
