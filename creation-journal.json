@@ -58361,6 +58361,45 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23473655": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23473655,
+          "title": "Radio Dunya",
+          "url": "https://spinitron.com/KALX/pl/23473655/Radio-Dunya",
+          "start_time": "2026-12-09T17:00:00-0800",
+          "end_time": "2026-12-09T18:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5kGB0zojJoFhPMfrDpnb1T",
+          "spotify:track:70Ij8kkxDbEDTJqW24rjh3",
+          "spotify:track:2159HUdBbvgPYP7rmYrOWq",
+          "spotify:track:7AHHaWTRxM15gjN7c5PxNL",
+          "spotify:track:4BPIETJjROnN2NrOSnAmgR",
+          "spotify:track:1eMWON67Z4gj5v8sBrFwc8",
+          "spotify:track:46gWignjz8bwaTd9D57E5s",
+          "spotify:track:1avqYgoWfbRcTIqdc5bAi2"
+        ],
+        "source_isrcs": {
+          "1": "USFI86300588",
+          "2": "QZ28A1800050",
+          "3": "USA2Z2101337",
+          "4": "USX9P0651157",
+          "5": "USWD12099951",
+          "6": "QZLD62000027",
+          "7": "USR5M1300410",
+          "8": "QZHN92446846"
+        },
+        "listing": {
+          "name": "KALX - Radio Dunya - 2026-12-09",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
