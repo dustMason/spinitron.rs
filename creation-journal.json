@@ -118325,7 +118325,7 @@
           "start_time": "2026-12-10T17:30:00-0800",
           "end_time": "2026-12-10T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2X0DViEgrqcfRNWlF3znT2",
         "desired_uris": [
@@ -118337,8 +118337,33 @@
           "2": "USEE10184079"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T18:00:00-0800",
+          "broadcast_start": "2026-12-10T17:30:00-0800",
+          "imported_at": "2026-12-11T23:09:48.506143371+00:00",
+          "last_updated": "2026-12-11 23:09 UTC",
           "name": "KPOO - KPOO Community News - 2026-12-10",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Rubén Blades",
+                "Seis del Solar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273942ef34c6da8e27761fd6abd",
+              "name": "El Padre Antonio Y El Monaguillo Andrés"
+            },
+            {
+              "artists": [
+                "Rubén Blades",
+                "Seis del Solar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273942ef34c6da8e27761fd6abd",
+              "name": "Buscando América"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23478988/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/2X0DViEgrqcfRNWlF3znT2"
         }
       },
       "needs_reconciliation": false
