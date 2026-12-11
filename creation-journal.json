@@ -75362,7 +75362,7 @@
           "start_time": "2026-12-10T21:59:55-08:00",
           "end_time": "2026-12-11T01:00:59-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "67AI62HfXvxy0mBxO3xzNV",
         "desired_uris": [
@@ -75406,8 +75406,110 @@
           "spotify:track:2Hp9hDxBXdyklyfJ5tdmV6"
         ],
         "listing": {
+          "broadcast_end": "2026-12-11T01:00:59-08:00",
+          "broadcast_start": "2026-12-10T21:59:55-08:00",
+          "imported_at": "2026-12-11T23:17:37.681181604+00:00",
+          "last_updated": "2026-12-11 23:17 UTC",
           "name": "KEXP - Variety Mix - 2026-12-10 9:59pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Leon Bridges",
+                "Lydia Kitto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb0c51f02a25bef0a34f3dd1",
+              "name": "All Day, All Night (feat. Lydia Kitto)"
+            },
+            {
+              "artists": [
+                "D'Angelo",
+                "Slingbaum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c8562730dec22de98fd2478",
+              "name": "Kamikazi"
+            },
+            {
+              "artists": [
+                "Junior Mesa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de7f63aa10d8a915a55a5d8c",
+              "name": "good time"
+            },
+            {
+              "artists": [
+                "Sa-ra Creative Partners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349b960559e2739c959b70d3f",
+              "name": "Sweeter"
+            },
+            {
+              "artists": [
+                "Sade",
+                "The Neptunes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc221d8a9119a2d1ab41c8b1",
+              "name": "By Your Side (Neptunes Remix) - Remastered"
+            },
+            {
+              "artists": [
+                "Queen Omega",
+                "Tamal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301b48de863e6ea0a2ee4c14d",
+              "name": "Bite The Dust"
+            },
+            {
+              "artists": [
+                "Lila Iké",
+                "Zion I Kings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dee8c819a04f07b91c79dcaa",
+              "name": "Love in a Lovely Way - Zion I Kings Version"
+            },
+            {
+              "artists": [
+                "sunandmoon",
+                "Ogi",
+                "Anoop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370448d3a416fb394dde1faed",
+              "name": "Circles"
+            },
+            {
+              "artists": [
+                "Señor Coconut"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736694ed38f23587614ae92e94",
+              "name": "Trans Europe Express"
+            },
+            {
+              "artists": [
+                "The Juju Orchestra",
+                "Carolyn Leonhart",
+                "Terry Callier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27329aa77f80771d2f51f657f64",
+              "name": "What Is Hip? feat. Carolyn Leonhart & Terry Callier"
+            },
+            {
+              "artists": [
+                "Chicha Libre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0481e6144b9b94936901dda",
+              "name": "La Danza de los Simpsons"
+            },
+            {
+              "artists": [
+                "Dani Offline"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad3900bd67071775f2b26dfc",
+              "name": "Angel"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68550/",
+          "station": "KEXP",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/67AI62HfXvxy0mBxO3xzNV"
         }
       },
       "needs_reconciliation": false
