@@ -74307,7 +74307,7 @@
           "start_time": "2026-12-10T00:59:29-08:00",
           "end_time": "2026-12-10T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "325jkqWkgSN74mgk2ax8HE",
         "desired_uris": [
@@ -74358,8 +74358,109 @@
           "spotify:track:2brz3tNA6yaw9tmBfGnU9b"
         ],
         "listing": {
+          "broadcast_end": "2026-12-10T05:00:00-08:00",
+          "broadcast_start": "2026-12-10T00:59:29-08:00",
+          "imported_at": "2026-12-11T23:12:49.572426997+00:00",
+          "last_updated": "2026-12-11 23:12 UTC",
           "name": "KEXP - Variety Mix - 2026-12-10",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "D'Angelo",
+                "Slingbaum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c8562730dec22de98fd2478",
+              "name": "Kamikazi"
+            },
+            {
+              "artists": [
+                "The Bar-Kays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306189ee4b8ca9b0b23723862",
+              "name": "Holy Ghost"
+            },
+            {
+              "artists": [
+                "Eddie Kendricks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300e7b4b7bdbffe1dee2bde75",
+              "name": "Girl You Need A Change Of Mind"
+            },
+            {
+              "artists": [
+                "Moses Boyd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccf84ad106cda6ea1bc2f3cc",
+              "name": "Guess I'll be Alright"
+            },
+            {
+              "artists": [
+                "Ezra Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d02e8be17bfe4eb4afb2141",
+              "name": "Don't Worry"
+            },
+            {
+              "artists": [
+                "Kareem Ali"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f162da7469a5f771b91fb14",
+              "name": "Keep On Keeping On"
+            },
+            {
+              "artists": [
+                "Jazzy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733417fc70ee4b8d7c370cbb73",
+              "name": "Fantasy"
+            },
+            {
+              "artists": [
+                "Rochelle Jordan",
+                "Louie Vega",
+                "Josh Milan",
+                "2SoulFusion"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273abe2fa76cd97ef8d48fd2551",
+              "name": "The Boy - Louie Vega, Josh Milan, 2SoulFusion Dub Remix"
+            },
+            {
+              "artists": [
+                "Mariah Carey",
+                "David Morales"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ef103186ca4e846670eb4d3",
+              "name": "Always Be My Baby - Always Club Mix"
+            },
+            {
+              "artists": [
+                "River Ocean",
+                "Louie Vega",
+                "LA INDIA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d4963f2e74fbbd38556706f",
+              "name": "Love & Happiness (Yemaya Y Ochùn) (feat. India) - Tito & India"
+            },
+            {
+              "artists": [
+                "Lucha Luna",
+                "Maga Bo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d911f853a763a3a3ca56bc3",
+              "name": "Ritmo Eterno - Maga Bo Remix"
+            },
+            {
+              "artists": [
+                "Lumidee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27380621fa8d5a85d3e94869671",
+              "name": "Never Leave You (Uh Oooh, Uh Oooh)"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68543/",
+          "station": "KEXP",
+          "track_count": 45,
+          "url": "https://open.spotify.com/playlist/325jkqWkgSN74mgk2ax8HE"
         }
       },
       "needs_reconciliation": false
