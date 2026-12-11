@@ -42606,7 +42606,7 @@
           "start_time": "2026-12-11T00:00:00-0800",
           "end_time": "2026-12-11T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3f0uMeE5h1kQ87nUAQDA19",
         "desired_uris": [
@@ -42689,8 +42689,104 @@
           "38": "GBAAA0500098"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T02:00:00-0800",
+          "broadcast_start": "2026-12-11T00:00:00-0800",
+          "imported_at": "2026-12-11T23:00:48.977177481+00:00",
+          "last_updated": "2026-12-11 23:00 UTC",
           "name": "KALX - Witching Hours - 2026-12-11",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Kate Bush"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad08f4b38efbff0c0da0f252",
+              "name": "Waking The Witch"
+            },
+            {
+              "artists": [
+                "Yo La Tengo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb31ef5a90a205553b3dcf25",
+              "name": "Acera or the Witches' Dance"
+            },
+            {
+              "artists": [
+                "TOPS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b88e0d7a3e6e569f11e4bb05",
+              "name": "Witching Hour"
+            },
+            {
+              "artists": [
+                "Gong"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e824d20831e9a2295a9a967",
+              "name": "Flying Teapot"
+            },
+            {
+              "artists": [
+                "Henry Purcell",
+                "Jupiter",
+                "Thomas Dunford"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273196db33090f6d21a96661598",
+              "name": "Purcell: Dido and Aeneas, Z. 626, Act III: The Witches's Dance"
+            },
+            {
+              "artists": [
+                "St. Vincent"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bbd97562a9466a1883bc7229",
+              "name": "Humming - Interlude 3"
+            },
+            {
+              "artists": [
+                "Luna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396f3ec19132e3e434ff0198d",
+              "name": "Bewitched - Remastered Version"
+            },
+            {
+              "artists": [
+                "Earl Klugh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b7eb5be577b09be5cd1b8a5",
+              "name": "Ding Dong The Witch Is Dead"
+            },
+            {
+              "artists": [
+                "Dinosaur Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a17e39798523ee1aaed20d9",
+              "name": "Everything At Once"
+            },
+            {
+              "artists": [
+                "Wild Pink"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27302d95ee148485aaa7b24e594",
+              "name": "Relaxing, Special Interests"
+            },
+            {
+              "artists": [
+                "Julia Jacklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b4abf08e047e23694e0b826",
+              "name": "Get Away From Me (I Think I'll Love You Soon)"
+            },
+            {
+              "artists": [
+                "Aurora Nealand",
+                "Tom McDermott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8e845a57683bb7f4833e74f",
+              "name": "Brother, Can You Spare a Dime? (Live)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23421396/Witching-Hours",
+          "station": "KALX",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/3f0uMeE5h1kQ87nUAQDA19"
         }
       },
       "needs_reconciliation": false
