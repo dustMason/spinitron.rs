@@ -116433,7 +116433,7 @@
           "start_time": "2026-12-11T09:00:00-0800",
           "end_time": "2026-12-11T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1qQICzvnHVQR5uoHr5qGOZ",
         "desired_uris": [
@@ -116486,8 +116486,101 @@
           "28": "QZN882106950"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T12:00:00-0800",
+          "broadcast_start": "2026-12-11T09:00:00-0800",
+          "imported_at": "2026-12-11T23:09:07.689299045+00:00",
+          "last_updated": "2026-12-11 23:09 UTC",
           "name": "KPOO - Cuba Canta - 2026-12-11",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Noro Morales"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b681ae58780bb68d42400682",
+              "name": "Noro's Jump"
+            },
+            {
+              "artists": [
+                "Charlie Palmieri"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a99c50703496f759d38ef94",
+              "name": "A Veces Soy Feliz"
+            },
+            {
+              "artists": [
+                "Charlie Palmieri"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a99c50703496f759d38ef94",
+              "name": "Lullaby Of Broadway"
+            },
+            {
+              "artists": [
+                "Joe Loco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff77cb581f47d0a66b78cfd5",
+              "name": "Almendra"
+            },
+            {
+              "artists": [
+                "Tito Puente"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308af7ab6ca7e13bed5795445",
+              "name": "Tito On Timbales"
+            },
+            {
+              "artists": [
+                "Eddie Palmieri"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382b38618a5fd83a11360add6",
+              "name": "Colombia Te Canto"
+            },
+            {
+              "artists": [
+                "Willie Rosario"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbe2bada173a94519843145e",
+              "name": "Duda"
+            },
+            {
+              "artists": [
+                "Willie Rosario"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbe2bada173a94519843145e",
+              "name": "Duda"
+            },
+            {
+              "artists": [
+                "Stanley Turrentine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f27dc359770c63c0abfb3247",
+              "name": "Pieces Of Dreams"
+            },
+            {
+              "artists": [
+                "Anthony Blea Y Su Charanga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736e15ae71efb8fac059e6db78",
+              "name": "Virgen De La Caridad"
+            },
+            {
+              "artists": [
+                "Anthony Blea Y Su Charanga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385eb0f322736f6e72ac715de",
+              "name": "Virgen De La Caridad"
+            },
+            {
+              "artists": [
+                "Orquesta la Moderna Tradicion"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a627380dbfad2d37ef531a4",
+              "name": "Rumba Pa'changó / En el Tiempo de la Colonia"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23469648/Cuba-Canta",
+          "station": "KPOO",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/1qQICzvnHVQR5uoHr5qGOZ"
         }
       },
       "needs_reconciliation": false
