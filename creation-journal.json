@@ -75067,7 +75067,7 @@
           "start_time": "2026-12-10T16:00:33-08:00",
           "end_time": "2026-12-10T19:00:01-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "40G6LPRhrRrygh6KkKUsmL",
         "desired_uris": [
@@ -75105,8 +75105,106 @@
           "spotify:track:6TQ7XVKcCQcfCEmv0QYYV8"
         ],
         "listing": {
+          "broadcast_end": "2026-12-10T19:00:01-08:00",
+          "broadcast_start": "2026-12-10T16:00:33-08:00",
+          "imported_at": "2026-12-11T23:16:14.890368138+00:00",
+          "last_updated": "2026-12-11 23:16 UTC",
           "name": "KEXP - Drive Time - 2026-12-10",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Donna Summer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c51322f54ad592349d3ee847",
+              "name": "Love To Love You Baby"
+            },
+            {
+              "artists": [
+                "Timbaland",
+                "Magoo",
+                "Shaunta",
+                "Playa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3fcfd35bfee2955a07b803a",
+              "name": "Luv 2 Luv U (feat. Shaunta & Playa) - Remix"
+            },
+            {
+              "artists": [
+                "Missy Elliott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b413af6cc3f7362697dacb09",
+              "name": "Pass That Dutch"
+            },
+            {
+              "artists": [
+                "A Tribe Called Quest"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b70a59fbab5ae2e6fe01314605",
+              "name": "Scenario"
+            },
+            {
+              "artists": [
+                "Busta Rhymes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe48a4329d1fc4070eb657b1",
+              "name": "Put Your Hands Where My Eyes Could See"
+            },
+            {
+              "artists": [
+                "Seals and Crofts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db941bea7a1103b6e917dc42",
+              "name": "Sweet Green Fields"
+            },
+            {
+              "artists": [
+                "Charles Bradley",
+                "Menahan Street Band",
+                "the Gospel Queens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b04eda8e00a5a3264eb8eb47",
+              "name": "Nobody But You"
+            },
+            {
+              "artists": [
+                "Menahan Street Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a65a8ef711234cd2a8ca4b4",
+              "name": "Gentleman's Getaway"
+            },
+            {
+              "artists": [
+                "El Michels Affair"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b436ba28d283bc720bb86b8",
+              "name": "C.R.E.A.M."
+            },
+            {
+              "artists": [
+                "Quincy Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367ac8e894ac99dc279b93600",
+              "name": "Up Against The Wall"
+            },
+            {
+              "artists": [
+                "Donna Summer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a87dee63bae033b977728644",
+              "name": "(If It) Hurts Just a Little"
+            },
+            {
+              "artists": [
+                "Bronski Beat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ec4aea38b44eba9756767fa",
+              "name": "I Feel Love"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68548/",
+          "station": "KEXP",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/40G6LPRhrRrygh6KkKUsmL"
         }
       },
       "needs_reconciliation": false
