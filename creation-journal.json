@@ -60735,7 +60735,7 @@
           "start_time": "2026-12-10T22:00:00-0800",
           "end_time": "2026-12-11T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3thNcCHCTbUkllFwxP2Wpu",
         "desired_uris": [
@@ -60784,8 +60784,101 @@
           "21": "GBCNR8500011"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T00:00:00-0800",
+          "broadcast_start": "2026-12-10T22:00:00-0800",
+          "imported_at": "2026-12-11T23:04:15.956447874+00:00",
+          "last_updated": "2026-12-11 23:04 UTC",
           "name": "KALX - The Mister Tony Told-You-So Show - 2026-12-10",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Cornelius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273869f7cf031b24df4dbb1f778",
+              "name": "Star Fruits Surf Rider"
+            },
+            {
+              "artists": [
+                "Delaram"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d96de0c23305f240ca9c33f",
+              "name": "Gharibeh"
+            },
+            {
+              "artists": [
+                "The Thugs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c10af806930efbc9ac6e847c",
+              "name": "Servants Of Kali"
+            },
+            {
+              "artists": [
+                "Fiona Apple"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b254ca0983d65ede8e3d2f7a",
+              "name": "Criminal"
+            },
+            {
+              "artists": [
+                "Timeworm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8ef6e59e2ef93dc9f96b6ea",
+              "name": "Information"
+            },
+            {
+              "artists": [
+                "Boards of Canada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f497660a1c41cb83c94a9066",
+              "name": "Alpha And Omega"
+            },
+            {
+              "artists": [
+                "Mia Estelle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d913b91eda3fd1b03b72169c",
+              "name": "Sorry Now"
+            },
+            {
+              "artists": [
+                "Little Barrie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273807e295bca1daf60f7142dfb",
+              "name": "Move On So Easy"
+            },
+            {
+              "artists": [
+                "Radiohead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8b444df094279e70d0ed856",
+              "name": "No Surprises"
+            },
+            {
+              "artists": [
+                "The Groundhogs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d602cb29fe230f709267c613",
+              "name": "Cherry Red"
+            },
+            {
+              "artists": [
+                "The Beatles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c87ae2e5b263f2ff8042c5df",
+              "name": "I Am The Walrus - Take 16"
+            },
+            {
+              "artists": [
+                "Ali Farka Touré"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c7adf0dc1cb68277a3546c9",
+              "name": "Heygana"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23480104/The-Mister-Tony-Told-You-So-Show",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/3thNcCHCTbUkllFwxP2Wpu"
         }
       },
       "needs_reconciliation": false
