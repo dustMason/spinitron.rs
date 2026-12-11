@@ -61036,7 +61036,7 @@
           "start_time": "2026-12-11T03:00:00-0800",
           "end_time": "2026-12-11T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5EQSA1qKDaD3sJbz3B5vZW",
         "desired_uris": [
@@ -61132,8 +61132,101 @@
           "44": "GBAYE0302379"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T07:00:00-0800",
+          "broadcast_start": "2026-12-11T03:00:00-0800",
+          "imported_at": "2026-12-11T23:05:38.291869575+00:00",
+          "last_updated": "2026-12-11 23:05 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-11 3:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sour Widows"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273499da257201c9c797a9675ae",
+              "name": "Her Garden"
+            },
+            {
+              "artists": [
+                "above me"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ddd6f8226a3db06e2ff71a5",
+              "name": "water drops"
+            },
+            {
+              "artists": [
+                "Cusp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738004f06008c900ad7f3814e4",
+              "name": "I Know"
+            },
+            {
+              "artists": [
+                "Part Time"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381173f55a729cd649b0c15ed",
+              "name": "Cassie (Won't You Be My Doll)"
+            },
+            {
+              "artists": [
+                "Slow Pulp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d1274a8274ff426c48e95e6",
+              "name": "Spill"
+            },
+            {
+              "artists": [
+                "Built To Spill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273394d5461e090a1ade16b12ed",
+              "name": "Kicked It in the Sun"
+            },
+            {
+              "artists": [
+                "Sun Kil Moon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739eb39412ac03eb70cd2a8ddc",
+              "name": "Lily and Parrots"
+            },
+            {
+              "artists": [
+                "The Velvet Underground"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab9a418b9fc13b4b49168c53",
+              "name": "What Goes On - Closet Mix"
+            },
+            {
+              "artists": [
+                "Siouxsie and the Banshees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732cc7f91bdbd30dd7c408777a",
+              "name": "Arabian Knights"
+            },
+            {
+              "artists": [
+                "The Damned"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a47a2d1191d98ffdb00f9508",
+              "name": "Life Goes On"
+            },
+            {
+              "artists": [
+                "Yo La Tengo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273185ba0282dccf4057f63628b",
+              "name": "From a Motel 6"
+            },
+            {
+              "artists": [
+                "Sade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d6c05fb48d5834d425128bf",
+              "name": "Keep Looking"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23481010/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/5EQSA1qKDaD3sJbz3B5vZW"
         }
       },
       "needs_reconciliation": false
