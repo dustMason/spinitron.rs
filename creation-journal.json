@@ -60410,7 +60410,7 @@
           "start_time": "2026-12-10T18:00:00-0800",
           "end_time": "2026-12-10T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2OwgU9199571QN2RUSrDpa",
         "desired_uris": [
@@ -60467,8 +60467,102 @@
           "25": "UKQC92520003"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T20:00:00-0800",
+          "broadcast_start": "2026-12-10T18:00:00-0800",
+          "imported_at": "2026-12-11T23:02:52.714369347+00:00",
+          "last_updated": "2026-12-11 23:02 UTC",
           "name": "KALX - multipolarity melodies - 2026-12-10",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Racing Mount Pleasant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273339ee5f0d4b2b86c8eb6606d",
+              "name": "Great Destroyer"
+            },
+            {
+              "artists": [
+                "Circa Waves"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b02313b5a8b7d5f3f67ce30a",
+              "name": "We Made It"
+            },
+            {
+              "artists": [
+                "Quadeca"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273022501794da0a51a2fcfb81a",
+              "name": "It goes like this"
+            },
+            {
+              "artists": [
+                "Tapir!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390885dd3f92567502448f3d0",
+              "name": "On A Grassy Knoll (We'll Bow Together)"
+            },
+            {
+              "artists": [
+                "Sour Widows"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273499da257201c9c797a9675ae",
+              "name": "Blood In The Grass"
+            },
+            {
+              "artists": [
+                "Kinokoteikoku"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c2f4ef2d6646ea6c31a55ca",
+              "name": "Another Word"
+            },
+            {
+              "artists": [
+                "Black Marble"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c86efc8dcb2d511254b6ff96",
+              "name": "Jim Carol New Year"
+            },
+            {
+              "artists": [
+                "Great Grandpa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a6f49361bd91bb7a00961c1",
+              "name": "Never Rest"
+            },
+            {
+              "artists": [
+                "Eureka California"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a8f4ba1b1d18fbab3e68e22",
+              "name": "I Will Control the Nation"
+            },
+            {
+              "artists": [
+                "Ezra Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d02e8be17bfe4eb4afb2141",
+              "name": "Blow Your Trumpet"
+            },
+            {
+              "artists": [
+                "Willie Colón",
+                "Rubén Blades"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e7fb6a5a67e475e051af4d4",
+              "name": "Plástico"
+            },
+            {
+              "artists": [
+                "Queen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736dcd74eff57c54b830216b2d",
+              "name": "My Fairy King"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23479002/multipolarity-melodies",
+          "station": "KALX",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/2OwgU9199571QN2RUSrDpa"
         }
       },
       "needs_reconciliation": false
