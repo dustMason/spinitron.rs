@@ -61412,7 +61412,7 @@
           "start_time": "2026-12-11T09:00:00-0800",
           "end_time": "2026-12-11T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2GV82EijKtjqqrIKtMQknB",
         "desired_uris": [
@@ -61506,8 +61506,106 @@
           "44": "GBESE9700038"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T12:00:00-0800",
+          "broadcast_start": "2026-12-11T09:00:00-0800",
+          "imported_at": "2026-12-11T23:07:01.265329595+00:00",
+          "last_updated": "2026-12-11 23:07 UTC",
           "name": "KALX - All Cats Are Beautiful - 2026-12-11",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Kali Malone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736153a93ea0494f7ef19650ab",
+              "name": "Grieving Figure"
+            },
+            {
+              "artists": [
+                "Hans P. Kjorstad"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ba4b26bc10c22bcecae7235",
+              "name": "Rif"
+            },
+            {
+              "artists": [
+                "Pat Metheny",
+                "Ornette Coleman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333f5181ebbbac73d90a03447",
+              "name": "Long Time No See"
+            },
+            {
+              "artists": [
+                "Hakushi Hasegawa",
+                "HaHa And The Hairpins",
+                "tofubeats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273825efe63709990332b64889f",
+              "name": "Boss-Moire-FS"
+            },
+            {
+              "artists": [
+                "Barnt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c290662390a6416aced6d34",
+              "name": "1Swerves"
+            },
+            {
+              "artists": [
+                "Aphex Twin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734bcecb123363f1f0f869257c",
+              "name": "Come On You Slags"
+            },
+            {
+              "artists": [
+                "Cocoonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b58be3cb2caedbff622c6a9",
+              "name": "Message in a Tofu"
+            },
+            {
+              "artists": [
+                "Entropic Hop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c889c70d6673a46f4a84e2c0",
+              "name": "Gold Against the Naked Eye"
+            },
+            {
+              "artists": [
+                "Harriet Steinke",
+                "Susan Fancher",
+                "Inara Zandmane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a427ec030076a1b1d69dd37",
+              "name": "Strange Lights: II. Freely III. With movement - Slow, Relaxed"
+            },
+            {
+              "artists": [
+                "Matana Roberts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5dd08211a1d3eacd26a7a8a",
+              "name": "All Things Beautiful"
+            },
+            {
+              "artists": [
+                "The Comet Is Coming"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ccf59dd549e90aad1bf5290",
+              "name": "FREQUENCY OF FEELING EXPANSION"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f9d51d453f761a492d5ff7a",
+              "name": "Living Space"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23482093/All-Cats-Are-Beautiful",
+          "station": "KALX",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/2GV82EijKtjqqrIKtMQknB"
         }
       },
       "needs_reconciliation": false
