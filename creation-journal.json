@@ -61241,7 +61241,7 @@
           "start_time": "2026-12-11T07:00:00-0800",
           "end_time": "2026-12-11T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6xWoEQ65pfSjr8rhHcJRMb",
         "desired_uris": [
@@ -61303,8 +61303,101 @@
           "28": "QZKVY2001962"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T09:00:00-0800",
+          "broadcast_start": "2026-12-11T07:00:00-0800",
+          "imported_at": "2026-12-11T23:06:19.452236070+00:00",
+          "last_updated": "2026-12-11 23:06 UTC",
           "name": "KALX - Fanfare in the Garden - 2026-12-11",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "TV Buddha"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733469518b934e0400d7e6853d",
+              "name": "More Than Yesterday, Less Than Tomorrow"
+            },
+            {
+              "artists": [
+                "The Diodes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a9c8a519fcf6cdc0ce736cc",
+              "name": "Red Rubber Ball"
+            },
+            {
+              "artists": [
+                "The Cyrkle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27386a478fdd9fefcb3988ee19a",
+              "name": "There's a Fire in the Fireplace"
+            },
+            {
+              "artists": [
+                "Mary Jane Hooper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398dcdf3c61222ca78756f7e8",
+              "name": "I've Got Reasons"
+            },
+            {
+              "artists": [
+                "Cincinnati Joe and Mad Lydia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d678224bb310bd4754f7d8e",
+              "name": "Get It Together"
+            },
+            {
+              "artists": [
+                "Non Plus Temps"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731231dfe75a101bbc0125649c",
+              "name": "Specks"
+            },
+            {
+              "artists": [
+                "Guiding Light"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732596ae9a9f1827ae63f6461b",
+              "name": "Haare"
+            },
+            {
+              "artists": [
+                "Loleatta Holloway"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8e9aa02ef2d6156abbd678b",
+              "name": "Salsoul Medley Two Vol. 2"
+            },
+            {
+              "artists": [
+                "Şatellites"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300666f0ed6f86b815ec146fd",
+              "name": "Big Baglama"
+            },
+            {
+              "artists": [
+                "ピンキーとキラーズ"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e029bcaa1ce4f00e9209fdda",
+              "name": "八木節(群馬県民謡)"
+            },
+            {
+              "artists": [
+                "Bobbi Humphrey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733bd00486af8c49f5ac524106",
+              "name": "Set Us Free"
+            },
+            {
+              "artists": [
+                "Anna Hillburg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c3f6755220981648e5cd426",
+              "name": "What To Do With the Lights Out"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23481644/Fanfare-in-the-Garden",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/6xWoEQ65pfSjr8rhHcJRMb"
         }
       },
       "needs_reconciliation": false
