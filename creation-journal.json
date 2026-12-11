@@ -75209,6 +75209,54 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68549": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68549,
+          "title": "Eastern Echoes",
+          "url": "https://api.kexp.org/v2/shows/68549/",
+          "start_time": "2026-12-10T19:00:01-08:00",
+          "end_time": "2026-12-10T21:59:55-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1QR3CzaZ0TRF49JxNYtmKw",
+          "spotify:track:01r2b1B3NK4Ve78DkoR6to",
+          "spotify:track:7GBP9vqKB9o9wcQrkblICD",
+          "spotify:track:6Fw4RwjElN5yDVVXMxDsXk",
+          "spotify:track:0gC7vP0Tp6syshwgPpwXRu",
+          "spotify:track:1udOOSbJnytCdgvbgYOF5s",
+          "spotify:track:7K6AoeBzYNAPnZ4YSlY9HG",
+          "spotify:track:66owIEhGwAjAi2yPmwa2dU",
+          "spotify:track:77zGKkpnopcSsMc4JQHw1s",
+          "spotify:track:5ztmpSZ4hBRiuPuf45zgvg",
+          "spotify:track:4tfGSXrds0i2JywXZMFtfJ",
+          "spotify:track:5TL2pl8Aiz3cjGQGr4k2ot",
+          "spotify:track:7Lk3k6r3qAnjDuDF5mBb13",
+          "spotify:track:31KWQUc0jo0qjZeqduEovA",
+          "spotify:track:1zd35Y44Blc1CwwVbW3Qnk",
+          "spotify:track:56BOZ6JkLSFQxgIDXNLjul",
+          "spotify:track:0zEgZnXDQfwRvEjc69uNnq",
+          "spotify:track:0nOdB3pUYURDusotlSsMuN",
+          "spotify:track:6HosPfMp7Q5mk2YH0MluZm",
+          "spotify:track:7sGdUZDvqxKho3wgYTdLgB",
+          "spotify:track:6GFGLR3hWajktgyOXk0GlL",
+          "spotify:track:7etBXJfcucMvBGXopBn2gQ",
+          "spotify:track:4MJn2Aa9qPwjCr5DngFzib",
+          "spotify:track:3eCTtExbRL8A5SK08sUfdS",
+          "spotify:track:1u9ddLa0aS2FGBBwpJ6dH3",
+          "spotify:track:0nUdjHZl87z3iGCmJycors",
+          "spotify:track:6fSkKkWMK9IKh3NLRQLjKA"
+        ],
+        "listing": {
+          "name": "KEXP - Eastern Echoes - 2026-12-10",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
