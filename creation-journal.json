@@ -118512,7 +118512,7 @@
           "start_time": "2026-12-10T20:00:00-0800",
           "end_time": "2026-12-10T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6HHYGU27At0YbguEEC7xid",
         "desired_uris": [
@@ -118568,8 +118568,111 @@
           "24": "QZES62171160"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T22:00:00-0800",
+          "broadcast_start": "2026-12-10T20:00:00-0800",
+          "imported_at": "2026-12-11T23:11:10.726083773+00:00",
+          "last_updated": "2026-12-11 23:11 UTC",
           "name": "KPOO - Da Madd Houze - 2026-12-10",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Bobby Sanabria & Ascensión"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b670e9535b6e52ac9021715",
+              "name": "Blue Monk"
+            },
+            {
+              "artists": [
+                "Adam Sandler"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273abbb7d6d0a1ada3ea7fd0272",
+              "name": "The Chanukah Song"
+            },
+            {
+              "artists": [
+                "Alexcis",
+                "T-Pain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc67282b1d4d4c6c94743316",
+              "name": "Until The Day"
+            },
+            {
+              "artists": [
+                "Jeremy Le Grand"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325678b0bab6f3946d6371620",
+              "name": "Lucky Charm"
+            },
+            {
+              "artists": [
+                "HunnyTinted"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0758d1896d0041e6c57e5f3",
+              "name": "I Got You"
+            },
+            {
+              "artists": [
+                "Magico the Mac Star",
+                "Carlos Xavier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27321fa711e89f975df7ca55f8e",
+              "name": "Freakiame (feat. Carlos Xavier)"
+            },
+            {
+              "artists": [
+                "Cash Campain",
+                "Watzreal",
+                "JRDIN",
+                "N Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398ef67c1657cd5d11251ebd7",
+              "name": "Every Christmas"
+            },
+            {
+              "artists": [
+                "飯澤遥土"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f2b4a3333dd07a27eff2efe6",
+              "name": "花火"
+            },
+            {
+              "artists": [
+                "Budda Mack",
+                "Jules Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322cab08fdc3db33246448260",
+              "name": "So Fly"
+            },
+            {
+              "artists": [
+                "Snakehips",
+                "Tinashe",
+                "Chance the Rapper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b4dea257037b677035c5efb",
+              "name": "All My Friends (feat. Tinashe & Chance the Rapper)"
+            },
+            {
+              "artists": [
+                "Kalash",
+                "Damso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab2352a4c503b8623a09e8d0",
+              "name": "Mwaka Moon"
+            },
+            {
+              "artists": [
+                "Ne-Yo",
+                "Tasha Cobbs Leonard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735525ed4ed6ccc04133aee91d",
+              "name": "The Christmas Song"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23479610/Da-Madd-Houze",
+          "station": "KPOO",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/6HHYGU27At0YbguEEC7xid"
         }
       },
       "needs_reconciliation": false
