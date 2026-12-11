@@ -118367,6 +118367,51 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23479099": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23479099,
+          "title": "Pajaro Latinoamericano",
+          "url": "https://spinitron.com/KPOO/pl/23479099/Pajaro-Latinoamericano",
+          "start_time": "2026-12-10T18:00:00-0800",
+          "end_time": "2026-12-10T20:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5vwiOKM5NP6VyvrhNh36zs",
+          "spotify:track:39ZB3rKhFVAgbthVllEJWU",
+          "spotify:track:59qKoDMkpVl3zkBHCQ3vSq",
+          "spotify:track:13KA93TRPNcuyqA60vnglT",
+          "spotify:track:1s9tRQg4Mscu53c17qar36",
+          "spotify:track:7pLnUP3M4qODg9uSfsR8sP",
+          "spotify:track:1RIhd7jjWDQwSKsbxxGArN",
+          "spotify:track:1tNgG13JLotwj0640j77TJ",
+          "spotify:track:2mF6MMq6mTdMEiVucWlzIH",
+          "spotify:track:2kBNR1j33qtbhz40MoTmqK",
+          "spotify:track:583hDdfqwNekahrESqaQLc"
+        ],
+        "source_isrcs": {
+          "1": "DGA052090523",
+          "2": "DGA052067137",
+          "3": "DGA072118877",
+          "4": "QMFME1305540",
+          "5": "US3M51215112",
+          "6": "ES5151600955",
+          "7": "QMBUS1400005",
+          "8": "QZNJZ2246698",
+          "9": "QM6DC1516779",
+          "10": "USFF29363002",
+          "11": "USFF29363003"
+        },
+        "listing": {
+          "name": "KPOO - Pajaro Latinoamericano - 2026-12-10",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
