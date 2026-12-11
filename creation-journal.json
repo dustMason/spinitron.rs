@@ -59860,7 +59860,7 @@
           "start_time": "2026-12-10T15:00:00-0800",
           "end_time": "2026-12-10T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6IXDl7HzTRjYuMGtEUTo39",
         "desired_uris": [
@@ -59918,8 +59918,101 @@
           "25": "QZ5SU1600151"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T17:00:00-0800",
+          "broadcast_start": "2026-12-10T15:00:00-0800",
+          "imported_at": "2026-12-11T23:00:07.301213115+00:00",
+          "last_updated": "2026-12-11 23:00 UTC",
           "name": "KALX - FREEFORM - 2026-12-10",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Julee Cruise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6212adb4de364a1c633582a",
+              "name": "Mysteries Of Love"
+            },
+            {
+              "artists": [
+                "Hammock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734511c3903f69c802e9ad446d",
+              "name": "We Close Our Eyes So We Can See"
+            },
+            {
+              "artists": [
+                "This Is Lorelei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c456875e0df6d8195f4b5545",
+              "name": "I Will Eat My Heart in the Morning Light"
+            },
+            {
+              "artists": [
+                "Soft Palms"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273046641da8bb1f93c25ff193b",
+              "name": "Radio"
+            },
+            {
+              "artists": [
+                "Broken Water"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273743134ad2f61b9749160feb6",
+              "name": "River Under the River"
+            },
+            {
+              "artists": [
+                "The Jazz June"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306175eb4158c507525d6d92b",
+              "name": "Fight Like Sinatra"
+            },
+            {
+              "artists": [
+                "Mineral"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7fbbce048a7720d73f19057",
+              "name": "Take The Picture Now"
+            },
+            {
+              "artists": [
+                "Mogwai"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1524878c0c5f64f0bcccb0c",
+              "name": "How To Be A Werewolf"
+            },
+            {
+              "artists": [
+                "Fire on Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324e834709f20fa08fa33f6a4",
+              "name": "Liberty Unknown"
+            },
+            {
+              "artists": [
+                "The Moldy Peaches"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e967fecdfee6c281e9637852",
+              "name": "Nothing Came out (Early Version)"
+            },
+            {
+              "artists": [
+                "Midwest Product"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b59691f8cc573ec2873e9b6a",
+              "name": "A Genuine Display"
+            },
+            {
+              "artists": [
+                "A View of Earth from the Moon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327a986371d354adffa6feab5",
+              "name": "Don't Do It for the Payoff"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23478266/FREEFORM",
+          "station": "KALX",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/6IXDl7HzTRjYuMGtEUTo39"
         }
       },
       "needs_reconciliation": false
