@@ -60201,7 +60201,7 @@
           "start_time": "2026-12-10T22:00:00-0800",
           "end_time": "2026-12-11T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1NyJ85b77kKVVo4uLfO6aQ",
         "desired_uris": [
@@ -60211,8 +60211,24 @@
           "1": "JPWP01071083"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T00:00:00-0800",
+          "broadcast_start": "2026-12-10T22:00:00-0800",
+          "imported_at": "2026-12-11T23:02:11.576973411+00:00",
+          "last_updated": "2026-12-11 23:02 UTC",
           "name": "KALX - FREEFORM - 2026-12-10 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Cornelius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273869f7cf031b24df4dbb1f778",
+              "name": "Star Fruits Surf Rider"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23478258/FREEFORM",
+          "station": "KALX",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/1NyJ85b77kKVVo4uLfO6aQ"
         }
       },
       "needs_reconciliation": false
