@@ -74764,7 +74764,7 @@
           "start_time": "2026-12-10T10:02:49-08:00",
           "end_time": "2026-12-10T13:01:15-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "50liIbZTU1kynmag5WpBXu",
         "desired_uris": [
@@ -74802,8 +74802,103 @@
           "spotify:track:5uriUCTByK25sTt1zp2UeK"
         ],
         "listing": {
+          "broadcast_end": "2026-12-10T13:01:15-08:00",
+          "broadcast_start": "2026-12-10T10:02:49-08:00",
+          "imported_at": "2026-12-11T23:14:52.330620763+00:00",
+          "last_updated": "2026-12-11 23:14 UTC",
           "name": "KEXP - The Midday Show - 2026-12-10",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Lil Yachty"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f578b21bce56056473da7e6",
+              "name": ":(failure(:"
+            },
+            {
+              "artists": [
+                "Alex G"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ecb5d6abdd79fbe5a07ede5",
+              "name": "Brite Boy"
+            },
+            {
+              "artists": [
+                "Japanese Breakfast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e58724521fe7e84276b4c373",
+              "name": "Savage Good Boy"
+            },
+            {
+              "artists": [
+                "Hatchie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba8cfa0912d3ce0b674c8f5f",
+              "name": "Carousel"
+            },
+            {
+              "artists": [
+                "Sharon Van Etten"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ba1f72fb3bf152db4547435",
+              "name": "Stay"
+            },
+            {
+              "artists": [
+                "Sharon Van Etten",
+                "Angel Olsen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c41b85984ea6cc3b987fe73",
+              "name": "Like I Used To"
+            },
+            {
+              "artists": [
+                "Angel Olsen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac145f375fe5a918e623b46f",
+              "name": "Spring"
+            },
+            {
+              "artists": [
+                "Snõõper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736150f603016c4b3c16b96a23",
+              "name": "Subdivision"
+            },
+            {
+              "artists": [
+                "Jack White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e0e873e5b2878a26796cbdd",
+              "name": "That's How I'm Feeling"
+            },
+            {
+              "artists": [
+                "The Dead Weather"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b58ddb11721133e4a06dcb51",
+              "name": "I Feel Love (Every Million Miles)"
+            },
+            {
+              "artists": [
+                "The Kills"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273268ac130dd5ca689d21cea43",
+              "name": "Future Starts Slow"
+            },
+            {
+              "artists": [
+                "Billy Idol",
+                "Alison Mosshart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e324da835b361d4c8c20caeb",
+              "name": "John Wayne - feat. Alison Mosshart"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68546/",
+          "station": "KEXP",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/50liIbZTU1kynmag5WpBXu"
         }
       },
       "needs_reconciliation": false
