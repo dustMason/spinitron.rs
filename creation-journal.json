@@ -74475,7 +74475,7 @@
           "start_time": "2026-12-10T05:00:00-08:00",
           "end_time": "2026-12-10T07:00:28-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "620HfEz1lTRTHWCOHbNkXJ",
         "desired_uris": [
@@ -74505,8 +74505,101 @@
           "spotify:track:6eNhORmx34L37rYIGrtODM"
         ],
         "listing": {
+          "broadcast_end": "2026-12-10T07:00:28-08:00",
+          "broadcast_start": "2026-12-10T05:00:00-08:00",
+          "imported_at": "2026-12-11T23:13:30.226354202+00:00",
+          "last_updated": "2026-12-11 23:13 UTC",
           "name": "KEXP - Early - 2026-12-10",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Herb Alpert & The Tijuana Brass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a313a5fb83a11c119819ef3",
+              "name": "Whipped Cream"
+            },
+            {
+              "artists": [
+                "Herb Alpert"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e053bde519f23267361ad464",
+              "name": "Rise"
+            },
+            {
+              "artists": [
+                "The Notorious B.I.G."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7a29d6fe5d39ec9313a19cb",
+              "name": "Hypnotize - 2007 Remaster"
+            },
+            {
+              "artists": [
+                "Doug E. Fresh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273762118d89476606c875c91d3",
+              "name": "La-Di-da-Di"
+            },
+            {
+              "artists": [
+                "Beastie Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7ea08ab3914c5fb2084a8ac",
+              "name": "Hold It Now, Hit It"
+            },
+            {
+              "artists": [
+                "Beastie Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7ea08ab3914c5fb2084a8ac",
+              "name": "No Sleep Till Brooklyn"
+            },
+            {
+              "artists": [
+                "JAŸ-Z"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c528802c308a1e0e4d9945dd",
+              "name": "99 Problems"
+            },
+            {
+              "artists": [
+                "Billy Squier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5c5c33abdde372767ac7794",
+              "name": "The Big Beat"
+            },
+            {
+              "artists": [
+                "Yes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a18772810b7e8593353ab8d",
+              "name": "Long Distance Runaround"
+            },
+            {
+              "artists": [
+                "The Art Of Noise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e14857f3ed3aa6e8bd818b3",
+              "name": "Close (To The Edit)"
+            },
+            {
+              "artists": [
+                "The Buggles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370b6cfff0487d653a8c7ce01",
+              "name": "Video Killed The Radio Star"
+            },
+            {
+              "artists": [
+                "Pet Shop Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a66ee17cf704ca2d7e6f051",
+              "name": "It's Alright"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68544/",
+          "station": "KEXP",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/620HfEz1lTRTHWCOHbNkXJ"
         }
       },
       "needs_reconciliation": false
