@@ -117963,7 +117963,7 @@
           "start_time": "2026-12-10T15:00:00-0800",
           "end_time": "2026-12-10T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0g4enXKviAe3zKc6FR6Mkl",
         "desired_uris": [
@@ -118051,8 +118051,104 @@
           "40": "USA371452363"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T17:30:00-0800",
+          "broadcast_start": "2026-12-10T15:00:00-0800",
+          "imported_at": "2026-12-11T23:08:26.523009209+00:00",
+          "last_updated": "2026-12-11 23:08 UTC",
           "name": "KPOO - Blues and Oldies - 2026-12-10",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Jive Five"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324280855a1f20ec19a338e27",
+              "name": "What Time Is It"
+            },
+            {
+              "artists": [
+                "Panama Francis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d7e78487ebc580f7d69f793",
+              "name": "The Crackerjack"
+            },
+            {
+              "artists": [
+                "B.B. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273086a81b01876c65cd9207972",
+              "name": "Three O'clock Blues"
+            },
+            {
+              "artists": [
+                "Big Joe Turner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b4e6728bb241a2274df34d6",
+              "name": "Blues in the Night"
+            },
+            {
+              "artists": [
+                "The Mar-Keys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344e5f4c58dbecf728edd50fe",
+              "name": "Morning After"
+            },
+            {
+              "artists": [
+                "The Cameos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf9cf6f8b0e3f62112f8f068",
+              "name": "Merry Christmas"
+            },
+            {
+              "artists": [
+                "Nathaniel Rateliff & The Night Sweats",
+                "Julie Davis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731910b06f4c383e1b7b22335d",
+              "name": "Baby It's Cold Outside"
+            },
+            {
+              "artists": [
+                "Eartha Kitt",
+                "Henri René and His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cfbcba7cc35a40e08e5aff67",
+              "name": "Santa Baby (with Henri René & His Orchestra)"
+            },
+            {
+              "artists": [
+                "Nat King Cole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccbf89fe3370dd4c455ce5a1",
+              "name": "Toys For Tots - Remastered/1990"
+            },
+            {
+              "artists": [
+                "Big Dee Irwin",
+                "Little Eva"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737265004b97493d3b93ace29a",
+              "name": "I Wish You a Merry Christmas"
+            },
+            {
+              "artists": [
+                "The Platters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731946f4ef9260e9656376d020",
+              "name": "Smoke Gets In Your Eyes"
+            },
+            {
+              "artists": [
+                "Etta James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc59d9ced569c15a8b3c6db7",
+              "name": "Lover Man (Oh Where Can He Be?)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23478391/Blues-and-Oldies",
+          "station": "KPOO",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/0g4enXKviAe3zKc6FR6Mkl"
         }
       },
       "needs_reconciliation": false
