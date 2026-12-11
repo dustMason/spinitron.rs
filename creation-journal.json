@@ -74614,7 +74614,7 @@
           "start_time": "2026-12-10T07:00:28-08:00",
           "end_time": "2026-12-10T10:02:49-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7bDm2cI9RpWZBCMltHpFGJ",
         "desired_uris": [
@@ -74651,8 +74651,105 @@
           "spotify:track:1UveyJanND5TdsO87bI32l"
         ],
         "listing": {
+          "broadcast_end": "2026-12-10T10:02:49-08:00",
+          "broadcast_start": "2026-12-10T07:00:28-08:00",
+          "imported_at": "2026-12-11T23:14:11.263805867+00:00",
+          "last_updated": "2026-12-11 23:14 UTC",
           "name": "KEXP - The Morning Show - 2026-12-10",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Wings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a05af8fe596f52a7c0a9377",
+              "name": "Maybe I'm Amazed - Live / Remastered"
+            },
+            {
+              "artists": [
+                "Ringo Starr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273493bd0f4bc0e1f3732a75c8d",
+              "name": "It Don't Come Easy"
+            },
+            {
+              "artists": [
+                "John Lennon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a82d19a6315bad34b34be61",
+              "name": "Nobody Told Me - Remastered 2010"
+            },
+            {
+              "artists": [
+                "George Harrison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b72997c20a65864e1c527887e4",
+              "name": "All Things Must Pass"
+            },
+            {
+              "artists": [
+                "Traveling Wilburys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733689e500e90daf0c4e9cb37f",
+              "name": "End Of The Line"
+            },
+            {
+              "artists": [
+                "Roy Orbison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372fbc2853e2d1e8a78632676",
+              "name": "Crying"
+            },
+            {
+              "artists": [
+                "Electric Light Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f922b5b6fec3e19441bb411",
+              "name": "Evil Woman"
+            },
+            {
+              "artists": [
+                "Bob Dylan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273017ebe3583ccc27baf4b9eeb",
+              "name": "Subterranean Homesick Blues"
+            },
+            {
+              "artists": [
+                "Tom Petty and the Heartbreakers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736671606dc8f66869a1070766",
+              "name": "The Last DJ"
+            },
+            {
+              "artists": [
+                "Phoebe Bridgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a91b75c9ef65ed8d760ff600",
+              "name": "Savior Complex"
+            },
+            {
+              "artists": [
+                "boygenius",
+                "Julien Baker",
+                "Phoebe Bridgers",
+                "Lucy Dacus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aaf249e10efa3f8897df2697",
+              "name": "Stay Down"
+            },
+            {
+              "artists": [
+                "Frightened Rabbit",
+                "Julien Baker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340dd12d1293d2f9bccbc8677",
+              "name": "How It Gets In (feat. Julien Baker)"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68545/",
+          "station": "KEXP",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/7bDm2cI9RpWZBCMltHpFGJ"
         }
       },
       "needs_reconciliation": false
