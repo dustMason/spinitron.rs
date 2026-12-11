@@ -60577,7 +60577,7 @@
           "start_time": "2026-12-10T20:00:00-0800",
           "end_time": "2026-12-10T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5HiQutzd0UXCAR1NanWyCJ",
         "desired_uris": [
@@ -60626,8 +60626,101 @@
           "21": "QT6G52579496"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T22:00:00-0800",
+          "broadcast_start": "2026-12-10T20:00:00-0800",
+          "imported_at": "2026-12-11T23:03:34.451699177+00:00",
+          "last_updated": "2026-12-11 23:03 UTC",
           "name": "KALX - FREEFORM - 2026-12-10 8:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sylvan Esso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb86fe729e5625a8462922e9",
+              "name": "Back Again"
+            },
+            {
+              "artists": [
+                "Aldous Harding"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a32036d182006352b9c60ac",
+              "name": "The Barrel"
+            },
+            {
+              "artists": [
+                "Tune-Yards"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c512f314a963c5265fce4097",
+              "name": "Powa"
+            },
+            {
+              "artists": [
+                "THAO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731fe69c3cdc754450cb3d3817",
+              "name": "Take It Easy"
+            },
+            {
+              "artists": [
+                "Kitka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27321ea2d9f7262c2fa1d260512",
+              "name": "Byla Cesta"
+            },
+            {
+              "artists": [
+                "Low"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0be988f5626c732e89107ce",
+              "name": "Just Like Christmas"
+            },
+            {
+              "artists": [
+                "King Missile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731cc62be041d939528a5fba93",
+              "name": "Jesus Was Way Cool"
+            },
+            {
+              "artists": [
+                "Some Velvet Sidewalk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d81ab10310b03aa1c7a075f",
+              "name": "Walking/Falling"
+            },
+            {
+              "artists": [
+                "Laurie Anderson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273588b07fde7427a6b8e2614fe",
+              "name": "Walking and Falling"
+            },
+            {
+              "artists": [
+                "Gregory Uhlmann"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b6aba1434488b32f979955c",
+              "name": "Sugar Water"
+            },
+            {
+              "artists": [
+                "Ween"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273500cad0cb8eab562600c1fac",
+              "name": "You Were the Fool - 2026 Remaster"
+            },
+            {
+              "artists": [
+                "John Prine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b190c3479aedf6a29340847d",
+              "name": "Illegal Smile"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23479502/FREEFORM",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/5HiQutzd0UXCAR1NanWyCJ"
         }
       },
       "needs_reconciliation": false
