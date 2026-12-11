@@ -75219,7 +75219,7 @@
           "start_time": "2026-12-10T19:00:01-08:00",
           "end_time": "2026-12-10T21:59:55-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4DpFZuWvgvw0CPcGx45tOS",
         "desired_uris": [
@@ -75252,8 +75252,102 @@
           "spotify:track:6fSkKkWMK9IKh3NLRQLjKA"
         ],
         "listing": {
+          "broadcast_end": "2026-12-10T21:59:55-08:00",
+          "broadcast_start": "2026-12-10T19:00:01-08:00",
+          "imported_at": "2026-12-11T23:16:56.256169942+00:00",
+          "last_updated": "2026-12-11 23:16 UTC",
           "name": "KEXP - Eastern Echoes - 2026-12-10",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Yuki Koyanagi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731beb42beb457789980fa27c7",
+              "name": "ON THE RADIO"
+            },
+            {
+              "artists": [
+                "Pink Lady"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273812c64f7925f4a69cb62cd73",
+              "name": "メドレー：マッカーサ・パーク～ヘブン・ノウズ"
+            },
+            {
+              "artists": [
+                "Nobuo Uematsu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344036a5c0d16b6ed97d28519",
+              "name": "One​-​Winged Angel (Final Fantasy VII)"
+            },
+            {
+              "artists": [
+                "Thee Marloes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730883739846664e3f02261e8c",
+              "name": "Over"
+            },
+            {
+              "artists": [
+                "THAO",
+                "Neko Case"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731fe69c3cdc754450cb3d3817",
+              "name": "Catch As Catch Can"
+            },
+            {
+              "artists": [
+                "fitterkarma"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301cb2e736602194466522135",
+              "name": "Kalapastangan"
+            },
+            {
+              "artists": [
+                "Salin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273648562cd89bb013b148be7fd",
+              "name": "Puaj"
+            },
+            {
+              "artists": [
+                "JENNIE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+              "name": "Power Trip"
+            },
+            {
+              "artists": [
+                "George Lam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f3cce83ea328b48f6574a66",
+              "name": "敢愛敢做"
+            },
+            {
+              "artists": [
+                "Black Dog Bone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2859839aa9f96b7174bf555",
+              "name": "Di Ganggu Kenangan"
+            },
+            {
+              "artists": [
+                "Nine Inch Nails"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384001e2372fbdd8c05bdb8b3",
+              "name": "She's Gone Away"
+            },
+            {
+              "artists": [
+                "Yama Warashi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d3a8e24dad8586644a6abb9",
+              "name": "Kofun No Uta"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68549/",
+          "station": "KEXP",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/4DpFZuWvgvw0CPcGx45tOS"
         }
       },
       "needs_reconciliation": false
