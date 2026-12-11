@@ -49222,7 +49222,7 @@
           "start_time": "2026-12-10T17:00:00-0800",
           "end_time": "2026-12-10T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "71mqwPrjYkJJQdg0YbpkAD",
         "desired_uris": [
@@ -49254,8 +49254,106 @@
           "12": "GBBLY1702361"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T18:00:00-0800",
+          "broadcast_start": "2026-12-10T17:00:00-0800",
+          "imported_at": "2026-12-11T23:01:31.108058749+00:00",
+          "last_updated": "2026-12-11 23:01 UTC",
           "name": "KALX - Dealer's Choice - 2026-12-10",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Damned"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735cc4fc0fc7265c9e851162cd",
+              "name": "There Ain't No Sanity Clause"
+            },
+            {
+              "artists": [
+                "King Diamond"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273680dac11872ed9e943422296",
+              "name": "No Presents for Christmas"
+            },
+            {
+              "artists": [
+                "Cocteau Twins",
+                "Robin Guthrie",
+                "Elizabeth Fraser",
+                "Simon Raymonde"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273239814ac25ff1b219507e5ac",
+              "name": "Frosty The Snowman"
+            },
+            {
+              "artists": [
+                "Al Caiola",
+                "Riz Ortolani",
+                "Jimmy McGriff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1438254a96e5b4107ebfb43",
+              "name": "Sleigh Ride/Jingle Bells"
+            },
+            {
+              "artists": [
+                "Fishbone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734fa5cf98e82a8e0737aa78c6",
+              "name": "It's a Wonderful Life (Gonna Have a Good Time)"
+            },
+            {
+              "artists": [
+                "RAS Family"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f88851969f09bdb9a80f68ff",
+              "name": "We Wish You a Merry Christmas"
+            },
+            {
+              "artists": [
+                "The Dickies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b24dd2e014551ed2e5d3a2d7",
+              "name": "Silent Night"
+            },
+            {
+              "artists": [
+                "El Vez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ba0825b2c01f465b452f860",
+              "name": "Feliz Navidad"
+            },
+            {
+              "artists": [
+                "Elvis Presley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d786025f2de787735adb7cc",
+              "name": "Santa Claus Is Back In Town"
+            },
+            {
+              "artists": [
+                "Teo Macero And His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273207f344c7aea50427d949378",
+              "name": "Deck the Halls"
+            },
+            {
+              "artists": [
+                ":Of The Wand And The Moon:"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e3f72ac89ee81405da0beb7",
+              "name": "We Are Dust"
+            },
+            {
+              "artists": [
+                "The Residents"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339865029bb45aa7267566170",
+              "name": "Santa Dog '78"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23442779/Dealer-s-Choice",
+          "station": "KALX",
+          "track_count": 12,
+          "url": "https://open.spotify.com/playlist/71mqwPrjYkJJQdg0YbpkAD"
         }
       },
       "needs_reconciliation": false
