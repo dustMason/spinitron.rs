@@ -59668,7 +59668,7 @@
           "start_time": "2026-12-10T12:30:00-0800",
           "end_time": "2026-12-10T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1GlUDW9I64kP7wvYSdsfHq",
         "desired_uris": [
@@ -59745,8 +59745,107 @@
           "35": "USHM20714991"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T15:00:00-0800",
+          "broadcast_start": "2026-12-10T12:30:00-0800",
+          "imported_at": "2026-12-11T22:59:25.196574257+00:00",
+          "last_updated": "2026-12-11 22:59 UTC",
           "name": "KALX - Tis the Season - 2026-12-10",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Old 97's"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da9673d5a6ca341770290698",
+              "name": "I Don't Know What Christmas Is (But Christmastime Is Here)"
+            },
+            {
+              "artists": [
+                "The Kinks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ed8c9b1787938495aa5862c",
+              "name": "Father Christmas"
+            },
+            {
+              "artists": [
+                "Marion Williams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7daea8304b8e406c2f673bc",
+              "name": "When Was Jesus Born"
+            },
+            {
+              "artists": [
+                "L. McCullom",
+                "John Alexander's Sterling Jubilee Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363f83732eafdd2f45b99e50b",
+              "name": "Jesus Hits Like the Atom Bomb"
+            },
+            {
+              "artists": [
+                "Birmingham Jubilee Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273186e69a78b9dc7ab606edb02",
+              "name": "Raise A Rukus Tonight"
+            },
+            {
+              "artists": [
+                "The Blind Boys Of Alabama",
+                "Mavis Staples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7cf339515b7cc460cb0dfbd",
+              "name": "Born In Bethlehem"
+            },
+            {
+              "artists": [
+                "The Dukes Of Dixieland",
+                "Richard Piano Scott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735af6e117ea2e3f453c24b8fe",
+              "name": "Holiday Time (s) In New Orleans"
+            },
+            {
+              "artists": [
+                "Squirrel Nut Zippers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d5c9a16777287a9fdbc2e5c",
+              "name": "Carolina Christmas"
+            },
+            {
+              "artists": [
+                "Carla Bruni"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0fd98c1de97db53fdc855ba",
+              "name": "Chez Keith et Anita"
+            },
+            {
+              "artists": [
+                "SOFI TUKKER",
+                "Kah-Lo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733dce564ab5f03b66db3f96b7",
+              "name": "Woof (feat. Kah-Lo)"
+            },
+            {
+              "artists": [
+                "Jerry Heil",
+                "Baby Lasagna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d071b248f1b70256e36882d2",
+              "name": "MEOW"
+            },
+            {
+              "artists": [
+                "Ana Lua Caiano",
+                "Stereossauro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd0e158809eaeace3d33b886",
+              "name": "Ai, Digo, Digo"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23477759/Tis-the-Season",
+          "station": "KALX",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/1GlUDW9I64kP7wvYSdsfHq"
         }
       },
       "needs_reconciliation": false
