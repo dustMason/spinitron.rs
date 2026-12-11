@@ -117827,6 +117827,49 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23477374": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23477374,
+          "title": "KPOO Public Affairs Programming",
+          "url": "https://spinitron.com/KPOO/pl/23477374/KPOO-Public-Affairs-Programming",
+          "start_time": "2026-12-10T11:00:00-0800",
+          "end_time": "2026-12-10T15:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1WkjwrkilljSUQm70854pW",
+          "spotify:track:7cUNaICNJdu1L5Kx6OoirO",
+          "spotify:track:2RaN7kGPxuT3wvpdw9dyND",
+          "spotify:track:6gyKgaPHaciNbXJJZRYzH6",
+          "spotify:track:7I0Ls0Yaq9z7sYU3EFOcSh",
+          "spotify:track:37IXywlInusno9ef2kYjPc",
+          "spotify:track:5IDwiSA5RALU1QQ14Xth2c",
+          "spotify:track:6gyKgaPHaciNbXJJZRYzH6",
+          "spotify:track:37IXywlInusno9ef2kYjPc",
+          "spotify:track:7yBJ3iKR3s7zZ6HTq436vB"
+        ],
+        "source_isrcs": {
+          "1": "QZNMU2504904",
+          "2": "USSM10013036",
+          "3": "USSM17700788",
+          "4": "US27Q1162081",
+          "5": "USRE12500357",
+          "6": "QZCE61878754",
+          "7": "USBC17500117",
+          "8": "US27Q1162081",
+          "9": "QZCE61878754",
+          "10": "FR14F5100030"
+        },
+        "listing": {
+          "name": "KPOO - KPOO Public Affairs Programming - 2026-12-10",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
