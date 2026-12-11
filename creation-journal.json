@@ -118378,7 +118378,7 @@
           "start_time": "2026-12-10T18:00:00-0800",
           "end_time": "2026-12-10T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4QRgOUZl3cJbblkT3dhO9g",
         "desired_uris": [
@@ -118408,8 +118408,96 @@
           "11": "USFF29363003"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T20:00:00-0800",
+          "broadcast_start": "2026-12-10T18:00:00-0800",
+          "imported_at": "2026-12-11T23:10:29.858135789+00:00",
+          "last_updated": "2026-12-11 23:10 UTC",
           "name": "KPOO - Pajaro Latinoamericano - 2026-12-10",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Silvio Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e99d9cadfaa998b1c6f9bf42",
+              "name": "Mujeres"
+            },
+            {
+              "artists": [
+                "Silvio Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e99d9cadfaa998b1c6f9bf42",
+              "name": "¿A Dónde Van?"
+            },
+            {
+              "artists": [
+                "Soledad Bravo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b1d1fb83b15533ccdb72828",
+              "name": "Canción del elegido"
+            },
+            {
+              "artists": [
+                "Rolando Alarcon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738120fd2f7b0b67d06e924194",
+              "name": "No Pasaran"
+            },
+            {
+              "artists": [
+                "Rolando Alarcon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c6cb2ebe1e59df0b9f43719",
+              "name": "Ay Carmela"
+            },
+            {
+              "artists": [
+                "Coro Popular Jabalón"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738371302eef16016a41f0c66e",
+              "name": "En la plaza de mi pueblo"
+            },
+            {
+              "artists": [
+                "Calle 13",
+                "Silvio Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1f4b1a4d96ac088dc3bf1b0",
+              "name": "Ojos Color Sol (feat. Silvio Rodríguez)"
+            },
+            {
+              "artists": [
+                "MAVICHI GRUPO",
+                "Jordy Vasquez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273429ce8e453e33cd2c8cde335",
+              "name": "El Sabor de Mi Pueblo"
+            },
+            {
+              "artists": [
+                "El Trio Costa Chica"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273525730538d9a08dbff820dec",
+              "name": "Piropos Costenos"
+            },
+            {
+              "artists": [
+                "Bobby Sanabria & Ascensión"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b670e9535b6e52ac9021715",
+              "name": "Brindando El Són-Que Rico Es"
+            },
+            {
+              "artists": [
+                "Bobby Sanabria & Ascensión"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b670e9535b6e52ac9021715",
+              "name": "El Saxofon Y El Guaguanco"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23479099/Pajaro-Latinoamericano",
+          "station": "KPOO",
+          "track_count": 11,
+          "url": "https://open.spotify.com/playlist/4QRgOUZl3cJbblkT3dhO9g"
         }
       },
       "needs_reconciliation": false
