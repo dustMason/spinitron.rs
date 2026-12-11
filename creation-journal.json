@@ -117838,7 +117838,7 @@
           "start_time": "2026-12-10T11:00:00-0800",
           "end_time": "2026-12-10T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "09HawNb0BTRYyoXOxmvtsc",
         "desired_uris": [
@@ -117866,8 +117866,89 @@
           "10": "FR14F5100030"
         },
         "listing": {
+          "broadcast_end": "2026-12-10T15:00:00-0800",
+          "broadcast_start": "2026-12-10T11:00:00-0800",
+          "imported_at": "2026-12-11T23:07:42.398621882+00:00",
+          "last_updated": "2026-12-11 23:07 UTC",
           "name": "KPOO - KPOO Public Affairs Programming - 2026-12-10",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Minister King X Pyeface",
+                "Louis C. Powell Jr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b085f999ed3313b237630fa",
+              "name": "The STRIKE soundtrack California Prison Focus The Menticide Project"
+            },
+            {
+              "artists": [
+                "Earth, Wind & Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8cf89522a24e6c9b90cb2c2",
+              "name": "Drum Song"
+            },
+            {
+              "artists": [
+                "Earth, Wind & Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27386f744ce16c45aa005d84fb6",
+              "name": "Beijo (Interlude)"
+            },
+            {
+              "artists": [
+                "Tom Morello: the Nightwatchman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273623368f45d47277c6e04f307",
+              "name": "Union Town"
+            },
+            {
+              "artists": [
+                "Neil Young",
+                "neil young and the chrome hearts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ce78051cc8523b6b885008c",
+              "name": "Big Crime"
+            },
+            {
+              "artists": [
+                "Bensound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea21cd53b7cf22433dd722c1",
+              "name": "Adventure"
+            },
+            {
+              "artists": [
+                "Dick Hyman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348cd73746936dbd8f68b430a",
+              "name": "Peacherine Rag"
+            },
+            {
+              "artists": [
+                "Tom Morello: the Nightwatchman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273623368f45d47277c6e04f307",
+              "name": "Union Town"
+            },
+            {
+              "artists": [
+                "Bensound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea21cd53b7cf22433dd722c1",
+              "name": "Adventure"
+            },
+            {
+              "artists": [
+                "Dinah Washington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c90693cc783048911e89a453",
+              "name": "Cold Cold Heart"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23477374/KPOO-Public-Affairs-Programming",
+          "station": "KPOO",
+          "track_count": 10,
+          "url": "https://open.spotify.com/playlist/09HawNb0BTRYyoXOxmvtsc"
         }
       },
       "needs_reconciliation": false
