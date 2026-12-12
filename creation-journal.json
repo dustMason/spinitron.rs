@@ -63298,7 +63298,7 @@
           "start_time": "2026-12-12T10:00:00-0800",
           "end_time": "2026-12-12T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "72g3dP8waGN0HNTfbWN0pA",
         "desired_uris": [
@@ -63356,8 +63356,102 @@
           "25": "USEE10180452"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T12:00:00-0800",
+          "broadcast_start": "2026-12-12T10:00:00-0800",
+          "imported_at": "2026-12-12T21:50:02.063657771+00:00",
+          "last_updated": "2026-12-12 21:50 UTC",
           "name": "KALX - FREEFORM - 2026-12-12 10:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Björk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f11c9a8ad1171690a975a26",
+              "name": "It's Not up to You"
+            },
+            {
+              "artists": [
+                "Prefuse 73"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390f42ac9f905aa654ed8a1de",
+              "name": "The Color Of Tempo"
+            },
+            {
+              "artists": [
+                "Hour"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ebd4f89f8abae34dfb73a21",
+              "name": "So Long Without A Word"
+            },
+            {
+              "artists": [
+                "Air",
+                "The Teenagers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bf8e8a3a5e74d3a0afcbbe7",
+              "name": "Mer du Japon - The Teenagers Remix"
+            },
+            {
+              "artists": [
+                "Sudan Archives"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d4f4f08b825bbec03df3336f",
+              "name": "DEAD"
+            },
+            {
+              "artists": [
+                "untitled (halo)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a00988b30de44831ff54d637",
+              "name": "how to make your love (stay)"
+            },
+            {
+              "artists": [
+                "Ninajirachi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b9b742c5c525af6e6767d87",
+              "name": "CSIRAC"
+            },
+            {
+              "artists": [
+                "Ninajirachi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b9b742c5c525af6e6767d87",
+              "name": "Delete"
+            },
+            {
+              "artists": [
+                "2hollis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db3c4c37735a6bd7fcadbc33",
+              "name": "Spring (Love Me)"
+            },
+            {
+              "artists": [
+                "Frost Children"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de825e6f087f44e3b2297645",
+              "name": "Falling"
+            },
+            {
+              "artists": [
+                "Underworld"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b09703b5a9e23a2c669012b",
+              "name": "Best Mamgu Ever"
+            },
+            {
+              "artists": [
+                "The Durutti Column"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367e3e12e5bf903e17df9ee92",
+              "name": "Liars"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23487564/FREEFORM",
+          "station": "KALX",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/72g3dP8waGN0HNTfbWN0pA"
         }
       },
       "needs_reconciliation": false
