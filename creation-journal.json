@@ -63148,7 +63148,7 @@
           "start_time": "2026-12-12T08:00:00-0800",
           "end_time": "2026-12-12T10:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1fKtlHZlCqWIh2zqggOp4c",
         "desired_uris": [
@@ -63187,8 +63187,103 @@
           "16": "USA2P2641486"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T10:00:00-0800",
+          "broadcast_start": "2026-12-12T08:00:00-0800",
+          "imported_at": "2026-12-12T21:49:21.041820177+00:00",
+          "last_updated": "2026-12-12 21:49 UTC",
           "name": "KALX - FREEFORM - 2026-12-12 8:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "@"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c5a4e456d268a2f5abd1de6",
+              "name": "Autosmile"
+            },
+            {
+              "artists": [
+                "Steely Dan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf39e4261576717ff4737bb6",
+              "name": "Aja"
+            },
+            {
+              "artists": [
+                "O'Donel Levy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a6303c79eefe3db70ec709c",
+              "name": "Sierra Lonely - 2024 Remastered Version"
+            },
+            {
+              "artists": [
+                "Chet Baker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f12f8e33e377ba119ecbd26b",
+              "name": "My Funny Valentine"
+            },
+            {
+              "artists": [
+                "Monty Alexander",
+                "Luke Sellick",
+                "Jason Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7fd178a2ccdb81b8a3a6389",
+              "name": "Hope"
+            },
+            {
+              "artists": [
+                "Attic Abasement"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273145a2ff3671d7fc62821f1e5",
+              "name": "Summer Coat"
+            },
+            {
+              "artists": [
+                "Angela Autumn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b85760c1bed1bea6c5fc6d4",
+              "name": "Believer"
+            },
+            {
+              "artists": [
+                "Bandwave"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ade7fe3ea55c6c676f20f2fc",
+              "name": "Don't Get Me Wrong"
+            },
+            {
+              "artists": [
+                "Fleet Foxes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733818b4c636e2a7fdea3bf965",
+              "name": "Ragged Wood"
+            },
+            {
+              "artists": [
+                "Winter McQuinn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9a2c3769063fd4160bec1c5",
+              "name": "Time Passes By"
+            },
+            {
+              "artists": [
+                "Hope Sandoval & The Warm Inventions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349781be6e5b3fb47e56d858b",
+              "name": "Treasure"
+            },
+            {
+              "artists": [
+                "Howlin Rain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306ebd62ae08a88251776e89d",
+              "name": "Jesus Was A Cross Maker"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23486953/FREEFORM",
+          "station": "KALX",
+          "track_count": 16,
+          "url": "https://open.spotify.com/playlist/1fKtlHZlCqWIh2zqggOp4c"
         }
       },
       "needs_reconciliation": false
