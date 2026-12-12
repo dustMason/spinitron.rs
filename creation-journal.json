@@ -123630,7 +123630,7 @@
           "start_time": "2026-12-11T17:30:00-0800",
           "end_time": "2026-12-11T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6dEax9ORP8lvfGHTlAx1gm",
         "desired_uris": [
@@ -123642,8 +123642,31 @@
           "2": "USAT20000736"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T18:00:00-0800",
+          "broadcast_start": "2026-12-11T17:30:00-0800",
+          "imported_at": "2026-12-12T21:57:42.280825482+00:00",
+          "last_updated": "2026-12-12 21:57 UTC",
           "name": "KPOO - KPOO Community News - 2026-12-11",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Jack Malmsten"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732fc91210ef83472c0cb65e99",
+              "name": "Satan Takes A Holiday - Remastered"
+            },
+            {
+              "artists": [
+                "Booker T. & the M.G.'s"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f962f9d713f566920ef7109",
+              "name": "Green Onions"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23484195/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/6dEax9ORP8lvfGHTlAx1gm"
         }
       },
       "needs_reconciliation": false
