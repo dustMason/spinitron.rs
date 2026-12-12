@@ -61620,7 +61620,7 @@
           "start_time": "2026-12-11T12:00:00-0800",
           "end_time": "2026-12-11T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2w7gp9b2vYrZkorX34Iln3",
         "desired_uris": [
@@ -61693,8 +61693,108 @@
           "33": "USVJJ2627410"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T15:00:00-0800",
+          "broadcast_start": "2026-12-11T12:00:00-0800",
+          "imported_at": "2026-12-12T21:42:28.567091594+00:00",
+          "last_updated": "2026-12-12 21:42 UTC",
           "name": "KALX - Last Of The Independents - 2026-12-11",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Red Spirit Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739bed524b3129f91f8ecbf6e1",
+              "name": "Alone"
+            },
+            {
+              "artists": [
+                "Tanya Tagaq"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315d50ad6dbcb73c753d8a040",
+              "name": "Ikualajut"
+            },
+            {
+              "artists": [
+                "Lindsay Lou",
+                "Brittany Haas",
+                "Sierra Hull",
+                "Gena Britt",
+                "Wila Frank",
+                "Allison de Groot",
+                "Emma Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332618c822b2852eaefa9c592",
+              "name": "High On A Mountain"
+            },
+            {
+              "artists": [
+                "The Crooked Jades"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ec1c384da4afb0fe827c4c9",
+              "name": "Temptation"
+            },
+            {
+              "artists": [
+                "Margaret Glaspy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5b26476bec576c998f2d9f0",
+              "name": "Memories"
+            },
+            {
+              "artists": [
+                "Neil Young"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb9ac4d25614b0e0e64cf430",
+              "name": "Let's Impeach the President"
+            },
+            {
+              "artists": [
+                "Bobby Joe Ebola and the Children MacNuggits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e546af875c3672852dd13f3",
+              "name": "Life Is Excellent"
+            },
+            {
+              "artists": [
+                "Styrofoam Winos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ca4b6271c017b6cf1e3e3c9",
+              "name": "Next Thing"
+            },
+            {
+              "artists": [
+                "Jake Blount",
+                "Cathy Fink"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad59739b51811aba0c800290",
+              "name": "When The Angels Call My Name"
+            },
+            {
+              "artists": [
+                "Billy Strings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd3c67be3db87d7945f41c9d",
+              "name": "Burn the Other End"
+            },
+            {
+              "artists": [
+                "The Jayhawks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273169f6faf401f831dcc80f579",
+              "name": "Sanctuary Park"
+            },
+            {
+              "artists": [
+                "John Craigie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab33b9dcb0dbe0ebca2ff135",
+              "name": "Michael Collins"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23482863/Last-Of-The-Independents",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/2w7gp9b2vYrZkorX34Iln3"
         }
       },
       "needs_reconciliation": false
