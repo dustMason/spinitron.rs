@@ -62549,6 +62549,31 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23485553": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23485553,
+          "title": "Pun Intended",
+          "url": "https://spinitron.com/KALX/pl/23485553/Pun-Intended",
+          "start_time": "2026-12-12T00:00:00-0800",
+          "end_time": "2026-12-12T02:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6o0cbnSawDQQNhi6uO3rJb"
+        ],
+        "source_isrcs": {
+          "1": "TCACA1420599"
+        },
+        "listing": {
+          "name": "KALX - Pun Intended - 2026-12-12",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
