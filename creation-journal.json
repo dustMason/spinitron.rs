@@ -124386,7 +124386,7 @@
           "start_time": "2026-12-12T08:00:00-0800",
           "end_time": "2026-12-12T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4cUDr9BXwPeqmqDdE94lnV",
         "desired_uris": [
@@ -124485,8 +124485,101 @@
           "47": "USAT20103786"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T12:00:00-0800",
+          "broadcast_start": "2026-12-12T08:00:00-0800",
+          "imported_at": "2026-12-12T22:00:52.501360663+00:00",
+          "last_updated": "2026-12-12 22:00 UTC",
           "name": "KPOO - Saturday Morning in Real Time - 2026-12-12",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Baby Washington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddc99d72e10e2f5d1d8576fa",
+              "name": "I Can't Wait Until I See My Baby"
+            },
+            {
+              "artists": [
+                "Otis Redding"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4c5551c333410f0b440d196",
+              "name": "I Can't Turn You Loose"
+            },
+            {
+              "artists": [
+                "Clarence \"Frogman\" Henry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327bdb074064403fafc9c97ea",
+              "name": "(I Don't Know Why) But I Do"
+            },
+            {
+              "artists": [
+                "Chuck Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734658f73045e7546baccbe6d1",
+              "name": "I Don't Want To Cry"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738695eba87a3420176cb969af",
+              "name": "I Don't Need No Doctor"
+            },
+            {
+              "artists": [
+                "James Brown & The Famous Flames"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273937708c684407e92feb5150b",
+              "name": "I Don't Mind - Single Version"
+            },
+            {
+              "artists": [
+                "Jackie Wilson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27387d990ab6ef4256f66ca740e",
+              "name": "I Don't Want To Lose You"
+            },
+            {
+              "artists": [
+                "Isley, Jasper, Isley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e42e08b01c6923bef329bf3",
+              "name": "Caravan of Love"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e915b4b1dbc4ba35e3dc054e",
+              "name": "Freeway of Love - Single Mix"
+            },
+            {
+              "artists": [
+                "DeBarge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a5a52177044460e8e5060ae",
+              "name": "Rhythm Of The Night"
+            },
+            {
+              "artists": [
+                "Kool & The Gang"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da9860fd7e6d59b6e237381a",
+              "name": "Cherish - 12\" Version"
+            },
+            {
+              "artists": [
+                "Freddie Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344146332b82d36aa7e2b0c1c",
+              "name": "Rock Me Tonight For Old Times Sake"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23487138/Saturday-Morning-in-Real-Time",
+          "station": "KPOO",
+          "track_count": 47,
+          "url": "https://open.spotify.com/playlist/4cUDr9BXwPeqmqDdE94lnV"
         }
       },
       "needs_reconciliation": false
