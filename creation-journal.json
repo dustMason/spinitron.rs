@@ -78406,7 +78406,7 @@
           "start_time": "2026-12-11T22:00:00-08:00",
           "end_time": "2026-12-12T01:00:07-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5KYOzCRxVkWL7GK2p2OLv1",
         "desired_uris": [
@@ -78456,8 +78456,108 @@
           "spotify:track:203xmWRHAyqwW6AkGkhhVM"
         ],
         "listing": {
+          "broadcast_end": "2026-12-12T01:00:07-08:00",
+          "broadcast_start": "2026-12-11T22:00:00-08:00",
+          "imported_at": "2026-12-12T21:55:38.893754056+00:00",
+          "last_updated": "2026-12-12 21:55 UTC",
           "name": "KEXP - Street Sounds - 2026-12-11",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Playboi Carti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+              "name": "AHH YEA"
+            },
+            {
+              "artists": [
+                "Monaleo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735da4467cd92deb836cffd7bc",
+              "name": "Parking Lot Pimpin"
+            },
+            {
+              "artists": [
+                "Rahiem Supreme",
+                "Kuna",
+                "Taco Bellinger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f115cabe956b9e372c53eb38",
+              "name": "Like & Sub$cribe"
+            },
+            {
+              "artists": [
+                "LORD JAH-MONTE OGBON"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310ec0b8b447d7c2005d502a2",
+              "name": "Nah, You're Mad Extra"
+            },
+            {
+              "artists": [
+                "Leon Knight"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be0fbb77ca2e665993a2f444",
+              "name": "Winnie The Pooh"
+            },
+            {
+              "artists": [
+                "Don Toliver"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc103922646a81df582b88a3",
+              "name": "Let's Get Back"
+            },
+            {
+              "artists": [
+                "Steve Lacy",
+                "SZA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ea9ba86cd9506a004bab042",
+              "name": "is it cool? (feat. SZA)"
+            },
+            {
+              "artists": [
+                "MIKE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b0131e3d9784068025c8a36",
+              "name": "Mt. Misery"
+            },
+            {
+              "artists": [
+                "Larry June",
+                "Jake One"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fa4f08dc85e862d452bbf3bf",
+              "name": "Larry's Removal Service"
+            },
+            {
+              "artists": [
+                "Roc Marciano",
+                "Action Bronson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273023b753552053f6546ef83ed",
+              "name": "FRANK WARD"
+            },
+            {
+              "artists": [
+                "TisaKorean"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a70b646f79c88a4d91908074",
+              "name": "SWAG DIALOGUE"
+            },
+            {
+              "artists": [
+                "Tony Seltzer",
+                "454",
+                "Pig the Gemini"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a764e754f49087cb72753b62",
+              "name": "Since I was a Jitt"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68558/",
+          "station": "KEXP",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/5KYOzCRxVkWL7GK2p2OLv1"
         }
       },
       "needs_reconciliation": false
