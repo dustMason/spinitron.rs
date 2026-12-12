@@ -123681,7 +123681,7 @@
           "start_time": "2026-12-11T18:00:00-0800",
           "end_time": "2026-12-11T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1dInQLxTwhUPYJdD5j9ZF9",
         "desired_uris": [
@@ -123756,8 +123756,101 @@
           "34": "USMO18500065"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T21:00:00-0800",
+          "broadcast_start": "2026-12-11T18:00:00-0800",
+          "imported_at": "2026-12-12T21:58:24.413663099+00:00",
+          "last_updated": "2026-12-12 21:58 UTC",
           "name": "KPOO - Beats Me - 2026-12-11",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Ronnie Hudson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e6a0c0387fbe8af3834e9e6",
+              "name": "West Coast Poplock"
+            },
+            {
+              "artists": [
+                "Parliament"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368f57d84c64ea1b2749dae9e",
+              "name": "Theme From The Black Hole"
+            },
+            {
+              "artists": [
+                "Fatback Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b02757024c4db27bec2eb0fd",
+              "name": "Gotta Get My Hands on Some (Money)"
+            },
+            {
+              "artists": [
+                "One Way"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c31b320ff1d2111ab44716f",
+              "name": "Mr. Groove"
+            },
+            {
+              "artists": [
+                "Ohio Players"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324c7bdd15ad283878fd7c990",
+              "name": "Skin Tight"
+            },
+            {
+              "artists": [
+                "Indeep"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273123e9aa89968436fc62e6296",
+              "name": "Last Night a D.J. Saved My Life"
+            },
+            {
+              "artists": [
+                "Fatback Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b02757024c4db27bec2eb0fd",
+              "name": "Love Spell"
+            },
+            {
+              "artists": [
+                "Mariah Carey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e23231cace412e5c2b89bb04",
+              "name": "Didn't Mean To Turn You On"
+            },
+            {
+              "artists": [
+                "The Stylistics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1d3ce571c3c8c92e23c5e6e",
+              "name": "People Make The World Go Round"
+            },
+            {
+              "artists": [
+                "Fatback Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362c417ca080d39a06a5b06dc",
+              "name": "Is This the Future?"
+            },
+            {
+              "artists": [
+                "George Clinton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733859f4795e056eb639167067",
+              "name": "Atomic Dog"
+            },
+            {
+              "artists": [
+                "Ohio Players"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326ab78f539904f9acb3ee397",
+              "name": "Funky Worm"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23484363/Beats-Me",
+          "station": "KPOO",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/1dInQLxTwhUPYJdD5j9ZF9"
         }
       },
       "needs_reconciliation": false
