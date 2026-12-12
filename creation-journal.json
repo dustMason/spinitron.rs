@@ -78249,6 +78249,57 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68557": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68557,
+          "title": "The Continent",
+          "url": "https://api.kexp.org/v2/shows/68557/",
+          "start_time": "2026-12-11T19:00:00-08:00",
+          "end_time": "2026-12-11T22:00:00-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3lHI3DPZlvywyERbhzyvSB",
+          "spotify:track:6DLIA4CxJsCYISx81qob0H",
+          "spotify:track:28MyEmmQfeFNGYCwTPVRQg",
+          "spotify:track:15ZJQvoTD9nbT8NaApHQYe",
+          "spotify:track:6E6HoX0kfx8M4jSFFVgE1U",
+          "spotify:track:2885YiW8j74nMhToWJYt5q",
+          "spotify:track:7nGgPpHUJPPOdwbZ2MbVCv",
+          "spotify:track:6chkDKDiskOeKnctKVO5GK",
+          "spotify:track:4afvacnlbGoSQVTadH5wIB",
+          "spotify:track:3mNWJxkxqGs36vAChRXLpI",
+          "spotify:track:0VCWi4FUOumziLknRtcDcy",
+          "spotify:track:75kOJwT4F8FqBnRnvRclBf",
+          "spotify:track:282goA3ZDanxLGC0iVu8Qm",
+          "spotify:track:0h3akhBn2LV2e2E5xaE9ZZ",
+          "spotify:track:2kysYPSreYfkQGn64F5alX",
+          "spotify:track:0QGjGtwJCPyvraXmOmEhwm",
+          "spotify:track:2Re1XXheCQ8U9ZsY8pIK9j",
+          "spotify:track:5hw2cga05AybWX0NeQ6tKU",
+          "spotify:track:1tsZOgT8n0TZOCA6sBpgp1",
+          "spotify:track:4XihRvr2XWE6yyRfLjBpxq",
+          "spotify:track:1I73CTwuSTm5AxvY7nguOo",
+          "spotify:track:3T37jKtvQzNExmz3DuQNoz",
+          "spotify:track:4Omc42upgT77RP4X4gTzVN",
+          "spotify:track:6FL6SZTBnSGwu90YU2oDG1",
+          "spotify:track:5EqCBlyZ0jOU8sTqIbObCl",
+          "spotify:track:33PVj9pLxJsKcaA4191fz4",
+          "spotify:track:1PZeJ6kmAILT5Y5GK9zpLk",
+          "spotify:track:3lB31lvF4GEwKwMgFWwCJ7",
+          "spotify:track:0xwHcTGBVmVWZpH2mlWAig",
+          "spotify:track:7BbjcGeCSPJB00apWws4Vg"
+        ],
+        "listing": {
+          "name": "KEXP - The Continent - 2026-12-11",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
