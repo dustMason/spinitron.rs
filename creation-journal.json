@@ -124079,7 +124079,7 @@
           "start_time": "2026-12-12T02:00:00-0800",
           "end_time": "2026-12-12T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7FzYtlXHcPU07YhnDj2DvY",
         "desired_uris": [
@@ -124277,8 +124277,101 @@
           "95": "USUR10200470"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T08:00:00-0800",
+          "broadcast_start": "2026-12-12T02:00:00-0800",
+          "imported_at": "2026-12-12T22:00:07.841908993+00:00",
+          "last_updated": "2026-12-12 22:00 UTC",
           "name": "KPOO - All Night After Hours Show - 2026-12-12",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357b9caec6f92ab2e42816a68",
+              "name": "Dance to the Music"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ecc9f5a32087adfc8214541d",
+              "name": "Can't Strain My Brain - single master"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ecc9f5a32087adfc8214541d",
+              "name": "Stand! - LIVE"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a236c4f0b8bd6d8a9949c7b5",
+              "name": "Turn Me Loose"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357b9caec6f92ab2e42816a68",
+              "name": "Dance to the Music"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a236c4f0b8bd6d8a9949c7b5",
+              "name": "Underdog - single master"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273147e35fd67f22f92cb587c3b",
+              "name": "Don't Call Me Nigger, Whitey"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273179f847e4980d1b8374e1664",
+              "name": "Everyday People"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273147e35fd67f22f92cb587c3b",
+              "name": "Stand!"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273147e35fd67f22f92cb587c3b",
+              "name": "Don't Call Me Nigger, Whitey"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730639133400fd25de423ed993",
+              "name": "Thank You (Falettinme Be Mice Elf Agin) - Single Version"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b5eb70a9a30c98c5f195344c",
+              "name": "Runnin' Away - Single Version"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23485877/All-Night-After-Hours-Show",
+          "station": "KPOO",
+          "track_count": 95,
+          "url": "https://open.spotify.com/playlist/7FzYtlXHcPU07YhnDj2DvY"
         }
       },
       "needs_reconciliation": false
