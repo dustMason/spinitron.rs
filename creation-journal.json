@@ -123865,7 +123865,7 @@
           "start_time": "2026-12-11T22:00:00-0800",
           "end_time": "2026-12-12T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7f8LbJ374gi4Yehi6uhk4e",
         "desired_uris": [
@@ -123965,8 +123965,106 @@
           "46": "USUYG1754052"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T02:00:00-0800",
+          "broadcast_start": "2026-12-11T22:00:00-0800",
+          "imported_at": "2026-12-12T21:59:10.754404864+00:00",
+          "last_updated": "2026-12-12 21:59 UTC",
           "name": "KPOO - GHETTO GUMBO - 2026-12-11",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "2 Chainz",
+                "Lil Wayne",
+                "USHER"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358c4ab4fdab7fc3c295f9e21",
+              "name": "Transparency (feat. USHER)"
+            },
+            {
+              "artists": [
+                "Moneybagg Yo",
+                "Rob49"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304ea60cd5752d4aaa420c23a",
+              "name": "BUSSIN (with Rob49)"
+            },
+            {
+              "artists": [
+                "BossMan Dlow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273234bd6e89b3fdd30080447bd",
+              "name": "Shake Dat Ass (Twerk Song)"
+            },
+            {
+              "artists": [
+                "Black Milk",
+                "Tone Trezure"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e9d0994c3a8ef2df6e1b0794",
+              "name": "Black Sabbath"
+            },
+            {
+              "artists": [
+                "Murs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9e20c38a433415ecf90f5be",
+              "name": "Can It Be (Half a Million Dollars and 18 Months Later)"
+            },
+            {
+              "artists": [
+                "Truth Universal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d4f18c8665102f296f2ddeca",
+              "name": "The Best Part"
+            },
+            {
+              "artists": [
+                "Blackalicious"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c8df6078836c1dd3df5a19a",
+              "name": "Make You Feel That Way"
+            },
+            {
+              "artists": [
+                "Samus Jay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2c41d81b3e76fdbe2fc6a70",
+              "name": "Pump It, Vol. 15 - Megamix"
+            },
+            {
+              "artists": [
+                "Black Magik",
+                "Cambatta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b37444950b75b0e0b916da36",
+              "name": "Black Magic"
+            },
+            {
+              "artists": [
+                "Nas & Damian \"Jr. Gong\" Marley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736464d88f4a4cc33bac40030f",
+              "name": "Nah Mean"
+            },
+            {
+              "artists": [
+                "Jack Harlow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731039ec791b25bf52050ef7fe",
+              "name": "Hello Miss Johnson"
+            },
+            {
+              "artists": [
+                "Lola Brooke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273545ab696dbbeb5672e9afcaf",
+              "name": "Go To Yo Head"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23485233/GHETTO-GUMBO",
+          "station": "KPOO",
+          "track_count": 46,
+          "url": "https://open.spotify.com/playlist/7f8LbJ374gi4Yehi6uhk4e"
         }
       },
       "needs_reconciliation": false
