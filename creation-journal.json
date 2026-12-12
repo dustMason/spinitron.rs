@@ -63138,6 +63138,60 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23486953": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23486953,
+          "title": "FREEFORM",
+          "url": "https://spinitron.com/KALX/pl/23486953/FREEFORM",
+          "start_time": "2026-12-12T08:00:00-0800",
+          "end_time": "2026-12-12T10:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:74wiS51Xagi78GpoStA7hr",
+          "spotify:track:2cgNpsfZcBzdgeNPEeCnue",
+          "spotify:track:4Tr3dmvsnVpgfnwwDXO96I",
+          "spotify:track:4l9hml2UCnxoNI3yCdL1BW",
+          "spotify:track:6ikMNmU4rdUTVsjOVqz03Y",
+          "spotify:track:48Ksgcetnb7Jj1HcT8qacz",
+          "spotify:track:7EBQhd1vZz6O5RiuK0abZ9",
+          "spotify:track:2baKrJadAB74qz7Xp0vyKo",
+          "spotify:track:2qvToeBdYliw6n0nEsKJQa",
+          "spotify:track:4BxuvxZwvFZBWsetmKt7LM",
+          "spotify:track:6YpLvNhLV8USVoFkE6pbsQ",
+          "spotify:track:3BMPH1G7QDbtne7fe9iF8K",
+          "spotify:track:1oVhPyz7niujkurOWHgMu3",
+          "spotify:track:4QzEuEWD5a7NAX8pkV3UKM",
+          "spotify:track:2mdaMDbjFxmxQPO90PxT5w",
+          "spotify:track:3lwwWIclKQCafsx9hhySmy"
+        ],
+        "source_isrcs": {
+          "1": "GBAFL2600063",
+          "2": "USMC17647229",
+          "3": "CAU111401939",
+          "5": "FR96X2637175",
+          "6": "QMFD42500046",
+          "7": "USA2B2515307",
+          "8": "QZK6L2521158",
+          "9": "USSUB0877703",
+          "10": "FR2X42436053",
+          "11": "USA2P1673832",
+          "12": "USA2Z2601059",
+          "13": "USSM19904724",
+          "14": "USVI29500053",
+          "15": "GBAFL2100204",
+          "16": "USA2P2641486"
+        },
+        "listing": {
+          "name": "KALX - FREEFORM - 2026-12-12 8:00am",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
