@@ -62396,7 +62396,7 @@
           "start_time": "2026-12-11T22:00:00-0800",
           "end_time": "2026-12-12T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "47bT8V6aDqM2SJ9J47dhzv",
         "desired_uris": [
@@ -62450,8 +62450,101 @@
           "23": "USY252209652"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T00:00:00-0800",
+          "broadcast_start": "2026-12-11T22:00:00-0800",
+          "imported_at": "2026-12-12T21:45:54.568566140+00:00",
+          "last_updated": "2026-12-12 21:45 UTC",
           "name": "KALX - The Mister Tony Told-You-So Show - 2026-12-11",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Metallica"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320292e6cce666a69ba5a86fb",
+              "name": "The Four Horsemen (Remastered)"
+            },
+            {
+              "artists": [
+                "The Flying Hats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273172798acb57b380de9fc5614",
+              "name": "Lightning Bottle"
+            },
+            {
+              "artists": [
+                "Paul Kelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eca269a51970d718cc04d1d2",
+              "name": "Tighten Up"
+            },
+            {
+              "artists": [
+                "Karate Boogaloo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0e0e9e7d8eabdc14eccd6f7",
+              "name": "Butterfly"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "A Vision Of Crimson"
+            },
+            {
+              "artists": [
+                "Mod Lang"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300cace7f44129c29b3a61175",
+              "name": "3 + 1"
+            },
+            {
+              "artists": [
+                "Luiz Gonzaga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731779588f4b2539ea4038fdff",
+              "name": "Boi Bumbá"
+            },
+            {
+              "artists": [
+                "Led Zeppelin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
+              "name": "Babe I'm Gonna Leave You - 1990 Remaster"
+            },
+            {
+              "artists": [
+                "Simon & Garfunkel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273661f1377769612251d3f3fee",
+              "name": "Save the Life of My Child"
+            },
+            {
+              "artists": [
+                "Charles Mingus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db79f9d4a15132b8ded55fa3",
+              "name": "Moanin'"
+            },
+            {
+              "artists": [
+                "Led Zeppelin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322f1b6c28ce5735646b2e569",
+              "name": "Communication Breakdown - Remaster"
+            },
+            {
+              "artists": [
+                "The Animeros"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320691f284c83eb2510348784",
+              "name": "Uvas Negras"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23485116/The-Mister-Tony-Told-You-So-Show",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/47bT8V6aDqM2SJ9J47dhzv"
         }
       },
       "needs_reconciliation": false
