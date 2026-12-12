@@ -62969,7 +62969,7 @@
           "start_time": "2026-12-12T06:00:00-0800",
           "end_time": "2026-12-12T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "51tWyXASjerwTjYvvYYkp7",
         "desired_uris": [
@@ -63039,8 +63039,101 @@
           "31": "USVPR1700078"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T08:00:00-0800",
+          "broadcast_start": "2026-12-12T06:00:00-0800",
+          "imported_at": "2026-12-12T21:48:39.514788128+00:00",
+          "last_updated": "2026-12-12 21:48 UTC",
           "name": "KALX - FREEFORM - 2026-12-12",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Claire Cronin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d748c52892aa30a669d7c010",
+              "name": "Through the Walls"
+            },
+            {
+              "artists": [
+                "Claire Cronin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d748c52892aa30a669d7c010",
+              "name": "Feel This"
+            },
+            {
+              "artists": [
+                "Carmen Quill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733099b287d4ba6ea9a16db4bf",
+              "name": "Across the waves"
+            },
+            {
+              "artists": [
+                "Lee Ranaldo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f766c649687f78f23a749eb",
+              "name": "Tajikistan (Nice To Meet You)"
+            },
+            {
+              "artists": [
+                "Jeremiah Chiu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337baadc9ae36e14b953e09b3",
+              "name": "Non-narrative"
+            },
+            {
+              "artists": [
+                "Resavoir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273763725716304cadbf068e255",
+              "name": "Cumulonimbus"
+            },
+            {
+              "artists": [
+                "The Village Stompers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273810666f15e51bdde8b301fa5",
+              "name": "If I Had a Hammer"
+            },
+            {
+              "artists": [
+                "Little Richard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b39f56dff5c07614e5b41769",
+              "name": "Ooh! My Soul"
+            },
+            {
+              "artists": [
+                "James Cleveland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b31881a2273dead2b6a6f80f",
+              "name": "Get Right Church"
+            },
+            {
+              "artists": [
+                "The Swan Silvertones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c72d8e9ff0b073e61d130f40",
+              "name": "My Rock"
+            },
+            {
+              "artists": [
+                "? & The Mysterians"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a305daef08a854a0829b959",
+              "name": "96 Tears - Mono"
+            },
+            {
+              "artists": [
+                "J.J. Cale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306dcb019ffa78338456af00e",
+              "name": "Nobody But You"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23486644/FREEFORM",
+          "station": "KALX",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/51tWyXASjerwTjYvvYYkp7"
         }
       },
       "needs_reconciliation": false
