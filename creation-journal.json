@@ -62601,7 +62601,7 @@
           "start_time": "2026-12-12T00:00:00-0800",
           "end_time": "2026-12-12T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5dFuDmT1im6lO0U9yeDbcd",
         "desired_uris": [
@@ -62661,8 +62661,103 @@
           "26": "USRE10201563"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T02:00:00-0800",
+          "broadcast_start": "2026-12-12T00:00:00-0800",
+          "imported_at": "2026-12-12T21:47:17.726063679+00:00",
+          "last_updated": "2026-12-12 21:47 UTC",
           "name": "KALX - Pun Intended - 2026-12-12 12:00am -0800 [KALX:23485608]",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Happy Fangs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732926448605a640f3633a7c0b",
+              "name": "All I Want for Christmas Is Halloween"
+            },
+            {
+              "artists": [
+                "Coup Dur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273226475b913572cd73aec82a8",
+              "name": "Bigger Fish In The Sea"
+            },
+            {
+              "artists": [
+                "Fountains Of Wayne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273442b4cf01d16090a3a2bdf0b",
+              "name": "Sink to the Bottom"
+            },
+            {
+              "artists": [
+                "The Goods"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394b6a6ff4ba75b563bc50f45",
+              "name": "Raining"
+            },
+            {
+              "artists": [
+                "Ben Kweller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccdf2d1bd4e6fd2b869221a2",
+              "name": "It Ain't Christmas Yet"
+            },
+            {
+              "artists": [
+                "Animal Mouth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bea7813f3c29720962f48fc3",
+              "name": "California (Parts 1-2)"
+            },
+            {
+              "artists": [
+                "Molly Tuttle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f0bf53b7450e39802ae37b6a",
+              "name": "Easy - Acoustic"
+            },
+            {
+              "artists": [
+                "Suver"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dcf0e636463c27dd3e3c7a71",
+              "name": "Luckygirl"
+            },
+            {
+              "artists": [
+                "Chris Farren",
+                "Jeff Rosenstock",
+                "Koji"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732545186150b660f4b3b4e67b",
+              "name": "Merry Christmas Again (feat. Jeff Rosenstock & Koji)"
+            },
+            {
+              "artists": [
+                "Foxtails Brigade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731dac8a9579961ab282f1905c",
+              "name": "I'm Not Really in the Christmas Mood This Year"
+            },
+            {
+              "artists": [
+                "Julia Jacklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27311cac66f5d62c8eced7a021b",
+              "name": "Walk On Me"
+            },
+            {
+              "artists": [
+                "above me"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736de01736c40c2c7c90ee2b86",
+              "name": "trample all the flowers"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23485608/Pun-Intended",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/5dFuDmT1im6lO0U9yeDbcd"
         }
       },
       "needs_reconciliation": false
