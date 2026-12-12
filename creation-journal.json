@@ -77817,7 +77817,7 @@
           "start_time": "2026-12-11T10:05:46-08:00",
           "end_time": "2026-12-11T13:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "113z4bH2cb1ToUYbxKUVvx",
         "desired_uris": [
@@ -77856,8 +77856,105 @@
           "spotify:track:3gEO96MkIShkDIQuJRry0S"
         ],
         "listing": {
+          "broadcast_end": "2026-12-11T13:00:00-08:00",
+          "broadcast_start": "2026-12-11T10:05:46-08:00",
+          "imported_at": "2026-12-12T21:52:50.510501419+00:00",
+          "last_updated": "2026-12-12 21:52 UTC",
           "name": "KEXP - The Midday Show - 2026-12-11",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Flaming Lips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27302a6c6b65355e94bd7c0a88d",
+              "name": "Race for the Prize"
+            },
+            {
+              "artists": [
+                "Sparklehorse",
+                "PJ Harvey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273249e18bd7db232c8384924ce",
+              "name": "Piano Fire"
+            },
+            {
+              "artists": [
+                "MGMT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273abdf7749aeb5229dbf305f03",
+              "name": "Time to Pretend"
+            },
+            {
+              "artists": [
+                "ABBA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e23e4b01c85697fe3cf7df18",
+              "name": "Dancing Queen"
+            },
+            {
+              "artists": [
+                "Frida"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332fb3a51d512c97b06b30381",
+              "name": "I Know There's Something Going On"
+            },
+            {
+              "artists": [
+                "Genesis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273945c366eda66495226e4a46d",
+              "name": "That's All - 2007 Remaster"
+            },
+            {
+              "artists": [
+                "Lucy Dacus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a6c16f7b4279a8bec807646",
+              "name": "In The Air Tonight"
+            },
+            {
+              "artists": [
+                "boygenius",
+                "Julien Baker",
+                "Phoebe Bridgers",
+                "Lucy Dacus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343fc02bcfa7cd4e6bb66aa22",
+              "name": "Not Strong Enough"
+            },
+            {
+              "artists": [
+                "Foals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b04dacf186124a62bc667a7",
+              "name": "Inhaler"
+            },
+            {
+              "artists": [
+                "Goldfrapp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336c6241aaef11862a89d0798",
+              "name": "Happiness"
+            },
+            {
+              "artists": [
+                "Warpaint"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735fa9073b3d0a6e263c5406b8",
+              "name": "Love Is to Die"
+            },
+            {
+              "artists": [
+                "The Smashing Pumpkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f04ed92dca9611bdcd3120b3",
+              "name": "Love"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68554/",
+          "station": "KEXP",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/113z4bH2cb1ToUYbxKUVvx"
         }
       },
       "needs_reconciliation": false
