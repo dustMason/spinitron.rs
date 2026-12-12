@@ -62230,7 +62230,7 @@
           "start_time": "2026-12-11T20:00:00-0800",
           "end_time": "2026-12-11T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7qc9plz7tUySzCNPBdkMG7",
         "desired_uris": [
@@ -62281,8 +62281,107 @@
           "22": "QZNL72600106"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T22:00:00-0800",
+          "broadcast_start": "2026-12-11T20:00:00-0800",
+          "imported_at": "2026-12-12T21:45:13.499207866+00:00",
+          "last_updated": "2026-12-12 21:45 UTC",
           "name": "KALX - Better with Butter - 2026-12-11",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Tomorrow Tomorrow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c508aa344a9425fa9531ba7",
+              "name": "Giant Steps"
+            },
+            {
+              "artists": [
+                "Bill Orcutt",
+                "Mabe Fratti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378b9a524f5f90f84c5abffbf",
+              "name": "Todo puede ser error"
+            },
+            {
+              "artists": [
+                "Tuck & Patti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fcd87defc9d1010532286d4e",
+              "name": "Love Warriors"
+            },
+            {
+              "artists": [
+                "Charlotte Adigéry",
+                "Bolis Pupul",
+                "Charlotte Adigéry & Bolis Pupul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374b450ba1e71dbec048fc625",
+              "name": "Googoo Gaga"
+            },
+            {
+              "artists": [
+                "THAO",
+                "Tune-Yards",
+                "The Linda Lindas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f191392c744a5fe5c2c1378",
+              "name": "Sick of the Times"
+            },
+            {
+              "artists": [
+                "Afro Yaqui Music Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328755cca76995b74aabf2a0d",
+              "name": "Nonantzin"
+            },
+            {
+              "artists": [
+                "Jaimie Branch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2fe2ad7de4f2a2314e10d9a",
+              "name": "Theme Nothing"
+            },
+            {
+              "artists": [
+                "African Head Charge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273192e59d26498d66c0a7c5ab3",
+              "name": "Accra Electronica"
+            },
+            {
+              "artists": [
+                "Nubiyan Twist",
+                "Mr. Williamz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcd9f05623f94b1a105976f8",
+              "name": "Message"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de3cb404fe385ef93ad5cfc2",
+              "name": "Far Away so Close"
+            },
+            {
+              "artists": [
+                "iskwē"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27329ac2c98867a5d4ef6b602d6",
+              "name": "The Storm"
+            },
+            {
+              "artists": [
+                "Matter Baby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d28fda3dc204c1ea1060a61",
+              "name": "tulsa"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23484661/Better-with-Butter",
+          "station": "KALX",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/7qc9plz7tUySzCNPBdkMG7"
         }
       },
       "needs_reconciliation": false
