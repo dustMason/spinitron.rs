@@ -77671,7 +77671,7 @@
           "start_time": "2026-12-11T07:02:55-08:00",
           "end_time": "2026-12-11T10:05:46-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2kcVtY6LW2vXgtnmZ4DCUG",
         "desired_uris": [
@@ -77708,8 +77708,101 @@
           "spotify:track:2UIma5xiQMA2Wyk4MvYG1s"
         ],
         "listing": {
+          "broadcast_end": "2026-12-11T10:05:46-08:00",
+          "broadcast_start": "2026-12-11T07:02:55-08:00",
+          "imported_at": "2026-12-12T21:52:08.951112862+00:00",
+          "last_updated": "2026-12-12 21:52 UTC",
           "name": "KEXP - The Morning Show - 2026-12-11",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Deep Sea Diver"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365458cb2ba62c608edc097a1",
+              "name": "What Do I Know"
+            },
+            {
+              "artists": [
+                "Janelle Monáe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a60fb0deda858270cca82ee",
+              "name": "Make Me Feel"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323cc0f0a925845a3de4aca38",
+              "name": "Kiss"
+            },
+            {
+              "artists": [
+                "Tom Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326181652a2dcd3475d7a9f16",
+              "name": "Talking Reality Television Blues"
+            },
+            {
+              "artists": [
+                "Radiohead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273863e0e305637100311c91aa7",
+              "name": "I Might Be Wrong"
+            },
+            {
+              "artists": [
+                "Radiohead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739293c743fa542094336c5e12",
+              "name": "Planet Telex"
+            },
+            {
+              "artists": [
+                "Dan Le Sac vs Scroobius Pip"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5291e9bbc23be781e7a143e",
+              "name": "Letter from God to Man"
+            },
+            {
+              "artists": [
+                "The Winstons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7105305d3127f0772bd32d",
+              "name": "Amen Brother"
+            },
+            {
+              "artists": [
+                "N.W.A."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c79a70e8167cc1a4fab83781",
+              "name": "Straight Outta Compton"
+            },
+            {
+              "artists": [
+                "Stetsasonic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e54844a0d46d6164023c6b6",
+              "name": "Bust That Groove"
+            },
+            {
+              "artists": [
+                "De La Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343693c2f01ae89613c880ed5",
+              "name": "Me Myself and I"
+            },
+            {
+              "artists": [
+                "Shad"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1b1f543506509b265baa6db",
+              "name": "Out Here (Cannonball)"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68553/",
+          "station": "KEXP",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/2kcVtY6LW2vXgtnmZ4DCUG"
         }
       },
       "needs_reconciliation": false
