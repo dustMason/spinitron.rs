@@ -123257,7 +123257,7 @@
           "start_time": "2026-12-11T12:00:00-0800",
           "end_time": "2026-12-11T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0XrgoL3nnMa5NFcVoF8QtY",
         "desired_uris": [
@@ -123323,8 +123323,101 @@
           "29": "USBC17500117"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T15:00:00-0800",
+          "broadcast_start": "2026-12-11T12:00:00-0800",
+          "imported_at": "2026-12-12T21:56:20.042786451+00:00",
+          "last_updated": "2026-12-12 21:56 UTC",
           "name": "KPOO - La Verdad Musical (The Musical Truth) - 2026-12-11",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Cuban Roots"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328ef2a2cf0cec15aec4180de",
+              "name": "Just Another Guajira"
+            },
+            {
+              "artists": [
+                "Bobby Matos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739eb69c76dad5092932dde5aa",
+              "name": "Kimbisia"
+            },
+            {
+              "artists": [
+                "Francisco Aguabella"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328ef2a2cf0cec15aec4180de",
+              "name": "My Favorite Things"
+            },
+            {
+              "artists": [
+                "Ray Armando"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328ef2a2cf0cec15aec4180de",
+              "name": "Mallet Hands"
+            },
+            {
+              "artists": [
+                "Jack Costanzo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328ef2a2cf0cec15aec4180de",
+              "name": "Bemba Colora"
+            },
+            {
+              "artists": [
+                "Jack Costanzo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736fcbcac6e169fb90f05f0d89",
+              "name": "Bop Mambo"
+            },
+            {
+              "artists": [
+                "Jack Costanzo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736fcbcac6e169fb90f05f0d89",
+              "name": "Birk's Works"
+            },
+            {
+              "artists": [
+                "Domingo Quiñones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338168dee3a04e63d25f0d33f",
+              "name": "Crazy For You"
+            },
+            {
+              "artists": [
+                "The New York Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738cba0c62299e81ef473455a9",
+              "name": "Always"
+            },
+            {
+              "artists": [
+                "Los Hermanos Moreno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e242440f40e4ddf243b8e426",
+              "name": "Reunited"
+            },
+            {
+              "artists": [
+                "Luis Bonilla"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd3f633341b78af41cf920bd",
+              "name": "Escucha"
+            },
+            {
+              "artists": [
+                "Luis Bonilla"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd3f633341b78af41cf920bd",
+              "name": "Se Eu Soubesse"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23482880/La-Verdad-Musical-The-Musical-Truth",
+          "station": "KPOO",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/0XrgoL3nnMa5NFcVoF8QtY"
         }
       },
       "needs_reconciliation": false
