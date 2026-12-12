@@ -77370,7 +77370,7 @@
           "start_time": "2026-12-11T01:00:59-08:00",
           "end_time": "2026-12-11T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6bmlPiZ9dwdRvEPNholYIU",
         "desired_uris": [
@@ -77417,8 +77417,105 @@
           "spotify:track:6Sy8Jcl3wqxLQqFuxTp4eH"
         ],
         "listing": {
+          "broadcast_end": "2026-12-11T05:00:00-08:00",
+          "broadcast_start": "2026-12-11T01:00:59-08:00",
+          "imported_at": "2026-12-12T21:50:47.635006853+00:00",
+          "last_updated": "2026-12-12 21:50 UTC",
           "name": "KEXP - Variety Mix - 2026-12-11",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Tinashe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
+              "name": "Crash Out"
+            },
+            {
+              "artists": [
+                "Bazaazal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273308e1d433455ec214f8acfef",
+              "name": "Shine"
+            },
+            {
+              "artists": [
+                "Kelela"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315c00fa655da7d2b186a470c",
+              "name": "point blank"
+            },
+            {
+              "artists": [
+                "Lipsticism"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea5fb70f799506a74123aea7",
+              "name": "Price of Knowing"
+            },
+            {
+              "artists": [
+                "Erika de Casier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a1e4cc6621a9b1a11e6310d",
+              "name": "Whispers"
+            },
+            {
+              "artists": [
+                "Emily A. Sprague",
+                "Khotin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d516266896650c5e1a46991b",
+              "name": "Sing To - Khotin Remix"
+            },
+            {
+              "artists": [
+                "Popol Vuh",
+                "james K"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739daed8cb168f9c30f9c610bb",
+              "name": "Steiner’s Ecstasy - James K Variation"
+            },
+            {
+              "artists": [
+                "許嵩"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a20eda132a3c93d144902511",
+              "name": "Falling in Love"
+            },
+            {
+              "artists": [
+                "Shaki Tavi",
+                "No Joy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3a45a3c6ed8dba20220162a",
+              "name": "Foam - No Joy Remix"
+            },
+            {
+              "artists": [
+                "Lower Dens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ccdcf6bb0c2383df23e6ea7",
+              "name": "To Die in L.A."
+            },
+            {
+              "artists": [
+                "Ms Ray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b000cbbd2269930b3bbc9d1",
+              "name": "Thin Ice"
+            },
+            {
+              "artists": [
+                "Bullion",
+                "L Devine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1e6a4e8682ac791e3c809f8",
+              "name": "Francis Ford"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68551/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/6bmlPiZ9dwdRvEPNholYIU"
         }
       },
       "needs_reconciliation": false
