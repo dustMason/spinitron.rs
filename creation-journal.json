@@ -61809,7 +61809,7 @@
           "start_time": "2026-12-11T15:00:00-0800",
           "end_time": "2026-12-11T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0QuTWcXSEP1OX1u4PsgO5h",
         "desired_uris": [
@@ -61865,8 +61865,102 @@
           "25": "US3282000017"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T17:00:00-0800",
+          "broadcast_start": "2026-12-11T15:00:00-0800",
+          "imported_at": "2026-12-12T21:43:09.426757036+00:00",
+          "last_updated": "2026-12-12 21:43 UTC",
           "name": "KALX - .signs//wonders.039 - 2026-12-11",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Hiroshi Yoshimura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9d0d885187cf705bdf6ebe9",
+              "name": "Deep Echoes"
+            },
+            {
+              "artists": [
+                "Alwin Nikolais"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd2e0dacfa202136fcd80a2b",
+              "name": "CONTACT: Excerpt"
+            },
+            {
+              "artists": [
+                "White Dune"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b65c92ea9949bb7d1e17b17a",
+              "name": "HOLMIUM"
+            },
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1ed65d8b6804124e1ebea8f",
+              "name": "A Winner Needs a Wand"
+            },
+            {
+              "artists": [
+                "13Th Sign"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cef368608a75398b1ad65c01",
+              "name": "Happy Time"
+            },
+            {
+              "artists": [
+                "Mulatu Astatke",
+                "Hoodna Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba7990a4114c86a15dcac3c3",
+              "name": "Major"
+            },
+            {
+              "artists": [
+                "Matthew Herbert"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27347e36d2d9b93938acf16c7d5",
+              "name": "Caravan - Herbert's All Piano Motorhome Mix"
+            },
+            {
+              "artists": [
+                "Vanishing Twin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273787772bfe16950fbfe145193",
+              "name": "Bring Me the Axe"
+            },
+            {
+              "artists": [
+                "Ana Lua Caiano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd0e158809eaeace3d33b886",
+              "name": "Um Mais Um"
+            },
+            {
+              "artists": [
+                "Shygirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273386f243bc8f40a2669ba7aa6",
+              "name": "Mantra"
+            },
+            {
+              "artists": [
+                "Them Are Us Too"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a15aba2c22771b5bdad8dfd",
+              "name": "Eudaemonia"
+            },
+            {
+              "artists": [
+                "Tristan Allen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec79b6fcc00ed6742a89bcdd",
+              "name": "Act I: Loon"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23483519/signs-wonders-039",
+          "station": "KALX",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/0QuTWcXSEP1OX1u4PsgO5h"
         }
       },
       "needs_reconciliation": false
