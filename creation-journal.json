@@ -61975,7 +61975,7 @@
           "start_time": "2026-12-11T17:00:00-0800",
           "end_time": "2026-12-11T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1Q6MsBkSsBZHFSEOCUh5xq",
         "desired_uris": [
@@ -61998,8 +61998,75 @@
           "8": "BED332300115"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T18:00:00-0800",
+          "broadcast_start": "2026-12-11T17:00:00-0800",
+          "imported_at": "2026-12-12T21:43:50.733903801+00:00",
+          "last_updated": "2026-12-12 21:43 UTC",
           "name": "KALX - Antipoetics takes Shortrave (SOUND-IMAGE #23) - 2026-12-11",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Black Keys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9fb1958570aa8440e9093d0",
+              "name": "The Way I Feel When I'm with You"
+            },
+            {
+              "artists": [
+                "Kaotic Chemistry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273326aea08a0e451fbcbe3bb86",
+              "name": "Strip Search"
+            },
+            {
+              "artists": [
+                "Edwin Maduro",
+                "Logic",
+                "Wayne Gardiner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273158f0866738640b12a516a1f",
+              "name": "The Warning - Inner Mix"
+            },
+            {
+              "artists": [
+                "Bang The Party"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273072b765b31451989ea81b98f",
+              "name": "Bang Bang You're Mine - Full Vocal Remix"
+            },
+            {
+              "artists": [
+                "Eddie Fowlkes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e7e5254b898ababd5c0aa83",
+              "name": "Goodbye Kiss"
+            },
+            {
+              "artists": [
+                "Hieroglyphic Being"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d4f99158142ed9d5cd8b596",
+              "name": "U R Not Dying U R Just Waking Up"
+            },
+            {
+              "artists": [
+                "UTU"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f93fa31c6332f92d9f1f488f",
+              "name": "Samsara"
+            },
+            {
+              "artists": [
+                "A Split-Second"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331e1a8e56caddf88e3c3fa67",
+              "name": "The Colosseum Crash - Inside Out Remix"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23483974/Antipoetics-takes-Shortrave-SOUND-IMAGE-23",
+          "station": "KALX",
+          "track_count": 8,
+          "url": "https://open.spotify.com/playlist/1Q6MsBkSsBZHFSEOCUh5xq"
         }
       },
       "needs_reconciliation": false
