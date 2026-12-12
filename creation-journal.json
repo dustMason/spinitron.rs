@@ -78259,7 +78259,7 @@
           "start_time": "2026-12-11T19:00:00-08:00",
           "end_time": "2026-12-11T22:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3N6wBH2ICDzs8e4AROlPDO",
         "desired_uris": [
@@ -78295,8 +78295,103 @@
           "spotify:track:7BbjcGeCSPJB00apWws4Vg"
         ],
         "listing": {
+          "broadcast_end": "2026-12-11T22:00:00-08:00",
+          "broadcast_start": "2026-12-11T19:00:00-08:00",
+          "imported_at": "2026-12-12T21:54:54.149333257+00:00",
+          "last_updated": "2026-12-12 21:54 UTC",
           "name": "KEXP - The Continent - 2026-12-11",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Cy1",
+                "Bikaye",
+                "Zazou"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737dcc6e24460c985969071a40",
+              "name": "Lamuka"
+            },
+            {
+              "artists": [
+                "Evans Pyramid"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739341ac67a957d90abc7b53d2",
+              "name": "Never Gonna Leave You"
+            },
+            {
+              "artists": [
+                "Mim Suleiman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273022e0eb418be1271cf8dda21",
+              "name": "Oya Oya Oya"
+            },
+            {
+              "artists": [
+                "Ntombi Ndaba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c3558a424b0a1597732d9fa",
+              "name": "Do You Trust Amajita?"
+            },
+            {
+              "artists": [
+                "Michael Paul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27383ec246786f09e2040029253",
+              "name": "Reggae Music"
+            },
+            {
+              "artists": [
+                "The Equals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fa0a8fb76baa94b0e8fae09e",
+              "name": "New Lover"
+            },
+            {
+              "artists": [
+                "Talking Drums"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a069d561c59e7516e1710614",
+              "name": "Courage"
+            },
+            {
+              "artists": [
+                "Marta Acuna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b153971faa684acfbffd61e",
+              "name": "Dance, Dance, Dance (Disco Version)"
+            },
+            {
+              "artists": [
+                "The Survivals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c3558a424b0a1597732d9fa",
+              "name": "My Brother"
+            },
+            {
+              "artists": [
+                "Puzzle Pulsion"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b2673fc18aa7ba23d0918ef",
+              "name": "Mwoin Ka Songe"
+            },
+            {
+              "artists": [
+                "Domenique Dumont"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b16a23ab35f9e4c6547019d",
+              "name": "Comme ça"
+            },
+            {
+              "artists": [
+                "Pasteur Lappe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273782c3454626ee4693920a40d",
+              "name": "Sanaga Calypso"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68557/",
+          "station": "KEXP",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/3N6wBH2ICDzs8e4AROlPDO"
         }
       },
       "needs_reconciliation": false
