@@ -77530,7 +77530,7 @@
           "start_time": "2026-12-11T05:00:00-08:00",
           "end_time": "2026-12-11T07:02:55-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7Lp26R1jsPyrCapgSUz7Wn",
         "desired_uris": [
@@ -77560,8 +77560,103 @@
           "spotify:track:14cS4JIhuioiuz2obXxIj3"
         ],
         "listing": {
+          "broadcast_end": "2026-12-11T07:02:55-08:00",
+          "broadcast_start": "2026-12-11T05:00:00-08:00",
+          "imported_at": "2026-12-12T21:51:28.453239435+00:00",
+          "last_updated": "2026-12-12 21:51 UTC",
           "name": "KEXP - Early - 2026-12-11",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "U2"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b7260f0a3507c04b65c49a3028",
+              "name": "The Unforgettable Fire"
+            },
+            {
+              "artists": [
+                "U2"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273546d8acdac78678ced7abfa2",
+              "name": "Neon Lights"
+            },
+            {
+              "artists": [
+                "Orchestral Manoeuvres In The Dark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273518f91224cff0d2e9b6d56ef",
+              "name": "Neon Lights"
+            },
+            {
+              "artists": [
+                "Kraftwerk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273672ed7795c0a38627330b445",
+              "name": "Ohm Sweet Ohm - 2009 Remaster"
+            },
+            {
+              "artists": [
+                "The Chemical Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d47d65f2938c9da2ff7f57c",
+              "name": "Leave Home"
+            },
+            {
+              "artists": [
+                "The Chemical Brothers",
+                "Beck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c75a31fa9fe49e63b4829ee",
+              "name": "Wide Open"
+            },
+            {
+              "artists": [
+                "Beck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b07e5a0787e609bc1f1270f8",
+              "name": "Loser"
+            },
+            {
+              "artists": [
+                "Elliott Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cdf1be0ff556d169eade4368",
+              "name": "Waltz #2 (XO)"
+            },
+            {
+              "artists": [
+                "Elliott Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322be94a58f5dfdd8b212c92e",
+              "name": "Thirteen"
+            },
+            {
+              "artists": [
+                "Big Star"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ece578a226806ad05af7a03d",
+              "name": "In The Street"
+            },
+            {
+              "artists": [
+                "The Lemon Twigs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d03a21fb29d92317d66fb34",
+              "name": "The Student Becomes The Teacher"
+            },
+            {
+              "artists": [
+                "Thundercat",
+                "The Lemon Twigs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d6505356d39c9ec421d489b",
+              "name": "What Is Left To Say"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68552/",
+          "station": "KEXP",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/7Lp26R1jsPyrCapgSUz7Wn"
         }
       },
       "needs_reconciliation": false
