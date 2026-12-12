@@ -123432,7 +123432,7 @@
           "start_time": "2026-12-11T15:00:00-0800",
           "end_time": "2026-12-11T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5Oa1RqhgL8lA05wmzDWwm1",
         "desired_uris": [
@@ -123519,8 +123519,103 @@
           "40": "USSM11104010"
         },
         "listing": {
+          "broadcast_end": "2026-12-11T17:30:00-0800",
+          "broadcast_start": "2026-12-11T15:00:00-0800",
+          "imported_at": "2026-12-12T21:57:01.526650217+00:00",
+          "last_updated": "2026-12-12 21:57 UTC",
           "name": "KPOO - Living For the Weekend - 2026-12-11",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Ohio Players"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324c7bdd15ad283878fd7c990",
+              "name": "Heaven Must Be Like This"
+            },
+            {
+              "artists": [
+                "Johnnie Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273831aefc9fba23a6d54ec3453",
+              "name": "I Believe In You (You Believe In Me)"
+            },
+            {
+              "artists": [
+                "Frederick Knight"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273587ab64e04b22b8abf8a71ab",
+              "name": "I've Been Lonely For So Long"
+            },
+            {
+              "artists": [
+                "The Undisputed Truth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a26eb94c7e884f8bb28846f",
+              "name": "Smiling Faces Sometimes"
+            },
+            {
+              "artists": [
+                "Marvin Gaye",
+                "Tammi Terrell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0b7b2934a6f82b4a883ba4a",
+              "name": "California Soul"
+            },
+            {
+              "artists": [
+                "Sugar Pie DeSanto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc24b8f90df07662270eebb1",
+              "name": "Hello, San Francisco (Part 1)"
+            },
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1fc113a6858d0824d9aaf38",
+              "name": "It Ain't No Fun to Me"
+            },
+            {
+              "artists": [
+                "Bobby Womack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730005beaf2189c4687ca1e060",
+              "name": "Woman's Gotta Have It"
+            },
+            {
+              "artists": [
+                "Harold Melvin & The Blue Notes",
+                "Teddy Pendergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a0287ba5a243efec11bb089",
+              "name": "The Love I Lost (feat. Teddy Pendergrass) - Single Version"
+            },
+            {
+              "artists": [
+                "The Staple Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb49e4be989f611ac18580b5",
+              "name": "Touch A Hand, Make A Friend"
+            },
+            {
+              "artists": [
+                "Willie Hutch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e9ea873ee7e749bfddd8f51f",
+              "name": "Love Power"
+            },
+            {
+              "artists": [
+                "Earth, Wind & Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733198748d60857d3248fbb6ba",
+              "name": "Can't Hide Love"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23483497/Living-For-the-Weekend",
+          "station": "KPOO",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/5Oa1RqhgL8lA05wmzDWwm1"
         }
       },
       "needs_reconciliation": false
