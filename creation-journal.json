@@ -125711,6 +125711,71 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23490897": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23490897,
+          "title": "BLUES TIL SUNRISE",
+          "url": "https://spinitron.com/KPOO/pl/23490897/BLUES-TIL-SUNRISE",
+          "start_time": "2026-12-13T02:00:00-0800",
+          "end_time": "2026-12-13T05:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6iPPdmzeNwINawWBp1Lukp",
+          "spotify:track:5Hfmsb1SeH4GP2qi6eGCO0",
+          "spotify:track:1d4fH9BBbKwZmq2CJynsuL",
+          "spotify:track:6PWZf2hUR9TCA4DsmClUo6",
+          "spotify:track:5nNZ8eGlitET1yeFHvizpI",
+          "spotify:track:7kFDkKpPDmFhXRH8dicLj2",
+          "spotify:track:1I9FJWej2FNf8mzHci7IiF",
+          "spotify:track:4M20jRHadYs1MewWwU9J7w",
+          "spotify:track:1bMRMOu78hVfy5Mxb8PHEO",
+          "spotify:track:1y89se0WavQds6fsAKwJVj",
+          "spotify:track:40iZpJle4BOzI0bLApGmNI",
+          "spotify:track:4wtx5okeScHjcKW01Eup88",
+          "spotify:track:4B0XGlhZE4q5VTiabfQT8R",
+          "spotify:track:5MMiXh8r2j8Bnl93eamEJA",
+          "spotify:track:1MpK5ErdVmLaWi10sgNMTQ",
+          "spotify:track:4aLfy1sBIie31RJnESxS7B",
+          "spotify:track:5rc71108Te6vCfTaOLnD97",
+          "spotify:track:46UfYoiTpaN2tQZJrTwGG8",
+          "spotify:track:6OlzOXYZd5SvGmNMt8Tpsp",
+          "spotify:track:2qPa4BFf2KWR9w1Mw6HxLs",
+          "spotify:track:2R20AZXVByehFdXRZLCsRs"
+        ],
+        "source_isrcs": {
+          "1": "USA5W1700070",
+          "2": "USA5W1700069",
+          "3": "USA5W1700031",
+          "4": "USRC11502533",
+          "5": "USRC11600863",
+          "6": "USA5W1700004",
+          "7": "USA5W1700109",
+          "8": "USRC11600985",
+          "9": "GBQRF1009651",
+          "10": "GBQRF1009642",
+          "11": "USCGJ0761759",
+          "12": "USCGJ0761760",
+          "13": "USSM10103882",
+          "14": "US25L0600365",
+          "15": "USSM17700038",
+          "16": "USHM20505828",
+          "17": "US4YK0906406",
+          "18": "US25L0600611",
+          "19": "US25L0600649",
+          "20": "USSM10414045",
+          "21": "USSM10203440"
+        },
+        "listing": {
+          "name": "KPOO - BLUES TIL SUNRISE - 2026-12-13",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
