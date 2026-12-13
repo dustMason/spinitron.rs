@@ -124594,7 +124594,7 @@
           "start_time": "2026-12-12T12:00:00-0800",
           "end_time": "2026-12-12T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0Ekq8gY09eTm3GxDL2FStm",
         "desired_uris": [
@@ -124670,8 +124670,104 @@
           "34": "USSD10604477"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T15:00:00-0800",
+          "broadcast_start": "2026-12-12T12:00:00-0800",
+          "imported_at": "2026-12-13T21:01:02.893112141+00:00",
+          "last_updated": "2026-12-13 21:01 UTC",
           "name": "KPOO - En Clave - 2026-12-12",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Joey Pastrana and His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4a9bbc9e122d724c6e4f4a1",
+              "name": "Rumbon Melon"
+            },
+            {
+              "artists": [
+                "Septeto Son De Nipe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735205690fbdbf8d0b06ec6f55",
+              "name": "Rabo De Nube"
+            },
+            {
+              "artists": [
+                "Omara Portuondo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737392b0d6b0a92184d52bf352",
+              "name": "Esto Sí Que Sabe a Cuba"
+            },
+            {
+              "artists": [
+                "La Gloria Matancera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381a325969c3d12042cff5da3",
+              "name": "Con la Punta del Pie"
+            },
+            {
+              "artists": [
+                "Haila"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e831b1d92b4b65b16c0b3f19",
+              "name": "Lo Que Tengo Es Mio"
+            },
+            {
+              "artists": [
+                "Bobby Cruz",
+                "Ricardo \"Richie\" Ray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273212eadf603efcd1945377987",
+              "name": "La Zafra - Live"
+            },
+            {
+              "artists": [
+                "Los Van Van"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734cd9ff53913a993cea341c0f",
+              "name": "Somos Cubanos"
+            },
+            {
+              "artists": [
+                "Azabache",
+                "Michél Antonio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273898cba24c1f14b73b6240169",
+              "name": "A La Loma"
+            },
+            {
+              "artists": [
+                "Rene Grand Y Su Combo New York"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ee54c8977d722af80a1c7e8",
+              "name": "Siga La Gente"
+            },
+            {
+              "artists": [
+                "Celia Cruz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af5fe6a36a237f55c3b91c97",
+              "name": "El Año Viejo"
+            },
+            {
+              "artists": [
+                "El Gran Combo De Puerto Rico",
+                "Gilberto Santa Rosa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bf24b43ff6ef944ef89f8a9",
+              "name": "Bomba Navideña"
+            },
+            {
+              "artists": [
+                "Cheo Marquetti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396dba1038aeeb0eec781e799",
+              "name": "A Comer Lechon"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23487886/En-Clave",
+          "station": "KPOO",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/0Ekq8gY09eTm3GxDL2FStm"
         }
       },
       "needs_reconciliation": false
