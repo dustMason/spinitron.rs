@@ -81395,7 +81395,7 @@
           "start_time": "2026-12-12T21:00:22-08:00",
           "end_time": "2026-12-13T00:00:39-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0ojXuUkwOp1SLJj3c8uRUR",
         "desired_uris": [
@@ -81440,8 +81440,101 @@
           "spotify:track:1umknF8mWYUpqwC89BiFFI"
         ],
         "listing": {
+          "broadcast_end": "2026-12-13T00:00:39-08:00",
+          "broadcast_start": "2026-12-12T21:00:22-08:00",
+          "imported_at": "2026-12-13T21:19:59.610638718+00:00",
+          "last_updated": "2026-12-13 21:19 UTC",
           "name": "KEXP - Sonic Reducer - 2026-12-12",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Cherry Cheeks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a74c489eab4c083b3c297727",
+              "name": "Rust"
+            },
+            {
+              "artists": [
+                "SUX"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739bb34530224e2054619ed637",
+              "name": "Burn it Down"
+            },
+            {
+              "artists": [
+                "Alien Nosejob"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273570dfd8e1435c8449d7210c2",
+              "name": "Live Like The Crowd"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b8f9c148e9eead1143c78e6",
+              "name": "Have Love Will Travel"
+            },
+            {
+              "artists": [
+                "Smirk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375f397c181de2314abdb2f1b",
+              "name": "I Shall Be Released"
+            },
+            {
+              "artists": [
+                "Straw Man Army"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325b8534279193731cb82caba",
+              "name": "Straw Man Army"
+            },
+            {
+              "artists": [
+                "Station Model Violence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c35d95e9007ae98dead80464",
+              "name": "Drip Away"
+            },
+            {
+              "artists": [
+                "Tube Alloys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372f799a88a34cf6851bc7586",
+              "name": "Down By The Pool"
+            },
+            {
+              "artists": [
+                "Eraser"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735bcb0f6b935d0cd89408a859",
+              "name": "Trey"
+            },
+            {
+              "artists": [
+                "Morbo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273624e15f66858dd7b8d17aae8",
+              "name": "Todo Permitido Nada Posible"
+            },
+            {
+              "artists": [
+                "Odor Eater"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340cb79fa5e4ee1d8cc4ecae7",
+              "name": "85 Decibels"
+            },
+            {
+              "artists": [
+                "Institute"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273308962412c1dea6cee2bdfbe",
+              "name": "Why Are These Men Still Alive"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68569/",
+          "station": "KEXP",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/0ojXuUkwOp1SLJj3c8uRUR"
         }
       },
       "needs_reconciliation": false
