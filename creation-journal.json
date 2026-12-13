@@ -80207,7 +80207,7 @@
           "start_time": "2026-12-12T01:00:07-08:00",
           "end_time": "2026-12-12T03:00:21-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2oMqs90uHLGNoccXo8yK9O",
         "desired_uris": [
@@ -80236,8 +80236,101 @@
           "spotify:track:13Q0XPq59cQ6E948WMPYR0"
         ],
         "listing": {
+          "broadcast_end": "2026-12-12T03:00:21-08:00",
+          "broadcast_start": "2026-12-12T01:00:07-08:00",
+          "imported_at": "2026-12-13T21:14:22.371489578+00:00",
+          "last_updated": "2026-12-13 21:14 UTC",
           "name": "KEXP - Mechanical Breakdown - 2026-12-12",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Malvenn Gorycz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c92f851ccd1ac4c251fb1272",
+              "name": "La Profondeur des Mondes (Epilogue)"
+            },
+            {
+              "artists": [
+                "Portion Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273551c2e7dcfac023867ca70e5",
+              "name": "Discord"
+            },
+            {
+              "artists": [
+                "Pink Stiletto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372c6762074e360ed580de947",
+              "name": "Synthesize"
+            },
+            {
+              "artists": [
+                "ALIEN TEARS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730223edd42520744c9cf3f505",
+              "name": "I Know It's Hard To Understand"
+            },
+            {
+              "artists": [
+                "JaJaJa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27371877c75d3e3f9c78d2edee7",
+              "name": "Habt nicht mehr Angst"
+            },
+            {
+              "artists": [
+                "Lebanon Hanover"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273763adce8744230ed91475b65",
+              "name": "Still Sad"
+            },
+            {
+              "artists": [
+                "Cave Sex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27329ddfdc77fbe35ce9e61496f",
+              "name": "Model Minority"
+            },
+            {
+              "artists": [
+                "Die Tödin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273884339b7d270ac9f4aff2f3c",
+              "name": "667"
+            },
+            {
+              "artists": [
+                "VELVET VELOUR"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aeee7cf67b92bda6688531eb",
+              "name": "CHINATOWN GIRL"
+            },
+            {
+              "artists": [
+                "La Rissa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e3b9b4f03d06f4243be52e8",
+              "name": "A Man's World"
+            },
+            {
+              "artists": [
+                "R. Missing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf6133b7ff25526a548c0921",
+              "name": "Little Drummer Boy"
+            },
+            {
+              "artists": [
+                "Pamela Z"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736427a14dd62d0ff9b54a4921",
+              "name": "In The Other World"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68559/",
+          "station": "KEXP",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/2oMqs90uHLGNoccXo8yK9O"
         }
       },
       "needs_reconciliation": false
