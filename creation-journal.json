@@ -63466,7 +63466,7 @@
           "start_time": "2026-12-12T12:00:00-0800",
           "end_time": "2026-12-12T13:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1DhEHjiZsDRI6igT4r7IIL",
         "desired_uris": [
@@ -63480,8 +63480,39 @@
           "3": "USA2P2442412"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T13:00:00-0800",
+          "broadcast_start": "2026-12-12T12:00:00-0800",
+          "imported_at": "2026-12-13T21:06:05.345635473+00:00",
+          "last_updated": "2026-12-13 21:06 UTC",
           "name": "KALX - WHUHS - 2026-12-12",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mary Gauthier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352698f2879a8f4cf52b2a138",
+              "name": "Reckoning"
+            },
+            {
+              "artists": [
+                "Whitney Johnson",
+                "Lia Kohl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731cd327437e2fbf0ccfb21fcb",
+              "name": "73|74"
+            },
+            {
+              "artists": [
+                "Lia Kohl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af541eda2b01dd3d10f13ba3",
+              "name": "Plane"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23487946/WHUHS",
+          "station": "KALX",
+          "track_count": 3,
+          "url": "https://open.spotify.com/playlist/1DhEHjiZsDRI6igT4r7IIL"
         }
       },
       "needs_reconciliation": false
