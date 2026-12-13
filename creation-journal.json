@@ -81084,7 +81084,7 @@
           "start_time": "2026-12-12T15:00:02-08:00",
           "end_time": "2026-12-12T18:00:20-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0fL4AhHkPM2cPB3pnjFG90",
         "desired_uris": [
@@ -81131,8 +81131,102 @@
           "spotify:track:6tDI8JbJ7EKR3gBxeDbERi"
         ],
         "listing": {
+          "broadcast_end": "2026-12-12T18:00:20-08:00",
+          "broadcast_start": "2026-12-12T15:00:02-08:00",
+          "imported_at": "2026-12-13T21:18:34.645197898+00:00",
+          "last_updated": "2026-12-13 21:18 UTC",
           "name": "KEXP - Variety Mix - 2026-12-12 3:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "MGMT",
+                "Christine and the Queens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d39d0a744ae757f045d7c93",
+              "name": "Dancing In Babylon (feat. Christine and the Queens)"
+            },
+            {
+              "artists": [
+                "Christine and the Queens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273213563c7e5fe58e101ef996c",
+              "name": "Rendez-vous in your arms"
+            },
+            {
+              "artists": [
+                "Hot Chip"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddf8e3b3bd8c7b4e7fe91a57",
+              "name": "Random Violence"
+            },
+            {
+              "artists": [
+                "Breeze"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d71cb1c68fb023cc4b3fb002",
+              "name": "Own The Place"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b8f9c148e9eead1143c78e6",
+              "name": "Boss Hoss"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b8f9c148e9eead1143c78e6",
+              "name": "Money"
+            },
+            {
+              "artists": [
+                "Mudhoney"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e511f2af2caf094a3f07d9dc",
+              "name": "I'm Now"
+            },
+            {
+              "artists": [
+                "The Stooges"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c7d41ae194ef7aaaba3fee3",
+              "name": "T.V. Eye"
+            },
+            {
+              "artists": [
+                "The Black Keys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e77e076882eb529a3c16112",
+              "name": "Have Love Will Travel"
+            },
+            {
+              "artists": [
+                "Russian Blue"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734467851b1a01671b6eceb709",
+              "name": "HANDS!"
+            },
+            {
+              "artists": [
+                "The Phenomenal Handclap Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f276e2946831b4a0efad966c",
+              "name": "Reptile"
+            },
+            {
+              "artists": [
+                "Magdalena Bay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a3390485ba30a0a99feaa0dd",
+              "name": "Image"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68565/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/0fL4AhHkPM2cPB3pnjFG90"
         }
       },
       "needs_reconciliation": false
