@@ -124782,7 +124782,7 @@
           "start_time": "2026-12-12T15:00:00-0800",
           "end_time": "2026-12-12T16:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2NctZTKnVwm0GnxTQAyEPd",
         "desired_uris": [
@@ -124818,8 +124818,104 @@
           "14": "USA2P2108839"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T16:00:00-0800",
+          "broadcast_start": "2026-12-12T15:00:00-0800",
+          "imported_at": "2026-12-13T21:01:44.472911155+00:00",
+          "last_updated": "2026-12-13 21:01 UTC",
           "name": "KPOO - Andanzas - 2026-12-12",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Kronos Quartet",
+                "Alejandro Flores",
+                "Efrén Vargas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ea1ae3efc15f6e37166a055",
+              "name": "El Llorar (Crying)"
+            },
+            {
+              "artists": [
+                "Silvio Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a482d72d79c576815f81e3e",
+              "name": "Canción del Elegido"
+            },
+            {
+              "artists": [
+                "Tamara Castro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273158717ec0cb1398189224d07",
+              "name": "La Vieja"
+            },
+            {
+              "artists": [
+                "Kepa Junkera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f595fbeee2f55cf04fcbcf9",
+              "name": "Kepa junkera & sorginak, sorginak infernuko hauspotik Irtetzen"
+            },
+            {
+              "artists": [
+                "Un Solo Pueblo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3ab1260f5e5858750e11b47",
+              "name": "Lo He e / Ave Maria / La Mariposa - Sangueos"
+            },
+            {
+              "artists": [
+                "MAVICHI GRUPO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273429ce8e453e33cd2c8cde335",
+              "name": "Que Siga la Fiesta"
+            },
+            {
+              "artists": [
+                "Sara Correia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e4e95f17ce9ee9105f8996b",
+              "name": "Zé Maria"
+            },
+            {
+              "artists": [
+                "Salif Keita",
+                "Cesária Evora"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cfcd5bc0c36d2eea5d6f8f0",
+              "name": "Yamore"
+            },
+            {
+              "artists": [
+                "Chouteira"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ff009f35bb79a8b8f2d82e3",
+              "name": "O Cometido"
+            },
+            {
+              "artists": [
+                "Leilia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ff009f35bb79a8b8f2d82e3",
+              "name": "Canto De Laxoso"
+            },
+            {
+              "artists": [
+                "La Doña"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c22364c732a087353e04343",
+              "name": "Corrido Palestina"
+            },
+            {
+              "artists": [
+                "Tony Camargo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bbaac0b68e280b0ead3df786",
+              "name": "El Año Viejo"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23488548/Andanzas",
+          "station": "KPOO",
+          "track_count": 14,
+          "url": "https://open.spotify.com/playlist/2NctZTKnVwm0GnxTQAyEPd"
         }
       },
       "needs_reconciliation": false
