@@ -80503,7 +80503,7 @@
           "start_time": "2026-12-12T06:01:55-08:00",
           "end_time": "2026-12-12T07:00:54-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5hpbiTUIP8I0UNx1mjupm5",
         "desired_uris": [
@@ -80524,8 +80524,101 @@
           "spotify:track:7y8X0Z04gJCKtfrnSAMywJ"
         ],
         "listing": {
+          "broadcast_end": "2026-12-12T07:00:54-08:00",
+          "broadcast_start": "2026-12-12T06:01:55-08:00",
+          "imported_at": "2026-12-13T21:15:44.740537623+00:00",
+          "last_updated": "2026-12-13 21:15 UTC",
           "name": "KEXP - 90.TEEN - 2026-12-12",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "TVOD"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df9c9e5fa80a28e563118d56",
+              "name": "Bottomless Pit"
+            },
+            {
+              "artists": [
+                "Fugazi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd8b0af490f57ec1e55513cf",
+              "name": "I'm So Tired"
+            },
+            {
+              "artists": [
+                "Avery Laird"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306adebdc4200e0d9ed6ec12d",
+              "name": "Lucky"
+            },
+            {
+              "artists": [
+                "Dinosaur Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273612e30fdaa4c9d5f758dac6c",
+              "name": "Feel the Pain"
+            },
+            {
+              "artists": [
+                "The Black Tones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b392f49f2d3b5ee4751e234",
+              "name": "Killer's Depression"
+            },
+            {
+              "artists": [
+                "Art d'Ecco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae72ad76b3e13b14cbd5ec45",
+              "name": "Scheele's Green"
+            },
+            {
+              "artists": [
+                "Gooseberry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736fcc20c51159a5d5c2b79586",
+              "name": "Kikiyon"
+            },
+            {
+              "artists": [
+                "Sex Mex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4b253b10968ffa24056f992",
+              "name": "Left Me (In the Dark)"
+            },
+            {
+              "artists": [
+                "Neutral Milk Hotel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc1e41eed3ddbdfff6f2d74b",
+              "name": "Holland, 1945"
+            },
+            {
+              "artists": [
+                "Billboard Style"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273158e50cbe4612d670967daad",
+              "name": "Meloxicam"
+            },
+            {
+              "artists": [
+                "Jamiroquai"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eccab770c074d1a087ef6ab",
+              "name": "Canned Heat - Remastered 2006"
+            },
+            {
+              "artists": [
+                "Fontaines D.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbecc7ddcbffd09181ce01ba",
+              "name": "Mimesis"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68561/",
+          "station": "KEXP",
+          "track_count": 15,
+          "url": "https://open.spotify.com/playlist/5hpbiTUIP8I0UNx1mjupm5"
         }
       },
       "needs_reconciliation": false
