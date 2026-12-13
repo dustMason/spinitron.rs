@@ -63686,7 +63686,7 @@
           "start_time": "2026-12-12T15:00:00-0800",
           "end_time": "2026-12-12T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2T0CbPfEUyfNpOwDY9eSUH",
         "desired_uris": [
@@ -63756,8 +63756,106 @@
           "31": "QM6N22600028"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T17:30:00-0800",
+          "broadcast_start": "2026-12-12T15:00:00-0800",
+          "imported_at": "2026-12-13T21:07:27.851044070+00:00",
+          "last_updated": "2026-12-13 21:07 UTC",
           "name": "KALX - as awkward as - 2026-12-12",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Beastie Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732288f4cd4bf3a8764624a0d2",
+              "name": "Egg Man"
+            },
+            {
+              "artists": [
+                "Gorillaz",
+                "Bizarrap",
+                "Kara Jackson",
+                "Anoushka Shankar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358566e6a31e59b3ad59841f4",
+              "name": "Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar)"
+            },
+            {
+              "artists": [
+                "Aesop Rock",
+                "Blockhead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f422d4f00a6598f569317843",
+              "name": "Church Key"
+            },
+            {
+              "artists": [
+                "The Hope Street Steppers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db1bfac486532c14195ea07c",
+              "name": "Intruder Dub"
+            },
+            {
+              "artists": [
+                "Angine de Poitrine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e4c09bdee7154fe7a728da03",
+              "name": "Sherpa"
+            },
+            {
+              "artists": [
+                "The Stone Roses"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf1f6466a493eb73d6d9d280",
+              "name": "I Wanna Be Adored - Remastered 2009"
+            },
+            {
+              "artists": [
+                "Werner Dafeldecker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ffe8a04fa7801c0acf7cc8d",
+              "name": "Breath"
+            },
+            {
+              "artists": [
+                "Werner Dafeldecker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ffe8a04fa7801c0acf7cc8d",
+              "name": "Breath"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Karen O"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc1912e7ba8b9bc68337b5ec",
+              "name": "Blue Shadows (feat. Karen O)"
+            },
+            {
+              "artists": [
+                "Man/Woman/Chainsaw"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739541a87f54145dae0d4000af",
+              "name": "Nosedive"
+            },
+            {
+              "artists": [
+                "Crying Laughing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e2b1d75f557e45a125c1709",
+              "name": "Geese Six"
+            },
+            {
+              "artists": [
+                "NewDad"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273173e55ae2d37e13fabfd0899",
+              "name": "Angel"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23488600/as-awkward-as",
+          "station": "KALX",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/2T0CbPfEUyfNpOwDY9eSUH"
         }
       },
       "needs_reconciliation": false
