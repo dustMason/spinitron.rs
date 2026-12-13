@@ -61412,7 +61412,7 @@
           "start_time": "2026-12-12T18:30:00-0800",
           "end_time": "2026-12-12T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "11GrfqnvbiOWhUcrPZeWGq",
         "desired_uris": [
@@ -61464,8 +61464,102 @@
           "27": "USAM18600006"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T21:00:00-0800",
+          "broadcast_start": "2026-12-12T18:30:00-0800",
+          "imported_at": "2026-12-13T21:08:08.940652258+00:00",
+          "last_updated": "2026-12-13 21:08 UTC",
           "name": "KALX - Pink Entries - 2026-12-12",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Rani Jambak"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273abf3f1dc9724ce8ad339bdef",
+              "name": "Kembang Mengembang"
+            },
+            {
+              "artists": [
+                "Tiga",
+                "Zyntherius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318a803aaa143e0880904bfcd",
+              "name": "Sunglasses at Night"
+            },
+            {
+              "artists": [
+                "Prairie Princess"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e16ed91e43f088cd5257046",
+              "name": "Lonely Eyes"
+            },
+            {
+              "artists": [
+                "Angela Autumn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b85760c1bed1bea6c5fc6d4",
+              "name": "Mountain Stream"
+            },
+            {
+              "artists": [
+                "Rising Appalachia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8a9078855240b62b5b132d7",
+              "name": "Lady Liberty"
+            },
+            {
+              "artists": [
+                "Marianne Faithfull"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c145bd32fe48459304dd1fc",
+              "name": "Witches' Song"
+            },
+            {
+              "artists": [
+                "Cher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358a54814b66781ab5479f305",
+              "name": "All I Really Want To Do"
+            },
+            {
+              "artists": [
+                "Rachel Sweet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a04716a222df45a34933e02",
+              "name": "I'Ve Got A Reason"
+            },
+            {
+              "artists": [
+                "Portraits Of Tracy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff6d317a03fa16043aa586cf",
+              "name": "Caught In A Jam"
+            },
+            {
+              "artists": [
+                "The Linda Lindas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310fb1010838a88051010df10",
+              "name": "Blood On Our Hands"
+            },
+            {
+              "artists": [
+                "Field of Fear"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1770f76908f9dc6f501259c",
+              "name": "The Final Horseman"
+            },
+            {
+              "artists": [
+                "Xasthur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d3fcfc98e404bad8c012c4e",
+              "name": "Mantras Of Delusion"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23481850/Pink-Entries",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/11GrfqnvbiOWhUcrPZeWGq"
         }
       },
       "needs_reconciliation": false
