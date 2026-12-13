@@ -80345,7 +80345,7 @@
           "start_time": "2026-12-12T03:00:21-08:00",
           "end_time": "2026-12-12T06:01:55-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2OtsygYCfovrzasn5NCwzK",
         "desired_uris": [
@@ -80388,8 +80388,107 @@
           "spotify:track:0z25tUQgEI4cIyNZ1TgWig"
         ],
         "listing": {
+          "broadcast_end": "2026-12-12T06:01:55-08:00",
+          "broadcast_start": "2026-12-12T03:00:21-08:00",
+          "imported_at": "2026-12-13T21:15:03.325892234+00:00",
+          "last_updated": "2026-12-13 21:15 UTC",
           "name": "KEXP - Variety Mix - 2026-12-12",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Frankie Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273181e0564f1411898ffd1f276",
+              "name": "Return To Dust"
+            },
+            {
+              "artists": [
+                "Nine Inch Nails",
+                "Boys Noize"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358a78d2b246cfd738afb2e73",
+              "name": "Parasite - Nine Inch Noize Version"
+            },
+            {
+              "artists": [
+                "Fred again..",
+                "Baby Keem",
+                "Nia Archives"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732fe2c705ba9005b5f6b48f13",
+              "name": "leavemealone - Nia Archives Remix"
+            },
+            {
+              "artists": [
+                "Fcukers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27386b7c80f34422c3c287f698e",
+              "name": "I Like It Like That"
+            },
+            {
+              "artists": [
+                "Nia Archives"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be16f05a26cf84e60f433e7e",
+              "name": "Train Of Thought"
+            },
+            {
+              "artists": [
+                "Eartheater"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b08416ae39812896e94b8ae8",
+              "name": "Crown Jewel"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Rivers Cuomo",
+                "Vegyn",
+                "Baby Marlboro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d100df0be7285a2f1176c7a",
+              "name": "All The Time In The World (feat. Rivers Cuomo, Vegyn & Baby Marlboro)"
+            },
+            {
+              "artists": [
+                "Metric"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ba923d0303075146f7bed95",
+              "name": "Crush Forever"
+            },
+            {
+              "artists": [
+                "Shygirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273386f243bc8f40a2669ba7aa6",
+              "name": "Mantra"
+            },
+            {
+              "artists": [
+                "Bibi Club"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273273d45cb15063a97ebb2585e",
+              "name": "A Different Light"
+            },
+            {
+              "artists": [
+                "Catherine Moan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273840c373c3504e283dd374d1f",
+              "name": "Necromance Me"
+            },
+            {
+              "artists": [
+                "Boards of Canada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0588d9dcd8bd9e7a7845844",
+              "name": "Naraka"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68560/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/2OtsygYCfovrzasn5NCwzK"
         }
       },
       "needs_reconciliation": false
