@@ -64580,7 +64580,7 @@
           "start_time": "2026-12-13T06:00:00-0800",
           "end_time": "2026-12-13T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2ZXD3mY5IyaAGZ18vUiVXL",
         "desired_uris": [
@@ -64653,8 +64653,103 @@
           "33": "GBAYK0500043"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T08:00:00-0800",
+          "broadcast_start": "2026-12-13T06:00:00-0800",
+          "imported_at": "2026-12-13T21:12:17.406101047+00:00",
+          "last_updated": "2026-12-13 21:12 UTC",
           "name": "KALX - FREEFORM - 2026-12-13 6:00am -0800 [KALX:23491703]",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Nicholas Payton",
+                "Butcher Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273923994f2a27fe6b5d7f47e38",
+              "name": "Pursuance"
+            },
+            {
+              "artists": [
+                "John Cale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f3af9b8c6cb467855846307",
+              "name": "You Know More Than I Know"
+            },
+            {
+              "artists": [
+                "Bob Dylan",
+                "Johnny Cash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737427bdc885e00f55083cb857",
+              "name": "Girl from the North Country"
+            },
+            {
+              "artists": [
+                "Labi Siffre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f6f29e2eb6055e6451e042e",
+              "name": "Crying Laughing Loving Lying (From \"The Holdovers\")"
+            },
+            {
+              "artists": [
+                "Big Star"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df6db6e75b87f002ab397d33",
+              "name": "Thirteen"
+            },
+            {
+              "artists": [
+                "Angelo Badalamenti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730fe62e9afb4ae8f52a241d33",
+              "name": "Twin Peaks Theme - Instrumental"
+            },
+            {
+              "artists": [
+                "Nick Garrie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d92a3696bedca2d7996e4072",
+              "name": "Can I Stay with You"
+            },
+            {
+              "artists": [
+                "Brewer & Shipley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a727a62fcba8863947c0bbc",
+              "name": "People Love Each Other"
+            },
+            {
+              "artists": [
+                "Tim Buckley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273558b56c823ce7340deeb236d",
+              "name": "Dolphins - 2006 Remaster"
+            },
+            {
+              "artists": [
+                "Angelo Badalamenti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730fe62e9afb4ae8f52a241d33",
+              "name": "Twin Peaks Theme - Instrumental"
+            },
+            {
+              "artists": [
+                "Harry Nilsson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273546e2140a4d7199f100c216d",
+              "name": "Many Rivers to Cross"
+            },
+            {
+              "artists": [
+                "Roy Orbison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6212adb4de364a1c633582a",
+              "name": "In Dreams"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23491703/FREEFORM",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/2ZXD3mY5IyaAGZ18vUiVXL"
         }
       },
       "needs_reconciliation": false
