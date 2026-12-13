@@ -64083,7 +64083,7 @@
           "start_time": "2026-12-12T21:00:00-0800",
           "end_time": "2026-12-13T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5yWG41g99STXf1BXGatzbA",
         "desired_uris": [
@@ -64097,8 +64097,45 @@
           "3": "USTJ21950207"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T00:00:00-0800",
+          "broadcast_start": "2026-12-12T21:00:00-0800",
+          "imported_at": "2026-12-13T21:09:31.366227071+00:00",
+          "last_updated": "2026-12-13 21:09 UTC",
           "name": "KALX - KALX LIVE! with Field of Fear - 2026-12-12",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sanford Clark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273601c150f62c8ada26e2f8878",
+              "name": "A Cheat"
+            },
+            {
+              "artists": [
+                "The Jesus and Mary Chain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ca074af22c4d9eb2689aefc",
+              "name": "Rider"
+            },
+            {
+              "artists": [
+                "Lightning Bolt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273616f51731a9e6493c58f7e35",
+              "name": "Dead Cowboy"
+            },
+            {
+              "artists": [
+                "Hawkwind"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dcfaf3f7c3d1a11e89dc7880",
+              "name": "The Black Corridor - Live, 2007 Remaster"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23489887/KALX-LIVE-with-Field-of-Fear",
+          "station": "KALX",
+          "track_count": 4,
+          "url": "https://open.spotify.com/playlist/5yWG41g99STXf1BXGatzbA"
         }
       },
       "needs_reconciliation": false
