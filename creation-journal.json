@@ -64032,7 +64032,7 @@
           "start_time": "2026-12-12T17:30:00-0800",
           "end_time": "2026-12-12T18:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4N0T2Qu6LdYdZhj6e4ZweS",
         "desired_uris": [
@@ -64044,8 +64044,31 @@
           "2": "USDEA1580601"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T18:30:00-0800",
+          "broadcast_start": "2026-12-12T17:30:00-0800",
+          "imported_at": "2026-12-13T21:08:50.364599024+00:00",
+          "last_updated": "2026-12-13 21:08 UTC",
           "name": "KALX - Film Close Ups - 2026-12-12",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Thelonious Monk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b33105bb531d64860f6d24f0",
+              "name": "Just A Gigolo"
+            },
+            {
+              "artists": [
+                "Kurt Stenzel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bdea59bdbaca086ec661cc56",
+              "name": "Coming of a God"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23489125/Film-Close-Ups",
+          "station": "KALX",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/4N0T2Qu6LdYdZhj6e4ZweS"
         }
       },
       "needs_reconciliation": false
