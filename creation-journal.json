@@ -80633,7 +80633,7 @@
           "start_time": "2026-12-12T07:00:54-08:00",
           "end_time": "2026-12-12T09:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6yTrYVUmDK8mEaB1GgYDDa",
         "desired_uris": [
@@ -80659,8 +80659,104 @@
           "spotify:track:1wReBcZ7EOsjxWBfTbR9IF"
         ],
         "listing": {
+          "broadcast_end": "2026-12-12T09:00:00-08:00",
+          "broadcast_start": "2026-12-12T07:00:54-08:00",
+          "imported_at": "2026-12-13T21:16:26.279148574+00:00",
+          "last_updated": "2026-12-13 21:16 UTC",
           "name": "KEXP - Sounds of Survivance - 2026-12-12",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Bizhiki"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e46e2bb5760dbb6316e8d54b",
+              "name": "Float Back By"
+            },
+            {
+              "artists": [
+                "Takiaya Reed",
+                "Divide And Dissolve"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273239b366514ef77fb1b92cf11",
+              "name": "BEAUTY"
+            },
+            {
+              "artists": [
+                "T.J. Keanu Tario"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a844afb3dd806408feef5bf",
+              "name": "Träumerei"
+            },
+            {
+              "artists": [
+                "Renata Yazzie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a889c38d53abb75cad333adf",
+              "name": "Rest"
+            },
+            {
+              "artists": [
+                "Pássaro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736afafca0192781ee9860e7fa",
+              "name": "Canoa Intergalatica"
+            },
+            {
+              "artists": [
+                "Agustín Barrios Mangoré",
+                "Gentil Montaña"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273988d9e00906f026b6be63d25",
+              "name": "El Sueño de la Muñequita"
+            },
+            {
+              "artists": [
+                "David Darling & The Wulu Bunun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730942eedb50b7dfe1113a96df",
+              "name": "Mataisah-hik Sagan"
+            },
+            {
+              "artists": [
+                "Manitou Mkwa Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bea5508ef2b5ac09f991af80",
+              "name": "Lullaby"
+            },
+            {
+              "artists": [
+                "The Kawaiahao Church Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27356d3d715f6fbb3d34c88208c",
+              "name": "Aloha Oe"
+            },
+            {
+              "artists": [
+                "Nuxalk Radio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b32a29a0307ab577d755017e",
+              "name": "Ti syut-s alh Siyani"
+            },
+            {
+              "artists": [
+                "Jennifer Kreisberg",
+                "Mathias Kunzli"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec68066bc95b799868f87a87",
+              "name": "Lullaby"
+            },
+            {
+              "artists": [
+                "Coro Acardenchado"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273002dc665fd5dd055b8079de4",
+              "name": "Nana Cósmica"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68562/",
+          "station": "KEXP",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/6yTrYVUmDK8mEaB1GgYDDa"
         }
       },
       "needs_reconciliation": false
