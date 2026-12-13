@@ -64073,6 +64073,35 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23489887": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23489887,
+          "title": "KALX LIVE! with Field of Fear",
+          "url": "https://spinitron.com/KALX/pl/23489887/KALX-LIVE-with-Field-of-Fear",
+          "start_time": "2026-12-12T21:00:00-0800",
+          "end_time": "2026-12-13T00:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6idrBkUtqRRtLM36IyWnS1",
+          "spotify:track:4Jt0iicqNEUzPKaatc6Z6g",
+          "spotify:track:7DNRAyfqNpN0qzrS5JmJwY",
+          "spotify:track:5FTS9NbNDsJASGNfaIUvNW"
+        ],
+        "source_isrcs": {
+          "2": "GBAHT0700545",
+          "3": "USTJ21950207"
+        },
+        "listing": {
+          "name": "KALX - KALX LIVE! with Field of Fear - 2026-12-12",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
