@@ -64537,7 +64537,7 @@
           "start_time": "2026-12-13T06:00:00-0800",
           "end_time": "2026-12-13T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1UoORqxtsn1pWSYArIBD8n",
         "desired_uris": [
@@ -64547,8 +64547,25 @@
           "1": "USC4R2665918"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T08:00:00-0800",
+          "broadcast_start": "2026-12-13T06:00:00-0800",
+          "imported_at": "2026-12-13T21:11:36.039443420+00:00",
+          "last_updated": "2026-12-13 21:11 UTC",
           "name": "KALX - FREEFORM - 2026-12-13 6:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Nicholas Payton",
+                "Butcher Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b6d63ad4d754d0dcd1413f5",
+              "name": "Pursuance"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23491547/FREEFORM",
+          "station": "KALX",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/1UoORqxtsn1pWSYArIBD8n"
         }
       },
       "needs_reconciliation": false
