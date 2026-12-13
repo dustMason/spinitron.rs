@@ -63456,6 +63456,35 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23487946": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23487946,
+          "title": "WHUHS",
+          "url": "https://spinitron.com/KALX/pl/23487946/WHUHS",
+          "start_time": "2026-12-12T12:00:00-0800",
+          "end_time": "2026-12-12T13:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1WVh8i4T3KOGtPAZT5Fi2E",
+          "spotify:track:12gXcPA682i7uBACx0bIgW",
+          "spotify:track:3mjE5YUdcMsqp7tVWBqziy"
+        ],
+        "source_isrcs": {
+          "1": "QM7282600139",
+          "2": "US58L2595103",
+          "3": "USA2P2442412"
+        },
+        "listing": {
+          "name": "KALX - WHUHS - 2026-12-12",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
