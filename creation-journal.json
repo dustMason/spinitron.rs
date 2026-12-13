@@ -80771,7 +80771,7 @@
           "start_time": "2026-12-12T09:00:00-08:00",
           "end_time": "2026-12-12T12:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "71cNwVGUTOrcpUHfnVintF",
         "desired_uris": [
@@ -80816,8 +80816,102 @@
           "spotify:track:0y8Fkhee7zwnHwEpFKLb0K"
         ],
         "listing": {
+          "broadcast_end": "2026-12-12T12:00:00-08:00",
+          "broadcast_start": "2026-12-12T09:00:00-08:00",
+          "imported_at": "2026-12-13T21:17:11.039934413+00:00",
+          "last_updated": "2026-12-13 21:17 UTC",
           "name": "KEXP - Positive Vibrations - 2026-12-12",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Exco Levi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27330b37f8d5d1e4ab1ec4b7b27",
+              "name": "Since I Throw The Comb Away"
+            },
+            {
+              "artists": [
+                "Ras Michael and The Sons Of Negus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732054b38d847d197dde8e19cf",
+              "name": "Zion Land"
+            },
+            {
+              "artists": [
+                "Culture"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735045c30f592e72eecf1868c1",
+              "name": "Why Am I A Rastaman?"
+            },
+            {
+              "artists": [
+                "Pablo Moses"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d96d6a7c98481f930ca2bdbe",
+              "name": "Give I Fe a Name"
+            },
+            {
+              "artists": [
+                "Everton Blender"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318256e5b1b95aefba93733b9",
+              "name": "Bring The Kutchie"
+            },
+            {
+              "artists": [
+                "Ray Darwin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae0d15d96d1c6a466407e31f",
+              "name": "People's Choice"
+            },
+            {
+              "artists": [
+                "Fred Locks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bbfcbd2def3e8b1b311a292d",
+              "name": "True Rastaman"
+            },
+            {
+              "artists": [
+                "Sylford Walker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b854fd28a1a56e073709ab59",
+              "name": "Jah Golden Pen"
+            },
+            {
+              "artists": [
+                "Sylford Walker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b854fd28a1a56e073709ab59",
+              "name": "Jah Golden Pen"
+            },
+            {
+              "artists": [
+                "Lee \"Scratch\" Perry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733edd6271276ce44ffd14cd0b",
+              "name": "History"
+            },
+            {
+              "artists": [
+                "Carlton Jackson",
+                "The Upsetters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eef43252c52a6479dce311db",
+              "name": "Dub History"
+            },
+            {
+              "artists": [
+                "The Black Survivors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd706ce7d9f029d1a834be20",
+              "name": "Come Away Jah Jah Children"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68563/",
+          "station": "KEXP",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/71cNwVGUTOrcpUHfnVintF"
         }
       },
       "needs_reconciliation": false
