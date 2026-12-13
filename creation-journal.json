@@ -125544,7 +125544,7 @@
           "start_time": "2026-12-13T00:00:00-0800",
           "end_time": "2026-12-13T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5HAzQfhYoKtRvC0idbSkD1",
         "desired_uris": [
@@ -125611,8 +125611,103 @@
           "30": "USMO10000872"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T02:00:00-0800",
+          "broadcast_start": "2026-12-13T00:00:00-0800",
+          "imported_at": "2026-12-13T21:04:42.029550661+00:00",
+          "last_updated": "2026-12-13 21:04 UTC",
           "name": "KPOO - JJ's Vintage Soul Sounds The 60's - 2026-12-13",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Mable John"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9dd742cdda00c002ed168d6",
+              "name": "Wait You Dog"
+            },
+            {
+              "artists": [
+                "Screamin' Jay Hawkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319b585ff0c009487e0a07340",
+              "name": "Alligator Wine - Alternate Take"
+            },
+            {
+              "artists": [
+                "Myrick \"Freeze\" Guillory"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736476f9ca2e550758dee007e4",
+              "name": "Gator Man"
+            },
+            {
+              "artists": [
+                "Odetta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc7f692ef7638224af091336",
+              "name": "Muleskinner Blues"
+            },
+            {
+              "artists": [
+                "Memphis Minnie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737257d98116e5d94d239df52f",
+              "name": "Sylvester and His Mule Blues"
+            },
+            {
+              "artists": [
+                "Big Bill Broonzy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27364c91b2ad80033d52d2d7826",
+              "name": "Mule-Ridin' Blues"
+            },
+            {
+              "artists": [
+                "Big Maybelle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273479c8f97bdadb9f9ff412ce2",
+              "name": "Jinny Mule"
+            },
+            {
+              "artists": [
+                "Blind Boy Fuller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ebf8edb88d019b2427494a30",
+              "name": "What's That Smells Like Fish"
+            },
+            {
+              "artists": [
+                "Fernest Arceneaux",
+                "Zydeco All-Stars",
+                "Rockin' Dopsie, Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731fea72f57a5938407fb2bdc2",
+              "name": "The Fish Song"
+            },
+            {
+              "artists": [
+                "John Littlejohn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a349e3cc544b2f4933a53d8f",
+              "name": "Catfish Blues"
+            },
+            {
+              "artists": [
+                "Sharon Jones & The Dap-Kings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df3758942cfbd400814b09b2",
+              "name": "Fish in the Dish"
+            },
+            {
+              "artists": [
+                "Esther Phillips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fdfc2969cdfedef0e22b035e",
+              "name": "Just Like a Fish"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23490474/JJ-s-Vintage-Soul-Sounds-The-60-s",
+          "station": "KPOO",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/5HAzQfhYoKtRvC0idbSkD1"
         }
       },
       "needs_reconciliation": false
