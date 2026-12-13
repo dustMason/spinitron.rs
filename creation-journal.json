@@ -125365,7 +125365,7 @@
           "start_time": "2026-12-12T22:00:00-0800",
           "end_time": "2026-12-13T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3UaQvxFOJctl0Ykj9YyxTT",
         "desired_uris": [
@@ -125431,8 +125431,105 @@
           "29": "USAT20001014"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T00:00:00-0800",
+          "broadcast_start": "2026-12-12T22:00:00-0800",
+          "imported_at": "2026-12-13T21:04:01.143114516+00:00",
+          "last_updated": "2026-12-13 21:04 UTC",
           "name": "KPOO - Cruising Through the 70's - 2026-12-12",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Lil Adro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ecb892cea245c0cc1ccff09",
+              "name": "WarFare 2.0"
+            },
+            {
+              "artists": [
+                "Les Brown",
+                "Roy Smoothe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27354b7dfd71dcef8187fb96e7e",
+              "name": "Work On Yourself"
+            },
+            {
+              "artists": [
+                "Nike's Production",
+                "Giorgio Thayder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de8dfc9cdd9a30b80f56d450",
+              "name": "You Gotta Get Hungry"
+            },
+            {
+              "artists": [
+                "Drew90's"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d939748af7ea19081dcb289c",
+              "name": "Intro"
+            },
+            {
+              "artists": [
+                "WakeUpTime"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f693ef16fbaa13645fa27b5",
+              "name": "PROGRESS"
+            },
+            {
+              "artists": [
+                "Lyrical Tone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f24d4713c30d258113a992d",
+              "name": "Bigger Picture"
+            },
+            {
+              "artists": [
+                "B Ah Leader"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5c6204d98d9b5c852b8c751",
+              "name": "Fearless"
+            },
+            {
+              "artists": [
+                "Marko-V"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da4e48d92624e7c631a3f4c8",
+              "name": "STAY HUNGRY"
+            },
+            {
+              "artists": [
+                "The Vision",
+                "Nikki-O",
+                "Andreya Triana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389ee55a15a9e1e7e4fe8cf91",
+              "name": "Remember"
+            },
+            {
+              "artists": [
+                "Madelyn James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e414b7129eba5411e496489",
+              "name": "Stinging Snake Blues"
+            },
+            {
+              "artists": [
+                "Johnny Shines"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a229b292792ce51aae3243c",
+              "name": "Hoo Doo Snake Doctor's Blues"
+            },
+            {
+              "artists": [
+                "Victoria Spivey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d008a36aeaf8ed8fb77827d",
+              "name": "Garter Snake Blues"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23490132/Cruising-Through-the-70-s",
+          "station": "KPOO",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/3UaQvxFOJctl0Ykj9YyxTT"
         }
       },
       "needs_reconciliation": false
