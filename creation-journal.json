@@ -125136,7 +125136,7 @@
           "start_time": "2026-12-12T19:00:00-0800",
           "end_time": "2026-12-12T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7iTeWsefDkycTSYYPfJMAv",
         "desired_uris": [
@@ -125251,8 +125251,106 @@
           "54": "USMO10000872"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T22:00:00-0800",
+          "broadcast_start": "2026-12-12T19:00:00-0800",
+          "imported_at": "2026-12-13T21:03:16.356532038+00:00",
+          "last_updated": "2026-12-13 21:03 UTC",
           "name": "KPOO - THE SOUL OF R&B - 2026-12-12",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "New Edition"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef1bbba1b15f6aa21b484ea4",
+              "name": "Hit Me Off"
+            },
+            {
+              "artists": [
+                "Smoke DZA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738cd9174634ed8c4e4daf7c08",
+              "name": "Float (The Iceberg Big Mix)"
+            },
+            {
+              "artists": [
+                "Mýa",
+                "Silkk The Shocker",
+                "A. Haqq Islam",
+                "All Star"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d90c5def579232f63ec592eb",
+              "name": "Movin' On - Remix"
+            },
+            {
+              "artists": [
+                "Total",
+                "Da Brat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273930d77ba87c71161d2689fad",
+              "name": "No One Else (feat. Da Brat)"
+            },
+            {
+              "artists": [
+                "Soul For Real"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cba7576a64be796caa65885b",
+              "name": "Love You So"
+            },
+            {
+              "artists": [
+                "Chuckii Booker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331f883386f47637a2415bd70",
+              "name": "Games"
+            },
+            {
+              "artists": [
+                "J. Whiz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c06d80d26e9358223248a6a",
+              "name": "Why"
+            },
+            {
+              "artists": [
+                "Michael Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5",
+              "name": "Human Nature"
+            },
+            {
+              "artists": [
+                "Lo Diggs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d6ad5556c3dab3dc7682cff",
+              "name": "Stole My Heart ( Non- Profit Tribute To Mj)"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b65b2d3188d815dcd287aa36",
+              "name": "False Faces"
+            },
+            {
+              "artists": [
+                "Tina Moore",
+                "Blacksmith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a470ed1fb0e638e5ce961a48",
+              "name": "Nobody Better - Blacksmith R'n'B Rub"
+            },
+            {
+              "artists": [
+                "Maxwell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4c2a62fbc5323e53fc985f9",
+              "name": "Ascension (No One's Gonna Love You, So Don't Ever Wonder) - Unsung"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23489526/THE-SOUL-OF-R-B",
+          "station": "KPOO",
+          "track_count": 54,
+          "url": "https://open.spotify.com/playlist/7iTeWsefDkycTSYYPfJMAv"
         }
       },
       "needs_reconciliation": false
