@@ -63527,7 +63527,7 @@
           "start_time": "2026-12-12T13:00:00-0800",
           "end_time": "2026-12-12T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2rphPKVmjhC1N8BogsLIt9",
         "desired_uris": [
@@ -63576,8 +63576,102 @@
           "21": "QMPFN2630502"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T15:00:00-0800",
+          "broadcast_start": "2026-12-12T13:00:00-0800",
+          "imported_at": "2026-12-13T21:06:46.360918379+00:00",
+          "last_updated": "2026-12-13 21:06 UTC",
           "name": "KALX - FREEFORM - 2026-12-12 1:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Landscape"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa44cb654840402cb4ca2a67",
+              "name": "Norman Bates"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b8f9c148e9eead1143c78e6",
+              "name": "Psycho"
+            },
+            {
+              "artists": [
+                "Dame Darcy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273728a5ea5bbf0e3a6974196f7",
+              "name": "Psyco"
+            },
+            {
+              "artists": [
+                "The City of Prague Philharmonic Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a180ce1db8863e2810e9aa64",
+              "name": "Main Theme / Murder - From \"Psycho\""
+            },
+            {
+              "artists": [
+                "Bernard Herrmann",
+                "London Philharmonic Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273901589231b59b2b0527257be",
+              "name": "Psycho (A Narrative For Orchestra)"
+            },
+            {
+              "artists": [
+                "Ramones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a88b7e411e6a44a274991190",
+              "name": "Merry Christmas (I Don't Wanna Fight Tonight) - 1999 Remaster"
+            },
+            {
+              "artists": [
+                "Standard Errors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cd9845c3932531d54c42329",
+              "name": "Fooled by Randomness"
+            },
+            {
+              "artists": [
+                "Slade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738693ba0b0debfc905735e405",
+              "name": "Merry Xmas Everybody - Live"
+            },
+            {
+              "artists": [
+                "Supergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730014cc5c92e8fca9ee566e2a",
+              "name": "Caught by the Fuzz"
+            },
+            {
+              "artists": [
+                "Sinéad O'Connor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ed7b4e84a6c62c66fbf7e51",
+              "name": "Silent Night - Long Version"
+            },
+            {
+              "artists": [
+                "Sairie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ce458fc01e74ca856016c52",
+              "name": "How Many"
+            },
+            {
+              "artists": [
+                "Nina Winder-Lind"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326d5753c5db30d8c069ff284",
+              "name": "Girls"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23488070/FREEFORM",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/2rphPKVmjhC1N8BogsLIt9"
         }
       },
       "needs_reconciliation": false
