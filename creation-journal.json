@@ -81241,7 +81241,7 @@
           "start_time": "2026-12-12T18:00:20-08:00",
           "end_time": "2026-12-12T21:00:22-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5TkNWVsmrOlkHUrN5QjLDf",
         "desired_uris": [
@@ -81286,8 +81286,101 @@
           "spotify:track:2zKi6xzM7MmdFg9JIltwu7"
         ],
         "listing": {
+          "broadcast_end": "2026-12-12T21:00:22-08:00",
+          "broadcast_start": "2026-12-12T18:00:20-08:00",
+          "imported_at": "2026-12-13T21:19:16.668552677+00:00",
+          "last_updated": "2026-12-13 21:19 UTC",
           "name": "KEXP - Audioasis - 2026-12-12",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Wolf Colonel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273511f655b319c6a9d7fea4cf1",
+              "name": "Citizen's Arrest (Wolf Colonel)"
+            },
+            {
+              "artists": [
+                "Suzzallo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d991efa5a9eb6a27f7daead6",
+              "name": "River"
+            },
+            {
+              "artists": [
+                "Painted Vein"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273444f6be3d4b7b473e88fa104",
+              "name": "FoCo"
+            },
+            {
+              "artists": [
+                "Sunny Day Real Estate"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0de1c7a6bd4140ac0e60fd7",
+              "name": "Killed By An Angel"
+            },
+            {
+              "artists": [
+                "Connor Jay Liess"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa97dcf7e2ac1533107d2314",
+              "name": "I'll Write a Letter"
+            },
+            {
+              "artists": [
+                "The Pharmacy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fecb8a647c5e0516265a0dc6",
+              "name": "Masten Lake Lagoon"
+            },
+            {
+              "artists": [
+                "The Melonbars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310e22c9fbd8e42f3edb1a3dc",
+              "name": "My Name is Nobody"
+            },
+            {
+              "artists": [
+                "Richard Swift"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ba3ed3ba0fd36e058505dcc",
+              "name": "Dirty Jim"
+            },
+            {
+              "artists": [
+                "Odor Eater"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736bd9e51c05837a7f66579e05",
+              "name": "But For Who?"
+            },
+            {
+              "artists": [
+                "Nite Hike"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c48e456fdaa0227f6785092",
+              "name": "Nearest, Safest Star - Deluxe Version"
+            },
+            {
+              "artists": [
+                "The Postal Service"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df6e579914fc309b0e0bd745",
+              "name": "Clark Gable"
+            },
+            {
+              "artists": [
+                "IROIRO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348905382d25909e861929fba",
+              "name": "Nanashi"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68567/",
+          "station": "KEXP",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/5TkNWVsmrOlkHUrN5QjLDf"
         }
       },
       "needs_reconciliation": false
