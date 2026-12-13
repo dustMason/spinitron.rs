@@ -64764,7 +64764,7 @@
           "start_time": "2026-12-13T08:00:00-0800",
           "end_time": "2026-12-13T10:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6CoIsDehMw3LsdQ70l2TL5",
         "desired_uris": [
@@ -64827,8 +64827,103 @@
           "28": "USUG12603234"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T10:00:00-0800",
+          "broadcast_start": "2026-12-13T08:00:00-0800",
+          "imported_at": "2026-12-13T21:12:58.709215607+00:00",
+          "last_updated": "2026-12-13 21:12 UTC",
           "name": "KALX - one, two, buckle my shoe - 2026-12-13",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Gift Horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739189b8fd9d0ef8187f65178a",
+              "name": "Pillar Quality"
+            },
+            {
+              "artists": [
+                "Greg Freeman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad84fde4b662e13a154ed199",
+              "name": "Indu"
+            },
+            {
+              "artists": [
+                "Thomas Dolby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732055e87fe0eab52b9277155c",
+              "name": "Hyperactive!"
+            },
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1fc113a6858d0824d9aaf38",
+              "name": "Let's Stay Together"
+            },
+            {
+              "artists": [
+                "Boy Harsher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a30ac42529d47e0abeebfc94",
+              "name": "Jeans"
+            },
+            {
+              "artists": [
+                "Darondo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273845c6159416d7a2cd44ac3fb",
+              "name": "Didn't I"
+            },
+            {
+              "artists": [
+                "Portraits Of Tracy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273588603e17ec61c5462a0ca9c",
+              "name": "Caught In A Jam"
+            },
+            {
+              "artists": [
+                "Bonobo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734de1945699b8074ade97c557",
+              "name": "Silver"
+            },
+            {
+              "artists": [
+                "Acetone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315f2b6f3340b9646ae1399bf",
+              "name": "Things Are Gonna Be Alright"
+            },
+            {
+              "artists": [
+                "Thy Slaughter",
+                "A. G. Cook",
+                "Finn Keane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce857ef0cea9c60e535972a7",
+              "name": "Immortal"
+            },
+            {
+              "artists": [
+                "tal castle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a2eeb8ed5e457e515d5b709",
+              "name": "My Amazing Saturday"
+            },
+            {
+              "artists": [
+                "Grace Ives"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317a7217a4ec88a9d15594eed",
+              "name": "Back In LA"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23491979/one-two-buckle-my-shoe",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/6CoIsDehMw3LsdQ70l2TL5"
         }
       },
       "needs_reconciliation": false
