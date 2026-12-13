@@ -80493,6 +80493,42 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68561": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68561,
+          "title": "90.TEEN",
+          "url": "https://api.kexp.org/v2/shows/68561/",
+          "start_time": "2026-12-12T06:01:55-08:00",
+          "end_time": "2026-12-12T07:00:54-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:67JJmgelo93SLm1sl3p8XW",
+          "spotify:track:6JgHKt0WwdwlXIht6M0mqa",
+          "spotify:track:29YPd2XOxnMTUqEXOUKoUt",
+          "spotify:track:6xUMt58RCX98m7g0KcMwAS",
+          "spotify:track:1DlTNTOLgOGXVdFTXMT7fB",
+          "spotify:track:0CPQdvRx6mitdVmMzVz21e",
+          "spotify:track:6ef3v13iiDbnkqXh6pC4RJ",
+          "spotify:track:47CVzhtQEONcL3Y1aTURcy",
+          "spotify:track:48WuGsko0WxKO9KUqZlqys",
+          "spotify:track:3ZuisujJ7z1pedrNbrYg4N",
+          "spotify:track:6kzxorDdmM8kHS21MDPhx5",
+          "spotify:track:0nLkVbVlIYIPsCTUYYiOuu",
+          "spotify:track:4HCOHRCSQelz2GPX8iTamO",
+          "spotify:track:6b1M7lKBrXFUp2kimbTmRu",
+          "spotify:track:7y8X0Z04gJCKtfrnSAMywJ"
+        ],
+        "listing": {
+          "name": "KEXP - 90.TEEN - 2026-12-12",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
