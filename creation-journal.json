@@ -64938,7 +64938,7 @@
           "start_time": "2026-12-13T10:00:00-0800",
           "end_time": "2026-12-13T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7uJPSK4XSpxxQHjsbiZBvJ",
         "desired_uris": [
@@ -64992,8 +64992,101 @@
           "23": "USJ5G2232802"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T12:00:00-0800",
+          "broadcast_start": "2026-12-13T10:00:00-0800",
+          "imported_at": "2026-12-13T21:13:39.989025929+00:00",
+          "last_updated": "2026-12-13 21:13 UTC",
           "name": "KALX - FREEFORM - 2026-12-13 10:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Alex G"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735cce078fbf09bbe8211caf12",
+              "name": "Immunity"
+            },
+            {
+              "artists": [
+                "...And You Will Know Us by the Trail of Dead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738630d6be14b310e4b2f26bb6",
+              "name": "Festival Thyme"
+            },
+            {
+              "artists": [
+                "Westside Cowboy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c97b7bc0d808573c1813b4f",
+              "name": "Kick Stones (The Boys)"
+            },
+            {
+              "artists": [
+                "Broken Social Scene"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273587227ac29ff1f83ccbd1623",
+              "name": "Fire Eye'd Boy"
+            },
+            {
+              "artists": [
+                "2hollis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db3c4c37735a6bd7fcadbc33",
+              "name": "Daisy"
+            },
+            {
+              "artists": [
+                "Waxahatchee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a479b3db4125508ace7623c0",
+              "name": "Silver"
+            },
+            {
+              "artists": [
+                "Julia Holter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d468fe12d297db4ba4545b0",
+              "name": "Something in the Room She Moves"
+            },
+            {
+              "artists": [
+                "@"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c5a4e456d268a2f5abd1de6",
+              "name": "Autosmile"
+            },
+            {
+              "artists": [
+                "Lou Reed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a12b7764634c5e214720623a",
+              "name": "Romeo Had Juliette - 2020 Remaster"
+            },
+            {
+              "artists": [
+                "ASIAN KUNG-FU GENERATION"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735db9c14e23252513918bfd14",
+              "name": "サンデイ"
+            },
+            {
+              "artists": [
+                "Water From Your Eyes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c07b2e8a51cec53f1d3607a",
+              "name": "Blood on the Dollar"
+            },
+            {
+              "artists": [
+                "my bloody valentine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c3e9c9fed4906712461a35ac",
+              "name": "soon"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23492426/FREEFORM",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/7uJPSK4XSpxxQHjsbiZBvJ"
         }
       },
       "needs_reconciliation": false
