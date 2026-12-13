@@ -124930,7 +124930,7 @@
           "start_time": "2026-12-12T16:00:00-0800",
           "end_time": "2026-12-12T19:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6kFPcYYC4Zrpr41Ae0XEPw",
         "desired_uris": [
@@ -125025,8 +125025,103 @@
           "44": "USRC11200465"
         },
         "listing": {
+          "broadcast_end": "2026-12-12T19:00:00-0800",
+          "broadcast_start": "2026-12-12T16:00:00-0800",
+          "imported_at": "2026-12-13T21:02:28.789547964+00:00",
+          "last_updated": "2026-12-13 21:02 UTC",
           "name": "KPOO - #SaturdayAfternoonReggaeShow - 2026-12-12",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Anthony B"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f903ae05727a29f57d114504",
+              "name": "Ganja Fi Bun"
+            },
+            {
+              "artists": [
+                "Gregory Isaacs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326f8a0f6a4abe3088c6074ad",
+              "name": "Night Nurse"
+            },
+            {
+              "artists": [
+                "Burning Spear"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eba1f7c00c31ba6461b5139c",
+              "name": "Stick to the Plan"
+            },
+            {
+              "artists": [
+                "Chronixx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb3d081418a02919fb1bb58f",
+              "name": "I Can"
+            },
+            {
+              "artists": [
+                "Willie Francis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273857972cf5fe3faa263ed8530",
+              "name": "I'm Leaving But It Won't Be Long"
+            },
+            {
+              "artists": [
+                "Kristine Alicia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e9180ce4f11ad3150ef69cfa",
+              "name": "I Am"
+            },
+            {
+              "artists": [
+                "Zodiakk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739216074910635073e3e02e2a",
+              "name": "Burning Corruption"
+            },
+            {
+              "artists": [
+                "Rorystonelove",
+                "Samory I"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739dee81dcc5849119ca7e38a2",
+              "name": "Son Of David"
+            },
+            {
+              "artists": [
+                "i-taweh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e30a236d67506a138a15b908",
+              "name": "Leggo Beast"
+            },
+            {
+              "artists": [
+                "Inezi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730197df5878dfd32d0885de66",
+              "name": "Roots & Culture"
+            },
+            {
+              "artists": [
+                "AllStars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c9a68d7fec0db45899dc739",
+              "name": "One Love"
+            },
+            {
+              "artists": [
+                "Gyptian",
+                "Troyton"
+              ],
+              "image_url": "",
+              "name": "Changes"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23488822/SaturdayAfternoonReggaeShow",
+          "station": "KPOO",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/6kFPcYYC4Zrpr41Ae0XEPw"
         }
       },
       "needs_reconciliation": false
