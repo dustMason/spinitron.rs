@@ -80926,7 +80926,7 @@
           "start_time": "2026-12-12T12:00:00-08:00",
           "end_time": "2026-12-12T15:00:02-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1q9hnvyNnXI9ERVzasGQQJ",
         "desired_uris": [
@@ -80973,8 +80973,103 @@
           "spotify:track:69vMu6KPWeIkXTdrEPBXND"
         ],
         "listing": {
+          "broadcast_end": "2026-12-12T15:00:02-08:00",
+          "broadcast_start": "2026-12-12T12:00:00-08:00",
+          "imported_at": "2026-12-13T21:17:53.478426919+00:00",
+          "last_updated": "2026-12-13 21:17 UTC",
           "name": "KEXP - Variety Mix - 2026-12-12 12:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Olympians"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dbaf185a2094fc694fa51043",
+              "name": "California"
+            },
+            {
+              "artists": [
+                "Pigeon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c22ae5d811c2df11335a11f9",
+              "name": "Black James Dean"
+            },
+            {
+              "artists": [
+                "The Clash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b70502624d8729748f602399f3",
+              "name": "The Magnificent Seven"
+            },
+            {
+              "artists": [
+                "The Watergirls",
+                "Hardway Bros"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac7f85ca4b494f4037c985ab",
+              "name": "The Whole Of The Moon - Hardway Bros Total Eclipse Mix"
+            },
+            {
+              "artists": [
+                "Annie Lennox"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273abd613e1f4e193ccc603210f",
+              "name": "Why"
+            },
+            {
+              "artists": [
+                "Fat Dog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e611c4e324d24ab832801826",
+              "name": "Call It What You Want"
+            },
+            {
+              "artists": [
+                "Dum Dum Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273695bcbacfadb8eff2321cc50",
+              "name": "Lost Boys and Girls Club"
+            },
+            {
+              "artists": [
+                "Part-Time Model"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f21dc5cab4508e75e46d02e",
+              "name": "Cut Off Point"
+            },
+            {
+              "artists": [
+                "Aesop Rock",
+                "Blockhead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f422d4f00a6598f569317843",
+              "name": "Hound Selector"
+            },
+            {
+              "artists": [
+                "Los Sara Fontan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350200326ce5d3ec0edc44b49",
+              "name": "Creer fuerte"
+            },
+            {
+              "artists": [
+                "La Ciguë"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1abee6b210fa8c387465aa1",
+              "name": "La rue"
+            },
+            {
+              "artists": [
+                "GWEN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300bb47ec23f5cf792e7648bc",
+              "name": "TRIX"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68564/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/1q9hnvyNnXI9ERVzasGQQJ"
         }
       },
       "needs_reconciliation": false
