@@ -125722,7 +125722,7 @@
           "start_time": "2026-12-13T02:00:00-0800",
           "end_time": "2026-12-13T05:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3btvmLwzKlPqSfROYcYcxE",
         "desired_uris": [
@@ -125772,8 +125772,105 @@
           "21": "USSM10203440"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T05:00:00-0800",
+          "broadcast_start": "2026-12-13T02:00:00-0800",
+          "imported_at": "2026-12-13T21:05:23.646357332+00:00",
+          "last_updated": "2026-12-13 21:05 UTC",
           "name": "KPOO - BLUES TIL SUNRISE - 2026-12-13",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Marvin Sapp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739904a75ec39448cc3894a8dd",
+              "name": "Close (Radio Edit)"
+            },
+            {
+              "artists": [
+                "Travis Greene"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6e23f3bae9df6bd33a77e78",
+              "name": "You Waited (Radio Edit) [Live]"
+            },
+            {
+              "artists": [
+                "Le'Andria Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736051e8cd27454607a499a953",
+              "name": "Bigger Than Me"
+            },
+            {
+              "artists": [
+                "Kirk Franklin",
+                "Sarah Reeves",
+                "Tasha Cobbs Leonard",
+                "Tamela Mann"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c30ab5caf8a6a6e55c5993c1",
+              "name": "My World Needs You (feat. Sarah Reeves, Tasha Cobbs & Tamela Mann)"
+            },
+            {
+              "artists": [
+                "Donnie McClurkin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a02a0ab7e0f18d27a2753483",
+              "name": "I Need You (Live)"
+            },
+            {
+              "artists": [
+                "Joe Ryan III"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9dd7f9341fb1c2a3e3d9e4f",
+              "name": "Made it Out"
+            },
+            {
+              "artists": [
+                "Koryn Hawthorne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736da50185e64c25c7d0f75433",
+              "name": "Warriors"
+            },
+            {
+              "artists": [
+                "William Murphy",
+                "Bishop James Morton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e9028200fcbec18d352646d",
+              "name": "Everlasting God (feat. Bishop James Morton)"
+            },
+            {
+              "artists": [
+                "The Christianaires"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e741d0dfb080a0819cc04b90",
+              "name": "Two Wings"
+            },
+            {
+              "artists": [
+                "The Woolfalk Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e741d0dfb080a0819cc04b90",
+              "name": "The Old Account"
+            },
+            {
+              "artists": [
+                "Promise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6c3326b7b4fc34fab4b5782",
+              "name": "Yes, I Care"
+            },
+            {
+              "artists": [
+                "Promise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6c3326b7b4fc34fab4b5782",
+              "name": "Sea Of Forgetfulness"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23490897/BLUES-TIL-SUNRISE",
+          "station": "KPOO",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/3btvmLwzKlPqSfROYcYcxE"
         }
       },
       "needs_reconciliation": false
