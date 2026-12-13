@@ -64150,7 +64150,7 @@
           "start_time": "2026-12-13T00:00:00-0800",
           "end_time": "2026-12-13T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7j2dqGN1P4htD5zDsPSS22",
         "desired_uris": [
@@ -64214,8 +64214,102 @@
           "28": "GBJGV2600401"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T02:00:00-0800",
+          "broadcast_start": "2026-12-13T00:00:00-0800",
+          "imported_at": "2026-12-13T21:10:13.111560096+00:00",
+          "last_updated": "2026-12-13 21:10 UTC",
           "name": "KALX - FREEFORM - 2026-12-13",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Honeymoon Killers",
+                "Les tueurs de la lune de miel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273047b4f5827ae2ca9c3ad1fd9",
+              "name": "J4"
+            },
+            {
+              "artists": [
+                "Horrible/Adorable"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391c9cc99225f209060f50fbd",
+              "name": "Caprice!"
+            },
+            {
+              "artists": [
+                "Consultants"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359df62de2e3d1f960671d90e",
+              "name": "Hollow-Bodied Evening"
+            },
+            {
+              "artists": [
+                "Hollie Cook"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367dfe4815572fa084a15c541",
+              "name": "99"
+            },
+            {
+              "artists": [
+                "Westside Cowboy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c97b7bc0d808573c1813b4f",
+              "name": "Kick Stones (The Boys)"
+            },
+            {
+              "artists": [
+                "ulyssescfm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731361602935699534229e27ee",
+              "name": "starbelly"
+            },
+            {
+              "artists": [
+                "Holy Rollers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c5ae83641973547fd79f45a",
+              "name": "Head On"
+            },
+            {
+              "artists": [
+                "Consumed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316d6b350729ac4f0d78b9606",
+              "name": "King Kong Song"
+            },
+            {
+              "artists": [
+                "Hot Fog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c0c7453707be4e7abc89ee2",
+              "name": "Dwarf King of the Sovereign"
+            },
+            {
+              "artists": [
+                "Hole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d222e4b4abed4b5af2075cf",
+              "name": "Starbelly"
+            },
+            {
+              "artists": [
+                "untitled (halo)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8a3f1123dd2fa8c5bda0b34",
+              "name": "aimee lou wood freestyle"
+            },
+            {
+              "artists": [
+                "Velocity Girl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d998b5a4bb3f3591ca8482d5",
+              "name": "I Don't Care If You Go"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23490399/FREEFORM",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/7j2dqGN1P4htD5zDsPSS22"
         }
       },
       "needs_reconciliation": false
