@@ -129300,7 +129300,7 @@
           "start_time": "2026-12-13T19:00:00-0800",
           "end_time": "2026-12-13T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2JTCp07Q5oz9wAvoSWLLsT",
         "desired_uris": [
@@ -129356,8 +129356,115 @@
           "24": "USRC11200465"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T22:00:00-0800",
+          "broadcast_start": "2026-12-13T19:00:00-0800",
+          "imported_at": "2026-12-15T00:47:23.827110336+00:00",
+          "last_updated": "2026-12-15 00:47 UTC",
           "name": "KPOO - Sounds of the City - 2026-12-13",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Sam Cooke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1ecfe1d298d52c7e2ae559a",
+              "name": "Somebody Have Mercy"
+            },
+            {
+              "artists": [
+                "Jr. Walker & The All Stars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4e0dbca669c598a0342a020",
+              "name": "The Things I Do For You"
+            },
+            {
+              "artists": [
+                "Charles Mingus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed205df0a37cfd8d127c299d",
+              "name": "Pithecanthropus Erectus"
+            },
+            {
+              "artists": [
+                "Art Blakey & The Jazz Messengers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273267bdbd1d8b8d247ee182326",
+              "name": "The Summit"
+            },
+            {
+              "artists": [
+                "Art Blakey & The Jazz Messengers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328d14f661dccc8235c4e5069",
+              "name": "What Know - Live At Birdland, New York City, 1960 / Remaster 2000/Rudy Van Gelder Edition"
+            },
+            {
+              "artists": [
+                "Art Blakey & The Jazz Messengers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273267bdbd1d8b8d247ee182326",
+              "name": "High Modes"
+            },
+            {
+              "artists": [
+                "SBTRKT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732db7e04e3e5e89a0cfcf6226",
+              "name": "Heatwave"
+            },
+            {
+              "artists": [
+                "Pyotr Ilyich Tchaikovsky",
+                "Duke Ellington",
+                "Billy Strayhorn",
+                "Chineke! Orchestra",
+                "Andrew Grams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b031d839f8a185ddddec6c2",
+              "name": "The Nutcracker Suite: I. Overture"
+            },
+            {
+              "artists": [
+                "Pyotr Ilyich Tchaikovsky",
+                "Duke Ellington",
+                "Billy Strayhorn",
+                "Chineke! Orchestra",
+                "Andrew Grams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b031d839f8a185ddddec6c2",
+              "name": "The Nutcracker Suite: II. Toot Toot Tootie Toot (Dance of the Reed-Pipes)"
+            },
+            {
+              "artists": [
+                "Pyotr Ilyich Tchaikovsky",
+                "Duke Ellington",
+                "Billy Strayhorn",
+                "Chineke! Orchestra",
+                "Andrew Grams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b031d839f8a185ddddec6c2",
+              "name": "The Nutcracker Suite: III. Dance of the Floreadores (Waltz of the Flowers)"
+            },
+            {
+              "artists": [
+                "Louis Armstrong",
+                "Benny Carter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273613caaccec2b2363f29456e8",
+              "name": "Christmas In New Orleans"
+            },
+            {
+              "artists": [
+                "Louis Armstrong",
+                "Benny Carter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273719191086876ae09b5db54c8",
+              "name": "Christmas Night In Harlem - Single Version"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23494544/Sounds-of-the-City",
+          "station": "KPOO",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/2JTCp07Q5oz9wAvoSWLLsT"
         }
       },
       "needs_reconciliation": false
