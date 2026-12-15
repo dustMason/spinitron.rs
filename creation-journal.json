@@ -65802,7 +65802,7 @@
           "start_time": "2026-12-13T21:00:00-0800",
           "end_time": "2026-12-14T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7gHubA0Y2MUC0avcohxOk8",
         "desired_uris": [
@@ -65861,8 +65861,102 @@
           "26": "DETP62600073"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T00:00:00-0800",
+          "broadcast_start": "2026-12-13T21:00:00-0800",
+          "imported_at": "2026-12-15T00:55:19.586498590+00:00",
+          "last_updated": "2026-12-15 00:55 UTC",
           "name": "KALX - Sunday Scaries - 2026-12-13",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Big Maybelle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273479c8f97bdadb9f9ff412ce2",
+              "name": "Maybelle's Blues"
+            },
+            {
+              "artists": [
+                "THAO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731fe69c3cdc754450cb3d3817",
+              "name": "Fossils"
+            },
+            {
+              "artists": [
+                "Miko Marks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735051c3de1bfaadbf66dc82ee",
+              "name": "Ain't Nobody Gonna Bring Me Down"
+            },
+            {
+              "artists": [
+                "Los Destellos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b814616e07b07fb71f42124",
+              "name": "Onsta la Yerbita"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ca2964542a0e053db7f45dc",
+              "name": "Ixchel"
+            },
+            {
+              "artists": [
+                "R. Mutt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273061239d19c7e5a9b2bd5b9b4",
+              "name": "Der Krieg Kommt"
+            },
+            {
+              "artists": [
+                "my bloody valentine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c3e9c9fed4906712461a35ac",
+              "name": "soon"
+            },
+            {
+              "artists": [
+                "Chat Pile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab1229a45362b56b4d06a405",
+              "name": "Intruder"
+            },
+            {
+              "artists": [
+                "Squirrel Flower"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730df4fd09ea8ed1c1d329ddec",
+              "name": "i don’t use a trash can"
+            },
+            {
+              "artists": [
+                "Cocteau Twins",
+                "Harold Budd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732bace4cf1388fa974fcdc14c",
+              "name": "Sea, Swallow Me"
+            },
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396465a44ab5a0fc6e5c32a38",
+              "name": "Continuation"
+            },
+            {
+              "artists": [
+                "untitled (halo)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a00988b30de44831ff54d637",
+              "name": "aimee lou wood freestyle"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23494913/Sunday-Scaries",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/7gHubA0Y2MUC0avcohxOk8"
         }
       },
       "needs_reconciliation": false
