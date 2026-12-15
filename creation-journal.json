@@ -66207,7 +66207,7 @@
           "start_time": "2026-12-14T07:00:00-0800",
           "end_time": "2026-12-14T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "34g9N8cviC26Yc4IT28mM8",
         "desired_uris": [
@@ -66259,8 +66259,102 @@
           "22": "USEE10182763"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T09:00:00-0800",
+          "broadcast_start": "2026-12-14T07:00:00-0800",
+          "imported_at": "2026-12-15T00:56:42.928741949+00:00",
+          "last_updated": "2026-12-15 00:56 UTC",
           "name": "KALX - Old & New Dreams - 2026-12-14",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Gong"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731da23035fa69dad554aef341",
+              "name": "Master Builder - Remastered 2018"
+            },
+            {
+              "artists": [
+                "Entropic Hop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c889c70d6673a46f4a84e2c0",
+              "name": "A soft foretoken of fading at the world’s far brink"
+            },
+            {
+              "artists": [
+                "Daniel Villarreal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273820fb63239daed08742754cd",
+              "name": "Activo"
+            },
+            {
+              "artists": [
+                "Norman Connors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8fb56e6693860dbfdc31dc0",
+              "name": "Laughter"
+            },
+            {
+              "artists": [
+                "Gary McFarland",
+                "Gábor Szabó"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3a13b9aef5d1834f1e312b3",
+              "name": "Ups And Downs"
+            },
+            {
+              "artists": [
+                "Mary Lou Williams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273243ddb03e9371be782a60fce",
+              "name": "Old Time Spiritual"
+            },
+            {
+              "artists": [
+                "Tristan Allen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec79b6fcc00ed6742a89bcdd",
+              "name": "Act I: Garden"
+            },
+            {
+              "artists": [
+                "Stano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e546d4726e3781faaa3de31",
+              "name": "Melting Grey"
+            },
+            {
+              "artists": [
+                "Orange Juice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336da1e63dda45a43d43da6ef",
+              "name": "Wan Light"
+            },
+            {
+              "artists": [
+                "10cc"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd4e414e73a35d56f0e0c08d",
+              "name": "I Wanna Rule The World"
+            },
+            {
+              "artists": [
+                "Joseph Kamaru"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730daca71df1e58f26acdc0abd",
+              "name": "Celina Hingũra Mũrango - Remastered"
+            },
+            {
+              "artists": [
+                "King Ayisoba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384b42a846ca1b7f3f8f7b9de",
+              "name": "Property"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23496824/Old-New-Dreams",
+          "station": "KALX",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/34g9N8cviC26Yc4IT28mM8"
         }
       },
       "needs_reconciliation": false
