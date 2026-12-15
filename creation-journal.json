@@ -128862,7 +128862,7 @@
           "start_time": "2026-12-13T12:00:00-0800",
           "end_time": "2026-12-13T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "35ISvvLL2WvYbveU7O39M3",
         "desired_uris": [
@@ -128872,8 +128872,25 @@
           "1": "QZMEM2302674"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T15:00:00-0800",
+          "broadcast_start": "2026-12-13T12:00:00-0800",
+          "imported_at": "2026-12-15T00:45:16.254893488+00:00",
+          "last_updated": "2026-12-15 00:45 UTC",
           "name": "KPOO - Hip Hop For The People - 2026-12-13",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Andrew Arias",
+                "DA TU"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae8d3f2c4db5fb120f9a51f8",
+              "name": "Bright Now"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23493033/Hip-Hop-For-The-People",
+          "station": "KPOO",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/35ISvvLL2WvYbveU7O39M3"
         }
       },
       "needs_reconciliation": false
