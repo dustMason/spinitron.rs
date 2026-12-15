@@ -84416,6 +84416,35 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68579": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68579,
+          "title": "Jazz Theatre",
+          "url": "https://api.kexp.org/v2/shows/68579/",
+          "start_time": "2026-12-14T01:02:01-08:00",
+          "end_time": "2026-12-14T03:02:01-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6XOC4Omx2nMYiafP4aO3yI",
+          "spotify:track:4ktWeq7yI4uv76fIv5ZQB4",
+          "spotify:track:6EKmhd8ILmNVTyVssE29Co",
+          "spotify:track:259EcstY5m5FGRrq8G853v",
+          "spotify:track:3vmAXqrt5FdEWNDl1I73qH",
+          "spotify:track:3K6xmS2igVby4BBESjAAc9",
+          "spotify:track:1fADRX9hCabyW5nvLqyzDd",
+          "spotify:track:4TNYRCtyZvcDIDKyhHoKHX"
+        ],
+        "listing": {
+          "name": "KEXP - Jazz Theatre - 2026-12-14",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
