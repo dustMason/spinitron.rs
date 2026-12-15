@@ -66566,7 +66566,7 @@
           "start_time": "2026-12-14T12:00:00-0800",
           "end_time": "2026-12-14T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "142CJivqvzbauWRxz5bJhN",
         "desired_uris": [
@@ -66634,8 +66634,104 @@
           "30": "UK95T2540004"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T15:00:00-0800",
+          "broadcast_start": "2026-12-14T12:00:00-0800",
+          "imported_at": "2026-12-15T00:58:06.901092957+00:00",
+          "last_updated": "2026-12-15 00:58 UTC",
           "name": "KALX - Hot Lasagna - 2026-12-14",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "DJ Shadow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273910ea1e85acba19da4f7845c",
+              "name": "High Noon"
+            },
+            {
+              "artists": [
+                "Losses"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d824c27f8a6fcc5b9ef6f979",
+              "name": "Cold Worries"
+            },
+            {
+              "artists": [
+                "Coil Sprite"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b58be3cb2caedbff622c6a9",
+              "name": "our body is a power station"
+            },
+            {
+              "artists": [
+                "ZHERAV"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fdefc64f62f18cc38457ff40",
+              "name": "KARST"
+            },
+            {
+              "artists": [
+                "Amanda Lear"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eaa5ddce8183134ee57a4018",
+              "name": "Love Your Body"
+            },
+            {
+              "artists": [
+                "Sweat Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f421ad45bb43e578a29d9cd7",
+              "name": "Jamaica"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf1d1472592af8de449a7518",
+              "name": "Whirlpool"
+            },
+            {
+              "artists": [
+                "Baaba Maal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273113ecf3e0d26d3a0f46ba17a",
+              "name": "Mbolo"
+            },
+            {
+              "artists": [
+                "Nicholas Payton",
+                "Butcher Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273923994f2a27fe6b5d7f47e38",
+              "name": "Freddie Freeloader"
+            },
+            {
+              "artists": [
+                "Kanchan",
+                "Amit Kumar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce5864d4767fda884fdf6349",
+              "name": "Laila O Laila - From \"Qurbani\""
+            },
+            {
+              "artists": [
+                "Black Box"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae03a889dd876866982b309a",
+              "name": "Ride on Time"
+            },
+            {
+              "artists": [
+                "Ocote Soul Sounds",
+                "Adrian Quesada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efb79694f6954d92f1951f61",
+              "name": "Contra el Sol"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23498062/Hot-Lasagna",
+          "station": "KALX",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/142CJivqvzbauWRxz5bJhN"
         }
       },
       "needs_reconciliation": false
