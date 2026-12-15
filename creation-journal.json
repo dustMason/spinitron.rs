@@ -128905,7 +128905,7 @@
           "start_time": "2026-12-13T12:00:00-0800",
           "end_time": "2026-12-13T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5bjUhNpcYTYwQKNPpasHtw",
         "desired_uris": [
@@ -128993,8 +128993,106 @@
           "40": "USUYG1060604"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T15:00:00-0800",
+          "broadcast_start": "2026-12-13T12:00:00-0800",
+          "imported_at": "2026-12-15T00:45:59.513614961+00:00",
+          "last_updated": "2026-12-15 00:45 UTC",
           "name": "KPOO - Hip Hop For The People - 2026-12-13 12:00pm -0800 [KPOO:23493042]",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Alia Sharrief"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273365a530d8f53e98f5c26251e",
+              "name": "My Girls Rock"
+            },
+            {
+              "artists": [
+                "Andrew Arias",
+                "DA TU"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae8d3f2c4db5fb120f9a51f8",
+              "name": "Bright Now"
+            },
+            {
+              "artists": [
+                "MacArthur Maze"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a11a9cd45128ae0dab6d86be",
+              "name": "Golden"
+            },
+            {
+              "artists": [
+                "The Grynch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f01fce038dbcf37bf2f24eba",
+              "name": "Wildz"
+            },
+            {
+              "artists": [
+                "Blitzy Cobain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a52f959ad50a8c2d0b731dd",
+              "name": "Gravy"
+            },
+            {
+              "artists": [
+                "Uander",
+                "Santus' FR"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27347ae9028843521808781be9e",
+              "name": "Barbie Girl"
+            },
+            {
+              "artists": [
+                "Otayo Dubb",
+                "Bambu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362c139cce2c4c088934926ad",
+              "name": "A Lil More (feat. Bambu)"
+            },
+            {
+              "artists": [
+                "Pep Love"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735baa8707fd595c3d85acd6ca",
+              "name": "Pacific Heights"
+            },
+            {
+              "artists": [
+                "Ras Ceylon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d4a20f4a5b3c24cba83c1b8b",
+              "name": "Dis.Info.Age - Cleanly Version"
+            },
+            {
+              "artists": [
+                "Khafre Jay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d532d2554708d16f170774a",
+              "name": "Divide And Conquer"
+            },
+            {
+              "artists": [
+                "Khafre Jay",
+                "DJ Lex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320a6751f17de51c6130ecc61",
+              "name": "Never Let A Pig (F#ck The Police)"
+            },
+            {
+              "artists": [
+                "Khafre Jay",
+                "Zavia Valentina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d532d2554708d16f170774a",
+              "name": "Life Is Like A Battle"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23493042/Hip-Hop-For-The-People",
+          "station": "KPOO",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/5bjUhNpcYTYwQKNPpasHtw"
         }
       },
       "needs_reconciliation": false
