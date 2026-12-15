@@ -85126,7 +85126,7 @@
           "start_time": "2026-12-14T13:00:21-08:00",
           "end_time": "2026-12-14T16:01:44-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3RiJDaP24oTo4AdZ0U22dl",
         "desired_uris": [
@@ -85173,8 +85173,105 @@
           "spotify:track:4oFtkpHHuqH2pXpELHReHW"
         ],
         "listing": {
+          "broadcast_end": "2026-12-14T16:01:44-08:00",
+          "broadcast_start": "2026-12-14T13:00:21-08:00",
+          "imported_at": "2026-12-15T01:08:31.013750580+00:00",
+          "last_updated": "2026-12-15 01:08 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-14",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Beth Orton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d19063ba7b606373b107fed",
+              "name": "Central Reservation - The Then Again Version"
+            },
+            {
+              "artists": [
+                "Arlo Parks",
+                "Oscar Farrell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730721c0154f37dbc4ad9226c0",
+              "name": "2SIDED - Oscar Farrell Remix"
+            },
+            {
+              "artists": [
+                "Bonobo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd6e0f2e911f3d04f576aba9",
+              "name": "ID700"
+            },
+            {
+              "artists": [
+                "Nina Simone",
+                "Solomun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273599b3b5cfc26e22abb4eae01",
+              "name": "Take Care Of Business - Solomun Mix / Extended Version"
+            },
+            {
+              "artists": [
+                "Romy",
+                "HAAi",
+                "Fred again.."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734018b70099d433d9c8aabb12",
+              "name": "Lights Out (feat. Fred again..) - HAAi Remix"
+            },
+            {
+              "artists": [
+                "Bazaazal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273308e1d433455ec214f8acfef",
+              "name": "Peace & Love - Vocal Version"
+            },
+            {
+              "artists": [
+                "The Dave Brubeck Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9212dd11492134a58790140",
+              "name": "Blue Rondo a la Turk"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "King Of The Lower East Side"
+            },
+            {
+              "artists": [
+                "Beck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733eedff0a0202da69fe1078de",
+              "name": "Where It's At"
+            },
+            {
+              "artists": [
+                "Gen and the Degenerates"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391178e7e9322f5afcf3b369f",
+              "name": "Hotter On The Internet"
+            },
+            {
+              "artists": [
+                "Veruca Salt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273232ab41903a1d7b64e67c384",
+              "name": "Seether"
+            },
+            {
+              "artists": [
+                "untitled (halo)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a00988b30de44831ff54d637",
+              "name": "aimee lou wood freestyle"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68584/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/3RiJDaP24oTo4AdZ0U22dl"
         }
       },
       "needs_reconciliation": false
