@@ -83325,7 +83325,7 @@
           "start_time": "2026-12-13T02:00:05-08:00",
           "end_time": "2026-12-13T06:01:48-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3emrzDzkwcdjT6hgZP6Kit",
         "desired_uris": [
@@ -83380,8 +83380,101 @@
           "spotify:track:5Plx6OhvSukqCRdZ52wUXz"
         ],
         "listing": {
+          "broadcast_end": "2026-12-13T06:01:48-08:00",
+          "broadcast_start": "2026-12-13T02:00:05-08:00",
+          "imported_at": "2026-12-15T00:59:29.982877056+00:00",
+          "last_updated": "2026-12-15 00:59 UTC",
           "name": "KEXP - Variety Mix - 2026-12-13",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Hulder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7eea2413078ae4c055ca0eb",
+              "name": "Thy Binding Oath"
+            },
+            {
+              "artists": [
+                "GUDSFORLADT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca10cba3fd59711e8cc36701",
+              "name": "To Have Loved"
+            },
+            {
+              "artists": [
+                "Neurosis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273049113d68552cc74ab025190",
+              "name": "Mirror Deep"
+            },
+            {
+              "artists": [
+                "Khemmis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aaddbe2e030489444cf36af8",
+              "name": "Grief's Reverie"
+            },
+            {
+              "artists": [
+                "Warning"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2dd1d8c749ee2c8dd6abe0d",
+              "name": "Landing Lights"
+            },
+            {
+              "artists": [
+                "Chat Pile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab1229a45362b56b4d06a405",
+              "name": "Deep Blue"
+            },
+            {
+              "artists": [
+                "PISS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27364dd93c7a3c89fa6dac3f7f6",
+              "name": "i wanted to be a singer"
+            },
+            {
+              "artists": [
+                "Emma Ruth Rundle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273915da323f2573bacfa9fb284",
+              "name": "Catherine Wheel"
+            },
+            {
+              "artists": [
+                "Michael Kiwanuka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273477e1c8155bcd3394113fc05",
+              "name": "Drowning In Your Heart"
+            },
+            {
+              "artists": [
+                "Phoebe Bridgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325a647ace83ba32770ab5d0f",
+              "name": "Lost Boys"
+            },
+            {
+              "artists": [
+                "Ravyn Lenae"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ab7676f57b866dd4bb04805",
+              "name": "Familiar Dreams"
+            },
+            {
+              "artists": [
+                "Plash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5f7bd62b651abd58a060b17",
+              "name": "slsl"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68571/",
+          "station": "KEXP",
+          "track_count": 49,
+          "url": "https://open.spotify.com/playlist/3emrzDzkwcdjT6hgZP6Kit"
         }
       },
       "needs_reconciliation": false
