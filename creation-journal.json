@@ -128851,6 +128851,31 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23493033": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23493033,
+          "title": "Hip Hop For The People",
+          "url": "https://spinitron.com/KPOO/pl/23493033/Hip-Hop-For-The-People",
+          "start_time": "2026-12-13T12:00:00-0800",
+          "end_time": "2026-12-13T15:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3KOAFk4crhAntsak4R3Sej"
+        ],
+        "source_isrcs": {
+          "1": "QZMEM2302674"
+        },
+        "listing": {
+          "name": "KPOO - Hip Hop For The People - 2026-12-13",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
