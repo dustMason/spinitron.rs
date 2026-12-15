@@ -84313,6 +84313,36 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68578": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68578,
+          "title": "Midnight in a Perfect World",
+          "url": "https://api.kexp.org/v2/shows/68578/",
+          "start_time": "2026-12-14T00:00:07-08:00",
+          "end_time": "2026-12-14T01:02:01-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1QPyEkr9vpTbJutMMZXSht",
+          "spotify:track:7tNQRTHSWiQzL1Cd0YA30P",
+          "spotify:track:5QX3jjnyeojryH6dvLJ9rw",
+          "spotify:track:1BB6D2iKKiAOS8SxhHHIfv",
+          "spotify:track:06mVhALXJNPhmSVJdlgxZr",
+          "spotify:track:3xJW4rrff7M1jD8t1J5Dj0",
+          "spotify:track:3rWwRoMO9SrfIeOVxr2Ri6",
+          "spotify:track:4k5xilZcb6PqH2VFqfJQxI",
+          "spotify:track:3Qk8bYV1zi37p10ldM1Btr"
+        ],
+        "listing": {
+          "name": "KEXP - Midnight in a Perfect World - 2026-12-14",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
