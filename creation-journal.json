@@ -65598,7 +65598,7 @@
           "start_time": "2026-12-13T18:00:00-0800",
           "end_time": "2026-12-13T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1QYmT9HCc9kDGF0Ci6uSA0",
         "desired_uris": [
@@ -65690,8 +65690,104 @@
           "42": "USCW61806907"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T21:00:00-0800",
+          "broadcast_start": "2026-12-13T18:00:00-0800",
+          "imported_at": "2026-12-15T00:54:38.161172821+00:00",
+          "last_updated": "2026-12-15 00:54 UTC",
           "name": "KALX - Big Bird Flies again - 2026-12-13",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Héctor Lavoe",
+                "Willie Colón"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f87fa607e589b5ba0b7a1bbb",
+              "name": "Te Conozco"
+            },
+            {
+              "artists": [
+                "Mexican Institute Of Sound",
+                "Meridian Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370ddaea002796dfe4d92e53a",
+              "name": "Cumbia del lobo"
+            },
+            {
+              "artists": [
+                "Juaneco Y Su Combo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317838c0ef75f5a36f61cd6f1",
+              "name": "Ya Se Ha Muerto Mi Abuelo"
+            },
+            {
+              "artists": [
+                "Novos Baianos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f8ff6d8ef7aae18379fe275",
+              "name": "Preta pretinha"
+            },
+            {
+              "artists": [
+                "Floating Points",
+                "Miriam Adefris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a26089b59c611a79782ef056",
+              "name": "Movement 10 - Her Gift"
+            },
+            {
+              "artists": [
+                "Marco Benevento"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f4a70717c8795494e03b0eb",
+              "name": "Frizzante"
+            },
+            {
+              "artists": [
+                "Alewya"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ee28f525d2cbe7813e242d2",
+              "name": "Cairo FM"
+            },
+            {
+              "artists": [
+                "P.M. Dawn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735423456a99eaf4218893d20a",
+              "name": "Set Adrift On Memory Bliss"
+            },
+            {
+              "artists": [
+                "PAPA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c50fa7cc794166b316c66527",
+              "name": "Ain't It So"
+            },
+            {
+              "artists": [
+                "Allah-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fcf034282c0d5bfe0d602eb5",
+              "name": "200 South La Brea"
+            },
+            {
+              "artists": [
+                "J.J. Cale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336f87f70bd74db7f54652179",
+              "name": "Magnolia"
+            },
+            {
+              "artists": [
+                "Bonnie Raitt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8ca74d81fe5a4d59d8225bf",
+              "name": "Thank You"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23494261/Big-Bird-Flies-again",
+          "station": "KALX",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/1QYmT9HCc9kDGF0Ci6uSA0"
         }
       },
       "needs_reconciliation": false
