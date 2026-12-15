@@ -83194,7 +83194,7 @@
           "start_time": "2026-12-13T00:00:39-08:00",
           "end_time": "2026-12-13T02:00:05-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "79lOHzUXd0T445WLONQmbj",
         "desired_uris": [
@@ -83216,8 +83216,101 @@
           "spotify:track:6ZuM7o6mvG0BQvwrpY75Cg"
         ],
         "listing": {
+          "broadcast_end": "2026-12-13T02:00:05-08:00",
+          "broadcast_start": "2026-12-13T00:00:39-08:00",
+          "imported_at": "2026-12-15T00:58:48.300028301+00:00",
+          "last_updated": "2026-12-15 00:58 UTC",
           "name": "KEXP - Seek & Destroy - 2026-12-13",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "King Woman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273157e6b65d0b6689eec92ba89",
+              "name": "Morning Star"
+            },
+            {
+              "artists": [
+                "Sorcia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2aaa266abdb10b52ef16249",
+              "name": "An Axe Named Otis"
+            },
+            {
+              "artists": [
+                "Pegzilla"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1b44fd0309162e22248040f",
+              "name": "Virginia Werewolf"
+            },
+            {
+              "artists": [
+                "Saint Vitus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335843548d95805e325ad53f5",
+              "name": "Dark World"
+            },
+            {
+              "artists": [
+                "Christian Mistress"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e89a637fdf576e958105be7",
+              "name": "Pentagram and Crucifix"
+            },
+            {
+              "artists": [
+                "The Lord Weird Slough Feg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ad8b12891f65ef3678d6e98",
+              "name": "20th Century Wretch"
+            },
+            {
+              "artists": [
+                "Year of the Cobra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273228ef2a4a4e5a49ca9d3e3a4",
+              "name": "War Drop"
+            },
+            {
+              "artists": [
+                "Wraith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a39c124401dd7d1a1edd312b",
+              "name": "Descent Into Darkness"
+            },
+            {
+              "artists": [
+                "Sacrifice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad7a0d597c1f1c9d8e14796d",
+              "name": "Turn in Your Grave"
+            },
+            {
+              "artists": [
+                "Demon Spell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5eca7feee1dffe0181928bf",
+              "name": "Evil Nights"
+            },
+            {
+              "artists": [
+                "Agalloch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309e2f5817b7c7db07afa640b",
+              "name": "Into the Painted Grey"
+            },
+            {
+              "artists": [
+                "Aodon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7bd4d419567e838bc26015d",
+              "name": "Anthracite"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68570/",
+          "station": "KEXP",
+          "track_count": 16,
+          "url": "https://open.spotify.com/playlist/79lOHzUXd0T445WLONQmbj"
         }
       },
       "needs_reconciliation": false
