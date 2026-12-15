@@ -84185,7 +84185,7 @@
           "start_time": "2026-12-13T21:00:13-08:00",
           "end_time": "2026-12-14T00:00:07-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2OYfVPkBnpbk4watDdqP0p",
         "desired_uris": [
@@ -84213,8 +84213,102 @@
           "spotify:track:5nYotDRZWS4dbOO9jUzc3r"
         ],
         "listing": {
+          "broadcast_end": "2026-12-14T00:00:07-08:00",
+          "broadcast_start": "2026-12-13T21:00:13-08:00",
+          "imported_at": "2026-12-15T01:03:39.012132419+00:00",
+          "last_updated": "2026-12-15 01:03 UTC",
           "name": "KEXP - Expansions - 2026-12-13",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Suki Quasimodo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736159166b59be7cac0307247c",
+              "name": "Power"
+            },
+            {
+              "artists": [
+                "Extrawelt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733625b6290725d5547da8e6d4",
+              "name": "Burned Filters"
+            },
+            {
+              "artists": [
+                "Octo Octa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a892386fa87f254140422bf8",
+              "name": "Find Your Way Home"
+            },
+            {
+              "artists": [
+                "canary yellow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332189a855f10a36059ba1339",
+              "name": "Angel Club - 4x4 Mix"
+            },
+            {
+              "artists": [
+                "The Other You"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273951cdb3ec858e140edb17424",
+              "name": "Like the Sun"
+            },
+            {
+              "artists": [
+                "Afriqua"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf2868e164a18d39d23ff1df",
+              "name": "Bottled Up"
+            },
+            {
+              "artists": [
+                "Afriqua"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf2868e164a18d39d23ff1df",
+              "name": "Bottled Up - Grown & Sexy Dub"
+            },
+            {
+              "artists": [
+                "Afriqua"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf2868e164a18d39d23ff1df",
+              "name": "Bottled Up - Yung & Wreckless Dub"
+            },
+            {
+              "artists": [
+                "Baauer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326f1007ce30b954f31a9a548",
+              "name": "Better"
+            },
+            {
+              "artists": [
+                "Better than Lex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333ce31ef42f062ae0da227de",
+              "name": "Dam2Dam"
+            },
+            {
+              "artists": [
+                "Black Rave Culture"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273333ebf1d871e418918881d01",
+              "name": "Herengracht"
+            },
+            {
+              "artists": [
+                "Tinlicker",
+                "Jam & Spoon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734abb70f6200789a393f01066",
+              "name": "Stella"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68577/",
+          "station": "KEXP",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/2OYfVPkBnpbk4watDdqP0p"
         }
       },
       "needs_reconciliation": false
