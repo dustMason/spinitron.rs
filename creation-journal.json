@@ -83479,6 +83479,35 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68572": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68572,
+          "title": "Pacific Notions",
+          "url": "https://api.kexp.org/v2/shows/68572/",
+          "start_time": "2026-12-13T06:01:48-08:00",
+          "end_time": "2026-12-13T09:00:30-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:0uh3KDOxsxdsLDQiCYmt6c",
+          "spotify:track:64fU6qnDfMFNO8iBnYpxNi",
+          "spotify:track:48OYnzMimQwhqMP05YiEMH",
+          "spotify:track:2JCUa2aiVd5n5qLRZxutZF",
+          "spotify:track:4j8SIXGhssHSyieEhcfPwZ",
+          "spotify:track:7z6ddhfYyaqSeLGmE4j4Cl",
+          "spotify:track:3kkCUn7NDkg3YEyvfUYjBi",
+          "spotify:track:4f7tiq7TUIaMwJOer9oGfr"
+        ],
+        "listing": {
+          "name": "KEXP - Pacific Notions - 2026-12-13",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
