@@ -130362,6 +130362,43 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23498060": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23498060,
+          "title": "Let Me Touch Your Mind",
+          "url": "https://spinitron.com/KPOO/pl/23498060/Let-Me-Touch-Your-Mind",
+          "start_time": "2026-12-14T12:00:00-0800",
+          "end_time": "2026-12-14T13:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:2TAb0MYiC6ADy6pYunLZiP",
+          "spotify:track:4XmEqSQknEr3z2PzwiPXwm",
+          "spotify:track:4g1wGx76D84UVdHAFnrTOX",
+          "spotify:track:6I6nBuEOa53wbXg43uUqPg",
+          "spotify:track:4x8uLA848ZXSAMYVLDl1Br",
+          "spotify:track:4IzbDnksFM7R5u8EVnWead",
+          "spotify:track:5GoWW8DbHGhUKkQhMIV4Xc"
+        ],
+        "source_isrcs": {
+          "1": "USUM71810602",
+          "2": "USLN71200906",
+          "3": "QMFME1320617",
+          "4": "GBARL0400390",
+          "5": "USA370651094",
+          "6": "USWB11102405",
+          "7": "US4B90254214"
+        },
+        "listing": {
+          "name": "KPOO - Let Me Touch Your Mind - 2026-12-14",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
