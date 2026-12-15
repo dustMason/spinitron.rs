@@ -84175,6 +84175,49 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68577": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68577,
+          "title": "Expansions",
+          "url": "https://api.kexp.org/v2/shows/68577/",
+          "start_time": "2026-12-13T21:00:13-08:00",
+          "end_time": "2026-12-14T00:00:07-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:2hQUhvETa1Fa8QWrCvGwgU",
+          "spotify:track:7HJfDRIIR85INsOiSoQSY2",
+          "spotify:track:1yYoSZ9e1zE2zZlYEytggU",
+          "spotify:track:43dN3JUwYs2rnXAMt1R4iH",
+          "spotify:track:20DbSTOgcvjEfRdEjybNtS",
+          "spotify:track:5NJnm0tMq6fJYyqsVAQTRF",
+          "spotify:track:5tyUSdP0HID9bmxfJaOcYs",
+          "spotify:track:7dEyooWYry5wwaAZ5eNsl9",
+          "spotify:track:13ySruJpgWgsods9ZXUKlT",
+          "spotify:track:2vpVsKc2o7oWIsrvUyp6Yr",
+          "spotify:track:25BVEjs3WsB4axQr9kqEAV",
+          "spotify:track:3UHgwdF7rsK9OPFT76FDbA",
+          "spotify:track:4NpOHfxnnTm2MQgNUUILKP",
+          "spotify:track:6gOwuwWWKcRRMroNZozQfn",
+          "spotify:track:5g7uCFE3sxDMddXHZ3e7Ug",
+          "spotify:track:66zpSsNb2Yj4tiOTkoI2M4",
+          "spotify:track:52vp72K5NYkr3lHhzN3Fa8",
+          "spotify:track:5SP8e2d99MyqtVx9wPHgnR",
+          "spotify:track:5OJaO9Nw8zKlsqYyu0cHkg",
+          "spotify:track:1YPv6YS4YHfXrvVCVFn4zI",
+          "spotify:track:3hEOsfDNsdpV78Ty01vaxi",
+          "spotify:track:5nYotDRZWS4dbOO9jUzc3r"
+        ],
+        "listing": {
+          "name": "KEXP - Expansions - 2026-12-13",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
