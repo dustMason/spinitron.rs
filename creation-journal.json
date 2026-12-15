@@ -84524,7 +84524,7 @@
           "start_time": "2026-12-14T03:02:01-08:00",
           "end_time": "2026-12-14T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6Q8ZSY2HLfZh4EfsdaDme8",
         "desired_uris": [
@@ -84554,8 +84554,108 @@
           "spotify:track:2YYmmCXYecSSC0d7CPBTiE"
         ],
         "listing": {
+          "broadcast_end": "2026-12-14T05:00:00-08:00",
+          "broadcast_start": "2026-12-14T03:02:01-08:00",
+          "imported_at": "2026-12-15T01:05:44.977398436+00:00",
+          "last_updated": "2026-12-15 01:05 UTC",
           "name": "KEXP - Variety Mix - 2026-12-14",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Moses Yoofee Trio",
+                "Noah Fürbringer",
+                "Moses Yoofee",
+                "cowboyklobe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec28b0988b83845874caffa6",
+              "name": "KRAUT"
+            },
+            {
+              "artists": [
+                "Zouratié Koné",
+                "The Astral Synth Transmitters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f232ed5dafd6ea672e9a4b6c",
+              "name": "Myhaka Mousso"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "Phlox"
+            },
+            {
+              "artists": [
+                "El Michels Affair"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738606d3ac3fad7fd04c0b6752",
+              "name": "Lavender Buds"
+            },
+            {
+              "artists": [
+                "Snoh Aalegra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376f43fb861247fec28b3d7a9",
+              "name": "I Love You"
+            },
+            {
+              "artists": [
+                "Shabazz Palaces"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eeeeb22c9e71adc45bc6bd9",
+              "name": "Money Can't Save Your Mind"
+            },
+            {
+              "artists": [
+                "Craig Bratley",
+                "Thomas Gandey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305a3ce65c9c41072e8721ca7",
+              "name": "Everybody Pushing"
+            },
+            {
+              "artists": [
+                "Asa Tone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273994c605cfefe4edf4f2a8919",
+              "name": "Soft Fascination"
+            },
+            {
+              "artists": [
+                "Surusinghe",
+                "Warrior Queen",
+                "Yu Su"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e6fb16172eece64cd987e92",
+              "name": "Party Criminal - Yu Su's Drift Away Mix"
+            },
+            {
+              "artists": [
+                "Frunk29"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392f539febf834471755ed7a1",
+              "name": "May"
+            },
+            {
+              "artists": [
+                "Tears Of Nature"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be1bf5b6f69bddf952dff92c",
+              "name": "Formations"
+            },
+            {
+              "artists": [
+                "Margaux Gazur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273997de35a46f83b9a2b3674a6",
+              "name": "Finding The Way"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68580/",
+          "station": "KEXP",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/6Q8ZSY2HLfZh4EfsdaDme8"
         }
       },
       "needs_reconciliation": false
