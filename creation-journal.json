@@ -130471,7 +130471,7 @@
           "start_time": "2026-12-14T13:00:00-0800",
           "end_time": "2026-12-14T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2re71otTZiNuTRYbXSaJrE",
         "desired_uris": [
@@ -130559,8 +130559,101 @@
           "40": "JMA020834204"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T15:00:00-0800",
+          "broadcast_start": "2026-12-14T13:00:00-0800",
+          "imported_at": "2026-12-15T00:51:50.521498192+00:00",
+          "last_updated": "2026-12-15 00:51 UTC",
           "name": "KPOO - Soul Explosion - 2026-12-14",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Dionne Warwick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732370e989004163dfae73952d",
+              "name": "Hasbrook Heights"
+            },
+            {
+              "artists": [
+                "Betty Everett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e54973d07a9ab53e13959263",
+              "name": "Getting Mighty Crowded"
+            },
+            {
+              "artists": [
+                "The Volumes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1edc0f9db649d98341bbcab",
+              "name": "I Love You - Gary"
+            },
+            {
+              "artists": [
+                "The Showmen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a19f3b1c8c56edb3cf436dc",
+              "name": "The Wrong Girl"
+            },
+            {
+              "artists": [
+                "The Primettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6ed1f91084943664654d5b2",
+              "name": "Pretty Baby - Mono Single Version"
+            },
+            {
+              "artists": [
+                "Erma Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398d2785a2b17a1f9b0b8d2cb",
+              "name": "Piece of My Heart"
+            },
+            {
+              "artists": [
+                "Bobby Hebb"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273104dd939c10a2ef4fde1f1df",
+              "name": "Love, Love, Love"
+            },
+            {
+              "artists": [
+                "Jerry Butler"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385af57a18811fe512e3de436",
+              "name": "He Will Break Your Heart"
+            },
+            {
+              "artists": [
+                "Tony Clarke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735eb34a6967c1dee028e76a4d",
+              "name": "Landslide"
+            },
+            {
+              "artists": [
+                "Dana Valery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b48f8a6d1e432214c3d213c",
+              "name": "You Don't Know Where Your Interest Lies - Single Version"
+            },
+            {
+              "artists": [
+                "J.J. Barnes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6df35e37fc7e94dc4a13b7d",
+              "name": "Our Love Is In The Pocket"
+            },
+            {
+              "artists": [
+                "The Trilons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f0ee314fddb934b9a2fe964",
+              "name": "I'm the One"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23498405/Soul-Explosion",
+          "station": "KPOO",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/2re71otTZiNuTRYbXSaJrE"
         }
       },
       "needs_reconciliation": false
