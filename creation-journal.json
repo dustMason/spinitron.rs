@@ -84426,7 +84426,7 @@
           "start_time": "2026-12-14T01:02:01-08:00",
           "end_time": "2026-12-14T03:02:01-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1MAPQEA54UZ7KVhM4iCxQr",
         "desired_uris": [
@@ -84440,8 +84440,76 @@
           "spotify:track:4TNYRCtyZvcDIDKyhHoKHX"
         ],
         "listing": {
+          "broadcast_end": "2026-12-14T03:02:01-08:00",
+          "broadcast_start": "2026-12-14T01:02:01-08:00",
+          "imported_at": "2026-12-15T01:05:03.031884912+00:00",
+          "last_updated": "2026-12-15 01:05 UTC",
           "name": "KEXP - Jazz Theatre - 2026-12-14",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Mali Obomsawin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731def830a10f5628fc087f89f",
+              "name": "Automatic"
+            },
+            {
+              "artists": [
+                "Mali Obomsawin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363584094ba1ac9b4204ad15d",
+              "name": "O'temin"
+            },
+            {
+              "artists": [
+                "Adam O'Farrill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e467004f72895aa907d23015",
+              "name": "Flowering - Bonus Track"
+            },
+            {
+              "artists": [
+                "Kris Davis Trio",
+                "Robert Hurst",
+                "Johnathan Blake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c581315cda772da252ecded",
+              "name": "The Subtext"
+            },
+            {
+              "artists": [
+                "Marc Ribot"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273075a95867183b528f1962ac4",
+              "name": "Ghost of Sleeping"
+            },
+            {
+              "artists": [
+                "Jerry Gonzalez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27321a9cb6c2eaaa580b7ce2c29",
+              "name": "Gitanos De La Cava"
+            },
+            {
+              "artists": [
+                "Nduduzo Makhathini",
+                "Shabaka Hutchings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733615cd9f10af64503fd9614c",
+              "name": "Liyoze Line Nangakithi"
+            },
+            {
+              "artists": [
+                "Genesis Owusu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370202a53753de37a79b85d4a",
+              "name": "4LIFE"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68579/",
+          "station": "KEXP",
+          "track_count": 8,
+          "url": "https://open.spotify.com/playlist/1MAPQEA54UZ7KVhM4iCxQr"
         }
       },
       "needs_reconciliation": false
