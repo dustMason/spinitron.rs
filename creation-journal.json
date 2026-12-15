@@ -83742,7 +83742,7 @@
           "start_time": "2026-12-13T12:01:25-08:00",
           "end_time": "2026-12-13T15:00:08-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "78i7cT8RbsewlZ7ps7NICR",
         "desired_uris": [
@@ -83784,8 +83784,103 @@
           "spotify:track:3omdHDf6LTJVnHDUKS9kN7"
         ],
         "listing": {
+          "broadcast_end": "2026-12-13T15:00:08-08:00",
+          "broadcast_start": "2026-12-13T12:01:25-08:00",
+          "imported_at": "2026-12-15T01:01:34.470588320+00:00",
+          "last_updated": "2026-12-15 01:01 UTC",
           "name": "KEXP - Variety Mix - 2026-12-13 12:01pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Cymande"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379ef57ebdd55cc428dfd90b1",
+              "name": "Coltrane"
+            },
+            {
+              "artists": [
+                "Clinton Fearon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734cbd02a9498d425dcd8b9698",
+              "name": "Can't Stop Us"
+            },
+            {
+              "artists": [
+                "Beyoncé"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a6168e5d9d4d4040e7347ae",
+              "name": "BODYGUARD"
+            },
+            {
+              "artists": [
+                "Benny Sings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a024615722b998a72993bbd6",
+              "name": "Syllable Salad"
+            },
+            {
+              "artists": [
+                "Steely Dan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ddd7e736f870994f4707947",
+              "name": "Do It Again"
+            },
+            {
+              "artists": [
+                "Toro y Moi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a87e4b5000c67ace734c8df5",
+              "name": "Rose Quartz"
+            },
+            {
+              "artists": [
+                "Burna Boy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733765e063414d9cc901ac7a53",
+              "name": "Bigger"
+            },
+            {
+              "artists": [
+                "YEИDRY"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737725d44643b28d5f43fa60bd",
+              "name": "Mentira"
+            },
+            {
+              "artists": [
+                "Lord Sko",
+                "CARRTOONS",
+                "Haile Supreme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273687f83a90032d46e11a97d3b",
+              "name": "WHAT MORE CAN I SAY?"
+            },
+            {
+              "artists": [
+                "The Bamboos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273901cf82e30a4d6c60d8ce2d6",
+              "name": "Wrapt in a Beau"
+            },
+            {
+              "artists": [
+                "Francisca Valenzuela"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273726ad1d9add372af881f5036",
+              "name": "KOMOREBI"
+            },
+            {
+              "artists": [
+                "RIO KOSTA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337abd64afb6ed5d849b39a21",
+              "name": "Follow The River"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68574/",
+          "station": "KEXP",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/78i7cT8RbsewlZ7ps7NICR"
         }
       },
       "needs_reconciliation": false
