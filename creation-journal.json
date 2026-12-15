@@ -129748,7 +129748,7 @@
           "start_time": "2026-12-14T02:00:00-0800",
           "end_time": "2026-12-14T05:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3nkfT18IJ0tHETCv481oO2",
         "desired_uris": [
@@ -129824,8 +129824,101 @@
           "34": "USESK1296223"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T05:00:00-0800",
+          "broadcast_start": "2026-12-14T02:00:00-0800",
+          "imported_at": "2026-12-15T00:48:46.679766256+00:00",
+          "last_updated": "2026-12-15 00:48 UTC",
           "name": "KPOO - Music Variety - 2026-12-14",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Whole Darn Family"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273763dc0a64f937aed963faf03",
+              "name": "Seven Minutes Of Funk"
+            },
+            {
+              "artists": [
+                "The Whole Darn Family"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273763dc0a64f937aed963faf03",
+              "name": "Ain't Nothing But Something To Do"
+            },
+            {
+              "artists": [
+                "The Kay Gees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317366e241a6c028b4f0043b0",
+              "name": "Waiting At the Bus Stop - Full Version"
+            },
+            {
+              "artists": [
+                "The Kay Gees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27356e3204e47c0c6e279b6d950",
+              "name": "You've Got to Keep On Bumping"
+            },
+            {
+              "artists": [
+                "The Kay Gees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fcc5b93c4659ea6b1b321f47",
+              "name": "Burn Me Up (Promo 12\" Edited Version)"
+            },
+            {
+              "artists": [
+                "9th Creation"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273657b95eb66c93124d4047312",
+              "name": "A Good Time"
+            },
+            {
+              "artists": [
+                "Phreek"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273952ffad0c21ed45cb2591db1",
+              "name": "Weekend - Mike Maurro Peak Hour Garage Remix"
+            },
+            {
+              "artists": [
+                "Ozone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a45425ee68639786d73136e4",
+              "name": "Gigolette - 12\" Mix"
+            },
+            {
+              "artists": [
+                "Black Nasty"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff7b025284933cd9bb9bbdb7",
+              "name": "Getting' Funky 'Round Here"
+            },
+            {
+              "artists": [
+                "Veda Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eac26ba8853d0c7a6696ca6f",
+              "name": "I Can See Every Woman's Man But Mine"
+            },
+            {
+              "artists": [
+                "Fruit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b42d03e1c7899e2e475e343",
+              "name": "If You Feel It, Say Yeah - Unreleased Full Version"
+            },
+            {
+              "artists": [
+                "Fruit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d11874aa57ded7bd381a9132",
+              "name": "Spring"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23495908/Music-Variety",
+          "station": "KPOO",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/3nkfT18IJ0tHETCv481oO2"
         }
       },
       "needs_reconciliation": false
