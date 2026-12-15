@@ -83587,7 +83587,7 @@
           "start_time": "2026-12-13T09:00:30-08:00",
           "end_time": "2026-12-13T12:01:25-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3Ttf5z5RjA9Ntnfsbkg0r1",
         "desired_uris": [
@@ -83632,8 +83632,102 @@
           "spotify:track:1yXoIyMg0figR9VfMGFlrG"
         ],
         "listing": {
+          "broadcast_end": "2026-12-13T12:01:25-08:00",
+          "broadcast_start": "2026-12-13T09:00:30-08:00",
+          "imported_at": "2026-12-15T01:00:53.335925761+00:00",
+          "last_updated": "2026-12-15 01:00 UTC",
           "name": "KEXP - The Roadhouse - 2026-12-13",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Daniel Norgren"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273027af8e3adba10bb2bdb9a2c",
+              "name": "When I Hold You in My Arms"
+            },
+            {
+              "artists": [
+                "Alex Maas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eeae6def843b0f26b36cc871",
+              "name": "Special"
+            },
+            {
+              "artists": [
+                "Vetiver"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379b455c705f249cc33f6c41b",
+              "name": "I Must Be In A Good Place Now"
+            },
+            {
+              "artists": [
+                "The Velvet Underground",
+                "Nico"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398260c528e6eec9dd431c1d7",
+              "name": "Sunday Morning"
+            },
+            {
+              "artists": [
+                "Lael Neale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b559de099ad5c718df236f0",
+              "name": "I Wanna Be Unwound"
+            },
+            {
+              "artists": [
+                "Jeffrey Silverstein"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4cbae5b024db808b8b7a298",
+              "name": "Trip Sitter"
+            },
+            {
+              "artists": [
+                "Tobacco City"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f07b0e5a5a971d1235883c1",
+              "name": "All the Tired Horses"
+            },
+            {
+              "artists": [
+                "Michael Nau"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27312e591d593a91b7857db0b7f",
+              "name": "Old Door"
+            },
+            {
+              "artists": [
+                "Cotton Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c816ad82fdde8f70627645a1",
+              "name": "Not Things I Need (Like Some Time Ago)"
+            },
+            {
+              "artists": [
+                "Big Harp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e52fdfc4a85737c72c7b330e",
+              "name": "Everybody Pays"
+            },
+            {
+              "artists": [
+                "Muireann Bradley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7c2b46717d42c13e908ee82",
+              "name": "True Love Will Find You in the End"
+            },
+            {
+              "artists": [
+                "Kiki Cavazos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322b6cfe122f1f73dd9c0343a",
+              "name": "I'm Gone"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68573/",
+          "station": "KEXP",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/3Ttf5z5RjA9Ntnfsbkg0r1"
         }
       },
       "needs_reconciliation": false
