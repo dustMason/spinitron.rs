@@ -84812,7 +84812,7 @@
           "start_time": "2026-12-14T07:01:10-08:00",
           "end_time": "2026-12-14T10:05:34-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5Gm8a1ij699pEzLcI1w3I3",
         "desired_uris": [
@@ -84860,8 +84860,104 @@
           "spotify:track:5HoQfHZ2xfiJfTpYIHTKi4"
         ],
         "listing": {
+          "broadcast_end": "2026-12-14T10:05:34-08:00",
+          "broadcast_start": "2026-12-14T07:01:10-08:00",
+          "imported_at": "2026-12-15T01:07:07.900535041+00:00",
+          "last_updated": "2026-12-15 01:07 UTC",
           "name": "KEXP - The Morning Show - 2026-12-14",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Chemical Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d47d65f2938c9da2ff7f57c",
+              "name": "Alive Alone"
+            },
+            {
+              "artists": [
+                "Moby",
+                "Jacob Lusk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6e6c552741b6d2775543d24",
+              "name": "When It's Cold I'd Like to Die - Moby's Remix 8"
+            },
+            {
+              "artists": [
+                "Depeche Mode",
+                "Kruder & Dorfmeister"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bde29ab43434aae8165f8f0d",
+              "name": "Useless - The Kruder + Dorfmeister Session"
+            },
+            {
+              "artists": [
+                "Flunk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ffe5a2ccdd2951283dc67ec1",
+              "name": "Blue Monday"
+            },
+            {
+              "artists": [
+                "Warhaus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273800ebd4f394cd6f99b481ed9",
+              "name": "One Day"
+            },
+            {
+              "artists": [
+                "GIFT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6145b8b6d2255fbf33a04fc",
+              "name": "The Fly"
+            },
+            {
+              "artists": [
+                "Garbage"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da79cbc3b29d31b96ee3fc3d",
+              "name": "Only Happy When It Rains"
+            },
+            {
+              "artists": [
+                "L'Eclair"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316f2db3bc2538bcd79f264d3",
+              "name": "Night Shift"
+            },
+            {
+              "artists": [
+                "Brittany Howard",
+                "Robert Glasper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2812723eb3ac27cd45bd976",
+              "name": "Makings of Tomorrow (from the Netflix Film \"14TH\")"
+            },
+            {
+              "artists": [
+                "Sampa the Great"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319c8cdb7769bbfd66587f26f",
+              "name": "Location"
+            },
+            {
+              "artists": [
+                "TV On The Radio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccaf2fe506be7b508ac1f8e2",
+              "name": "Happy Idiot"
+            },
+            {
+              "artists": [
+                "Soul Asylum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273891f7bb20ea06c04793f13dd",
+              "name": "Somebody to Shove"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68582/",
+          "station": "KEXP",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/5Gm8a1ij699pEzLcI1w3I3"
         }
       },
       "needs_reconciliation": false
