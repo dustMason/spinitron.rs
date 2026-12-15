@@ -84972,7 +84972,7 @@
           "start_time": "2026-12-14T10:05:34-08:00",
           "end_time": "2026-12-14T13:00:21-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6dIoJZrAYXzNEYttbil719",
         "desired_uris": [
@@ -85015,8 +85015,103 @@
           "spotify:track:1dGymNYq7BCsTbEI3hjmdB"
         ],
         "listing": {
+          "broadcast_end": "2026-12-14T13:00:21-08:00",
+          "broadcast_start": "2026-12-14T10:05:34-08:00",
+          "imported_at": "2026-12-15T01:07:49.810814080+00:00",
+          "last_updated": "2026-12-15 01:07 UTC",
           "name": "KEXP - The Midday Show - 2026-12-14",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Air"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c2d2f43471655dbbf3d6284",
+              "name": "Radio Number 1"
+            },
+            {
+              "artists": [
+                "Autolux"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b136695e333f42e1e8bb7d6",
+              "name": "Turnstile Blues"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "Heaven's What You Make of It"
+            },
+            {
+              "artists": [
+                "Blonde Redhead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273699bdb72e306f6c5b12ed60f",
+              "name": "Blood Spilled"
+            },
+            {
+              "artists": [
+                "Delivery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b4c91be6cbf36558029a2fb",
+              "name": "Measuring Cup"
+            },
+            {
+              "artists": [
+                "Painted Vein"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273444f6be3d4b7b473e88fa104",
+              "name": "FoCo"
+            },
+            {
+              "artists": [
+                "Heartworms"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac2c6cc00149f29b4f4be3a5",
+              "name": "Jacked"
+            },
+            {
+              "artists": [
+                "Black Belt Eagle Scout"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e75ebeb3fcec59fc97d7f083",
+              "name": "Fantasy"
+            },
+            {
+              "artists": [
+                "MorMor",
+                "Celeste"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372bb134694b9b5c6f34869e5",
+              "name": "Like Heaven"
+            },
+            {
+              "artists": [
+                "Erasure",
+                "Ladytron"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8b6d776a6a6b66371cfefe9",
+              "name": "Wings Of Love - Ladytron Remix"
+            },
+            {
+              "artists": [
+                "Morgan Delt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379711d20bab297cfa7d62fa8",
+              "name": "Some Sunsick Day"
+            },
+            {
+              "artists": [
+                "Slowdive"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b6a88b20e8c4dbbc013b25a",
+              "name": "shanty"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68583/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/6dIoJZrAYXzNEYttbil719"
         }
       },
       "needs_reconciliation": false
