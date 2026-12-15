@@ -130373,7 +130373,7 @@
           "start_time": "2026-12-14T12:00:00-0800",
           "end_time": "2026-12-14T13:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6rI8bH5KEo7vuead3n9rxb",
         "desired_uris": [
@@ -130395,8 +130395,68 @@
           "7": "US4B90254214"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T13:00:00-0800",
+          "broadcast_start": "2026-12-14T12:00:00-0800",
+          "imported_at": "2026-12-15T00:51:07.497043640+00:00",
+          "last_updated": "2026-12-15 00:51 UTC",
           "name": "KPOO - Let Me Touch Your Mind - 2026-12-14",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Ike & Tina Turner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739415ef0c87009c80f09053e6",
+              "name": "Let Me Touch Your Mind"
+            },
+            {
+              "artists": [
+                "Renald Francoeur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362adeb71055294073807f999",
+              "name": "Tour The States"
+            },
+            {
+              "artists": [
+                "NorthRock 360"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273922463ff21431d8079542eaf",
+              "name": "Trip to Outer Space"
+            },
+            {
+              "artists": [
+                "Eurythmics",
+                "Annie Lennox",
+                "Dave Stewart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d3ddf8a300b5e135b6b32aa",
+              "name": "The Walk"
+            },
+            {
+              "artists": [
+                "The Budos Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f32595bfa8417eb2489c10d",
+              "name": "Ghost Walk"
+            },
+            {
+              "artists": [
+                "The Solitaires"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ecdf673e5df864ffd1277439",
+              "name": "Walking Along"
+            },
+            {
+              "artists": [
+                "Eddie Chamblee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731381ed70d4506e7837093844",
+              "name": "Walkin' Home"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23498060/Let-Me-Touch-Your-Mind",
+          "station": "KPOO",
+          "track_count": 7,
+          "url": "https://open.spotify.com/playlist/6rI8bH5KEo7vuead3n9rxb"
         }
       },
       "needs_reconciliation": false
