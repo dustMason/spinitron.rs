@@ -130178,7 +130178,7 @@
           "start_time": "2026-12-14T09:00:00-0800",
           "end_time": "2026-12-14T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0FCe7PL9EyTzUvPHzT0e1p",
         "desired_uris": [
@@ -130263,8 +130263,102 @@
           "40": "USFDB0613050"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T12:00:00-0800",
+          "broadcast_start": "2026-12-14T09:00:00-0800",
+          "imported_at": "2026-12-15T00:50:26.826106027+00:00",
+          "last_updated": "2026-12-15 00:50 UTC",
           "name": "KPOO - The Power of Blues Compels You - 2026-12-14",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Champion Jack Dupree"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730cd805202c47c6049991e1c0",
+              "name": "I'm a Doctor for Women"
+            },
+            {
+              "artists": [
+                "Bobby \"Blue\" Bland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7f46ab4f8aac0bd83fc6262",
+              "name": "Woke Up Screaming"
+            },
+            {
+              "artists": [
+                "Georgia Tom",
+                "Jane Lucas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b5f9faba1711224f0f1e513",
+              "name": "Terrible Operation Blues"
+            },
+            {
+              "artists": [
+                "Ethel Waters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27312b10110d1127d6861d2cd05",
+              "name": "Get Up Off Your Knees"
+            },
+            {
+              "artists": [
+                "The Four Jacks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737cea9a715a86c7d29e9e24bd",
+              "name": "Sure Cure For The Blues"
+            },
+            {
+              "artists": [
+                "Mary Dixon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a4bd6366a08b8540aaf572c",
+              "name": "You Can't Sleep in My Bed"
+            },
+            {
+              "artists": [
+                "Walter Davis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac2e4802b034dd31926f228b",
+              "name": "I Think You Need a Shot"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba7e1a0f706985f9747904fa",
+              "name": "Stone To The Bone"
+            },
+            {
+              "artists": [
+                "The Frank Ace Blues Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273003d4e50ea3df305022ae990",
+              "name": "Bury the Bone"
+            },
+            {
+              "artists": [
+                "Esther Phillips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9d213bd977f8e24abb3fa2f",
+              "name": "Flesh, Blood And Bones"
+            },
+            {
+              "artists": [
+                "Ida Cox"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e90b1c87b415767d33a1547",
+              "name": "Bone Orchard Blues"
+            },
+            {
+              "artists": [
+                "T-Bone Walker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732746ca79925e050bf2bac87f",
+              "name": "Two Bones and a Pick"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23497399/The-Power-of-Blues-Compels-You",
+          "station": "KPOO",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/0FCe7PL9EyTzUvPHzT0e1p"
         }
       },
       "needs_reconciliation": false
