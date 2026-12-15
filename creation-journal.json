@@ -66369,7 +66369,7 @@
           "start_time": "2026-12-14T09:00:00-0800",
           "end_time": "2026-12-14T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "01CWyKIsyL5Y7TQv2OGgr8",
         "desired_uris": [
@@ -66457,8 +66457,101 @@
           "40": "USBQU2600143"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T12:00:00-0800",
+          "broadcast_start": "2026-12-14T09:00:00-0800",
+          "imported_at": "2026-12-15T00:57:25.259621812+00:00",
+          "last_updated": "2026-12-15 00:57 UTC",
           "name": "KALX - The Rare Earth Show - 2026-12-14",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Angelo Badalamenti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6212adb4de364a1c633582a",
+              "name": "Mysteries Of Love - Instrumental"
+            },
+            {
+              "artists": [
+                "Cameron Winter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f7045289e0dc19f1d45aa5d",
+              "name": "Love Takes Miles - Live at Carnegie Hall"
+            },
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273712c76b4152918fb8d37c53d",
+              "name": "To The Workers of The Rock River Valley Region, I have an idea concerning your predicament, and it involves an inner tube, bath mats, and 21 able-bodied men"
+            },
+            {
+              "artists": [
+                "Should"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273abae0ce42147dac3340cdbc9",
+              "name": "This House I'm Living In"
+            },
+            {
+              "artists": [
+                "Atlas Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350883e12ee4cafcaa63bd2a1",
+              "name": "Octoberland"
+            },
+            {
+              "artists": [
+                "Acetone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273235f4ea6b15ca66ff23d18e0",
+              "name": "Vibrato"
+            },
+            {
+              "artists": [
+                "Yo La Tengo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f00d48ee488c62bc46d2418",
+              "name": "Autumn Sweater"
+            },
+            {
+              "artists": [
+                "Lael Neale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b559de099ad5c718df236f0",
+              "name": "Picasso’s Wife"
+            },
+            {
+              "artists": [
+                "Twisted Teens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d3cb1617c4102f951a24e8b",
+              "name": "I Spend My Time Crying"
+            },
+            {
+              "artists": [
+                "Interpol"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6736211326f7a21dbb9fdb4",
+              "name": "This Mirror Weighs a Ton"
+            },
+            {
+              "artists": [
+                "The Strokes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f71abcb4d9ba0fbbc62fe867",
+              "name": "I'll Try Anything Once (\"You Only Live Once\" demo) - Heart In a Cage B-Side"
+            },
+            {
+              "artists": [
+                "Dirty Projectors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328f844b0afeeb2492be74022",
+              "name": "Swing Lo Magellan"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23497279/The-Rare-Earth-Show",
+          "station": "KALX",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/01CWyKIsyL5Y7TQv2OGgr8"
         }
       },
       "needs_reconciliation": false
