@@ -84660,6 +84660,53 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68581": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68581,
+          "title": "Early",
+          "url": "https://api.kexp.org/v2/shows/68581/",
+          "start_time": "2026-12-14T05:00:00-08:00",
+          "end_time": "2026-12-14T07:01:10-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1hVXZoSAkZ3P5Lp6fKOcgx",
+          "spotify:track:26q6YTrXt9l8qshIveiTX9",
+          "spotify:track:0rbIDCUSDwxZHaBzgUyevf",
+          "spotify:track:13GaEhpWvremZHKG52fzHv",
+          "spotify:track:1PxXhbDslbSNzO1SvqzQ4o",
+          "spotify:track:6j30w4gm3Wlfpb0T32UYDs",
+          "spotify:track:6hHc7Pks7wtBIW8Z6A0iFq",
+          "spotify:track:0RWObFtXnP27I1XHL7pc2a",
+          "spotify:track:2a1Y2muT8OvS4xFxhDiS39",
+          "spotify:track:04aFzilDuGtxThH4OTksM5",
+          "spotify:track:7Dd3r5gbIJJJn4gexQsBez",
+          "spotify:track:2YPP52aPZiFUxTmbQTUiR6",
+          "spotify:track:6jDkE28VvLfXxhMEuAHnwv",
+          "spotify:track:3htz0sRGLYHbbAS9QeEqpy",
+          "spotify:track:7n1Ie5icpNxqoUDy5enN58",
+          "spotify:track:4RRcH4M877zXmxCi50cwMz",
+          "spotify:track:4RRcH4M877zXmxCi50cwMz",
+          "spotify:track:7CLPElfnTtnBgZEP7MY9g2",
+          "spotify:track:5r3KdyeRyC3GxGPl9PI2F1",
+          "spotify:track:4h7U2CHtmh1E7CY3XCk7Kb",
+          "spotify:track:5IY9xXJ6E1o6IiCc8ykDro",
+          "spotify:track:4lyK8sT0dLpxSBv14wtVet",
+          "spotify:track:7zy7iE31dGO70ShMXghsfj",
+          "spotify:track:5DyHhsvIjjawLMWWHOarbg",
+          "spotify:track:445wDA3uuIKCxr5Ji9BXl0",
+          "spotify:track:37ME1HYiyNEqpLrKAteZgC"
+        ],
+        "listing": {
+          "name": "KEXP - Early - 2026-12-14",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
