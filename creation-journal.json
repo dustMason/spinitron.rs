@@ -63848,7 +63848,7 @@
           "start_time": "2026-12-14T00:00:00-0800",
           "end_time": "2026-12-14T01:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4K2pIQlNet8guEw7mUt3wX",
         "desired_uris": [
@@ -63874,8 +63874,92 @@
           "9": "UK6822609005"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T01:00:00-0800",
+          "broadcast_start": "2026-12-14T00:00:00-0800",
+          "imported_at": "2026-12-15T00:53:57.066775912+00:00",
+          "last_updated": "2026-12-15 00:53 UTC",
           "name": "KALX - Discourse on the 8th & 9th - 2026-12-14",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Johann Sebastian Bach",
+                "Boston Symphony Orchestra",
+                "Seiji Ozawa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f28355835fd1071753d3e518",
+              "name": "Toccata & Fugue in D Minor, BWV 565"
+            },
+            {
+              "artists": [
+                "Once Upon an Opera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273055d0d14914af3da8ad6cf50",
+              "name": "Waltz of the Flowers, Nutcracker"
+            },
+            {
+              "artists": [
+                "Pyotr Ilyich Tchaikovsky",
+                "Mariinsky Orchestra",
+                "Valery Gergiev"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f7a2e8697dde9d4e2817281",
+              "name": "The Nutcracker, Op. 71, Act II: No. 13, Waltz of the Flowers"
+            },
+            {
+              "artists": [
+                "Pyotr Ilyich Tchaikovsky",
+                "Mariinsky Orchestra",
+                "Valery Gergiev"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732f414c93c23b513c21645c64",
+              "name": "De Notenkraker Op. 71: Bloemenwals"
+            },
+            {
+              "artists": [
+                "Igor Stravinsky",
+                "London Philharmonic Orchestra",
+                "Bernard Haitink"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ec3c1fe976f626ad691b32e",
+              "name": "The Rite of Spring, K15, Pt. 1: I. Introduction"
+            },
+            {
+              "artists": [
+                "London Symphony Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273529a9f5b255077b50ca5a179",
+              "name": "Song of India"
+            },
+            {
+              "artists": [
+                "Modest Mussorgsky",
+                "Leonard Bernstein",
+                "New York Philharmonic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273963c3eb73ad1db19d3cc7867",
+              "name": "Night on Bald Mountain"
+            },
+            {
+              "artists": [
+                "Franz Schubert",
+                "Marian Anderson",
+                "Kosti Vehanen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2f7e70da900ea53d18e660e",
+              "name": "Ellens Gesang III, D 839 \"Ave Maria\" - 2021 Remastered Version"
+            },
+            {
+              "artists": [
+                "Sairie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ce458fc01e74ca856016c52",
+              "name": "The Gairdner"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23488266/Discourse-on-the-8th-9th",
+          "station": "KALX",
+          "track_count": 9,
+          "url": "https://open.spotify.com/playlist/4K2pIQlNet8guEw7mUt3wX"
         }
       },
       "needs_reconciliation": false
