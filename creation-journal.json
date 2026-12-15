@@ -83489,7 +83489,7 @@
           "start_time": "2026-12-13T06:01:48-08:00",
           "end_time": "2026-12-13T09:00:30-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3WFPL0aZB0d5yoXj63J9fj",
         "desired_uris": [
@@ -83503,8 +83503,76 @@
           "spotify:track:4f7tiq7TUIaMwJOer9oGfr"
         ],
         "listing": {
+          "broadcast_end": "2026-12-13T09:00:30-08:00",
+          "broadcast_start": "2026-12-13T06:01:48-08:00",
+          "imported_at": "2026-12-15T01:00:11.986419037+00:00",
+          "last_updated": "2026-12-15 01:00 UTC",
           "name": "KEXP - Pacific Notions - 2026-12-13",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "fuzzyy",
+                "river rainne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b979dc4301b9d71590da803",
+              "name": "five"
+            },
+            {
+              "artists": [
+                "Surroundyou"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef76375cdb43a36934f1752e",
+              "name": "Awakening"
+            },
+            {
+              "artists": [
+                "Zsela",
+                "Daniel Aged",
+                "Taul Katz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd7ae8602baf7b6e704ceb19",
+              "name": "Dream 2"
+            },
+            {
+              "artists": [
+                "Martin Stürtzer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d109a6c094fcafd9399d8948",
+              "name": "Helix"
+            },
+            {
+              "artists": [
+                "Will Vukin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735bc8aca44a82c1b7c07cde5d",
+              "name": "Sailing Home"
+            },
+            {
+              "artists": [
+                "Nils Frahm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e7a2f42ade37aa95bfd59bc",
+              "name": "To Sober and Quiet"
+            },
+            {
+              "artists": [
+                "Ludvig Cimbrelius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e09e47cbd17e4e0dd7e2f589",
+              "name": "Längtan Efter Att Leva (Från Floden Till Havet)"
+            },
+            {
+              "artists": [
+                "Matt LaJoie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273534d03c33f2e71c9f865c7b9",
+              "name": "Flyover"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68572/",
+          "station": "KEXP",
+          "track_count": 8,
+          "url": "https://open.spotify.com/playlist/3WFPL0aZB0d5yoXj63J9fj"
         }
       },
       "needs_reconciliation": false
