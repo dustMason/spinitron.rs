@@ -84670,7 +84670,7 @@
           "start_time": "2026-12-14T05:00:00-08:00",
           "end_time": "2026-12-14T07:01:10-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4qSGOf5woGjeSiq9I57ekI",
         "desired_uris": [
@@ -84702,8 +84702,102 @@
           "spotify:track:37ME1HYiyNEqpLrKAteZgC"
         ],
         "listing": {
+          "broadcast_end": "2026-12-14T07:01:10-08:00",
+          "broadcast_start": "2026-12-14T05:00:00-08:00",
+          "imported_at": "2026-12-15T01:06:25.850972807+00:00",
+          "last_updated": "2026-12-15 01:06 UTC",
           "name": "KEXP - Early - 2026-12-14",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Dave Brubeck Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe2b2f8f198919925d9dd031",
+              "name": "Take Five"
+            },
+            {
+              "artists": [
+                "Digable Planets"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9f6a742f2337f938e89f599",
+              "name": "Rebirth Of Slick (Cool Like Dat)"
+            },
+            {
+              "artists": [
+                "Leon Bridges",
+                "Lydia Kitto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb0c51f02a25bef0a34f3dd1",
+              "name": "All Day, All Night (feat. Lydia Kitto)"
+            },
+            {
+              "artists": [
+                "Clan of Xymox"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273321c60d787db4d28ea5ced2e",
+              "name": "Muscoviet Musquito"
+            },
+            {
+              "artists": [
+                "Dead Man's Bones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e4c302ef8e42b1e0324ff15",
+              "name": "Lost In The Night"
+            },
+            {
+              "artists": [
+                "Liquid Liquid"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739234688c6ff52d67649cae6f",
+              "name": "Cavern"
+            },
+            {
+              "artists": [
+                "New Order"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273408739ba1ad5bccbfeda5ae1",
+              "name": "Blue Monday"
+            },
+            {
+              "artists": [
+                "Shout Out Louds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7c08e4aba663d774b3468b2",
+              "name": "Closer"
+            },
+            {
+              "artists": [
+                "Hurray For The Riff Raff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7efdb70514b19a2bf2402a7",
+              "name": "Utopian Impulse"
+            },
+            {
+              "artists": [
+                "Salt Cathedral"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb4693f5bfceb3a62d3275d5",
+              "name": "Protect Her"
+            },
+            {
+              "artists": [
+                "Lael Neale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b559de099ad5c718df236f0",
+              "name": "If I Was A Cloud"
+            },
+            {
+              "artists": [
+                "The War On Drugs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca74e034a90fe5eb152d4e59",
+              "name": "Who's That"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68581/",
+          "station": "KEXP",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/4qSGOf5woGjeSiq9I57ekI"
         }
       },
       "needs_reconciliation": false
