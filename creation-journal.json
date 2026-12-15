@@ -83895,7 +83895,7 @@
           "start_time": "2026-12-13T15:00:08-08:00",
           "end_time": "2026-12-13T18:00:24-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2jtEXk8fLIBl2SmKnbOMO5",
         "desired_uris": [
@@ -83939,8 +83939,101 @@
           "spotify:track:0tg6TUPQFDr2C6t48CFlV2"
         ],
         "listing": {
+          "broadcast_end": "2026-12-13T18:00:24-08:00",
+          "broadcast_start": "2026-12-13T15:00:08-08:00",
+          "imported_at": "2026-12-15T01:02:15.831823595+00:00",
+          "last_updated": "2026-12-15 01:02 UTC",
           "name": "KEXP - Variety Mix - 2026-12-13 3:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Getdown Services"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319b385f688e06bebc7fb54e1",
+              "name": "The Radiator"
+            },
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396465a44ab5a0fc6e5c32a38",
+              "name": "One Trip"
+            },
+            {
+              "artists": [
+                "Archive"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d3c4d24be00b1552a32640a",
+              "name": "Wake Up Strange"
+            },
+            {
+              "artists": [
+                "The Cure"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b7a0bbaaf37a1bef05f4bd6fe4",
+              "name": "Lullaby"
+            },
+            {
+              "artists": [
+                "Bonobo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd6e0f2e911f3d04f576aba9",
+              "name": "Cycles"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "April Limousine"
+            },
+            {
+              "artists": [
+                "Menahan Street Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a65a8ef711234cd2a8ca4b4",
+              "name": "El-Onta's Dance"
+            },
+            {
+              "artists": [
+                "Menahan Street Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a65a8ef711234cd2a8ca4b4",
+              "name": "Aurora Was Her Name"
+            },
+            {
+              "artists": [
+                "Brimheim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379ba85d3a52ae8d3558fdc3a",
+              "name": "Girl at the Door"
+            },
+            {
+              "artists": [
+                "Fine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9726801e71a6899eb01bfac",
+              "name": "Everything in the shade"
+            },
+            {
+              "artists": [
+                "Portishead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc20397b139223620af148f6",
+              "name": "Mysterons"
+            },
+            {
+              "artists": [
+                "Isla Callister"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735222e2941e415e86c26dd711",
+              "name": "Padjer Columb Killey"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68575/",
+          "station": "KEXP",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/2jtEXk8fLIBl2SmKnbOMO5"
         }
       },
       "needs_reconciliation": false
