@@ -84323,7 +84323,7 @@
           "start_time": "2026-12-14T00:00:07-08:00",
           "end_time": "2026-12-14T01:02:01-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2TDJ1ZGOqjo9CjXW2uFwVs",
         "desired_uris": [
@@ -84338,8 +84338,80 @@
           "spotify:track:3Qk8bYV1zi37p10ldM1Btr"
         ],
         "listing": {
+          "broadcast_end": "2026-12-14T01:02:01-08:00",
+          "broadcast_start": "2026-12-14T00:00:07-08:00",
+          "imported_at": "2026-12-15T01:04:20.845908789+00:00",
+          "last_updated": "2026-12-15 01:04 UTC",
           "name": "KEXP - Midnight in a Perfect World - 2026-12-14",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "J. Albert"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4cc6238b74553939fdf7564",
+              "name": "envio_2"
+            },
+            {
+              "artists": [
+                "Dip Friso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736981ef745471baacd34859de",
+              "name": "I'll Get To Hiding"
+            },
+            {
+              "artists": [
+                "Zukovstheworld"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be18437fc75f59b853666b89",
+              "name": "Ordinary Voices"
+            },
+            {
+              "artists": [
+                "Elijah Aike"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273422cc3da29913322d3b170d9",
+              "name": "ANGEL SERVICE"
+            },
+            {
+              "artists": [
+                "Jamma-Dee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384afb18a05829602bcb5aa3e",
+              "name": "On & On"
+            },
+            {
+              "artists": [
+                "Two Lone Swordsmen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392f9a000a881a5496fa62b6d",
+              "name": "Hope We Never Surface"
+            },
+            {
+              "artists": [
+                "Vanessa Amara"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddbcf7b5f80ad0a0c1b5d4d0",
+              "name": "When You Love Someone"
+            },
+            {
+              "artists": [
+                "Malin Genie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9875a24eabde2c0f889b458",
+              "name": "Hedonic Setpoint 65"
+            },
+            {
+              "artists": [
+                "Tom VR"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ce8b4b91927536c87198e83",
+              "name": "Couldn't Find the Words"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68578/",
+          "station": "KEXP",
+          "track_count": 9,
+          "url": "https://open.spotify.com/playlist/2TDJ1ZGOqjo9CjXW2uFwVs"
         }
       },
       "needs_reconciliation": false
