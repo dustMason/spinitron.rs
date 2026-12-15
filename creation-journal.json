@@ -65294,7 +65294,7 @@
           "start_time": "2026-12-13T15:00:00-0800",
           "end_time": "2026-12-13T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5x7PKTBe84rtTcrAPpCEUy",
         "desired_uris": [
@@ -65359,8 +65359,105 @@
           "29": "USMC16849852"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T18:00:00-0800",
+          "broadcast_start": "2026-12-13T15:00:00-0800",
+          "imported_at": "2026-12-15T00:53:15.103210314+00:00",
+          "last_updated": "2026-12-15 00:53 UTC",
           "name": "KALX - I Scream Sundaze - 2026-12-13",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Tina Turner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c48f5bf7f3cdd73fe1effa8",
+              "name": "Whole Lotta Love"
+            },
+            {
+              "artists": [
+                "Louis Armstrong",
+                "The Commanders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f776db211864dd8c4121cb5",
+              "name": "'Zat You, Santa Claus? - Single Version"
+            },
+            {
+              "artists": [
+                "Sarawest"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d678224bb310bd4754f7d8e",
+              "name": "Space Rider"
+            },
+            {
+              "artists": [
+                "Yusuf / Cat Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739aedeacc3d6ea907672acc43",
+              "name": "I Wish, I Wish - Studio Demo"
+            },
+            {
+              "artists": [
+                "The Crooked Jades"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ec1c384da4afb0fe827c4c9",
+              "name": "Temptation"
+            },
+            {
+              "artists": [
+                "David Thomas & Foreigners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e64acac7a26842de93a1f21",
+              "name": "Clouds of You"
+            },
+            {
+              "artists": [
+                "The Dirty Panties"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318b6f621a53c847080da1e61",
+              "name": "Santa Baby"
+            },
+            {
+              "artists": [
+                "N8NOFACE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f59fea60314c0cebbad847a",
+              "name": "Dream Or Die"
+            },
+            {
+              "artists": [
+                "Com.A",
+                "Robo*com"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f05b1554b4c671497e9f6129",
+              "name": "I'm Gonna Love You (I'm Gonna Fxck You up Mix)"
+            },
+            {
+              "artists": [
+                "Atomic Rooster"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e05b66473b7443226ddcd2f7",
+              "name": "Devil's Answer"
+            },
+            {
+              "artists": [
+                "Dread Zeppelin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2402546e855b946070da445",
+              "name": "I Can't Quit You Baby"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Suzanne Ciani",
+                "Barry Can't Swim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d100df0be7285a2f1176c7a",
+              "name": "Our Love Is Alive (feat. Suzanne Ciani & Barry Can't Swim)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23493731/I-Scream-Sundaze",
+          "station": "KALX",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/5x7PKTBe84rtTcrAPpCEUy"
         }
       },
       "needs_reconciliation": false
