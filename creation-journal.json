@@ -129107,7 +129107,7 @@
           "start_time": "2026-12-13T15:00:00-0800",
           "end_time": "2026-12-13T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4KCFZCKN7VxsUUWWiakLnt",
         "desired_uris": [
@@ -129191,8 +129191,101 @@
           "38": "USWSP0000162"
         },
         "listing": {
+          "broadcast_end": "2026-12-13T18:00:00-0800",
+          "broadcast_start": "2026-12-13T15:00:00-0800",
+          "imported_at": "2026-12-15T00:46:41.583029666+00:00",
+          "last_updated": "2026-12-15 00:46 UTC",
           "name": "KPOO - Weekend Soul sounds - 2026-12-13",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Lighter Shade Of Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316c64c43d760dd3a21bd0061",
+              "name": "On A Sunday Afternoon"
+            },
+            {
+              "artists": [
+                "Sun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4810a5ba26c8ad06bc36527",
+              "name": "Sun Is Here"
+            },
+            {
+              "artists": [
+                "Don McLean"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b3ffc44fa6c1d995ad15665",
+              "name": "American Pie - Single Version"
+            },
+            {
+              "artists": [
+                "Con Funk Shun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273230a11d7162d1cc2512e8256",
+              "name": "Juicy"
+            },
+            {
+              "artists": [
+                "Three Dog Night"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738036855102edddcdbe84127d",
+              "name": "Joy To The World"
+            },
+            {
+              "artists": [
+                "John Mayer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738848d57cbfa7751e028f4dc9",
+              "name": "No Such Thing"
+            },
+            {
+              "artists": [
+                "Exposé"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306ce47c68874ff2716dd94fb",
+              "name": "Point of No Return - 7\" Version"
+            },
+            {
+              "artists": [
+                "The Cover Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edd01cbc12995943c912c4f4",
+              "name": "Show Me"
+            },
+            {
+              "artists": [
+                "Kirk Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736648f2ce4d2a526bb8d23a9b",
+              "name": "Stomp (Remix)"
+            },
+            {
+              "artists": [
+                "The Isley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d3cb0eff7ba768ff7aa1f3e",
+              "name": "The Pride - Disco Mix"
+            },
+            {
+              "artists": [
+                "The Stylistics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359def3163987209bdea8818b",
+              "name": "You Make Me Feel Brand New"
+            },
+            {
+              "artists": [
+                "*NSYNC"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d0347337efe1de7c3947bb9",
+              "name": "The Christmas Song (Chestnuts Roasting on an Open Fire)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23493692/Weekend-Soul-sounds",
+          "station": "KPOO",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/4KCFZCKN7VxsUUWWiakLnt"
         }
       },
       "needs_reconciliation": false
