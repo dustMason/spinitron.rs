@@ -88218,7 +88218,7 @@
           "start_time": "2026-12-15T19:00:31-08:00",
           "end_time": "2026-12-15T22:00:04-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4CvR3Zt8CZWPrQbCDhxbJi",
         "desired_uris": [
@@ -88244,8 +88244,106 @@
           "spotify:track:5tMSyztFCCGus9qyjFlsSd"
         ],
         "listing": {
+          "broadcast_end": "2026-12-15T22:00:04-08:00",
+          "broadcast_start": "2026-12-15T19:00:31-08:00",
+          "imported_at": "2026-12-16T16:48:45.048723590+00:00",
+          "last_updated": "2026-12-16 16:48 UTC",
           "name": "KEXP - Wo' Pop - 2026-12-15",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Naga Kirana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384c67920e6ce0aff355cf915",
+              "name": "Tikus Insomnia"
+            },
+            {
+              "artists": [
+                "Sheherazaad"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d832d65d9477e2536bb4a0f",
+              "name": "Pakeezah"
+            },
+            {
+              "artists": [
+                "Sheherazaad",
+                "Irfana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d832d65d9477e2536bb4a0f",
+              "name": "Qatil"
+            },
+            {
+              "artists": [
+                "Minyo Crusaders",
+                "Frente Cumbiero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738964f1cac00a4c6bcf5b514f",
+              "name": "Hanagasa Ondo"
+            },
+            {
+              "artists": [
+                "Minyo Crusaders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738964f1cac00a4c6bcf5b514f",
+              "name": "Shimotsui Bushi"
+            },
+            {
+              "artists": [
+                "Ladaniva"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736911c6134d6ba58ca48a2eca",
+              "name": "Le Train"
+            },
+            {
+              "artists": [
+                "Ladaniva"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed4529ed2328a9e60b270a2e",
+              "name": "Yasaman"
+            },
+            {
+              "artists": [
+                "Joyce Moreno",
+                "Tutty Moreno",
+                "Adrian Younge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f491aab86df3bf9984a2388",
+              "name": "Círculo Vicioso"
+            },
+            {
+              "artists": [
+                "Orchestra Baobab"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b787c19d594a1533848036f8",
+              "name": "Wida"
+            },
+            {
+              "artists": [
+                "Orchestra Baobab"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b787c19d594a1533848036f8",
+              "name": "Baobab 50 Ans"
+            },
+            {
+              "artists": [
+                "亮声open"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0e4cc963a15283f60059e26",
+              "name": "你的浅笑"
+            },
+            {
+              "artists": [
+                "Baka Beyond",
+                "Orchestre Baka Gbiné"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317417ad285497875ab18e1e9",
+              "name": "Sing the World Awake"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68594/",
+          "station": "KEXP",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/4CvR3Zt8CZWPrQbCDhxbJi"
         }
       },
       "needs_reconciliation": false
