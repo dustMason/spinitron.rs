@@ -137843,7 +137843,7 @@
           "start_time": "2026-12-15T06:00:00-0800",
           "end_time": "2026-12-15T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6QjzStjTUdUG4aqlBr28eL",
         "desired_uris": [
@@ -137867,8 +137867,74 @@
           "8": "USSM10025950"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T07:00:00-0800",
+          "broadcast_start": "2026-12-15T06:00:00-0800",
+          "imported_at": "2026-12-16T02:15:06.698151458+00:00",
+          "last_updated": "2026-12-16 02:15 UTC",
           "name": "KPOO - More Overnight - 2026-12-15",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Harold Land"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e683fa39d14bcaba5cd3273",
+              "name": "Damisi"
+            },
+            {
+              "artists": [
+                "Harold Land"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a65e16c6ef8ee3dd9d86cc3c",
+              "name": "Mtume"
+            },
+            {
+              "artists": [
+                "Harold Land"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a65e16c6ef8ee3dd9d86cc3c",
+              "name": "Ode To Angela"
+            },
+            {
+              "artists": [
+                "Max Roach"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273719d03703c075316a2acaed4",
+              "name": "Pay Not Play Not"
+            },
+            {
+              "artists": [
+                "Max Roach"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273719d03703c075316a2acaed4",
+              "name": "Din-Ka Street"
+            },
+            {
+              "artists": [
+                "Max Roach"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273719d03703c075316a2acaed4",
+              "name": "Three-Four vs. Six-Eight Four-Four Ways"
+            },
+            {
+              "artists": [
+                "Max Roach"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1127a8923edc0a3d4ddf326",
+              "name": "Equipoise"
+            },
+            {
+              "artists": [
+                "Harold Melvin & The Blue Notes",
+                "Teddy Pendergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733deff5d6bfa4a307bc8eb36d",
+              "name": "Wake Up Everybody (feat. Teddy Pendergrass)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23501980/More-Overnight",
+          "station": "KPOO",
+          "track_count": 8,
+          "url": "https://open.spotify.com/playlist/6QjzStjTUdUG4aqlBr28eL"
         }
       },
       "needs_reconciliation": false
