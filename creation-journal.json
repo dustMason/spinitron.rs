@@ -68068,7 +68068,7 @@
           "start_time": "2026-12-15T12:00:00-0800",
           "end_time": "2026-12-15T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0T9xxfCtGtqal65tdVhP0I",
         "desired_uris": [
@@ -68142,8 +68142,103 @@
           "34": "USNO12500740"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T15:00:00-0800",
+          "broadcast_start": "2026-12-15T12:00:00-0800",
+          "imported_at": "2026-12-16T02:10:54.044162282+00:00",
+          "last_updated": "2026-12-16 02:10 UTC",
           "name": "KALX - Deep Beats - 2026-12-15",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Lizzy Mercier Descloux"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320ebb31165b3e2e4ec0ae792",
+              "name": "Mission Impossible"
+            },
+            {
+              "artists": [
+                "The Dave Clark Five"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aabf6c81c0f7615c3e839f7c",
+              "name": "Try Too Hard"
+            },
+            {
+              "artists": [
+                "Sonny & Cher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3b4fefa9d6e67eab6d0aece",
+              "name": "The Beat Goes On"
+            },
+            {
+              "artists": [
+                "Rising Appalachia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8a9078855240b62b5b132d7",
+              "name": "Come Undone"
+            },
+            {
+              "artists": [
+                "Michot's Melody Makers",
+                "Leyla McCalla"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e61bd4fc0288af0baa81ed2d",
+              "name": "Latibonit"
+            },
+            {
+              "artists": [
+                "Phương Tâm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273810011c2e51726c2f98650f5",
+              "name": "Vẫn Yêu Hoà"
+            },
+            {
+              "artists": [
+                "Dengue Fever"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376a5e4f4fb75d533ba8c2b22",
+              "name": "Tap Water"
+            },
+            {
+              "artists": [
+                "Minyo Crusaders",
+                "朝倉さや"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738964f1cac00a4c6bcf5b514f",
+              "name": "Shigesa Bushi"
+            },
+            {
+              "artists": [
+                "The Bombay Royale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730fa5efbd90f18a0a9f667954",
+              "name": "You Me Bullets Love"
+            },
+            {
+              "artists": [
+                "Snakefinger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273528817a1cf63e11f6ad2ea64",
+              "name": "Bad Day in Bombay (Parts 1 & 2)"
+            },
+            {
+              "artists": [
+                "The Supremes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27387468caedddcd2d54c708959",
+              "name": "Come Together"
+            },
+            {
+              "artists": [
+                "The Wooks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738bfa33783ca4452bc98ee43e",
+              "name": "Dear Prudence"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23503188/Deep-Beats",
+          "station": "KALX",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/0T9xxfCtGtqal65tdVhP0I"
         }
       },
       "needs_reconciliation": false
