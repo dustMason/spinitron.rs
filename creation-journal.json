@@ -67174,7 +67174,7 @@
           "start_time": "2026-12-14T18:00:00-0800",
           "end_time": "2026-12-14T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2K7vkhzIhoODKJsid3cbaZ",
         "desired_uris": [
@@ -67236,8 +67236,101 @@
           "27": "USDRW0710001"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T20:00:00-0800",
+          "broadcast_start": "2026-12-14T18:00:00-0800",
+          "imported_at": "2026-12-16T02:07:26.111258050+00:00",
+          "last_updated": "2026-12-16 02:07 UTC",
           "name": "KALX - FREEFORM - 2026-12-14 6:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Radio Dept."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738aa5931895f3c66d1b3479c3",
+              "name": "The Worst Taste in Music"
+            },
+            {
+              "artists": [
+                "Yo La Tengo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aeab02c26a630fc706b7ec60",
+              "name": "You Can Have It All"
+            },
+            {
+              "artists": [
+                "Dinosaur Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a17e39798523ee1aaed20d9",
+              "name": "No Friends"
+            },
+            {
+              "artists": [
+                "The Ritornello Form"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737308a01d9cf7aba6a52b487a",
+              "name": "Louisville Slugger"
+            },
+            {
+              "artists": [
+                "Slinger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27307a8ff978632e1a205724b8f",
+              "name": "White Noise"
+            },
+            {
+              "artists": [
+                "Venomous"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f2b4a3ceac8a094e8965f07",
+              "name": "Perimeter"
+            },
+            {
+              "artists": [
+                "Wednesday"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f60aa4b591ebe1863cf5681",
+              "name": "Bull Believer"
+            },
+            {
+              "artists": [
+                "tsubi club"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f1e30eb7b9ab00cb4666c6f1",
+              "name": "landslide"
+            },
+            {
+              "artists": [
+                "Dave Brubeck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b26174bf1564b225996dc2f2",
+              "name": "Unsquare Dance"
+            },
+            {
+              "artists": [
+                "Joey Cash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc0c640c1b0982c10836d764",
+              "name": "lose control"
+            },
+            {
+              "artists": [
+                "Rainbow Arabia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c9fbdfe37197b0197254b35",
+              "name": "Rivers Edge"
+            },
+            {
+              "artists": [
+                "Kelela"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a511e3cc8b8f2034f891b44a",
+              "name": "idea 1"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23499445/FREEFORM",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/2K7vkhzIhoODKJsid3cbaZ"
         }
       },
       "needs_reconciliation": false
