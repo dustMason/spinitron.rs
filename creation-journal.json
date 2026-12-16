@@ -137184,7 +137184,7 @@
           "start_time": "2026-12-14T15:00:00-0800",
           "end_time": "2026-12-14T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4r3kwTzKXPbGPfkksXKxo9",
         "desired_uris": [
@@ -137246,8 +137246,106 @@
           "27": "CAU111500849"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T18:00:00-0800",
+          "broadcast_start": "2026-12-14T15:00:00-0800",
+          "imported_at": "2026-12-16T02:12:17.106023337+00:00",
+          "last_updated": "2026-12-16 02:12 UTC",
           "name": "KPOO - Gramophoney Baloney - 2026-12-14",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "David Gómez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390ca61362e890acfd2af3dd2",
+              "name": "La Nuit de Déborah"
+            },
+            {
+              "artists": [
+                "Yadana Myit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303bb8e06e1e38fad517d03f2",
+              "name": "Nyut Nyut Hsaing Hsaing"
+            },
+            {
+              "artists": [
+                "Spoliansky",
+                "Paul Robeson",
+                "Eric Ansell",
+                "Eric Ansell And Orchestra",
+                "Orchestral"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737182d5a83d527c09166d0fe5",
+              "name": "Spoliansky: Wagon Song, \"Ho! Ho!\" (from the the 1937 Robert Stevenson's Film \"King Solomon's Mines\")"
+            },
+            {
+              "artists": [
+                "Tommy Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730edeb73032c6f61ba9c10d37",
+              "name": "Big Road Blues"
+            },
+            {
+              "artists": [
+                "Lionel Hampton",
+                "Jimmy Scott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1a448fed3c252ffb61f87d7",
+              "name": "I Wish I Knew - Single Version"
+            },
+            {
+              "artists": [
+                "Mary Merche"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee68b66eb7dd135949079e41",
+              "name": "Poco A Poco - Take It Easy (Bolero)"
+            },
+            {
+              "artists": [
+                "The Skatalites"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382042c1e83c21e2b35e2683a",
+              "name": "Trip To Mars"
+            },
+            {
+              "artists": [
+                "Various Artists"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea5146474d86dd8b07f04a71",
+              "name": "Psefti dounia kie apiste"
+            },
+            {
+              "artists": [
+                "Rico's Creole Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a7dbc2e28eb1089d60c1af7",
+              "name": "Somo Differentes"
+            },
+            {
+              "artists": [
+                "Blind Willie McTell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27366ec601ab865523014cda1f6",
+              "name": "B & O Blues No. 2 (-1)"
+            },
+            {
+              "artists": [
+                "The Carter Family"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea46e66e6c7019a01048235d",
+              "name": "The Mountains of Tennessee"
+            },
+            {
+              "artists": [
+                "Peter Case"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b6b37201313e9e851757e78",
+              "name": "Kokomo Prayer Vigil"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23498838/Gramophoney-Baloney",
+          "station": "KPOO",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/4r3kwTzKXPbGPfkksXKxo9"
         }
       },
       "needs_reconciliation": false
