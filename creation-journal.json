@@ -20917,7 +20917,7 @@
           "start_time": "2026-12-15T17:00:00-0800",
           "end_time": "2026-12-15T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0kuXnTcALXsmysfYDEdUI5",
         "desired_uris": [
@@ -20955,8 +20955,103 @@
           "15": "USCN17300089"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T18:00:00-0800",
+          "broadcast_start": "2026-12-15T17:00:00-0800",
+          "imported_at": "2026-12-16T16:50:09.663964603+00:00",
+          "last_updated": "2026-12-16 16:50 UTC",
           "name": "KALX - Crossroads & Common Ground - 2026-12-15",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Kelly Hogan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273420671159c72438763413846",
+              "name": "Blue Snowfall"
+            },
+            {
+              "artists": [
+                "John Prine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b6dfd4043fa67e33d1c12e4",
+              "name": "Silent Night All Day Long"
+            },
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c798254ac294f96f42c16c85",
+              "name": "That Was the Worst Christmas Ever!"
+            },
+            {
+              "artists": [
+                "Leonard Cohen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273456d608be39a97751dd39e2d",
+              "name": "Winter Lady"
+            },
+            {
+              "artists": [
+                "Old Crow Medicine Show"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738656ad7fa0e7d409882eec90",
+              "name": "Corn Whiskey Christmas"
+            },
+            {
+              "artists": [
+                "Zach Schmidt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273420671159c72438763413846",
+              "name": "I'm Drunk Again This Christmas"
+            },
+            {
+              "artists": [
+                "Joyce Street"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8a811c4e733932a6d3a44e3",
+              "name": "Make This A Good Christmas"
+            },
+            {
+              "artists": [
+                "Buck Owens And His Buckaroos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376754547683637f687193a36",
+              "name": "A Very Merry Christmas"
+            },
+            {
+              "artists": [
+                "Ernest Tubb",
+                "Texas Troubadours",
+                "Beasley Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392e97a4bb60329f27c23c209",
+              "name": "Blue Snowflakes"
+            },
+            {
+              "artists": [
+                "Tommy Scott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc5feaa87e948ca733ffd5fa",
+              "name": "Santa Claus Shuffle"
+            },
+            {
+              "artists": [
+                "Al Dexter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c8154244a31f956b8fd7c51",
+              "name": "Santa Is On His Way"
+            },
+            {
+              "artists": [
+                "Red Simpson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b59277df99311c5ad1fe1c54",
+              "name": "Truckin' Trees For Christmas"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23347592/Crossroads-Common-Ground",
+          "station": "KALX",
+          "track_count": 15,
+          "url": "https://open.spotify.com/playlist/0kuXnTcALXsmysfYDEdUI5"
         }
       },
       "needs_reconciliation": false
