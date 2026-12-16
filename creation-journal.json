@@ -68253,7 +68253,7 @@
           "start_time": "2026-12-15T15:00:00-0800",
           "end_time": "2026-12-15T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "46UWeugsIfFXNzOZjrDJqj",
         "desired_uris": [
@@ -68294,8 +68294,104 @@
           "17": "GBAJH0400400"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T17:00:00-0800",
+          "broadcast_start": "2026-12-15T15:00:00-0800",
+          "imported_at": "2026-12-16T02:11:35.649085283+00:00",
+          "last_updated": "2026-12-16 02:11 UTC",
           "name": "KALX - Queasy Listening - 2026-12-15",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Nico"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1235c0092f6658466e96819",
+              "name": "These Days"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ca2964542a0e053db7f45dc",
+              "name": "La Bruja"
+            },
+            {
+              "artists": [
+                "Marina Herlop",
+                "Adri GOOR"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c83d8f230414d764b19ac92",
+              "name": "Vas volant"
+            },
+            {
+              "artists": [
+                "Russian Circles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e389aaa279bca712d6efb6c0",
+              "name": "Mota"
+            },
+            {
+              "artists": [
+                "Azia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273351a0b37d310e27beb044725",
+              "name": "Navo Desam Kam"
+            },
+            {
+              "artists": [
+                "Jeff Sova"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a77f05e0491769cb1b29da57",
+              "name": "Bright Eyes"
+            },
+            {
+              "artists": [
+                "John Cale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b487d4516e0c23a9c064904",
+              "name": "Do Not Go Gentle Into That Good Night"
+            },
+            {
+              "artists": [
+                "Leoš Janáček",
+                "Rudolf Firkusny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e79217952e4687bad540fc71",
+              "name": "PO ZAROSTLÉM CHODNÍČKU, JW 8/17 On an overgrown path: Goodnight!"
+            },
+            {
+              "artists": [
+                "Mônica Salmaso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27355d0eb4b3ad9be1c8dbba75f",
+              "name": "O Vento"
+            },
+            {
+              "artists": [
+                "Russian Circles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737540118e6b0cc263a01f3c17",
+              "name": "Seventh Seal"
+            },
+            {
+              "artists": [
+                "Sumac",
+                "Moor Mother"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c04857cd6289462d7299b99",
+              "name": "Scene 1"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "Opal"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23503883/Queasy-Listening",
+          "station": "KALX",
+          "track_count": 17,
+          "url": "https://open.spotify.com/playlist/46UWeugsIfFXNzOZjrDJqj"
         }
       },
       "needs_reconciliation": false
