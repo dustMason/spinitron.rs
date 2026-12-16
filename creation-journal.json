@@ -67015,7 +67015,7 @@
           "start_time": "2026-12-14T22:00:00-0800",
           "end_time": "2026-12-15T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3QqzAFxls6GCHLN67mMwWN",
         "desired_uris": [
@@ -67061,8 +67061,105 @@
           "19": "USWB10003134"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T00:00:00-0800",
+          "broadcast_start": "2026-12-14T22:00:00-0800",
+          "imported_at": "2026-12-16T02:06:44.673894071+00:00",
+          "last_updated": "2026-12-16 02:06 UTC",
           "name": "KALX - FREEFORM - 2026-12-14 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Dawn Richard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c8108fd43ef3e53de129c63",
+              "name": "fiesta"
+            },
+            {
+              "artists": [
+                "KAYTRANADA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2f893f4215f2930e7320355",
+              "name": "TRACK UNO"
+            },
+            {
+              "artists": [
+                "Chloé Caillet",
+                "D Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273623831e168187ab80a209d05",
+              "name": "Noise Keeper"
+            },
+            {
+              "artists": [
+                "Matter Baby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d28fda3dc204c1ea1060a61",
+              "name": "tulsa"
+            },
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396465a44ab5a0fc6e5c32a38",
+              "name": "Obsessed"
+            },
+            {
+              "artists": [
+                "N8NOFACE",
+                "Angélica Garcia",
+                "Scarlett Seraphim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f59fea60314c0cebbad847a",
+              "name": "Gray Area (feat. Angélica Garcia & Scarlettt)"
+            },
+            {
+              "artists": [
+                "Minyo Crusaders",
+                "朝倉さや"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273824565be4bddbb316579b1df",
+              "name": "Shigesa Bushi"
+            },
+            {
+              "artists": [
+                "abracadabra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd22ee8e5d1f0ca90bba6ee7",
+              "name": "go fix yourself"
+            },
+            {
+              "artists": [
+                "Ed Motta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273551ad97242321205d94fa528",
+              "name": "Toc-Toc"
+            },
+            {
+              "artists": [
+                "Ezra Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8e913bf1a4776a5fe27ce28",
+              "name": "Expensive"
+            },
+            {
+              "artists": [
+                "Quad City DJ's"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733234eba72dd1ec9fcca7ed56",
+              "name": "C'mon N' Ride It (The Train) - Radio Mix"
+            },
+            {
+              "artists": [
+                "Thelma Houston"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e851cd18af19a67bcb898e50",
+              "name": "You Used To Hold Me So Tight"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23499161/FREEFORM",
+          "station": "KALX",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/3QqzAFxls6GCHLN67mMwWN"
         }
       },
       "needs_reconciliation": false
