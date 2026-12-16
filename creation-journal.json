@@ -69218,7 +69218,7 @@
           "start_time": "2026-12-16T03:00:00-0800",
           "end_time": "2026-12-16T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6uxQIBFMlEyAOGjkkl193S",
         "desired_uris": [
@@ -69306,8 +69306,104 @@
           "40": "USMC16454393"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T07:00:00-0800",
+          "broadcast_start": "2026-12-16T03:00:00-0800",
+          "imported_at": "2026-12-16T16:53:42.329316850+00:00",
+          "last_updated": "2026-12-16 16:53 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-16",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Manisdron"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27383068df0f71a4cf089f6466c",
+              "name": "Dyspnea Circus"
+            },
+            {
+              "artists": [
+                "Kaishandao"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b58be3cb2caedbff622c6a9",
+              "name": "Chatterbox"
+            },
+            {
+              "artists": [
+                "Ceramic Hello"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd4bcd5171eb55ca1a4d5d1f",
+              "name": "The Diesquad"
+            },
+            {
+              "artists": [
+                "Patrick Cowley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d985e82fdd3e36b5b28edf99",
+              "name": "Nightcrawler"
+            },
+            {
+              "artists": [
+                "Houses of Heaven"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edf76bc65ef118ee49619c54",
+              "name": "Dissolve The Floor"
+            },
+            {
+              "artists": [
+                "Maoupa Mazzocchetti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e207d002f29efff0ccec46a",
+              "name": "How To Hate You Without H?"
+            },
+            {
+              "artists": [
+                "Ana Lua Caiano",
+                "Bandua",
+                "Edgar Valente",
+                "Tempura the Purple Boy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd0e158809eaeace3d33b886",
+              "name": "Hoje É Segunda"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ca2964542a0e053db7f45dc",
+              "name": "Espejismos"
+            },
+            {
+              "artists": [
+                "Linea Vienesa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b78202cc53433bfbe6630f08",
+              "name": "Te Vas a Morir"
+            },
+            {
+              "artists": [
+                "„In“Seit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738757ec4547f46d63d46e6df0",
+              "name": "Nachtschwärmer (Album Version)"
+            },
+            {
+              "artists": [
+                "Patrick Cowley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b835cb4e70bf3b14a221419b",
+              "name": "Take a Little Trip"
+            },
+            {
+              "artists": [
+                "Kali Malone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736153a93ea0494f7ef19650ab",
+              "name": "Map The Path"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23506484/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/6uxQIBFMlEyAOGjkkl193S"
         }
       },
       "needs_reconciliation": false
