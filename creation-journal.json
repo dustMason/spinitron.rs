@@ -137832,6 +137832,45 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23501980": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23501980,
+          "title": "More Overnight",
+          "url": "https://spinitron.com/KPOO/pl/23501980/More-Overnight",
+          "start_time": "2026-12-15T06:00:00-0800",
+          "end_time": "2026-12-15T07:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1dcfUXopLVkfiU0ByMtwSC",
+          "spotify:track:68zN10q1JrSvCt8n7Ffc9d",
+          "spotify:track:2USsM0RIGXDaGMLDYtEgHF",
+          "spotify:track:2sdEGNNoTaBm3T70KyHKPn",
+          "spotify:track:16jlMicgSuNRGGAfTK6Iu0",
+          "spotify:track:0GAVJcVNjYUlQnZ6NWhAxL",
+          "spotify:track:3gvQD27MucPhSDt2aYldtC",
+          "spotify:track:3tRW6b0mZdgs1LcNefRiqd"
+        ],
+        "source_isrcs": {
+          "1": "USTR80302563",
+          "2": "US3DF1712186",
+          "3": "US3DF1712187",
+          "4": "USAT20503419",
+          "5": "USAT20503418",
+          "6": "USAT20503414",
+          "7": "USAT20201554",
+          "8": "USSM10025950"
+        },
+        "listing": {
+          "name": "KPOO - More Overnight - 2026-12-15",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
