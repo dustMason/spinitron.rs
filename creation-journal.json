@@ -137949,7 +137949,7 @@
           "start_time": "2026-12-15T07:00:00-0800",
           "end_time": "2026-12-15T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1FoiPsjZQPPTqIbR1E2TNO",
         "desired_uris": [
@@ -138026,8 +138026,102 @@
           "35": "USPR39780110"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T09:00:00-0800",
+          "broadcast_start": "2026-12-15T07:00:00-0800",
+          "imported_at": "2026-12-16T02:15:47.889350346+00:00",
+          "last_updated": "2026-12-16 02:15 UTC",
           "name": "KPOO - 70's and 60's Soul for Breakfast - 2026-12-15",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Dramatics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee489b79da14c6f949b2ab0b",
+              "name": "Fell For You"
+            },
+            {
+              "artists": [
+                "The Natural Four"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6dfdb2184938b9bc5e1eb97",
+              "name": "Love That Really Counts"
+            },
+            {
+              "artists": [
+                "Average White Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273608afb8d2127f30ba20d66b3",
+              "name": "If I Ever Lose This Heaven - Single Edit"
+            },
+            {
+              "artists": [
+                "Melba Moore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f55932696bfe3235cd1cf092",
+              "name": "Lean on Me"
+            },
+            {
+              "artists": [
+                "Maze",
+                "Frankie Beverly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a2e4ca13a96828e3b0da0c3b",
+              "name": "While I'm Alone"
+            },
+            {
+              "artists": [
+                "Boz Scaggs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5395c7406ecb6a3e93255d4",
+              "name": "Lowdown (2023 Remaster)"
+            },
+            {
+              "artists": [
+                "Ohio Players"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef36e8640d5b240fb772bcd2",
+              "name": "Love Rollercoaster"
+            },
+            {
+              "artists": [
+                "Etta James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374a461dcd0596662d3961c2a",
+              "name": "Leave Your Hat On"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339e35a3f8d72f2df74502273",
+              "name": "Hey Girl (I Like Your Style)"
+            },
+            {
+              "artists": [
+                "Tower Of Power"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b69d5a34a54e6a95eaf5df1c",
+              "name": "You're Still a Young Man"
+            },
+            {
+              "artists": [
+                "The Emotions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324bec6c5e38b4ad3a3199d10",
+              "name": "You Make Me Want To Love You"
+            },
+            {
+              "artists": [
+                "Bobby \"Blue\" Bland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27355344463ba977e9c48f8ba6d",
+              "name": "You've Got to Hurt Before You Heal"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23502048/70-s-and-60-s-Soul-for-Breakfast",
+          "station": "KPOO",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/1FoiPsjZQPPTqIbR1E2TNO"
         }
       },
       "needs_reconciliation": false
