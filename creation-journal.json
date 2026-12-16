@@ -85579,7 +85579,7 @@
           "start_time": "2026-12-14T22:00:01-08:00",
           "end_time": "2026-12-15T01:01:11-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2geZ5Dndbb12hloXJOQMjx",
         "desired_uris": [
@@ -85617,8 +85617,102 @@
           "spotify:track:6Rpx7uap1u0uPL2n8tX6bm"
         ],
         "listing": {
+          "broadcast_end": "2026-12-15T01:01:11-08:00",
+          "broadcast_start": "2026-12-14T22:00:01-08:00",
+          "imported_at": "2026-12-16T02:01:23.345777178+00:00",
+          "last_updated": "2026-12-16 02:01 UTC",
           "name": "KEXP - Variety Mix - 2026-12-14 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Guazuncho",
+                "Gal Go"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392c3e28d3d25c7b7f6ae337e",
+              "name": "El Árbol"
+            },
+            {
+              "artists": [
+                "Wings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da5660c7e796622a878852de",
+              "name": "Arrow Through Me"
+            },
+            {
+              "artists": [
+                "Scritti Politti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d922d2b7a65ca3a6da9b62dd",
+              "name": "All That We Are"
+            },
+            {
+              "artists": [
+                "Mercury Fèng"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331b552df7383f972009426a6",
+              "name": "HK Sunset City Baby"
+            },
+            {
+              "artists": [
+                "Rework"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358631a5aa17bc75842a4efcf",
+              "name": "Think It's Too Late"
+            },
+            {
+              "artists": [
+                "LCD Soundsystem"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6272ad26e7a55bc342a6dd0",
+              "name": "Sound of Silver"
+            },
+            {
+              "artists": [
+                "Swayzak"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f57baa904f81a18c836a4c52",
+              "name": "Japan Air"
+            },
+            {
+              "artists": [
+                "Hybrid Man"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273919d27cf2074aa4e46fabc7e",
+              "name": "Tower Of The Sun"
+            },
+            {
+              "artists": [
+                "Biosphere"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c248eaffdf74da7914a374dc",
+              "name": "Baby Interphase"
+            },
+            {
+              "artists": [
+                "Space Time Continuum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399dcaa186e2da4be6c56e5bc",
+              "name": "Oracle"
+            },
+            {
+              "artists": [
+                "The Bionaut"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a54433088d495a711e39ae81",
+              "name": "Electric Campfire (In A Neo-Ackermann Style)"
+            },
+            {
+              "artists": [
+                "Antonio Russek"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369add4456807121c9cefd39f",
+              "name": "La Trama de la Vida"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68587/",
+          "station": "KEXP",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/2geZ5Dndbb12hloXJOQMjx"
         }
       },
       "needs_reconciliation": false
