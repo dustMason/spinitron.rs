@@ -139928,6 +139928,43 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23505063": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23505063,
+          "title": "En Clave",
+          "url": "https://spinitron.com/KPOO/pl/23505063/En-Clave",
+          "start_time": "2026-12-15T12:00:00-0800",
+          "end_time": "2026-12-15T15:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:61yntOSHzW2kTeEsLhOH9c",
+          "spotify:track:15fNSFY3AwdwyqfpEgjPVZ",
+          "spotify:track:7wdA76A21XgdxYV0mB4VVZ",
+          "spotify:track:5EAbUR2kkfDOCWEcWcb7YG",
+          "spotify:track:2IgfsEXk5pE0bjLzcErDDX",
+          "spotify:track:69wmkZCUwdr2T0HvXKtNoa",
+          "spotify:track:3hi5i33gJSqzQrIvlJVAva"
+        ],
+        "source_isrcs": {
+          "1": "USAT21600856",
+          "2": "USMC19989346",
+          "3": "USIR20300473",
+          "4": "GBUM72300304",
+          "5": "USAT21200328",
+          "6": "QM6MZ2683505",
+          "7": "NLRD52414159"
+        },
+        "listing": {
+          "name": "KPOO - En Clave - 2026-12-15",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
