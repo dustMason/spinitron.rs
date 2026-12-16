@@ -140330,7 +140330,7 @@
           "start_time": "2026-12-15T20:00:00-0800",
           "end_time": "2026-12-16T01:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7c4bH2RVBgAmTsJzDJBBNK",
         "desired_uris": [
@@ -140422,8 +140422,107 @@
           "42": "USEP41726001"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T01:00:00-0800",
+          "broadcast_start": "2026-12-15T20:00:00-0800",
+          "imported_at": "2026-12-16T16:56:38.375513329+00:00",
+          "last_updated": "2026-12-16 16:56 UTC",
           "name": "KPOO - Fingersnaps Salon...Music & Conversation - 2026-12-15",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Lizzo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731615fc265af74859ad4ed843",
+              "name": "Phone"
+            },
+            {
+              "artists": [
+                "Sai & Ribatone",
+                "Thiwe",
+                "QB Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b76aeadb64cc2f24229f2fb0",
+              "name": "Avenue of Dreams - QB Smith's Hot Mix"
+            },
+            {
+              "artists": [
+                "Jessie Ware"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dafea463912da2bff33e82f6",
+              "name": "Pearls"
+            },
+            {
+              "artists": [
+                "Ten City"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27329449d8245fe293939e2cc26",
+              "name": "Destiny"
+            },
+            {
+              "artists": [
+                "Jungle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e02bb067629e742dba2f5c5",
+              "name": "Someday, Somewhere"
+            },
+            {
+              "artists": [
+                "Soweto Gospel Choir",
+                "Groove Terminator",
+                "Latroit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7fccf6b6b0c4b3e471e2ada",
+              "name": "World Hold On"
+            },
+            {
+              "artists": [
+                "Quincy Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734049ac9c87309c524e6b7b6a",
+              "name": "The First Letter"
+            },
+            {
+              "artists": [
+                "Minus 8",
+                "Billie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736826393e1583d0dc9df906a8",
+              "name": "Forbidden Love"
+            },
+            {
+              "artists": [
+                "Raphael Saadiq"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b50f344c7c5bf2e47981c4ce",
+              "name": "Skyy, Can You Feel Me"
+            },
+            {
+              "artists": [
+                "Olivia Dean"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
+              "name": "Baby Steps"
+            },
+            {
+              "artists": [
+                "The Orb"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273900eadaf9ce2d7a4b0b78d5a",
+              "name": "Little Fluffy Clouds"
+            },
+            {
+              "artists": [
+                "Trevor Hall",
+                "Marieme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27366fc623ae7df1432744ced6d",
+              "name": "2 Oceans"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23505130/Fingersnaps-Salon-Music-Conversation",
+          "station": "KPOO",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/7c4bH2RVBgAmTsJzDJBBNK"
         }
       },
       "needs_reconciliation": false
