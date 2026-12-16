@@ -68555,7 +68555,7 @@
           "start_time": "2026-12-15T18:00:00-0800",
           "end_time": "2026-12-15T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7oToDB5pQ45cdDr3qRnCT7",
         "desired_uris": [
@@ -68617,8 +68617,105 @@
           "27": "QT7DR2600032"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T20:00:00-0800",
+          "broadcast_start": "2026-12-15T18:00:00-0800",
+          "imported_at": "2026-12-16T16:50:53.657889008+00:00",
+          "last_updated": "2026-12-16 16:50 UTC",
           "name": "KALX - BUZZ - 2026-12-15",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Rob Dixon",
+                "Dave Stryker",
+                "Sam Fribush",
+                "Richard \"Sleepy\" Floyd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731bcdabaa2f9e435b42bac5f8",
+              "name": "Sly Vibe"
+            },
+            {
+              "artists": [
+                "Thurl Ravenscroft"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c7c2f36269debe54658e0f2",
+              "name": "You're A Mean One, Mr. Grinch"
+            },
+            {
+              "artists": [
+                "Louis Armstrong",
+                "Benny Carter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273613caaccec2b2363f29456e8",
+              "name": "Christmas In New Orleans"
+            },
+            {
+              "artists": [
+                "Spinal Tap"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7420d1d86087d791a75f55f",
+              "name": "Christmas With The Devil"
+            },
+            {
+              "artists": [
+                "Chat Pile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b676dd81a4ef55af5e0c19c8",
+              "name": "Deep Blue"
+            },
+            {
+              "artists": [
+                "Tim Minchin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b98a6fdaf5b8c3bb3f673806",
+              "name": "White Wine in the Sun"
+            },
+            {
+              "artists": [
+                "Cosmo Sheldrake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b92440f789d42eca1014ae5",
+              "name": "Ace in the Hole"
+            },
+            {
+              "artists": [
+                "James Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d4509954f185ef739ddf6f5",
+              "name": "River"
+            },
+            {
+              "artists": [
+                "The Beach Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbd4dfface5a8154e471e229",
+              "name": "Little Saint Nick"
+            },
+            {
+              "artists": [
+                "Bob Rivers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b237adda2c82ecbd4aa0a891",
+              "name": "Be Claus I Got High"
+            },
+            {
+              "artists": [
+                "R.E.M."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2dd4e821bcc3f70dc0c8ffd",
+              "name": "Losing My Religion"
+            },
+            {
+              "artists": [
+                "Sairie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ce458fc01e74ca856016c52",
+              "name": "Song For The Winter"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23504778/BUZZ",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/7oToDB5pQ45cdDr3qRnCT7"
         }
       },
       "needs_reconciliation": false
