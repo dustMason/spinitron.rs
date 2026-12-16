@@ -137349,6 +137349,69 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23499613": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23499613,
+          "title": "Wheels",
+          "url": "https://spinitron.com/KPOO/pl/23499613/Wheels",
+          "start_time": "2026-12-14T18:00:00-0800",
+          "end_time": "2026-12-14T21:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3s4a0lJEIVQUhCFcIuS5ZZ",
+          "spotify:track:71DfiueMJMIs8D0djEgiyz",
+          "spotify:track:4Vd11BMXjVnIQ1z6JkCItt",
+          "spotify:track:1L94M3KIu7QluZe63g64rv",
+          "spotify:track:3w9NOJie8nExonvrq0nZhl",
+          "spotify:track:1Lpau38IZj6uDuwDPi1v5G",
+          "spotify:track:4XgeuGxpQxNIyFCiRddPf4",
+          "spotify:track:7mOnZagYtB3zKcLqgWq2X8",
+          "spotify:track:7Mb7jOst43wPQELas93ARE",
+          "spotify:track:570dq1NUIQF4PmXcMyVKaF",
+          "spotify:track:1aZPYzA1e8t4LjoW7vRngK",
+          "spotify:track:75fomtP3etOOIJDBAXVawy",
+          "spotify:track:4JBY8pjksg17whXvpy81uh",
+          "spotify:track:4ULXpjoX6ajxYv2xzY7nce",
+          "spotify:track:6aViDQHPdw0UUYDGIKV8k1",
+          "spotify:track:6BrfiSY6G2TchN3DV8Fpm6",
+          "spotify:track:53zOnJMw4x2soBzedj2UnZ",
+          "spotify:track:7fGvNaZhPn6i0xTqO44mbm",
+          "spotify:track:25gxHNbV3tLpRRs4F9OVM3",
+          "spotify:track:7zZMDeT72lnJfHPuOf8koI"
+        ],
+        "source_isrcs": {
+          "1": "TCABH1251963",
+          "2": "USMC16991136",
+          "3": "USAM17902305",
+          "4": "USSM19100003",
+          "5": "USSM10604670",
+          "6": "USRC14705953",
+          "7": "US4DG1200261",
+          "8": "USRC12003426",
+          "9": "USPR19104475",
+          "10": "USPR19104478",
+          "11": "USPR19104481",
+          "12": "USSM11002276",
+          "13": "USSM19000029",
+          "14": "USCA20800779",
+          "15": "USLMR1400101",
+          "16": "USVG20600087",
+          "17": "USSM19801169",
+          "18": "USSM19801167",
+          "19": "USSM19801162",
+          "20": "USWB19903329"
+        },
+        "listing": {
+          "name": "KPOO - Wheels - 2026-12-14",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
