@@ -140094,7 +140094,7 @@
           "start_time": "2026-12-15T18:00:00-0800",
           "end_time": "2026-12-15T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "78d00KEuYwiYWS1H56DYTJ",
         "desired_uris": [
@@ -140124,8 +140124,99 @@
           "11": "QZPJ32199876"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T20:00:00-0800",
+          "broadcast_start": "2026-12-15T18:00:00-0800",
+          "imported_at": "2026-12-16T16:55:50.493904042+00:00",
+          "last_updated": "2026-12-16 16:55 UTC",
           "name": "KPOO - On The Spot - 2026-12-15",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Woody Shaw"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9d2a0a64df1ec3dcd5a7486",
+              "name": "Escape Velocity - Live"
+            },
+            {
+              "artists": [
+                "Jim McNeely",
+                "Scott Wendholt",
+                "John Mosca"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27307a2a23d0a6d484242f9d1df",
+              "name": "Thad"
+            },
+            {
+              "artists": [
+                "Vanguard Jazz Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369e46064f359c4b5501011bd",
+              "name": "Gil"
+            },
+            {
+              "artists": [
+                "Vanguard Jazz Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337271df18f0be9c92058f7da",
+              "name": "Tow Away Zone (Live)"
+            },
+            {
+              "artists": [
+                "Gloria Coleman Quartet",
+                "Pola Roberts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eae5618b8fc2d909ebd98998",
+              "name": "Hey Sonny Red"
+            },
+            {
+              "artists": [
+                "Woody Shaw"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9d2a0a64df1ec3dcd5a7486",
+              "name": "Blues for Ball - Live"
+            },
+            {
+              "artists": [
+                "Woody Shaw"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9d2a0a64df1ec3dcd5a7486",
+              "name": "Seventh Avenue - Live"
+            },
+            {
+              "artists": [
+                "Dido"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c7b0f76093983441e26eadb",
+              "name": "Take You Home"
+            },
+            {
+              "artists": [
+                "Dividends",
+                "Sam Lao"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1c4e893354e98763279d57f",
+              "name": "Summer Glo"
+            },
+            {
+              "artists": [
+                "Geminelle",
+                "India Shawn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352e204812fc6455d9f42b976",
+              "name": "I Am Free"
+            },
+            {
+              "artists": [
+                "Kings Return"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bc5d744917f1f11c3b4fbff",
+              "name": "Overjoyed"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23504726/On-The-Spot",
+          "station": "KPOO",
+          "track_count": 11,
+          "url": "https://open.spotify.com/playlist/78d00KEuYwiYWS1H56DYTJ"
         }
       },
       "needs_reconciliation": false
