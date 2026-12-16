@@ -86029,7 +86029,7 @@
           "start_time": "2026-12-15T07:02:37-08:00",
           "end_time": "2026-12-15T10:00:02-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1tnVDpqPsRUgn4SN5rJ21m",
         "desired_uris": [
@@ -86077,8 +86077,103 @@
           "spotify:track:6Vv2COuBcnEWUCC54q3ITW"
         ],
         "listing": {
+          "broadcast_end": "2026-12-15T10:00:02-08:00",
+          "broadcast_start": "2026-12-15T07:02:37-08:00",
+          "imported_at": "2026-12-16T02:03:29.950333421+00:00",
+          "last_updated": "2026-12-16 02:03 UTC",
           "name": "KEXP - The Morning Show - 2026-12-15",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Primitive Radio Gods"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27345ebe6b7e4401d39f6e4643d",
+              "name": "Standing Outside a Broken Phone Booth with Money in My Hand"
+            },
+            {
+              "artists": [
+                "Fontaines D.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbecc7ddcbffd09181ce01ba",
+              "name": "Marianne"
+            },
+            {
+              "artists": [
+                "World News"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273764c81fdbdd1e62eed31d937",
+              "name": "Everything Is Coming up Roses"
+            },
+            {
+              "artists": [
+                "R.E.M."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7c7f94cfccd5ab6de233916",
+              "name": "The One I Love"
+            },
+            {
+              "artists": [
+                "The Flaming Lips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa20ffd3786743b824c7bb82",
+              "name": "Every Teardrop Cried"
+            },
+            {
+              "artists": [
+                "Orchestral Manoeuvres In The Dark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346c913077ad733cf423eab13",
+              "name": "Joan Of Arc (Maid Of Orleans)"
+            },
+            {
+              "artists": [
+                "Erasure",
+                "Ladytron"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8b6d776a6a6b66371cfefe9",
+              "name": "Wings Of Love - Ladytron Remix"
+            },
+            {
+              "artists": [
+                "Sinéad O'Connor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730252dd87b4ff317f775ced89",
+              "name": "Fire on Babylon"
+            },
+            {
+              "artists": [
+                "Morphine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9f780a9c4c69d657b187f56",
+              "name": "Patience"
+            },
+            {
+              "artists": [
+                "Kevin Morby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273470e488aa6f4be979eefc329",
+              "name": "All Sinners"
+            },
+            {
+              "artists": [
+                "Waxahatchee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bc584e8e6aefded5b054117",
+              "name": "Bored"
+            },
+            {
+              "artists": [
+                "Waxahatchee",
+                "Kevin Morby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d179996154939493cbbac13",
+              "name": "South On 35"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68590/",
+          "station": "KEXP",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/1tnVDpqPsRUgn4SN5rJ21m"
         }
       },
       "needs_reconciliation": false
