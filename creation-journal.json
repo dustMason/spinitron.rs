@@ -47961,7 +47961,7 @@
           "start_time": "2026-12-14T17:00:00-0800",
           "end_time": "2026-12-14T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0urkZg1gLxXEhmQTdKmV7Z",
         "desired_uris": [
@@ -47983,8 +47983,75 @@
           "7": "USJ3V1845986"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T18:00:00-0800",
+          "broadcast_start": "2026-12-14T17:00:00-0800",
+          "imported_at": "2026-12-16T02:06:03.164096794+00:00",
+          "last_updated": "2026-12-16 02:06 UTC",
           "name": "KALX - Take Five - 2026-12-14",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sadao Watanabe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273749f37e6224760f68efc5dd5",
+              "name": "Rapture"
+            },
+            {
+              "artists": [
+                "Toshiko Akiyoshi",
+                "Lew Tabackin",
+                "Toshiko Akiyoshi=Lew Tabackin Big Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273509bc7601288351b3fcf6eb8",
+              "name": "Kogun - Live"
+            },
+            {
+              "artists": [
+                "Ryo Kawasaki"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fafb69c65c7c0d89c68ea363",
+              "name": "Andes"
+            },
+            {
+              "artists": [
+                "Hajime Tachibana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273842dff440522c05f4d734f91",
+              "name": "AB1013"
+            },
+            {
+              "artists": [
+                "Jun Fukamachi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327c08de44faacb88ac2a98d7",
+              "name": "The Sea Of Dirac"
+            },
+            {
+              "artists": [
+                "Masayoshi Takanaka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fed58376e9d2a31c736711fb",
+              "name": "THUNDER STORM"
+            },
+            {
+              "artists": [
+                "Osamu Kitajima"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d013f98dabca7919ee7b282",
+              "name": "Breath of Night"
+            },
+            {
+              "artists": [
+                "Kitaro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273897bd6e0dd8cbee9ddbbd88a",
+              "name": "The Clouds"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23438271/Take-Five",
+          "station": "KALX",
+          "track_count": 8,
+          "url": "https://open.spotify.com/playlist/0urkZg1gLxXEhmQTdKmV7Z"
         }
       },
       "needs_reconciliation": false
