@@ -68730,7 +68730,7 @@
           "start_time": "2026-12-15T20:00:00-0800",
           "end_time": "2026-12-15T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1YMDgSd0G2rtlfY4GdEm48",
         "desired_uris": [
@@ -68770,8 +68770,106 @@
           "16": "ATR672600769"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T22:00:00-0800",
+          "broadcast_start": "2026-12-15T20:00:00-0800",
+          "imported_at": "2026-12-16T16:51:35.339645799+00:00",
+          "last_updated": "2026-12-16 16:51 UTC",
           "name": "KALX - Tuesday Night + L'Rain Interview - 2026-12-15",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Dream Crease"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec86a92f8e45a945c263ee8c",
+              "name": "Drift From"
+            },
+            {
+              "artists": [
+                "Mike Cooper",
+                "Pierre Bastien",
+                "Mark Cunningham"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fe3d442a0d7a83d30821077",
+              "name": "KUPA KUBANA"
+            },
+            {
+              "artists": [
+                "Gift Horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739189b8fd9d0ef8187f65178a",
+              "name": "Pillar Quality"
+            },
+            {
+              "artists": [
+                "Smerz",
+                "Clairo",
+                "VVTZJ"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcf95c8cb05579c715725f3c",
+              "name": "You got time and I got money - VVTZJ EDIT"
+            },
+            {
+              "artists": [
+                "Astrid Sonne",
+                "Blood Orange"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341bc7b5fc7686652c454f096",
+              "name": "Give my all - Blood Orange EDIT"
+            },
+            {
+              "artists": [
+                "caroline"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d81dcb2fcf72fccce04ac381",
+              "name": "Total euphoria"
+            },
+            {
+              "artists": [
+                "L'Rain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ea5a26ce4370090fc6698f4",
+              "name": "july 5th"
+            },
+            {
+              "artists": [
+                "L'Rain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ea5a26ce4370090fc6698f4",
+              "name": "elmyra"
+            },
+            {
+              "artists": [
+                "Marina Herlop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c83d8f230414d764b19ac92",
+              "name": "Los dos lobos"
+            },
+            {
+              "artists": [
+                "Malibu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735eef4a5a0481a08f2cf993c3",
+              "name": "Held"
+            },
+            {
+              "artists": [
+                "Klein"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f44abc5c7d01128764d052b4",
+              "name": "forever yours"
+            },
+            {
+              "artists": [
+                "yeule"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cad35e789738e1f4f499ead0",
+              "name": "Don't Be So Hard on Your Own Beauty"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23505077/Tuesday-Night-L-Rain-Interview",
+          "station": "KALX",
+          "track_count": 16,
+          "url": "https://open.spotify.com/playlist/1YMDgSd0G2rtlfY4GdEm48"
         }
       },
       "needs_reconciliation": false
