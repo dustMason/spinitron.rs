@@ -67345,7 +67345,7 @@
           "start_time": "2026-12-14T20:00:00-0800",
           "end_time": "2026-12-14T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2MHzXl531ceY7fVLk4rGVF",
         "desired_uris": [
@@ -67399,8 +67399,101 @@
           "24": "USK112632703"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T22:00:00-0800",
+          "broadcast_start": "2026-12-14T20:00:00-0800",
+          "imported_at": "2026-12-16T02:08:07.986975573+00:00",
+          "last_updated": "2026-12-16 02:08 UTC",
           "name": "KALX - FREEFORM - 2026-12-14 8:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Josie Cotton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332421295ce92ecd4094c768f",
+              "name": "(Let's Do) the Blackout"
+            },
+            {
+              "artists": [
+                "Standard Errors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cd9845c3932531d54c42329",
+              "name": "Van Allen Disco"
+            },
+            {
+              "artists": [
+                "Selwin Image"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334bffba1473bed0c0e22b40a",
+              "name": "The Unknown"
+            },
+            {
+              "artists": [
+                "Jacco Gardner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273362e184638716bbc9e7407f4",
+              "name": "Another You"
+            },
+            {
+              "artists": [
+                "The Dayton Sidewinders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322d9ee22c6e7b06a1d77ce11",
+              "name": "Funky in Here"
+            },
+            {
+              "artists": [
+                "Chocolate Snow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f16aaf5565e8fe9b4456df80",
+              "name": "Inflation"
+            },
+            {
+              "artists": [
+                "Karate Boogaloo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0e0e9e7d8eabdc14eccd6f7",
+              "name": "AAA"
+            },
+            {
+              "artists": [
+                "Cheryl Glasgow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4c40eb9dacbd324bf57d38e",
+              "name": "Glued To The Spot (45 Version)"
+            },
+            {
+              "artists": [
+                "Exploded View"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a59a50da138e3d5015d021b0",
+              "name": "Orlando"
+            },
+            {
+              "artists": [
+                "Perfume Genius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a0edf669319807cc889739a",
+              "name": "Eye in the Wall"
+            },
+            {
+              "artists": [
+                "Black Tambourine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a114f23c20697950e0ecc5a",
+              "name": "Drown"
+            },
+            {
+              "artists": [
+                "Sunday Mourners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273667333f3eabedf725b19985b",
+              "name": "Love Observations"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23499915/FREEFORM",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/2MHzXl531ceY7fVLk4rGVF"
         }
       },
       "needs_reconciliation": false
