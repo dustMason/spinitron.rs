@@ -85891,7 +85891,7 @@
           "start_time": "2026-12-15T05:00:00-08:00",
           "end_time": "2026-12-15T07:02:37-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6kwaNAyiHLvZVtHZCzfqpx",
         "desired_uris": [
@@ -85919,8 +85919,102 @@
           "spotify:track:0ZYf6N5eBeXStMri0mf3DZ"
         ],
         "listing": {
+          "broadcast_end": "2026-12-15T07:02:37-08:00",
+          "broadcast_start": "2026-12-15T05:00:00-08:00",
+          "imported_at": "2026-12-16T02:02:48.305419761+00:00",
+          "last_updated": "2026-12-16 02:02 UTC",
           "name": "KEXP - Early - 2026-12-15",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9e83bbcf06d8d39f0adbb8e",
+              "name": "A Funky Space Reincarnation"
+            },
+            {
+              "artists": [
+                "Shabazz Palaces"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eeeeb22c9e71adc45bc6bd9",
+              "name": "Tongue In Chic"
+            },
+            {
+              "artists": [
+                "Jiri Jiri"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0fbf75cbb1b0687c69ce22e",
+              "name": "Miss U"
+            },
+            {
+              "artists": [
+                "Radiohead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c7112082b63beefffe40151",
+              "name": "Everything In Its Right Place"
+            },
+            {
+              "artists": [
+                "t l k"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf29c08eb33fe8b36b1772fb",
+              "name": "Invitation"
+            },
+            {
+              "artists": [
+                "Björk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273317d4752cf8ca5b9696b10cc",
+              "name": "Hyperballad - Live"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "Omen Globe"
+            },
+            {
+              "artists": [
+                "Mandrake Handshake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731686acf22eaf13c6074269cc",
+              "name": "Degrees Of Freedom"
+            },
+            {
+              "artists": [
+                "Stereolab"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733bd876949dba045683eb122e",
+              "name": "Doubt"
+            },
+            {
+              "artists": [
+                "Go Kurosawa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273981198556a8a23188515be82",
+              "name": "Sada No Umi"
+            },
+            {
+              "artists": [
+                "Advertisement"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f53fea71cb38dc58760e5e2d",
+              "name": "My World Now"
+            },
+            {
+              "artists": [
+                "Waxahatchee",
+                "Kevin Morby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d179996154939493cbbac13",
+              "name": "South On 35"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68589/",
+          "station": "KEXP",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/6kwaNAyiHLvZVtHZCzfqpx"
         }
       },
       "needs_reconciliation": false
