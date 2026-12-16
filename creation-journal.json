@@ -67733,7 +67733,7 @@
           "start_time": "2026-12-15T07:00:00-0800",
           "end_time": "2026-12-15T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0nP6CxuVBhj0tRktWfmph9",
         "desired_uris": [
@@ -67777,8 +67777,106 @@
           "18": "USRH10900368"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T09:00:00-0800",
+          "broadcast_start": "2026-12-15T07:00:00-0800",
+          "imported_at": "2026-12-16T02:09:31.110993850+00:00",
+          "last_updated": "2026-12-16 02:09 UTC",
           "name": "KALX - Swirls Of Whimsy - 2026-12-15",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Frank Zappa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3003380e5482e29e120d601",
+              "name": "Blessed Relief"
+            },
+            {
+              "artists": [
+                "George Duke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385905f248615058b35f8a96f",
+              "name": "That's What She Said"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "A Vision Of Crimson"
+            },
+            {
+              "artists": [
+                "Ornette Coleman",
+                "Pat Metheny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d9a236c48f3bb620ebdffca",
+              "name": "Kathelin Gray"
+            },
+            {
+              "artists": [
+                "BASIC",
+                "Chris Forsyth",
+                "Douglas McCombs",
+                "Mikel Patrick Avery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b33e9e87192352f1cffab60",
+              "name": "Index of Memories"
+            },
+            {
+              "artists": [
+                "Mike Oldfield"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c4f518000f4d0d20cbf0b8a",
+              "name": "Ommadawn Part One - Live At Wembley Arena, London, United Kingdom / 22nd July 1983"
+            },
+            {
+              "artists": [
+                "Eje Eje"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733691fc2b289a299d3ad26e76",
+              "name": "Beja Flor"
+            },
+            {
+              "artists": [
+                "Yes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737dd79091b7e562355202b97e",
+              "name": "I've Seen All Good People: a. Your Move, b. All Good People"
+            },
+            {
+              "artists": [
+                "Crying Laughing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e2b1d75f557e45a125c1709",
+              "name": "Inner Life"
+            },
+            {
+              "artists": [
+                "El Chicano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a867c542db2fbe2c788fa99b",
+              "name": "Enchanted Forest"
+            },
+            {
+              "artists": [
+                "Ezra Collective",
+                "Leona Lewis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d02e8be17bfe4eb4afb2141",
+              "name": "All I Need (feat. Leona Lewis)"
+            },
+            {
+              "artists": [
+                "Joey Quiñones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d854005ad72a6b15429940c",
+              "name": "For You"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23502036/Swirls-Of-Whimsy",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/0nP6CxuVBhj0tRktWfmph9"
         }
       },
       "needs_reconciliation": false
