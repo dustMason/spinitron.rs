@@ -86244,7 +86244,7 @@
           "start_time": "2026-12-15T13:00:01-08:00",
           "end_time": "2026-12-15T16:00:37-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3yF6mZf4pkKSCHDfQ745Bz",
         "desired_uris": [
@@ -86289,8 +86289,108 @@
           "spotify:track:3QfD81Q3NCl7nEOzT0M8xf"
         ],
         "listing": {
+          "broadcast_end": "2026-12-15T16:00:37-08:00",
+          "broadcast_start": "2026-12-15T13:00:01-08:00",
+          "imported_at": "2026-12-16T02:04:40.914475967+00:00",
+          "last_updated": "2026-12-16 02:04 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-15",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Luther Vandross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273102bebc4807fc0952a754d0f",
+              "name": "Never Too Much"
+            },
+            {
+              "artists": [
+                "Snoh Aalegra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376f43fb861247fec28b3d7a9",
+              "name": "I Love You"
+            },
+            {
+              "artists": [
+                "Saigon Soul Revival",
+                "DJ Slowz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389353b3f3223c0a53d1bd7d0",
+              "name": "Thiên Đường Đón Anh - DJ Slowz Remix"
+            },
+            {
+              "artists": [
+                "Butcher Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e9f06329bed1dc1ec53bd96",
+              "name": "Black Lexus"
+            },
+            {
+              "artists": [
+                "Shabazz Palaces"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eeeeb22c9e71adc45bc6bd9",
+              "name": "Heliocentric Immortality Manifesto H.I.M."
+            },
+            {
+              "artists": [
+                "Abyssinian Creole",
+                "Khingz",
+                "Gabriel Teodros"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cca39d23086a5dde30ba10b7",
+              "name": "Sun Out"
+            },
+            {
+              "artists": [
+                "Ghostface Killah",
+                "Slick Rick",
+                "Raekwon",
+                "RZA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328f20a708057a21d6dbaa130",
+              "name": "The Sun (feat. Slick Rick, Raekwon & Rza)"
+            },
+            {
+              "artists": [
+                "Mei Semones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333b453508a2a6b0a0627d5e3",
+              "name": "Senro"
+            },
+            {
+              "artists": [
+                "D'Angelo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3dcd9c800f6a4c110339ee2",
+              "name": "Prayer"
+            },
+            {
+              "artists": [
+                "Meshell Ndegeocello",
+                "Brandi Carlile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736cd4a28c470b59f3d07cba39",
+              "name": "Golden Ring (with Brandi Carlile)"
+            },
+            {
+              "artists": [
+                "The 1975"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734400af0debecb047939c9254",
+              "name": "Jesus Christ 2005 God Bless America"
+            },
+            {
+              "artists": [
+                "Edie Brickell & New Bohemians"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4cc3c70e4896a692ca6b582",
+              "name": "What I Am"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68592/",
+          "station": "KEXP",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/3yF6mZf4pkKSCHDfQ745Bz"
         }
       },
       "needs_reconciliation": false
