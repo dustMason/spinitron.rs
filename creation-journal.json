@@ -85286,7 +85286,7 @@
           "start_time": "2026-12-14T16:01:44-08:00",
           "end_time": "2026-12-14T19:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4AEnOowW8B8pl9REnMOKac",
         "desired_uris": [
@@ -85313,8 +85313,107 @@
           "spotify:track:3ZvmXp9KI7FRJfUVvPqesM"
         ],
         "listing": {
+          "broadcast_end": "2026-12-14T19:00:00-08:00",
+          "broadcast_start": "2026-12-14T16:01:44-08:00",
+          "imported_at": "2026-12-16T02:00:00.184685772+00:00",
+          "last_updated": "2026-12-16 02:00 UTC",
           "name": "KEXP - Drive Time - 2026-12-14",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Justice",
+                "Grand Theft Auto VI"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5c39659ecbfe9caadcd00b5",
+              "name": "Wheelchair"
+            },
+            {
+              "artists": [
+                "Raz & Afla",
+                "Jamz Supernova",
+                "Sam Interface"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8fd68a5f4428fd6b361c43b",
+              "name": "Shikor Shikor - Jamz Supernova & Sam Interface Remix"
+            },
+            {
+              "artists": [
+                "Björk",
+                "Matthew Herbert"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731543b8655ef0664cd6b582d5",
+              "name": "Pagan Poetry - Matthew Herbert Handshake Mix"
+            },
+            {
+              "artists": [
+                "Kruder & Dorfmeister",
+                "Valerie Etienne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395769f32be0be5419c11f0ba",
+              "name": "Play With Me starring Valerie Etienne"
+            },
+            {
+              "artists": [
+                "Rodrigo y Gabriela"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f03b53489dc6f1494634e52",
+              "name": "Somos Como Tú"
+            },
+            {
+              "artists": [
+                "Helena Gao"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d61651dcf2006b4fa3669d4",
+              "name": "nanana"
+            },
+            {
+              "artists": [
+                "Morphine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9f780a9c4c69d657b187f56",
+              "name": "Spaceman Charm"
+            },
+            {
+              "artists": [
+                "Talk Talk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735eecf8ff020b9ea6b263a2a0",
+              "name": "Life's What You Make It - 1997 Remaster"
+            },
+            {
+              "artists": [
+                "Frànçois & The Atlas Mountains",
+                "Yasmine Hamdan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737975a1cdfe82c0350751e6d6",
+              "name": "L'homme À La Rivière"
+            },
+            {
+              "artists": [
+                "Bruce Cockburn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336ddba65e0ccabcb541da99c",
+              "name": "Christmas Song"
+            },
+            {
+              "artists": [
+                "Nightmares On Wax"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273579cddc7bc0b4adcae7185fe",
+              "name": "Damn"
+            },
+            {
+              "artists": [
+                "The Womack Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273359d25b180ae95c95cde86b8",
+              "name": "You Went Away Too Long"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68585/",
+          "station": "KEXP",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/4AEnOowW8B8pl9REnMOKac"
         }
       },
       "needs_reconciliation": false
