@@ -138342,7 +138342,7 @@
           "start_time": "2026-12-15T12:00:00-0800",
           "end_time": "2026-12-15T16:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1DBptutWtUObvbshP6qzpj",
         "desired_uris": [
@@ -138386,8 +138386,106 @@
           "18": "USUM70503654"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T16:00:00-0800",
+          "broadcast_start": "2026-12-15T12:00:00-0800",
+          "imported_at": "2026-12-16T02:17:15.081301973+00:00",
+          "last_updated": "2026-12-16 02:17 UTC",
           "name": "KPOO - Uplift Show - 2026-12-15",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Dave Brubeck Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738db5b163b4de2dc64a0dc5e5",
+              "name": "Blue Rondo à la Turk"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c43e81166cfa4c9be997efd3",
+              "name": "A Love Supreme, Pt. I – Acknowledgement"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d40390ba743f15b187c55116",
+              "name": "I Want To Talk About You - Remastered 2026"
+            },
+            {
+              "artists": [
+                "Miles Davis",
+                "John Coltrane",
+                "Bill Evans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ebc17239b6b18ba88cfb8ca",
+              "name": "Stella By Starlight (feat. John Coltrane & Bill Evans)"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a829662488fbe3888069b486",
+              "name": "You Say You Care"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732102313b78e2c0039cd89733",
+              "name": "Love Thy Neighbor"
+            },
+            {
+              "artists": [
+                "Tadd Dameron",
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a704ac1d33a8e22ba2a550f",
+              "name": "Mating Call"
+            },
+            {
+              "artists": [
+                "Red Garland Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7cb710e8b311b128d176754",
+              "name": "What Is There To Say"
+            },
+            {
+              "artists": [
+                "Thelonious Monk",
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a6e97b0f0180085a80fcc38",
+              "name": "Functional - Alternate Take 1"
+            },
+            {
+              "artists": [
+                "Dizzy Gillespie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c1e321f27930ed4e87db376",
+              "name": "Good Bait"
+            },
+            {
+              "artists": [
+                "John Coltrane",
+                "Paul Quinichette"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f67dd1626ce81c141585288",
+              "name": "Sunday - Instrumental"
+            },
+            {
+              "artists": [
+                "John Coltrane Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d502a98220bfbd97c4c7e05",
+              "name": "Spiritual - Live At The Village Vanguard, 1961"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23503236/Uplift-Show",
+          "station": "KPOO",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/1DBptutWtUObvbshP6qzpj"
         }
       },
       "needs_reconciliation": false
