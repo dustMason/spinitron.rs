@@ -67508,7 +67508,7 @@
           "start_time": "2026-12-15T01:00:00-0800",
           "end_time": "2026-12-15T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6Ph5Mj8Fe34cBergGqUZNE",
         "desired_uris": [
@@ -67622,8 +67622,103 @@
           "53": "USHM82452479"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T07:00:00-0800",
+          "broadcast_start": "2026-12-15T01:00:00-0800",
+          "imported_at": "2026-12-16T02:08:49.170340974+00:00",
+          "last_updated": "2026-12-16 02:08 UTC",
           "name": "KALX - FREEFORM - 2026-12-15",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "New Monsoon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337645011fef61a95329d4517",
+              "name": "Song for Marie"
+            },
+            {
+              "artists": [
+                "Nina Simone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730cf2e3d1e85c5bd6d7bedee0",
+              "name": "I Wish I Knew How It Would Feel to Be Free"
+            },
+            {
+              "artists": [
+                "Ane Brun",
+                "ARY"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732488d2d4d12acca2989aaf20",
+              "name": "Hold Me"
+            },
+            {
+              "artists": [
+                "Aspetuck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7614d4f2e13f92050b39254",
+              "name": "The Week Is Ours - Original Mix"
+            },
+            {
+              "artists": [
+                "David Moore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388a0458624876c2a82d551c0",
+              "name": "Graze the Bell"
+            },
+            {
+              "artists": [
+                "Kitka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e016aaec75c32217e56fbe58",
+              "name": "Oj U Horodi (Ukraine)"
+            },
+            {
+              "artists": [
+                "Axel Moon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9e6a621087ae7fee2f15139",
+              "name": "Orilla Fragmentada"
+            },
+            {
+              "artists": [
+                "The Kossoy Sisters",
+                "Erik Darling"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738afbf919a7c3ced13cf5b878",
+              "name": "Bowling Green"
+            },
+            {
+              "artists": [
+                "Belly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328c225dcbde1360a5a502562",
+              "name": "Red"
+            },
+            {
+              "artists": [
+                "Suver"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dcf0e636463c27dd3e3c7a71",
+              "name": "Star Song"
+            },
+            {
+              "artists": [
+                "Lambchop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273884a7f1d497ab36cb01a18e2",
+              "name": "To Do"
+            },
+            {
+              "artists": [
+                "Gamelan Pacifica"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ef2d692639ce30f324b07fa",
+              "name": "Peaches Of Immortality"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23500994/FREEFORM",
+          "station": "KALX",
+          "track_count": 53,
+          "url": "https://open.spotify.com/playlist/6Ph5Mj8Fe34cBergGqUZNE"
         }
       },
       "needs_reconciliation": false
