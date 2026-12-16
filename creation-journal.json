@@ -137663,7 +137663,7 @@
           "start_time": "2026-12-14T23:00:00-0800",
           "end_time": "2026-12-15T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "06DTxCkuvK6kxIuRBsv8In",
         "desired_uris": [
@@ -137727,8 +137727,108 @@
           "29": "US3DF1712189"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T06:00:00-0800",
+          "broadcast_start": "2026-12-14T23:00:00-0800",
+          "imported_at": "2026-12-16T02:14:23.732040137+00:00",
+          "last_updated": "2026-12-16 02:14 UTC",
           "name": "KPOO - Over Nite Sounds - 2026-12-14",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Cannonball Adderley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357493c783b94849051581044",
+              "name": "Big P - Live"
+            },
+            {
+              "artists": [
+                "Cannonball Adderley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357493c783b94849051581044",
+              "name": "Hippodelphia - Live"
+            },
+            {
+              "artists": [
+                "Cannonball Adderley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310c4ae6351171d876da49db5",
+              "name": "Dr. Honouris Cousa - Live / Remastered"
+            },
+            {
+              "artists": [
+                "The Jazz Crusaders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733668535c6dabab52359e570a",
+              "name": "Trance Dance - Live / Remastered"
+            },
+            {
+              "artists": [
+                "The Jazz Crusaders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733668535c6dabab52359e570a",
+              "name": "Freedom Sound - Live/Digital Remaster/2004"
+            },
+            {
+              "artists": [
+                "The Jazz Crusaders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733668535c6dabab52359e570a",
+              "name": "Young Rabbits - Live/Digital Remaster/2005"
+            },
+            {
+              "artists": [
+                "Marques Carroll",
+                "Trumpet Summit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b302a480ec2bc7b5a0e9255",
+              "name": "Absolutions (Live)"
+            },
+            {
+              "artists": [
+                "Marques Carroll",
+                "Trumpet Summit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b302a480ec2bc7b5a0e9255",
+              "name": "Oriental Folk Song (Live)"
+            },
+            {
+              "artists": [
+                "Marques Carroll",
+                "Trumpet Summit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b302a480ec2bc7b5a0e9255",
+              "name": "In the Zone (Live)"
+            },
+            {
+              "artists": [
+                "Hank Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c10ed56dfdaa659550efd6e",
+              "name": "An Evening At Papa Joe's"
+            },
+            {
+              "artists": [
+                "Billy Harper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335b27ac1a098d533f02a2610",
+              "name": "Call of the wild and peaceful heart"
+            },
+            {
+              "artists": [
+                "Billy Harper Quintet",
+                "Louis Spears",
+                "Horace Arnold",
+                "Fred Hersch",
+                "Everett Hollins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c77eaa86fd3b77d27540374f",
+              "name": "The Awakening"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23500854/Over-Nite-Sounds",
+          "station": "KPOO",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/06DTxCkuvK6kxIuRBsv8In"
         }
       },
       "needs_reconciliation": false
