@@ -47951,6 +47951,43 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23438271": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23438271,
+          "title": "Take Five",
+          "url": "https://spinitron.com/KALX/pl/23438271/Take-Five",
+          "start_time": "2026-12-14T17:00:00-0800",
+          "end_time": "2026-12-14T18:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:7hvDb0clQ15VvNsmmZ0JQl",
+          "spotify:track:7DxRnTgt6cRvcUueFicb7u",
+          "spotify:track:7CdZ5ZM73QTBARc5nno71F",
+          "spotify:track:0lSbF0S7JXpCO5Dl015ju4",
+          "spotify:track:5uv89KRC8yQJtWYM4Ozrlp",
+          "spotify:track:4oM5VKATuSK29kNedlkxFV",
+          "spotify:track:19DQclQFjEi6wW3qBeHIeT",
+          "spotify:track:0CFAjJWjiBKd79ZgjQkN6u"
+        ],
+        "source_isrcs": {
+          "1": "JPVI07700160",
+          "3": "USRC10301866",
+          "4": "JPAL08300200",
+          "5": "JPPO00841680",
+          "6": "JPPO00407350",
+          "7": "USJ3V1845986"
+        },
+        "listing": {
+          "name": "KALX - Take Five - 2026-12-14",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KALX:23438468": {
       "entry": {
         "station": "KALX",
