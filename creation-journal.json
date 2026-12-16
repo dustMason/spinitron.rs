@@ -138136,7 +138136,7 @@
           "start_time": "2026-12-15T09:00:00-0800",
           "end_time": "2026-12-15T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "65XnoJfTdchBztxEmDS8sr",
         "desired_uris": [
@@ -138232,8 +138232,102 @@
           "44": "USGR10000610"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T12:00:00-0800",
+          "broadcast_start": "2026-12-15T09:00:00-0800",
+          "imported_at": "2026-12-16T02:16:33.737775056+00:00",
+          "last_updated": "2026-12-16 02:16 UTC",
           "name": "KPOO - Grown Folks Music - 2026-12-15",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Miles Davis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309cd0a550d822e39860c6c02",
+              "name": "Human Nature (2022 Remaster)"
+            },
+            {
+              "artists": [
+                "Stanley Turrentine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f27dc359770c63c0abfb3247",
+              "name": "I'm In Love"
+            },
+            {
+              "artists": [
+                "Julie London"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8eba7b741cf7d203d49ca6f",
+              "name": "Cry Me A River"
+            },
+            {
+              "artists": [
+                "Nat King Cole",
+                "George Shearing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6650ef2d43bfb68aff585cd",
+              "name": "Pick Yourself Up"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f2418e3530490ec789a31f0",
+              "name": "It Had to Be You"
+            },
+            {
+              "artists": [
+                "Peggy Lee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738dd0872b8d493fd9a60e3ce9",
+              "name": "Happy Holiday"
+            },
+            {
+              "artists": [
+                "Jimmy Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f776db211864dd8c4121cb5",
+              "name": "Jingle Bells"
+            },
+            {
+              "artists": [
+                "Stevie Wonder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273994130bcd566128ed4269f04",
+              "name": "For Your Love - Single Version"
+            },
+            {
+              "artists": [
+                "Nancy Wilson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273853831825e2fd1fe4f4e536e",
+              "name": "You'd Better Go - Remastered 2000"
+            },
+            {
+              "artists": [
+                "Kenny Rogers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8ac32eae7acd015ed06571d",
+              "name": "You Decorated My Life - Rerecorded"
+            },
+            {
+              "artists": [
+                "Bill Withers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273968483a60428e8e9bd5f0ed9",
+              "name": "Hello Like Before"
+            },
+            {
+              "artists": [
+                "Esther Phillips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273106889446dedfe75c9cbeb1b",
+              "name": "Release Me"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23502649/Grown-Folks-Music",
+          "station": "KPOO",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/65XnoJfTdchBztxEmDS8sr"
         }
       },
       "needs_reconciliation": false
