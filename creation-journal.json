@@ -88358,7 +88358,7 @@
           "start_time": "2026-12-15T22:00:04-08:00",
           "end_time": "2026-12-16T01:00:08-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3iopRLHbjn6mPmSjz4OcoT",
         "desired_uris": [
@@ -88377,8 +88377,107 @@
           "spotify:track:60rBLpNqH4iheaCwHfSlks"
         ],
         "listing": {
+          "broadcast_end": "2026-12-16T01:00:08-08:00",
+          "broadcast_start": "2026-12-15T22:00:04-08:00",
+          "imported_at": "2026-12-16T16:49:27.334925081+00:00",
+          "last_updated": "2026-12-16 16:49 UTC",
           "name": "KEXP - Variety Mix - 2026-12-15 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Sade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d6c05fb48d5834d425128bf",
+              "name": "Paradise"
+            },
+            {
+              "artists": [
+                "Fafá de Belém"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d4f9acc39c2ac05f8739880",
+              "name": "Naturalmente"
+            },
+            {
+              "artists": [
+                "Les McCann",
+                "Eddie Harris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27380ce791c6e6190b2a1377c1d",
+              "name": "Shorty Rides Again - Remastered"
+            },
+            {
+              "artists": [
+                "Manuel Göttsching"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ffc6c70d3312ea98a628ca41",
+              "name": "E2-E4 Ruhige Nervosität 1 - Mixed"
+            },
+            {
+              "artists": [
+                "Erykah Badu",
+                "The Alchemist"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309f94e5a4dce3beb3c27c4f1",
+              "name": "Hot BiBi (Apostle 2)"
+            },
+            {
+              "artists": [
+                "Sandy Barber",
+                "John Morales"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a99c6c61632c2d0a01f9742b",
+              "name": "I Think I'll Do Some Stepping (On My Own) - John Morales Alternative Instrumental Mix"
+            },
+            {
+              "artists": [
+                "The Mighty Clouds Of Joy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732dc23a7e1aa996352273d650",
+              "name": "Mighty High"
+            },
+            {
+              "artists": [
+                "Revival House Project",
+                "NAMBI"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350f396ce71bb9569edc850d4",
+              "name": "Joyful Noise"
+            },
+            {
+              "artists": [
+                "Doug Willis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372dc95ad242c69bbb36aada0",
+              "name": "Power to the People"
+            },
+            {
+              "artists": [
+                "Proh Mic",
+                "Mr. Write"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d8969a0f8bf087b9f5385cd",
+              "name": "Sunshine"
+            },
+            {
+              "artists": [
+                "Nate Calhoun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c64929fb1ea079ddbb8deb81",
+              "name": "Funktown"
+            },
+            {
+              "artists": [
+                "Dan Boadi",
+                "The African Internationals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba8757359d5d2f0bcf5750b6",
+              "name": "Play That Funky Music"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68595/",
+          "station": "KEXP",
+          "track_count": 13,
+          "url": "https://open.spotify.com/playlist/3iopRLHbjn6mPmSjz4OcoT"
         }
       },
       "needs_reconciliation": false
