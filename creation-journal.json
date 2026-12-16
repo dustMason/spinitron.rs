@@ -139939,7 +139939,7 @@
           "start_time": "2026-12-15T16:00:00-0800",
           "end_time": "2026-12-15T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1XybppHaCf57FWrLulXrMo",
         "desired_uris": [
@@ -139985,8 +139985,101 @@
           "19": "USBT21621060"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T18:00:00-0800",
+          "broadcast_start": "2026-12-15T16:00:00-0800",
+          "imported_at": "2026-12-16T16:55:07.833703355+00:00",
+          "last_updated": "2026-12-16 16:55 UTC",
           "name": "KPOO - Wake Up Everybody - 2026-12-15",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Eric Dolphy Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739324fb47983e3c59d42c63bb",
+              "name": "G.W."
+            },
+            {
+              "artists": [
+                "Shelly Manne and His Men"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c3568c7ca2a81a9da7f08f4",
+              "name": "Cyanide Touch"
+            },
+            {
+              "artists": [
+                "Dionne Warwick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396ac1a606d66e405563ccebd",
+              "name": "Walk on By"
+            },
+            {
+              "artists": [
+                "Dionne Warwick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27355e33ee6149e5494ce0c6ba8",
+              "name": "Promises, Promises"
+            },
+            {
+              "artists": [
+                "Dionne Warwick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0be43faca3781767bf85067",
+              "name": "This Girl's In Love with You"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273644aec058f5a108fac6ec0fb",
+              "name": "Christmas Time Is Here - Instrumental"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357a3f25ad56f9f88cd76a80e",
+              "name": "Christmas Is Coming"
+            },
+            {
+              "artists": [
+                "John Coltrane Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fe28fd56a929ca289f6534e",
+              "name": "Greensleeves"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273347a247616dd95b0ce93ebd6",
+              "name": "Santa Claus Go Straight To The Ghetto"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab717de2d0cedefe5403bae3",
+              "name": "Hey America - Re-Edit with Extended Fade"
+            },
+            {
+              "artists": [
+                "Luther Vandross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c9ab9e27f91188035a8be6a",
+              "name": "At Christmas Time (Remastered 2023)"
+            },
+            {
+              "artists": [
+                "Donny Hathaway"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315b4801ea97bec74170e35b0",
+              "name": "This Christmas"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23504272/Wake-Up-Everybody",
+          "station": "KPOO",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/1XybppHaCf57FWrLulXrMo"
         }
       },
       "needs_reconciliation": false
