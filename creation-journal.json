@@ -85428,7 +85428,7 @@
           "start_time": "2026-12-14T19:00:00-08:00",
           "end_time": "2026-12-14T22:00:01-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7msudgulMYXsYiXOE1bNjS",
         "desired_uris": [
@@ -85469,8 +85469,102 @@
           "spotify:track:4yGwya4iGjo9JRhFuhycnW"
         ],
         "listing": {
+          "broadcast_end": "2026-12-14T22:00:01-08:00",
+          "broadcast_start": "2026-12-14T19:00:00-08:00",
+          "imported_at": "2026-12-16T02:00:41.881292070+00:00",
+          "last_updated": "2026-12-16 02:00 UTC",
           "name": "KEXP - El Sonido - 2026-12-14",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Exploded View"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a59a50da138e3d5015d021b0",
+              "name": "Orlando"
+            },
+            {
+              "artists": [
+                "El Ruido Inmersivo de los Sueños"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f78909818e2ce201813b6a1",
+              "name": "Orquídea"
+            },
+            {
+              "artists": [
+                "Sampicotres"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d46f79452b388b340de62945",
+              "name": "María Sol"
+            },
+            {
+              "artists": [
+                "Nortec Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eaf0be4b3037502f5ae7b479",
+              "name": "Olvidela Compa"
+            },
+            {
+              "artists": [
+                "Mexican Institute Of Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8e797bf7bbe1d0d83a7fc5a",
+              "name": "Sinfonía Agridulce"
+            },
+            {
+              "artists": [
+                "Mueran Humanos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d0310268426b2a604325b51f",
+              "name": "Un Lugar Ideal"
+            },
+            {
+              "artists": [
+                "Fatamorgana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338804f55cb85c804ef0a9ce6",
+              "name": "La Atlantida"
+            },
+            {
+              "artists": [
+                "Ex Lover"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4ab73731cedc2f33e8a73ea",
+              "name": "Favorite Time of Day"
+            },
+            {
+              "artists": [
+                "Owl Vision",
+                "Dark Chisme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd5627190c09414e51d6e4d6",
+              "name": "Beautiful Obsession Killer (Owl Vision Remix)"
+            },
+            {
+              "artists": [
+                "Italoconnection"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382520eca3707984058bef8ea",
+              "name": "Neon Disco"
+            },
+            {
+              "artists": [
+                "The Wookies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273034ac508ffcb70c9eb50517e",
+              "name": "Discotecno"
+            },
+            {
+              "artists": [
+                "Fcukers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8623d0f80655c6b0d879b6d",
+              "name": "if you wanna party, come over to my house"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68586/",
+          "station": "KEXP",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/7msudgulMYXsYiXOE1bNjS"
         }
       },
       "needs_reconciliation": false
