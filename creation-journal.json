@@ -137360,7 +137360,7 @@
           "start_time": "2026-12-14T18:00:00-0800",
           "end_time": "2026-12-14T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "248IrWalcrXZvBlc92I3jg",
         "desired_uris": [
@@ -137408,8 +137408,102 @@
           "20": "USWB19903329"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T21:00:00-0800",
+          "broadcast_start": "2026-12-14T18:00:00-0800",
+          "imported_at": "2026-12-16T02:12:58.820958750+00:00",
+          "last_updated": "2026-12-16 02:12 UTC",
           "name": "KPOO - Wheels - 2026-12-14",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Alexis Davis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aec2154a5f39ddb5c1c0bb9d",
+              "name": "Alexis Davis Theme"
+            },
+            {
+              "artists": [
+                "Pharoah Sanders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27330cb5dc5fb8405984e4b50f7",
+              "name": "Hum Allah Hum Allah Hum Allah"
+            },
+            {
+              "artists": [
+                "Brenda Russell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343a853be0a906c38e6d8c905",
+              "name": "In The Thick Of It"
+            },
+            {
+              "artists": [
+                "Pearl Jam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d0e5ab5bd2e234fbcffa3e0",
+              "name": "Alive"
+            },
+            {
+              "artists": [
+                "Bette Midler"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322c97e508f8945bfedd6a9ce",
+              "name": "Cool Yule"
+            },
+            {
+              "artists": [
+                "Spike Jones & His City Slickers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc03f455a6d2ca7f5bc92b7c",
+              "name": "All I Want for Christmas (Is My Two Front Teeth)"
+            },
+            {
+              "artists": [
+                "Pentatonix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6bfc89223b119a7ed332a28",
+              "name": "Carol of the Bells"
+            },
+            {
+              "artists": [
+                "Pentatonix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369cb2cdd01f10411f710d159",
+              "name": "12 Days Of Christmas"
+            },
+            {
+              "artists": [
+                "Sounds Of Blackness"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382b0df12732a6153dfe78b73",
+              "name": "Optimistic"
+            },
+            {
+              "artists": [
+                "Sounds Of Blackness"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382b0df12732a6153dfe78b73",
+              "name": "The Pressure Pt. 1"
+            },
+            {
+              "artists": [
+                "Sounds Of Blackness"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382b0df12732a6153dfe78b73",
+              "name": "Stand"
+            },
+            {
+              "artists": [
+                "Paul Simon",
+                "Ladysmith Black Mambazo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5855edffddef46b7feff49b",
+              "name": "Homeless (with Ladysmith Black Mambazo)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23499613/Wheels",
+          "station": "KPOO",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/248IrWalcrXZvBlc92I3jg"
         }
       },
       "needs_reconciliation": false
