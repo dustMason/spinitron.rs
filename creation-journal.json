@@ -140537,7 +140537,7 @@
           "start_time": "2026-12-16T00:00:00-0800",
           "end_time": "2026-12-16T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1oZAk2pzjx8g58pB9wWFS2",
         "desired_uris": [
@@ -140643,8 +140643,114 @@
           "49": "USY821200022"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T06:00:00-0800",
+          "broadcast_start": "2026-12-16T00:00:00-0800",
+          "imported_at": "2026-12-16T16:57:25.131251169+00:00",
+          "last_updated": "2026-12-16 16:57 UTC",
           "name": "KPOO - Over Nite Sounds - 2026-12-16",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Aurora Dee Raynes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734054fe1d932e353d5edb9b42",
+              "name": "Good for You"
+            },
+            {
+              "artists": [
+                "Randy Roberts",
+                "Richard Burton",
+                "Teddy Douglas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273538c2cb89aeb8c5c45f1a15b",
+              "name": "Stairway To Heaven - Teddy Douglas Remix"
+            },
+            {
+              "artists": [
+                "Zo!",
+                "Joi",
+                "David Harness"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb4c12819f08cade0cb5321f",
+              "name": "Just Whatcha Like - David Harness Vocal Mix"
+            },
+            {
+              "artists": [
+                "James Juke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27312dbec7fe41cfe9dc3f19d46",
+              "name": "Come On People - Original Mix"
+            },
+            {
+              "artists": [
+                "Louie Vega",
+                "Caron Wheeler",
+                "Vega Claussell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736fd5ae03d44231e5005c535e",
+              "name": "A New Day - Vega Claussell Dub Inst. W Pad"
+            },
+            {
+              "artists": [
+                "Jon Pierce",
+                "Neil Pierce"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfa1a5c9565951b07c2c59cd",
+              "name": "Survivor - Neil Pierce Remix"
+            },
+            {
+              "artists": [
+                "Steal Vybe",
+                "Barbara Sheree",
+                "Chris Forman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b9a3ae621ddeed8d3ffe793",
+              "name": "Dreams - Chris Forman's Burning Soul Mix"
+            },
+            {
+              "artists": [
+                "Bakermat",
+                "MK"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373c0dfbe6295382d1ed185cd",
+              "name": "Teach Me - MK Remix"
+            },
+            {
+              "artists": [
+                "Aurora Dee Raynes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734054fe1d932e353d5edb9b42",
+              "name": "Family"
+            },
+            {
+              "artists": [
+                "Atjazz",
+                "Clara Hill",
+                "Q.B. Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ca22f7392ff7fc0e045d855",
+              "name": "Phase Transition: Sense of Life - QB's Phase Transition"
+            },
+            {
+              "artists": [
+                "Rasmus Faber",
+                "Frida Öhrn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314018d28dc60fee46be9f623",
+              "name": "Two Left Feet (feat. Öhrn)"
+            },
+            {
+              "artists": [
+                "Anderson .Paak"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f1b7e9373a992d10f788469",
+              "name": "Yada Yada - Instrumental"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23506210/Over-Nite-Sounds",
+          "station": "KPOO",
+          "track_count": 49,
+          "url": "https://open.spotify.com/playlist/1oZAk2pzjx8g58pB9wWFS2"
         }
       },
       "needs_reconciliation": false
