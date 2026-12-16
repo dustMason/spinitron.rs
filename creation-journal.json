@@ -68884,7 +68884,7 @@
           "start_time": "2026-12-15T22:00:00-0800",
           "end_time": "2026-12-16T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2YjUATRf29JGjv9K41dkAt",
         "desired_uris": [
@@ -68928,8 +68928,102 @@
           "18": "USBQU2600058"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T00:00:00-0800",
+          "broadcast_start": "2026-12-15T22:00:00-0800",
+          "imported_at": "2026-12-16T16:52:17.213847483+00:00",
+          "last_updated": "2026-12-16 16:52 UTC",
           "name": "KALX - Mister Tony Told-You-So Show - 2026-12-15",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Hillbomb"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8f3b8f5484b6fab03fe1898",
+              "name": "Bender"
+            },
+            {
+              "artists": [
+                "Rush"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306c0d7ebcabad0c39b566983",
+              "name": "Jacob's Ladder"
+            },
+            {
+              "artists": [
+                "Styx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a943e68c0cc19f27aaee3a42",
+              "name": "Suite Madame Blue"
+            },
+            {
+              "artists": [
+                "Cab Calloway",
+                "Jimmy Carroll"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9c787415076e507b0048f00",
+              "name": "Minnie the Moocher"
+            },
+            {
+              "artists": [
+                "Beastie Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d524bd8dd1ea53b9a0e1dd9e",
+              "name": "Jimmy James - Remastered 2009"
+            },
+            {
+              "artists": [
+                "Johnnie Ray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306f745ef852e2aa01c4c3be4",
+              "name": "Just Walkin' In the Rain"
+            },
+            {
+              "artists": [
+                "Les Paul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733903aabcdfaddd820394504f",
+              "name": "I'm Forever Blowing Bubbles"
+            },
+            {
+              "artists": [
+                "Meat Puppets"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303706521ec27175bb187b61a",
+              "name": "Up on the Sun"
+            },
+            {
+              "artists": [
+                "Jonathan Richman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9da5d1df68f2c9149a84c3a",
+              "name": "I Was Dancing In The Lesbian Bar"
+            },
+            {
+              "artists": [
+                "Creedence Clearwater Revival"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731afccd261170f1d8f3cadb3d",
+              "name": "Born On The Bayou"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
+              "name": "When Doves Cry"
+            },
+            {
+              "artists": [
+                "Oscar Peterson Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d26415891712d356e615098",
+              "name": "C Jam Blues"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23505707/Mister-Tony-Told-You-So-Show",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/2YjUATRf29JGjv9K41dkAt"
         }
       },
       "needs_reconciliation": false
