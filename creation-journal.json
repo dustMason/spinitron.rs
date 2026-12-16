@@ -85727,7 +85727,7 @@
           "start_time": "2026-12-15T01:01:11-08:00",
           "end_time": "2026-12-15T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5r2cxur0lgNKEfhd2hnE2F",
         "desired_uris": [
@@ -85777,8 +85777,106 @@
           "spotify:track:5oTojGePkznVvaEx8lcI4v"
         ],
         "listing": {
+          "broadcast_end": "2026-12-15T05:00:00-08:00",
+          "broadcast_start": "2026-12-15T01:01:11-08:00",
+          "imported_at": "2026-12-16T02:02:06.968580426+00:00",
+          "last_updated": "2026-12-16 02:02 UTC",
           "name": "KEXP - Variety Mix - 2026-12-15",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Aili & Orson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273811888bdd0c2e8ce9e01d1d7",
+              "name": "Nandakke?"
+            },
+            {
+              "artists": [
+                "Fcukers",
+                "Cassius",
+                "Uffie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4adeee56057712c83ab95ee",
+              "name": "lucky2"
+            },
+            {
+              "artists": [
+                "Passion Pit",
+                "SOFI TUKKER"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735296bca0bc703a9076bcdf40",
+              "name": "Sleepyhead 2025"
+            },
+            {
+              "artists": [
+                "Zazou Bikaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3c01fe7c517db9f5511e1d6",
+              "name": "Mr Manager"
+            },
+            {
+              "artists": [
+                "Pepe Kalle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8abf15bb2ce248712b365a5",
+              "name": "Roger Milla"
+            },
+            {
+              "artists": [
+                "Angelique Kidjo",
+                "Ayra Starr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273faf5a814dab856027e848d9c",
+              "name": "Aye Kan (Are You Coming Back?) [feat. Ayra Starr]"
+            },
+            {
+              "artists": [
+                "Le Tigre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273039ba8ddf682e0cf390c0401",
+              "name": "Deceptacon (DFA Rmx) By Tim Goldsworthy & James Murphy for the Dfa"
+            },
+            {
+              "artists": [
+                "Blur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334cbf7013afccc7df67fa43f",
+              "name": "Girls & Boys"
+            },
+            {
+              "artists": [
+                "Confidence Man",
+                "Daniel Avery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273343c62737a7c9453a3342a6a",
+              "name": "On & On (Again)"
+            },
+            {
+              "artists": [
+                "Mona Yim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368702ece4a68fba6011a5b89",
+              "name": "Baby Dragon"
+            },
+            {
+              "artists": [
+                "Bronski Beat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ec4aea38b44eba9756767fa",
+              "name": "Smalltown Boy"
+            },
+            {
+              "artists": [
+                "The Psychedelic Furs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730faf6c6f66c3ba57e7dbf33b",
+              "name": "Love My Way"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68588/",
+          "station": "KEXP",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/5r2cxur0lgNKEfhd2hnE2F"
         }
       },
       "needs_reconciliation": false
