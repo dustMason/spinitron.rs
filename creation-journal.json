@@ -139939,7 +139939,7 @@
           "start_time": "2026-12-15T12:00:00-0800",
           "end_time": "2026-12-15T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3CB5MmzWGJfJkdmcsKIJnb",
         "desired_uris": [
@@ -139961,8 +139961,69 @@
           "7": "NLRD52414159"
         },
         "listing": {
+          "broadcast_end": "2026-12-15T15:00:00-0800",
+          "broadcast_start": "2026-12-15T12:00:00-0800",
+          "imported_at": "2026-12-16T16:54:24.642084065+00:00",
+          "last_updated": "2026-12-16 16:54 UTC",
           "name": "KPOO - En Clave - 2026-12-15",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Lizzo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736e48de5200b141efbe1217eb",
+              "name": "Phone"
+            },
+            {
+              "artists": [
+                "Colonel Abrams",
+                "Timmy Regisford"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273876f60b660e5c107ff5e26f1",
+              "name": "I'm Not Gonna Let You - 12\" Extended Version"
+            },
+            {
+              "artists": [
+                "Barry White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327117cef5de6fa0676cf79d1",
+              "name": "Your Sweetness Is My Weakness - Single Version"
+            },
+            {
+              "artists": [
+                "Jessie Ware"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3a0088f5fc645693815c8ef",
+              "name": "Pearls"
+            },
+            {
+              "artists": [
+                "Ten City"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27329449d8245fe293939e2cc26",
+              "name": "Destiny"
+            },
+            {
+              "artists": [
+                "Jungle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273775f28b18db542ae81fafee3",
+              "name": "Someday, Somewhere"
+            },
+            {
+              "artists": [
+                "Soweto Gospel Choir",
+                "Groove Terminator",
+                "Latroit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7fccf6b6b0c4b3e471e2ada",
+              "name": "World Hold On"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23505063/En-Clave",
+          "station": "KPOO",
+          "track_count": 7,
+          "url": "https://open.spotify.com/playlist/3CB5MmzWGJfJkdmcsKIJnb"
         }
       },
       "needs_reconciliation": false
