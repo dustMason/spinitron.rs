@@ -69038,7 +69038,7 @@
           "start_time": "2026-12-16T00:00:00-0800",
           "end_time": "2026-12-16T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1IpUJKuP22jDxwkCnpci3b",
         "desired_uris": [
@@ -69106,8 +69106,104 @@
           "31": "GBCFB2500601"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T03:00:00-0800",
+          "broadcast_start": "2026-12-16T00:00:00-0800",
+          "imported_at": "2026-12-16T16:52:59.660074418+00:00",
+          "last_updated": "2026-12-16 16:52 UTC",
           "name": "KALX - round and round - 2026-12-16",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Uncle Tupelo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d373c059244b5e0fe5335a6",
+              "name": "Graveyard Shift"
+            },
+            {
+              "artists": [
+                "J. Bell & the Lazy Susan Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8870d56ec3487a747b974a3",
+              "name": "Stand in My Sunshine"
+            },
+            {
+              "artists": [
+                "Will Bernard",
+                "Freelance Subversives",
+                "John Medeski"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300a596feae238b844bd8198c",
+              "name": "Hella B’s"
+            },
+            {
+              "artists": [
+                "Dee Felice Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c769f72441a3c5c36c6f283",
+              "name": "There Was A Time - Instrumental"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342466b8003e6be67d839762a",
+              "name": "Untitled Original 11386"
+            },
+            {
+              "artists": [
+                "Pink Martini"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d938c4e1104ba61536fb534",
+              "name": "Tempo Perdido"
+            },
+            {
+              "artists": [
+                "CIA Debutante"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ade4151d4f5ea30380daeb4d",
+              "name": "Spill"
+            },
+            {
+              "artists": [
+                "Spacemoth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273caaa6dd8839deca760d28f43",
+              "name": "Flower Memory"
+            },
+            {
+              "artists": [
+                "Gershon Kingsley",
+                "First Moog Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac545367f058a2ade16dd3f6",
+              "name": "Popcorn"
+            },
+            {
+              "artists": [
+                "Death Valley Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5657edda8c045744c3fc446",
+              "name": "Welcome to Earth"
+            },
+            {
+              "artists": [
+                "The Womack Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273359d25b180ae95c95cde86b8",
+              "name": "Chauffeur"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385aae93928cd217806d39c88",
+              "name": "I Get High"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23506030/round-and-round",
+          "station": "KALX",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/1IpUJKuP22jDxwkCnpci3b"
         }
       },
       "needs_reconciliation": false
