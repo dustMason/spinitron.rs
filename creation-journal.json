@@ -66746,7 +66746,7 @@
           "start_time": "2026-12-14T15:00:00-0800",
           "end_time": "2026-12-14T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "77YzqMn3vNWkfzjrXfELxT",
         "desired_uris": [
@@ -66795,8 +66795,107 @@
           "21": "US3M82607487"
         },
         "listing": {
+          "broadcast_end": "2026-12-14T17:00:00-0800",
+          "broadcast_start": "2026-12-14T15:00:00-0800",
+          "imported_at": "2026-12-16T02:05:22.304576719+00:00",
+          "last_updated": "2026-12-16 02:05 UTC",
           "name": "KALX - No Motion Picture - 2026-12-14",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Aaron Wyanski",
+                "Kyle Grimm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273023f74b09ae55d49a068c557",
+              "name": "Twist, Then Pull"
+            },
+            {
+              "artists": [
+                "Clara Moreno",
+                "Celso Fonseca"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0e71aa5e55788039e23b5ce",
+              "name": "Meu Samba Torto"
+            },
+            {
+              "artists": [
+                "Massive Attack",
+                "Elizabeth Fraser"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732fcb0a3c7a66e516b11cd26e",
+              "name": "Teardrop"
+            },
+            {
+              "artists": [
+                "Joel Ross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ceadb16f84c18800f4083500",
+              "name": "Word for Word"
+            },
+            {
+              "artists": [
+                "Miles Davis",
+                "Michel Legrand"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1e5f6bd5c45bb4b28c8ca88",
+              "name": "The Arrival - 2015 Remaster"
+            },
+            {
+              "artists": [
+                "Josh Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273121900e35de11b940ff2759a",
+              "name": "Jazz Chord Possession"
+            },
+            {
+              "artists": [
+                "Caixa Cubo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f3d4132b80357044d334159",
+              "name": "Paulistinha Dengosa"
+            },
+            {
+              "artists": [
+                "Aaron Parks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e62e3732e845b22d31a5af54",
+              "name": "Flyways"
+            },
+            {
+              "artists": [
+                "Gazing Into Space"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa2a1c70d1200b36a18d347b",
+              "name": "Stimming Away Holiday Annoyance"
+            },
+            {
+              "artists": [
+                "Kafka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbc4a820423c8acf4c33ece3",
+              "name": "Idade Média"
+            },
+            {
+              "artists": [
+                "Woody Shaw"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c80f2d43171a51d9127f7cb",
+              "name": "Lotus Flower"
+            },
+            {
+              "artists": [
+                "Oliver Jones",
+                "Dave Young",
+                "Terry Clarke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed7bb9ae007e9b595a1c5289",
+              "name": "Jitterbug Waltz"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23498722/No-Motion-Picture",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/77YzqMn3vNWkfzjrXfELxT"
         }
       },
       "needs_reconciliation": false
