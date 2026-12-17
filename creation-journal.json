@@ -69418,7 +69418,7 @@
           "start_time": "2026-12-16T07:00:00-0800",
           "end_time": "2026-12-16T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0veZOUUcjFDZkCEO5qtk0W",
         "desired_uris": [
@@ -69462,8 +69462,101 @@
           "18": "AUAP07500003"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T09:00:00-0800",
+          "broadcast_start": "2026-12-16T07:00:00-0800",
+          "imported_at": "2026-12-17T12:42:39.811292189+00:00",
+          "last_updated": "2026-12-17 12:42 UTC",
           "name": "KALX - FREEFORM - 2026-12-16",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Queens of the Stone Age"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f235742fe8de569a27e5aa33",
+              "name": "The Evil Has Landed"
+            },
+            {
+              "artists": [
+                "Kim Gordon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e10a0616e97707e614a7cc14",
+              "name": "PLAY ME"
+            },
+            {
+              "artists": [
+                "The Kills"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273808b411f6144c7f609574239",
+              "name": "New York"
+            },
+            {
+              "artists": [
+                "CS Cleaners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738baac82db7ee335e25177ab3",
+              "name": "What's That?"
+            },
+            {
+              "artists": [
+                "Cash Bribe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273150e27e582388760d072ed7d",
+              "name": "Umbra"
+            },
+            {
+              "artists": [
+                "Blair Gun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dee8c6fc9d4a235f5d79aa17",
+              "name": "Riot Dog"
+            },
+            {
+              "artists": [
+                "Converge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f0f584e9ac723da60756dfb1",
+              "name": "Hum of Hurt"
+            },
+            {
+              "artists": [
+                "Frenzee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a431de41fd93854bff48bef3",
+              "name": "Angry"
+            },
+            {
+              "artists": [
+                "Sexverbot"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735921ff0eb21e68429d7a9954",
+              "name": "A.A. 0"
+            },
+            {
+              "artists": [
+                "Mourning Noise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b8e94d9f4f2551adb52d840",
+              "name": "Live And Die For You"
+            },
+            {
+              "artists": [
+                "Circuit des Yeux"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc67c923fd9b1b61c12151f2",
+              "name": "Truth"
+            },
+            {
+              "artists": [
+                "Troller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d0ed05160b533c8bfd2f225b",
+              "name": "At the Primordial Bottom of Everything"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23507353/FREEFORM",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/0veZOUUcjFDZkCEO5qtk0W"
         }
       },
       "needs_reconciliation": false
