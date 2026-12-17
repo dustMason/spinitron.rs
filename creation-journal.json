@@ -70712,7 +70712,7 @@
           "start_time": "2026-12-16T20:00:00-0800",
           "end_time": "2026-12-16T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6F2IwLRuLWL4AoYxkmElK9",
         "desired_uris": [
@@ -70760,8 +70760,102 @@
           "21": "US3M58629214"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T22:00:00-0800",
+          "broadcast_start": "2026-12-16T20:00:00-0800",
+          "imported_at": "2026-12-17T12:48:55.748804564+00:00",
+          "last_updated": "2026-12-17 12:48 UTC",
           "name": "KALX - dancing barefoot - 2026-12-16",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "This Mortal Coil"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0c0a6059fcf050460ab2443",
+              "name": "Late Night - Remastered"
+            },
+            {
+              "artists": [
+                "Lois"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a2c776e5238c0e5752fafee4",
+              "name": "Narcissus"
+            },
+            {
+              "artists": [
+                "The Catburgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d381bc7e70b4db753b197f5",
+              "name": "Darkness Before Dawn"
+            },
+            {
+              "artists": [
+                "Psychic TV"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395157ed0b858df35c6fb0aa5",
+              "name": "We Kiss"
+            },
+            {
+              "artists": [
+                "Niki Mono",
+                "Berry Sakharof"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735cf6f3b5af748ce89cc4fd1b",
+              "name": "Dancing Barefoot"
+            },
+            {
+              "artists": [
+                "Velocity Girl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376ab88e3874371740ac22dd6",
+              "name": "That's Entertainment"
+            },
+            {
+              "artists": [
+                "Razorblade Smile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6e539ac414525d5847e27bb",
+              "name": "It Kills Me Inside"
+            },
+            {
+              "artists": [
+                "Rehash Neu Klang"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399f9983e60abb2cc2b7f42f6",
+              "name": "no men (end of a rope)"
+            },
+            {
+              "artists": [
+                "Hortense Ellis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739bf2e7b6df5e3febcc269092",
+              "name": "Unexpected Places"
+            },
+            {
+              "artists": [
+                "Carroll Thompson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734db043be7a4ec2fb2c7d5f38",
+              "name": "Merry-Go-Round (2021 - Remaster)"
+            },
+            {
+              "artists": [
+                "C. Henry Woods Troupe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305ee900c78ca49eebfc74c9a",
+              "name": "The Stranger"
+            },
+            {
+              "artists": [
+                "Timber Timbre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325d1b47c07d20dfb25505276",
+              "name": "Grifting"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23510317/dancing-barefoot",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/6F2IwLRuLWL4AoYxkmElK9"
         }
       },
       "needs_reconciliation": false
