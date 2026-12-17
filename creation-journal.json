@@ -89814,7 +89814,7 @@
           "start_time": "2026-12-16T07:00:37-08:00",
           "end_time": "2026-12-16T10:04:24-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5yFQa9MW5uuIY6I6AcQwcK",
         "desired_uris": [
@@ -89859,8 +89859,101 @@
           "spotify:track:5CUEuD86qqiZuwUqhrtdNu"
         ],
         "listing": {
+          "broadcast_end": "2026-12-16T10:04:24-08:00",
+          "broadcast_start": "2026-12-16T07:00:37-08:00",
+          "imported_at": "2026-12-17T12:32:52.641886304+00:00",
+          "last_updated": "2026-12-17 12:32 UTC",
           "name": "KEXP - The Morning Show - 2026-12-16",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Jane's Addiction"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac34184efe90f1caae150cc7",
+              "name": "Three Days"
+            },
+            {
+              "artists": [
+                "The Joy Formidable"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e47592791b6caa24b5b9e473",
+              "name": "Whirring"
+            },
+            {
+              "artists": [
+                "Japandroids"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3303b3f14ccb1794aa5b21f",
+              "name": "The House That Heaven Built"
+            },
+            {
+              "artists": [
+                "Mandrake Handshake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731686acf22eaf13c6074269cc",
+              "name": "Degrees Of Freedom"
+            },
+            {
+              "artists": [
+                "hazy waters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a92756dda49ab26c21c408bc",
+              "name": "are you there"
+            },
+            {
+              "artists": [
+                "Portishead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc20397b139223620af148f6",
+              "name": "Strangers"
+            },
+            {
+              "artists": [
+                "Lime Garden"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273382dbbd508faccc79abac094",
+              "name": "23"
+            },
+            {
+              "artists": [
+                "GWEN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300bb47ec23f5cf792e7648bc",
+              "name": "GOTH"
+            },
+            {
+              "artists": [
+                "Friedberg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317f5fa287dc4e2ac4b0219ed",
+              "name": "Goodwife"
+            },
+            {
+              "artists": [
+                "Jessie Ware"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f276bb51bbeae7fb97852af",
+              "name": "Middle Of The Night"
+            },
+            {
+              "artists": [
+                "Menahan Street Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a65a8ef711234cd2a8ca4b4",
+              "name": "There Before the Sun"
+            },
+            {
+              "artists": [
+                "LIA LIA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273772712d3673e54c88af6c01e",
+              "name": "Audacity"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68598/",
+          "station": "KEXP",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/5yFQa9MW5uuIY6I6AcQwcK"
         }
       },
       "needs_reconciliation": false
