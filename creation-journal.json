@@ -143127,7 +143127,7 @@
           "start_time": "2026-12-16T23:00:00-0800",
           "end_time": "2026-12-17T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "78Kva4XNdlye07lFeWjX8Z",
         "desired_uris": [
@@ -143190,8 +143190,102 @@
           "28": "USARL8574004"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T02:00:00-0800",
+          "broadcast_start": "2026-12-16T23:00:00-0800",
+          "imported_at": "2026-12-17T12:41:57.731402247+00:00",
+          "last_updated": "2026-12-17 12:41 UTC",
           "name": "KPOO - Lover's Lounge - 2026-12-16",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Patrice Rushen",
+                "Skip Shimmin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27307e3334003b81e5f42024c37",
+              "name": "Jubilation"
+            },
+            {
+              "artists": [
+                "Kevin Eubanks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738865d79cbd50498de4a57ea0",
+              "name": "Alter Ego"
+            },
+            {
+              "artists": [
+                "Dave Holland Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358dd8af10d79d4f104ee71e1",
+              "name": "Billows Of Rhythm"
+            },
+            {
+              "artists": [
+                "Natalia M. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341c7e90695bbb8b9add69536",
+              "name": "Traces in the Sand"
+            },
+            {
+              "artists": [
+                "Eddie Harris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed955a797446d694ed056376",
+              "name": "Chicago Serenade"
+            },
+            {
+              "artists": [
+                "Bob Kindred"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccd64678409bab1479a089ac",
+              "name": "Mr. Magoo"
+            },
+            {
+              "artists": [
+                "B.B. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a04649cc2ddb348a9e08f23",
+              "name": "The Thrill Is Gone"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a8ab0dcc6d553c6c8b9d0ed",
+              "name": "A Fool for You"
+            },
+            {
+              "artists": [
+                "Etta James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737649604d1b27be1c78c466e9",
+              "name": "I'd Rather Go Blind"
+            },
+            {
+              "artists": [
+                "Bobby \"Blue\" Bland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736eaada286e6726cb0713e6a0",
+              "name": "Stormy Monday Blues"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a0ac2244a12032bec429a1e",
+              "name": "Skylark"
+            },
+            {
+              "artists": [
+                "Lowell Fulson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbabe513e30d2b73714622fe",
+              "name": "Reconsider Baby"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23511178/Lover-s-Lounge",
+          "station": "KPOO",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/78Kva4XNdlye07lFeWjX8Z"
         }
       },
       "needs_reconciliation": false
