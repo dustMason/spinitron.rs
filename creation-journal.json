@@ -90111,6 +90111,58 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68600": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68600,
+          "title": "The Afternoon Show",
+          "url": "https://api.kexp.org/v2/shows/68600/",
+          "start_time": "2026-12-16T13:00:00-08:00",
+          "end_time": "2026-12-16T16:00:23-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3FZu0HqLzNYA7mK6CDDQhr",
+          "spotify:track:4zipl9HqEGs1cyD163YjBq",
+          "spotify:track:6M5RWnOZZLzO9zQIIXWhxg",
+          "spotify:track:3ow0TQVttXQF8rLckmXgRx",
+          "spotify:track:6Qv9ShMC8XZOSNbUqMwGeq",
+          "spotify:track:0sOnYv8hpvSFZlL5WEx2X3",
+          "spotify:track:1O5pf5R8xvppS2pD03HVy5",
+          "spotify:track:00ig2rwL74JFibSkD2JFKO",
+          "spotify:track:7hm4HTk9encxT0LYC0J6oI",
+          "spotify:track:1SWN7pkIbBEweQrt394Hv6",
+          "spotify:track:2yIJS7evVPz93ryHKSDZ9v",
+          "spotify:track:3DkMYLj0CRFZe0hKi1tUuz",
+          "spotify:track:5HGwvPsWH0NmXdAgUz3JMx",
+          "spotify:track:1yVMAQujs7SQv14utgQ0JI",
+          "spotify:track:6OLkCiGr9U5fofZoGFq1UY",
+          "spotify:track:16P7jIUvJGKf9DE6g7KPoU",
+          "spotify:track:6D01SfIPZp86uXNgcO7M5u",
+          "spotify:track:4qXbQX813wHItUfmZNqqKH",
+          "spotify:track:6cwo6qT27Mqxn5DuXvwN7a",
+          "spotify:track:2DTHWr5NK1igQZxctpYTA9",
+          "spotify:track:0PzLLQXddpLvCgexDLUA3q",
+          "spotify:track:6D3RkpuqTO4DyFvrN4VfPO",
+          "spotify:track:6uXxfRIKzZsVRrauCybBfj",
+          "spotify:track:3mNALxIwvyh7xHcRRLQh9O",
+          "spotify:track:0JCHKnoruBII0Ir6CnhLCf",
+          "spotify:track:3qWBUddWrpUPcoYGqLxhyM",
+          "spotify:track:2GNcqugTEhk9ovxiX99eyB",
+          "spotify:track:1h3LkU5htwaYKL8DIKqkQA",
+          "spotify:track:4hWuNTCyQeQkzBPjjVE9rX",
+          "spotify:track:60K404bUWdLVUTvdEehKw7",
+          "spotify:track:74alhSnwvBl8N4PdYUuF13"
+        ],
+        "listing": {
+          "name": "KEXP - The Afternoon Show - 2026-12-16",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
