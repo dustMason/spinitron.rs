@@ -70325,7 +70325,7 @@
           "start_time": "2026-12-16T17:00:00-0800",
           "end_time": "2026-12-16T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6GdNpml2ca0MfrsFD5mV4d",
         "desired_uris": [
@@ -70339,8 +70339,38 @@
           "3": "ES5709901310"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T18:00:00-0800",
+          "broadcast_start": "2026-12-16T17:00:00-0800",
+          "imported_at": "2026-12-17T12:46:49.907038060+00:00",
+          "last_updated": "2026-12-17 12:46 UTC",
           "name": "KALX - Radio Dunya - 2026-12-16",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Khun Narin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6ac577b3f5d3d82703dee07",
+              "name": "Lai Sing"
+            },
+            {
+              "artists": [
+                "Sol Hoopii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273187c91664d4f2dd54fddee71",
+              "name": "Hula Girl"
+            },
+            {
+              "artists": [
+                "Paco de Lucía"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273717e123c84db47f26ac6d2ff",
+              "name": "Panaderos Flamencos"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23509554/Radio-Dunya",
+          "station": "KALX",
+          "track_count": 3,
+          "url": "https://open.spotify.com/playlist/6GdNpml2ca0MfrsFD5mV4d"
         }
       },
       "needs_reconciliation": false
