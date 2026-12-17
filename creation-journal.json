@@ -69571,7 +69571,7 @@
           "start_time": "2026-12-16T09:00:00-0800",
           "end_time": "2026-12-16T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1DcCJumHM12lK595gMuXN6",
         "desired_uris": [
@@ -69583,8 +69583,33 @@
           "2": "GBAYC8803808"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T12:00:00-0800",
+          "broadcast_start": "2026-12-16T09:00:00-0800",
+          "imported_at": "2026-12-17T12:43:21.294054515+00:00",
+          "last_updated": "2026-12-17 12:43 UTC",
           "name": "KALX - FREEFORM - 2026-12-16 9:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Yshwa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eedf29cd8ae2bdf802e157b1",
+              "name": "Sunshine - Instrumental"
+            },
+            {
+              "artists": [
+                "Arbeau's 'Orchésographie' (1588)",
+                "Taverner Players",
+                "Andrew Parrott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ad8a8a12430f72af2616686",
+              "name": "Branle de l'officiel (Ding dong! merrily on high)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23507609/FREEFORM",
+          "station": "KALX",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/1DcCJumHM12lK595gMuXN6"
         }
       },
       "needs_reconciliation": false
