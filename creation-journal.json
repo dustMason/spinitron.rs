@@ -142779,6 +142779,65 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23509825": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23509825,
+          "title": "Voices of the Native Nations",
+          "url": "https://spinitron.com/KPOO/pl/23509825/Voices-of-the-Native-Nations",
+          "start_time": "2026-12-16T18:00:00-0800",
+          "end_time": "2026-12-16T20:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:30IxpzRcuxY5vpQAvVOzMr",
+          "spotify:track:6CnH3RaFGRpj6cXyltK3Ej",
+          "spotify:track:6FUgFfeeKV6tgAHszXwDgK",
+          "spotify:track:3kuGOQOf8xDkopmBgPFfpK",
+          "spotify:track:5F5r9nZQhAG1ImM6G6myHT",
+          "spotify:track:4Mt4ZKWk8SAK1JfN6PR3tL",
+          "spotify:track:3sCZZ9k0S9TYZc7XyLAysI",
+          "spotify:track:36BQsnKaELnYqs33nBpnc8",
+          "spotify:track:02UTnjhPgTKGrTYH8TKCUt",
+          "spotify:track:5hHJjUuEMSAalrekkdBYdC",
+          "spotify:track:4VzNumK4hWQsnXsmXvkp2R",
+          "spotify:track:6RUKTjMQPviIJ3PsuiUVek",
+          "spotify:track:5gIVbtmbFzyuPCBFAezjZ7",
+          "spotify:track:3TE0REozYGaLXWfSx4RgOv",
+          "spotify:track:24MNejVjRUf4RkMr9UKL7G",
+          "spotify:track:7syl5W9wtn00IDJtZsQzDZ",
+          "spotify:track:3rYNGUQIFFgJC3UszNhKvj",
+          "spotify:track:7y18wRXdDVixh3YPPh3M7o"
+        ],
+        "source_isrcs": {
+          "1": "US8640538115",
+          "2": "US8640570608",
+          "3": "USRHR9609308",
+          "4": "US8641652903",
+          "5": "US8641471001",
+          "6": "USAKS0800008",
+          "7": "FIMAY9500006",
+          "8": "QM4TX2263111",
+          "9": "US74R0594205",
+          "10": "QM4TX2263118",
+          "11": "QM4TW2102149",
+          "12": "US8640534405",
+          "13": "USHM92104326",
+          "14": "FR26V1420176",
+          "15": "USHM91152361",
+          "16": "US8640516001",
+          "17": "DEAM88800029",
+          "18": "DEAM88800022"
+        },
+        "listing": {
+          "name": "KPOO - Voices of the Native Nations - 2026-12-16",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
