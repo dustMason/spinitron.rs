@@ -142378,6 +142378,93 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23508520": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23508520,
+          "title": "THE MUSIC FILL SHOW",
+          "url": "https://spinitron.com/KPOO/pl/23508520/THE-MUSIC-FILL-SHOW",
+          "start_time": "2026-12-16T12:00:00-0800",
+          "end_time": "2026-12-16T15:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3gNVVZhzgFIuEfsvvk7jnl",
+          "spotify:track:19YghPHjRNp5HRwWoWvQ6j",
+          "spotify:track:22DkYQyT9cv4vwmQNM18oH",
+          "spotify:track:3J0VYipa6lrdBkjLM7j4iI",
+          "spotify:track:6n4Xh1WnWlaxSi03cCKYuj",
+          "spotify:track:7nlfmB5pe91xoFk25eNY3y",
+          "spotify:track:1paiImVtldX5zewF051YBA",
+          "spotify:track:4qjEnZGe8ixjpBgCUIq2nk",
+          "spotify:track:4GFwalnOo7Xj2tYeLtBMYk",
+          "spotify:track:6HwyeFtiIwdETW1ssGyBzH",
+          "spotify:track:6hCd1V6gOVpJ2zT6wJshjs",
+          "spotify:track:19Pj53IPq820yWmc3HTRqF",
+          "spotify:track:03VqgZzaUgMtm2ZjtPcCQE",
+          "spotify:track:5wIxMTfyrSEx4w1MxaM96c",
+          "spotify:track:4t1EHyQEMdaN91UA6G3PfD",
+          "spotify:track:6GERoXgaUzQUCHJaoQLBmJ",
+          "spotify:track:3eV6F2e39lPskmXhxMNNiO",
+          "spotify:track:4FVmzkk7gAxwE9WOmcO1Ce",
+          "spotify:track:3YdKJzcoMZMacISlpY4QoP",
+          "spotify:track:38lva1IzrAQYqlSxjw1cth",
+          "spotify:track:5SCB7L1alKg7ZEeSw7Sq9f",
+          "spotify:track:3IVgZoEiWpv2FKgWpmdPeL",
+          "spotify:track:3TFNxflUK4y2wl8G0zjLc7",
+          "spotify:track:6b6IMqP565TbtFFZg9iFf3",
+          "spotify:track:0CcL4kSHKIEwF3IW0BGgb6",
+          "spotify:track:2e8ydLYXuH7MEj9eGjqlaz",
+          "spotify:track:2pCxZnEcxVzmdAefAmEuWD",
+          "spotify:track:0118k7RDBRlZYbPMLp69yx",
+          "spotify:track:1a9EyBydOYhE7SGSodUIjP",
+          "spotify:track:2UtEeRMlOA0TfJQVgxrkxu",
+          "spotify:track:72TBMNCRMFpx43A4NTtbGd",
+          "spotify:track:2ccAMXmyEIP9JUIWSsTZFA"
+        ],
+        "source_isrcs": {
+          "1": "USMO10201086",
+          "2": "USAT20103061",
+          "3": "USAT20505445",
+          "4": "USMC16451541",
+          "5": "FR2X41434195",
+          "6": "FR2X41434191",
+          "7": "FR2X41434196",
+          "8": "FR5U11804977",
+          "9": "USRH10900220",
+          "10": "USF066800010",
+          "11": "USMR16387042",
+          "12": "USMO16300276",
+          "13": "TWCT51703545",
+          "14": "DEKB71440515",
+          "15": "NLG620524174",
+          "16": "USMO16600243",
+          "17": "USBT21151448",
+          "18": "USMC17353989",
+          "19": "FRX762138288",
+          "20": "USMO16472020",
+          "21": "USMO10001079",
+          "22": "USMO16800257",
+          "23": "USMO16900267",
+          "24": "USMO16582593",
+          "25": "GBAFR7310002",
+          "26": "USUR10200470",
+          "27": "USCA26300218",
+          "28": "USAT29902023",
+          "29": "USMC16147933",
+          "30": "DEPZ61821101",
+          "31": "QMRTV1200145",
+          "32": "USUR10001128"
+        },
+        "listing": {
+          "name": "KPOO - THE MUSIC FILL SHOW - 2026-12-16",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
