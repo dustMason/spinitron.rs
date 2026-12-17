@@ -142186,7 +142186,7 @@
           "start_time": "2026-12-16T09:00:00-0800",
           "end_time": "2026-12-16T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6SOkswvG9xpCJ0pk31iSgJ",
         "desired_uris": [
@@ -142280,8 +142280,101 @@
           "43": "USFI86600064"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T12:00:00-0800",
+          "broadcast_start": "2026-12-16T09:00:00-0800",
+          "imported_at": "2026-12-17T12:37:45.434503633+00:00",
+          "last_updated": "2026-12-17 12:37 UTC",
           "name": "KPOO - Tia Carroll's Awesome Radio Show - 2026-12-16",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Otis Redding"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273675a93ffec37d9cc8aaeb03c",
+              "name": "I Love You More Than Words Can Say"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eac6b999cde838c810943737",
+              "name": "I Never Loved a Man (The Way I Love You) - 2021 Remaster"
+            },
+            {
+              "artists": [
+                "The Flamingos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fba957f526936b65714b0ef6",
+              "name": "I Only Have Eyes for You"
+            },
+            {
+              "artists": [
+                "Dionne Warwick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f881362541025be2ec0ffb20",
+              "name": "I Say a Little Prayer"
+            },
+            {
+              "artists": [
+                "Sam & Dave"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370cc18becea8e4eb2c029631",
+              "name": "I Thank You"
+            },
+            {
+              "artists": [
+                "The Jackson 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5c1b600d922fa9c0456ff6b",
+              "name": "I Want You Back"
+            },
+            {
+              "artists": [
+                "The Impressions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0a111bd5261394868af897b",
+              "name": "I'm So Proud"
+            },
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273400cef779a4cd24ebe742e9c",
+              "name": "I'm Still in Love with You"
+            },
+            {
+              "artists": [
+                "The Spinners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27364ad0588998c7bb16749f6e8",
+              "name": "It's A Shame - Remastered"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f34e4e6a18990ac323fc974",
+              "name": "Let's Go Get Stoned"
+            },
+            {
+              "artists": [
+                "Lou Rawls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340853ebd043e53bf351366b4",
+              "name": "Love Is A Hurtin' Thing"
+            },
+            {
+              "artists": [
+                "The Clovers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce5b8505b2fce099377d2857",
+              "name": "Love Potion No. 9 - Remastered / Single Version"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23507756/Tia-Carroll-s-Awesome-Radio-Show",
+          "station": "KPOO",
+          "track_count": 43,
+          "url": "https://open.spotify.com/playlist/6SOkswvG9xpCJ0pk31iSgJ"
         }
       },
       "needs_reconciliation": false
