@@ -89968,7 +89968,7 @@
           "start_time": "2026-12-16T10:04:24-08:00",
           "end_time": "2026-12-16T13:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3LtmGEhgW4YQps3i67JjvR",
         "desired_uris": [
@@ -90010,8 +90010,103 @@
           "spotify:track:7GaB2eRGBkdxYptkZPzJRu"
         ],
         "listing": {
+          "broadcast_end": "2026-12-16T13:00:00-08:00",
+          "broadcast_start": "2026-12-16T10:04:24-08:00",
+          "imported_at": "2026-12-17T12:33:34.291384069+00:00",
+          "last_updated": "2026-12-17 12:33 UTC",
           "name": "KEXP - The Midday Show - 2026-12-16",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Lord Huron",
+                "Kristen Stewart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27311aed38fc30ec822b676c5fa",
+              "name": "Who Laughs Last (feat. Kristen Stewart)"
+            },
+            {
+              "artists": [
+                "GWEN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300bb47ec23f5cf792e7648bc",
+              "name": "Achub Yr Iaith"
+            },
+            {
+              "artists": [
+                "Miki Berenyi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27360b994d344a14d49f0aef1a1",
+              "name": "Expect To Believe"
+            },
+            {
+              "artists": [
+                "Lush"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273444e986cd2fe7fd5a4d29c6c",
+              "name": "Undertow"
+            },
+            {
+              "artists": [
+                "Mr. Gnome"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b31eacf75be8e6d073ad915",
+              "name": "Psychonaut"
+            },
+            {
+              "artists": [
+                "Leon Bridges"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb0c51f02a25bef0a34f3dd1",
+              "name": "Your Love Is Electric"
+            },
+            {
+              "artists": [
+                "Trinket"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf6a1b8669d2516d5ebc18f9",
+              "name": "If Not Soon Then Now"
+            },
+            {
+              "artists": [
+                "Bleached"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2580add63e788040602e8b5",
+              "name": "Sour Candy"
+            },
+            {
+              "artists": [
+                "Ex Hex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736715171b3ecf5de0570157bb",
+              "name": "Hot and Cold"
+            },
+            {
+              "artists": [
+                "Black Pumas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738750d92b0bf491d9d40afad1",
+              "name": "Rock and Roll"
+            },
+            {
+              "artists": [
+                "Gelli Haha",
+                "Peaches"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9b0afa6731a3103822c14b0",
+              "name": "Klouds Will Carry Me To Sleep - Peaches Remix"
+            },
+            {
+              "artists": [
+                "Mumu Fresh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325b18d8ae1c1167d4913f1f9",
+              "name": "Work"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68599/",
+          "station": "KEXP",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/3LtmGEhgW4YQps3i67JjvR"
         }
       },
       "needs_reconciliation": false
