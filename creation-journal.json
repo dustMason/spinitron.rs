@@ -70870,7 +70870,7 @@
           "start_time": "2026-12-17T00:00:00-0800",
           "end_time": "2026-12-17T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1NDWZqDSKETxBmhFn6P33O",
         "desired_uris": [
@@ -70926,8 +70926,102 @@
           "24": "UK6BP2600718"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T02:00:00-0800",
+          "broadcast_start": "2026-12-17T00:00:00-0800",
+          "imported_at": "2026-12-17T12:49:37.590457739+00:00",
+          "last_updated": "2026-12-17 12:49 UTC",
           "name": "KALX - Wiggly Air - 2026-12-17",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Oumou Sangaré"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273899a95f6030b1c7b00eff67e",
+              "name": "Wassulu Don"
+            },
+            {
+              "artists": [
+                "Miriam Makeba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d076851d0cc0fd5a4027571",
+              "name": "Pata Pata"
+            },
+            {
+              "artists": [
+                "Les Troubadours Du Roi Baudouin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735468d2cec14054965a3ab97f",
+              "name": "Kyrie"
+            },
+            {
+              "artists": [
+                "Les Troubadours Du Roi Baudouin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735468d2cec14054965a3ab97f",
+              "name": "Gloria"
+            },
+            {
+              "artists": [
+                "Faith No More"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382ef5dc6908a18f23f64ecb9",
+              "name": "Last Cup of Sorrow"
+            },
+            {
+              "artists": [
+                "Boy Harsher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a30ac42529d47e0abeebfc94",
+              "name": "Hard Beat"
+            },
+            {
+              "artists": [
+                "The Jesus and Mary Chain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396b9ca333a3f4db20b95d963",
+              "name": "Perfume"
+            },
+            {
+              "artists": [
+                "IROIRO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348905382d25909e861929fba",
+              "name": "Once"
+            },
+            {
+              "artists": [
+                "Sharon Jones & The Dap-Kings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fb7f7e288ebdac9df42df91",
+              "name": "8 Days (Of Hannukah)"
+            },
+            {
+              "artists": [
+                "Sylvia de Grasse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27307a373715eb70a9465539463",
+              "name": "El Chicotazo"
+            },
+            {
+              "artists": [
+                "Eydie Gormé",
+                "Los Panchos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731882bb790ff01387342c9750",
+              "name": "Historia de un Amor"
+            },
+            {
+              "artists": [
+                "Space Ghost"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a1c26c3496bb3c275c0c47c",
+              "name": "Back From Reality"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23511135/Wiggly-Air",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/1NDWZqDSKETxBmhFn6P33O"
         }
       },
       "needs_reconciliation": false
