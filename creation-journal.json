@@ -142949,7 +142949,7 @@
           "start_time": "2026-12-16T20:00:00-0800",
           "end_time": "2026-12-17T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7fHAWB87YV2spoqgB546OV",
         "desired_uris": [
@@ -143015,8 +143015,104 @@
           "29": "USSM10214042"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T00:00:00-0800",
+          "broadcast_start": "2026-12-16T20:00:00-0800",
+          "imported_at": "2026-12-17T12:41:15.986466990+00:00",
+          "last_updated": "2026-12-17 12:41 UTC",
           "name": "KPOO - LBD - 2026-12-16",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Walter Savage"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aef52d1210744368a7f86902",
+              "name": "Tickets (Savage)"
+            },
+            {
+              "artists": [
+                "B Sharp Jazz Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736af6699ee1b5a43cc7b564a4",
+              "name": "Steppin'"
+            },
+            {
+              "artists": [
+                "Archie Shepp",
+                "John Tchicai"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385f3b8d70d8a4e110862f578",
+              "name": "When Will The Blues Leave"
+            },
+            {
+              "artists": [
+                "Nina Simone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732673870e0f320e24acd6d5ff",
+              "name": "Love's Been Good to Me"
+            },
+            {
+              "artists": [
+                "Josh Berman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff0be51a4595eb16c1067567",
+              "name": "Let's Pretend"
+            },
+            {
+              "artists": [
+                "Sarah Vaughan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8fa431b39c582b2da34b7ff",
+              "name": "That's All"
+            },
+            {
+              "artists": [
+                "Dizzy Gillespie",
+                "Rochester Philharmonic Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c68015fe52c0b5d4b54da30",
+              "name": "Brother \"K\""
+            },
+            {
+              "artists": [
+                "Marcus Shelby Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ff21d2b9e5bcdcdc2ec59fc",
+              "name": "I Saw Her First"
+            },
+            {
+              "artists": [
+                "Al Jarreau"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a88f07d816c81f6acb7644d7",
+              "name": "A Sleepin' Bee"
+            },
+            {
+              "artists": [
+                "Von Freeman",
+                "Willis Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ede360f8ccfdeeed5900c00",
+              "name": "POW! - Live"
+            },
+            {
+              "artists": [
+                "Sonny Fortune"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efaee974098ec26b36999b5c",
+              "name": "Igbob's Shuffle"
+            },
+            {
+              "artists": [
+                "Eddie Jefferson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735923005e132a10961632269c",
+              "name": "I Got The Blues"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23510371/LBD",
+          "station": "KPOO",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/7fHAWB87YV2spoqgB546OV"
         }
       },
       "needs_reconciliation": false
