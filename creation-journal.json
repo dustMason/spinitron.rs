@@ -90121,7 +90121,7 @@
           "start_time": "2026-12-16T13:00:00-08:00",
           "end_time": "2026-12-16T16:00:23-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1UXtcp23X8qidMub24ebwO",
         "desired_uris": [
@@ -90158,8 +90158,101 @@
           "spotify:track:74alhSnwvBl8N4PdYUuF13"
         ],
         "listing": {
+          "broadcast_end": "2026-12-16T16:00:23-08:00",
+          "broadcast_start": "2026-12-16T13:00:00-08:00",
+          "imported_at": "2026-12-17T12:34:15.779222450+00:00",
+          "last_updated": "2026-12-17 12:34 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-16",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Tower Of Power"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b69d5a34a54e6a95eaf5df1c",
+              "name": "You Got to Funkifize"
+            },
+            {
+              "artists": [
+                "The Jacka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f0cc03a0fdfbf7ff5a2adda",
+              "name": "What Happened to the World"
+            },
+            {
+              "artists": [
+                "Appleseed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733575196e1c5e1a187754075f",
+              "name": "Lipstick"
+            },
+            {
+              "artists": [
+                "The Smashing Pumpkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735274788f34fc7656d2856dfd",
+              "name": "Cherub Rock - 2011 Remaster"
+            },
+            {
+              "artists": [
+                "Awning"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378abe7079ddfff2ad63640e8",
+              "name": "Little Green Book"
+            },
+            {
+              "artists": [
+                "Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c60ca311e2c5e36bfa5e93c3",
+              "name": "Lust For Life"
+            },
+            {
+              "artists": [
+                "Mos Def"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389b56f56323925d57b38944d",
+              "name": "May-December"
+            },
+            {
+              "artists": [
+                "La Texana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1834bb7a5f465b091a080b6",
+              "name": "Un día como hoy"
+            },
+            {
+              "artists": [
+                "The Strokes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313f2466b83507515291acce4",
+              "name": "Someday"
+            },
+            {
+              "artists": [
+                "Being Dead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381c060eeedf7779f9de8a98a",
+              "name": "Man or Myth"
+            },
+            {
+              "artists": [
+                "untitled (halo)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a00988b30de44831ff54d637",
+              "name": "easy rider"
+            },
+            {
+              "artists": [
+                "Toro y Moi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733df8f8eea7e7fd9494d35bae",
+              "name": "Keynote"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68600/",
+          "station": "KEXP",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/1UXtcp23X8qidMub24ebwO"
         }
       },
       "needs_reconciliation": false
