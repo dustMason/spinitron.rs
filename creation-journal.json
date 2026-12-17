@@ -141982,7 +141982,7 @@
           "start_time": "2026-12-16T06:00:00-0800",
           "end_time": "2026-12-16T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "50dpTj7aF7sQPGBrlTH6Zw",
         "desired_uris": [
@@ -142074,8 +142074,104 @@
           "42": "QZK6P1908729"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T09:00:00-0800",
+          "broadcast_start": "2026-12-16T06:00:00-0800",
+          "imported_at": "2026-12-17T12:37:04.067420125+00:00",
+          "last_updated": "2026-12-17 12:37 UTC",
           "name": "KPOO - Way back Wednesday/w D.J Marcus & West Coast Gospel Wednesday 8:00 AM PST to 9:0 - 2026-12-16",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Janet Jackson",
+                "Blackstreet",
+                "Teddy Riley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273724724a69063c116c820fb23",
+              "name": "I Get Lonely - TNT Remix Edit"
+            },
+            {
+              "artists": [
+                "Alexander O'Neal",
+                "Cherrelle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ded280fa2766524aafa0a976",
+              "name": "Never Knew Love Like This"
+            },
+            {
+              "artists": [
+                "Isley, Jasper, Isley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a66e671df3129fa32b0555e",
+              "name": "Caravan of Love"
+            },
+            {
+              "artists": [
+                "Bloodstone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273809e8b9431e1cb62c66e270a",
+              "name": "Natural High"
+            },
+            {
+              "artists": [
+                "Tom Tom Club"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340f5a8e88ef8bf4782eaa595",
+              "name": "Genius of Love"
+            },
+            {
+              "artists": [
+                "Luther Vandross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273804fb26580a7e92215807747",
+              "name": "Every Year, Every Christmas"
+            },
+            {
+              "artists": [
+                "Freddie Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738bc829d813c0254f3c80b7a4",
+              "name": "I Could Use A Little Love (Right Now)"
+            },
+            {
+              "artists": [
+                "Gladys Knight & The Pips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367bfdfafb7f11b68fc10ee30",
+              "name": "Ain't No Greater Love"
+            },
+            {
+              "artists": [
+                "McFadden & Whitehead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5ce262f4a980777686922e6",
+              "name": "I Got The Love"
+            },
+            {
+              "artists": [
+                "Eric Benét"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d011f1c518c74d28f4159916",
+              "name": "Love Don't Love Me"
+            },
+            {
+              "artists": [
+                "Eartha Kitt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7be5f0009bb741acb76531e",
+              "name": "Santa Baby"
+            },
+            {
+              "artists": [
+                "Cameo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a11b177654754fe7383d775a",
+              "name": "Sparkle"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23507006/Way-back-Wednesday-w-D-J-Marcus-West-Coast-Gospel-Wednesday-8-00-AM-PST-to-9-00-AM-PST",
+          "station": "KPOO",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/50dpTj7aF7sQPGBrlTH6Zw"
         }
       },
       "needs_reconciliation": false
