@@ -70536,7 +70536,7 @@
           "start_time": "2026-12-16T18:00:00-0800",
           "end_time": "2026-12-16T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0rYi8XgsamEWQo9APc6w0b",
         "desired_uris": [
@@ -70599,8 +70599,105 @@
           "28": "JPKI07045982"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T20:00:00-0800",
+          "broadcast_start": "2026-12-16T18:00:00-0800",
+          "imported_at": "2026-12-17T12:48:14.262961916+00:00",
+          "last_updated": "2026-12-17 12:48 UTC",
           "name": "KALX - It's Complicated - 2026-12-16",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ghantasala"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301f4d79237f9d9a9d4cabfc2",
+              "name": "Hello Madam"
+            },
+            {
+              "artists": [
+                "Coil Sprite"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b58be3cb2caedbff622c6a9",
+              "name": "our body is a power station"
+            },
+            {
+              "artists": [
+                "Tourist"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736af7981771477e4e1ef74419",
+              "name": "Elixir - Mixed"
+            },
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396465a44ab5a0fc6e5c32a38",
+              "name": "Greedy"
+            },
+            {
+              "artists": [
+                "Franz Schubert",
+                "Gil Shaham",
+                "Göran Söllscher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732242a5981524dc21c2724d8e",
+              "name": "Schwanengesang, D.957 (Cycle): Serenade (Ständchen D 957/4)"
+            },
+            {
+              "artists": [
+                "Alfa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350164b2401c2426928b5d817",
+              "name": "Vai!"
+            },
+            {
+              "artists": [
+                "Shawn Lee's Ping Pong Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732bcf97e55f1e1d50d04b67c1",
+              "name": "Parisian Glam Slam"
+            },
+            {
+              "artists": [
+                "Joan As Police Woman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349fa0cda452cef6a926a01b1",
+              "name": "Anyone"
+            },
+            {
+              "artists": [
+                "Pickwick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732acc510388524bccb381c7fc",
+              "name": "Halls of Columbia"
+            },
+            {
+              "artists": [
+                "Moderator"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27355a39a08c1f85de0cbd5ba46",
+              "name": "The Scene of the Crime"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Suzanne Ciani",
+                "Barry Can't Swim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d100df0be7285a2f1176c7a",
+              "name": "Our Love Is Alive (feat. Suzanne Ciani & Barry Can't Swim)"
+            },
+            {
+              "artists": [
+                "The Real Tuesday Weld"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273559fd4002dd26d075ef20e38",
+              "name": "The Ugly And The Beautiful"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23509816/It-s-Complicated",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/0rYi8XgsamEWQo9APc6w0b"
         }
       },
       "needs_reconciliation": false
