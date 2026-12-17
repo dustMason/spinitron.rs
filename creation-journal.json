@@ -89676,7 +89676,7 @@
           "start_time": "2026-12-16T05:00:00-08:00",
           "end_time": "2026-12-16T07:00:37-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0Qht7T6rwnh7adFyLI8qfT",
         "desired_uris": [
@@ -89705,8 +89705,101 @@
           "spotify:track:2iWTHXaFtRSMhd5OLpYD7f"
         ],
         "listing": {
+          "broadcast_end": "2026-12-16T07:00:37-08:00",
+          "broadcast_start": "2026-12-16T05:00:00-08:00",
+          "imported_at": "2026-12-17T12:32:09.939718382+00:00",
+          "last_updated": "2026-12-17 12:32 UTC",
           "name": "KEXP - Early - 2026-12-16",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Balanescu Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273582842e4ecf116e8bbc7d54e",
+              "name": "Computer Love"
+            },
+            {
+              "artists": [
+                "Brittany Davis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358d6261b53f6ba4d0080fc26",
+              "name": "Amid the Blackout of the NIght"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "King Of The Lower East Side"
+            },
+            {
+              "artists": [
+                "Suki Waterhouse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9b6153a531deea48b17b26b",
+              "name": "My Fun"
+            },
+            {
+              "artists": [
+                "Sharon Van Etten"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b8195d70fbac33ed740c686",
+              "name": "Southern Life (What It Must Be Like)"
+            },
+            {
+              "artists": [
+                "PJ Harvey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b904ef87c083fb1e8296feb",
+              "name": "The Wheel"
+            },
+            {
+              "artists": [
+                "W. H. Lung"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d10391fd2f287f3e69887d8",
+              "name": "Where Will You Go?"
+            },
+            {
+              "artists": [
+                "THEATRE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e9e5bea95df119f1a0cba84a",
+              "name": "Clouds"
+            },
+            {
+              "artists": [
+                "The War On Drugs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca74e034a90fe5eb152d4e59",
+              "name": "Who's That"
+            },
+            {
+              "artists": [
+                "Fontaines D.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbecc7ddcbffd09181ce01ba",
+              "name": "Intimate"
+            },
+            {
+              "artists": [
+                "Crate"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317d8233ef7f280a450bd5768",
+              "name": "Over Before The Start"
+            },
+            {
+              "artists": [
+                "Built To Spill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314f0cf9ef52c7b08519ecd47",
+              "name": "You Are"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68597/",
+          "station": "KEXP",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/0Qht7T6rwnh7adFyLI8qfT"
         }
       },
       "needs_reconciliation": false
