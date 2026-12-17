@@ -142721,7 +142721,7 @@
           "start_time": "2026-12-16T17:30:00-0800",
           "end_time": "2026-12-16T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2ajZvTxZ9yEs3ANq27CtpL",
         "desired_uris": [
@@ -142737,8 +142737,45 @@
           "4": "USAT20003800"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T18:00:00-0800",
+          "broadcast_start": "2026-12-16T17:30:00-0800",
+          "imported_at": "2026-12-17T12:39:50.890801912+00:00",
+          "last_updated": "2026-12-17 12:39 UTC",
           "name": "KPOO - KPOO Community News - 2026-12-16",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "James Brown & The Famous Flames"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fdb43cc8ed9246648666655e",
+              "name": "Merry Christmas Baby"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d3df358418d3cf65e6c8322",
+              "name": "Let's Unite The Whole World At Christmas"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273347a247616dd95b0ce93ebd6",
+              "name": "Soulful Christmas"
+            },
+            {
+              "artists": [
+                "Carla Thomas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273368477f04ad70892efc35407",
+              "name": "Gee Whiz, It's Christmas"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23509735/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 4,
+          "url": "https://open.spotify.com/playlist/2ajZvTxZ9yEs3ANq27CtpL"
         }
       },
       "needs_reconciliation": false
