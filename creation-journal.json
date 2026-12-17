@@ -69624,7 +69624,7 @@
           "start_time": "2026-12-16T09:00:00-0800",
           "end_time": "2026-12-16T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2Nrj16kL5GqO8i0jMMD9Sg",
         "desired_uris": [
@@ -69698,8 +69698,114 @@
           "33": "GBNQA2600002"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T12:00:00-0800",
+          "broadcast_start": "2026-12-16T09:00:00-0800",
+          "imported_at": "2026-12-17T12:44:03.265718802+00:00",
+          "last_updated": "2026-12-17 12:44 UTC",
           "name": "KALX - FREEFORM - 2026-12-16 9:00am -0800 [KALX:23507736]",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The City of Prague Philharmonic Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c279d27bcc25cc12f5b17bb",
+              "name": "Allons Gai Gai - From \"The Lion in Winter\""
+            },
+            {
+              "artists": [
+                "Johann Sebastian Bach",
+                "Tamara Matthews",
+                "Marietta Simpson",
+                "Benjamin Butterfield",
+                "Christòpheren Nomura",
+                "The Bach Choir Of Bethlehem",
+                "The Bach Festival Orchestra",
+                "Greg Funfgeld"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731759e0e262f9cd9911125c85",
+              "name": "Weihnachts-Oratorium, BWV 248, Pt. 1: Pt. II: Sinfonia"
+            },
+            {
+              "artists": [
+                "Traditional",
+                "Solid Brass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f4ace62b9ec31d1510135bb",
+              "name": "Ding Dong Merrily on High - O Come, O Come Emmanuel - Angels We Have Heard on High (Arr. E. DiSavino)"
+            },
+            {
+              "artists": [
+                "June Tabor",
+                "Andy Cutting",
+                "Mark Emerson",
+                "Tim Harries"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b27277de10abab4f15aa839",
+              "name": "Send Us a Quiet Night"
+            },
+            {
+              "artists": [
+                "Low"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0be988f5626c732e89107ce",
+              "name": "If You Were Born Today"
+            },
+            {
+              "artists": [
+                "Åsne Valland Nordli"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc92af0c8f6c59a91c595566",
+              "name": "Kling No Klokka"
+            },
+            {
+              "artists": [
+                "Anúna",
+                "Michael McGlynn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f429877faef26182712a2ef2",
+              "name": "Codhlaím Go Suan"
+            },
+            {
+              "artists": [
+                "Folk Scat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5b5710c4a1820c38a1a5bd0",
+              "name": "Koledarska Pesen"
+            },
+            {
+              "artists": [
+                "Aine Minogue",
+                "DruidStone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342016186cd1d4e4ad3248ab8",
+              "name": "Jesu Joy of Mans Desiring / Jigs"
+            },
+            {
+              "artists": [
+                "The Unthanks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337dc96ccac0b0ffbdbfd34c2",
+              "name": "Carol of the Beasts"
+            },
+            {
+              "artists": [
+                "Emmylou Harris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6d023514c9e27cc0921439a",
+              "name": "There's a Light"
+            },
+            {
+              "artists": [
+                "Bill Evans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e953db10f85872dfe957ac5",
+              "name": "Santa Claus Is Coming To Town - Live"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23507736/FREEFORM",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/2Nrj16kL5GqO8i0jMMD9Sg"
         }
       },
       "needs_reconciliation": false
