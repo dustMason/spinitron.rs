@@ -89504,7 +89504,7 @@
           "start_time": "2026-12-16T01:00:08-08:00",
           "end_time": "2026-12-16T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2n7y9kgEy56gqiHWKC6oAj",
         "desired_uris": [
@@ -89567,8 +89567,101 @@
           "spotify:track:1YTnf4JvIDgebz0VO0Whxt"
         ],
         "listing": {
+          "broadcast_end": "2026-12-16T05:00:00-08:00",
+          "broadcast_start": "2026-12-16T01:00:08-08:00",
+          "imported_at": "2026-12-17T12:31:29.153565424+00:00",
+          "last_updated": "2026-12-17 12:31 UTC",
           "name": "KEXP - Variety Mix - 2026-12-16",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273493af4d76e3fdbf61f58c307",
+              "name": "Don't Be Afraid of the Dark"
+            },
+            {
+              "artists": [
+                "The Atlantics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733898149651413c7dd4e572a1",
+              "name": "Come On"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e37f9eaea21384f296c048c3",
+              "name": "Think"
+            },
+            {
+              "artists": [
+                "The Pleasure Seekers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cdd5fa50b1cf89c82e00f220",
+              "name": "What A Way To Die"
+            },
+            {
+              "artists": [
+                "The Litter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b963b5982e69e22238c9f934",
+              "name": "Action Woman"
+            },
+            {
+              "artists": [
+                "The Underdogs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739bfd64ef46b8b8eead47714a",
+              "name": "Get Down On Your Knees"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27360d60f7060028564336037b5",
+              "name": "I'm Going Home"
+            },
+            {
+              "artists": [
+                "The Music Machine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357e8768547af40ad9ba722a0",
+              "name": "Trouble"
+            },
+            {
+              "artists": [
+                "The Elastik Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305036e43c1cfd437e47fb1f1",
+              "name": "Spazz"
+            },
+            {
+              "artists": [
+                "The Brogues"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27345b59f518a06263c472227d0",
+              "name": "Don't Shoot Me Down"
+            },
+            {
+              "artists": [
+                "Jolly Green Giants"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346f21b29669ad864a60921d6",
+              "name": "Caught You Red Handed"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273493af4d76e3fdbf61f58c307",
+              "name": "He's Waitin'"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68596/",
+          "station": "KEXP",
+          "track_count": 57,
+          "url": "https://open.spotify.com/playlist/2n7y9kgEy56gqiHWKC6oAj"
         }
       },
       "needs_reconciliation": false
