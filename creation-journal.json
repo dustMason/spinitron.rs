@@ -69998,7 +69998,7 @@
           "start_time": "2026-12-16T15:00:00-0800",
           "end_time": "2026-12-16T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2HzWGXdr3tqBzz4mtFW738",
         "desired_uris": [
@@ -70043,8 +70043,101 @@
           "19": "QTA2Y2645989"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T17:00:00-0800",
+          "broadcast_start": "2026-12-16T15:00:00-0800",
+          "imported_at": "2026-12-17T12:45:26.480042428+00:00",
+          "last_updated": "2026-12-17 12:45 UTC",
           "name": "KALX - FREEFORM - 2026-12-16 3:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Odyssey Cult"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e8302a2a5aaf343d0deb5a7",
+              "name": "The Yeti's Eyes"
+            },
+            {
+              "artists": [
+                "Necklace"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bc18442670fff161874318a",
+              "name": "Manual Breather"
+            },
+            {
+              "artists": [
+                "The Fall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273372b97b8e360491b706cc1ae",
+              "name": "Taking Off"
+            },
+            {
+              "artists": [
+                "Wire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e982f05a720439c7881defb",
+              "name": "Cactused"
+            },
+            {
+              "artists": [
+                "PJ Harvey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735dba0fb8726ecf8de51f7356",
+              "name": "Dress"
+            },
+            {
+              "artists": [
+                "Chandelier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273914da9a024622deaa1fba988",
+              "name": "Naught"
+            },
+            {
+              "artists": [
+                "Talking Heads"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273689b2ab688caacbca226fcb8",
+              "name": "What a Day That Was - Live; Edit"
+            },
+            {
+              "artists": [
+                "Hawkwind"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b449ccf6f80f69467cc30a62",
+              "name": "Damnation Alley"
+            },
+            {
+              "artists": [
+                "Killing Joke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe6750b8075e231e7f50b6ac",
+              "name": "The Fall Of Because - 2005 Digital Remaster"
+            },
+            {
+              "artists": [
+                "Muzak"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ada4ba5ca0ba1300110b35fd",
+              "name": "Ilha Urbana"
+            },
+            {
+              "artists": [
+                "Station Model Violence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d4f08054cf84ca78ac544b5b",
+              "name": "Drip Away"
+            },
+            {
+              "artists": [
+                "Cardiacs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b2083bb7507867fb7545c96",
+              "name": "There's Good Cud"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23509017/FREEFORM",
+          "station": "KALX",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/2HzWGXdr3tqBzz4mtFW738"
         }
       },
       "needs_reconciliation": false
