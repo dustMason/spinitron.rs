@@ -142389,7 +142389,7 @@
           "start_time": "2026-12-16T12:00:00-0800",
           "end_time": "2026-12-16T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1UAQULTuqy7zbfX3FQi45c",
         "desired_uris": [
@@ -142461,8 +142461,101 @@
           "32": "USUR10001128"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T15:00:00-0800",
+          "broadcast_start": "2026-12-16T12:00:00-0800",
+          "imported_at": "2026-12-17T12:38:27.932818090+00:00",
+          "last_updated": "2026-12-17 12:38 UTC",
           "name": "KPOO - THE MUSIC FILL SHOW - 2026-12-16",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Barrett Strong"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edc61e4ddc2839f1c551887f",
+              "name": "Oh I Apologize - Single Version / Mono"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392b9d34863d55cc7a332d105",
+              "name": "I Believe to My Soul"
+            },
+            {
+              "artists": [
+                "Ben E. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c24d01af1d8ef8b9ba0e3f4a",
+              "name": "I Count the Tears"
+            },
+            {
+              "artists": [
+                "Billy Stewart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d02a54aa59797e7f42ddd58",
+              "name": "I Do Love You"
+            },
+            {
+              "artists": [
+                "Josephine Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4ee7708022020157192b2c9",
+              "name": "I Want a Man - Previously Unreleased"
+            },
+            {
+              "artists": [
+                "Joseph Moore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4ee7708022020157192b2c9",
+              "name": "I Still Can't Get You"
+            },
+            {
+              "artists": [
+                "Baby Miracles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4ee7708022020157192b2c9",
+              "name": "I Feel Good All Over - Previously Unreleased"
+            },
+            {
+              "artists": [
+                "Thomas East & The Fabulous Playboys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738747aa9db170ded3ad82506e",
+              "name": "I Get A Groove"
+            },
+            {
+              "artists": [
+                "Sam & Dave"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a709999604555ddd4171ca44",
+              "name": "I Got a Thing Going On"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cef82dc1b7fc24ffec550e9e",
+              "name": "I Got The Feelin' - Single Version"
+            },
+            {
+              "artists": [
+                "Brook Benton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb88df00faf2bded7992dbdd",
+              "name": "I Got What I Wanted"
+            },
+            {
+              "artists": [
+                "The Miracles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c0d30360d3d4df889b5b2ae",
+              "name": "I Gotta Dance To Keep From Crying"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23508520/THE-MUSIC-FILL-SHOW",
+          "station": "KPOO",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/1UAQULTuqy7zbfX3FQi45c"
         }
       },
       "needs_reconciliation": false
