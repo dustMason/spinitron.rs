@@ -69820,7 +69820,7 @@
           "start_time": "2026-12-16T12:00:00-0800",
           "end_time": "2026-12-16T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3Pctg91aZp1mxJP2c1Wzif",
         "desired_uris": [
@@ -69887,8 +69887,103 @@
           "31": "QZS362100745"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T15:00:00-0800",
+          "broadcast_start": "2026-12-16T12:00:00-0800",
+          "imported_at": "2026-12-17T12:44:45.402690912+00:00",
+          "last_updated": "2026-12-17 12:44 UTC",
           "name": "KALX - FREEFORM - 2026-12-16 12:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Tony Allen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8f903ac08c196291c57921d",
+              "name": "The Same Blood"
+            },
+            {
+              "artists": [
+                "Lee \"Scratch\" Perry",
+                "The Upsetters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b942c002a9b66a7f6dfc8e37",
+              "name": "Soul Fire"
+            },
+            {
+              "artists": [
+                "Kazdoura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385e6ea92faaa988d303e3185",
+              "name": "Hmool El Safar"
+            },
+            {
+              "artists": [
+                "Gift Horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363c8a1d16d50cd78d7993974",
+              "name": "Rebar Redux"
+            },
+            {
+              "artists": [
+                "Weyes Blood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5ea025a6a0a85265b1e8ed8",
+              "name": "Some Winters"
+            },
+            {
+              "artists": [
+                "Ardeshir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273157d9485b441f64230658009",
+              "name": "East of the Village"
+            },
+            {
+              "artists": [
+                "Helen Sung Big Band",
+                "Helen Sung"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a9a78f4b822d9bd4e2801b0",
+              "name": "Wayne’s World (for Wayne Shorter)"
+            },
+            {
+              "artists": [
+                "Bodywash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eca8ac62789cac3ad8fe0184",
+              "name": "Eye to Eye"
+            },
+            {
+              "artists": [
+                "Joni Mitchell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340a59e27df19f31576774900",
+              "name": "Coyote"
+            },
+            {
+              "artists": [
+                "Otis Redding"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27380b3ea64b9f7dc7a6b457638",
+              "name": "Day Tripper - Alternate Take"
+            },
+            {
+              "artists": [
+                "The Youngbloods"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f951a0fe43fad44d3f3fc0d8",
+              "name": "On Sir Francis Drake"
+            },
+            {
+              "artists": [
+                "Karate Boogaloo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0e0e9e7d8eabdc14eccd6f7",
+              "name": "Head First"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23508374/FREEFORM",
+          "station": "KALX",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/3Pctg91aZp1mxJP2c1Wzif"
         }
       },
       "needs_reconciliation": false
