@@ -70385,7 +70385,7 @@
           "start_time": "2026-12-16T17:00:00-0800",
           "end_time": "2026-12-16T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4BaTsL0eolXNP5KQSv70fy",
         "desired_uris": [
@@ -70427,8 +70427,101 @@
           "17": "BRSGL0400125"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T18:00:00-0800",
+          "broadcast_start": "2026-12-16T17:00:00-0800",
+          "imported_at": "2026-12-17T12:47:32.199988852+00:00",
+          "last_updated": "2026-12-17 12:47 UTC",
           "name": "KALX - Radio Dunya - 2026-12-16 5:00pm -0800 [KALX:23509676]",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sol Hoopii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273187c91664d4f2dd54fddee71",
+              "name": "Hula Girl"
+            },
+            {
+              "artists": [
+                "Paco de Lucía"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f2c3758667210457d73dc9ac",
+              "name": "Panaderos Flamencos"
+            },
+            {
+              "artists": [
+                "Yamandu Costa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b96d54eea0a9cb6e716c706",
+              "name": "Choro Loco"
+            },
+            {
+              "artists": [
+                "Kong Nay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737805813302aac0a829db41db",
+              "name": "Maknahseka"
+            },
+            {
+              "artists": [
+                "Erkan Oğur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e707656f866710d8a09a50b0",
+              "name": "Hey Onbeşli Onbeşli"
+            },
+            {
+              "artists": [
+                "Khun Narin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6ac577b3f5d3d82703dee07",
+              "name": "Lai Sing"
+            },
+            {
+              "artists": [
+                "Omar Khorshid"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e394c2f979359024d14dfd83",
+              "name": "Solenzara"
+            },
+            {
+              "artists": [
+                "Elman Namazoglu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c4f0b774b3e9a98f7191139",
+              "name": "Naz Nazı Rəqsi"
+            },
+            {
+              "artists": [
+                "Damily"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a6250b2dbc0afa548e16afb",
+              "name": "Havandra"
+            },
+            {
+              "artists": [
+                "King Sunny Ade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273baa771088ac17905ac196689",
+              "name": "Owo Mi Mare Funfun"
+            },
+            {
+              "artists": [
+                "Bombino"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfff3cab45c3dcf2f947b91c",
+              "name": "Imuhar"
+            },
+            {
+              "artists": [
+                "Khun Narin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6ac577b3f5d3d82703dee07",
+              "name": "Lai Sing"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23509676/Radio-Dunya",
+          "station": "KALX",
+          "track_count": 17,
+          "url": "https://open.spotify.com/playlist/4BaTsL0eolXNP5KQSv70fy"
         }
       },
       "needs_reconciliation": false
