@@ -90418,7 +90418,7 @@
           "start_time": "2026-12-16T19:00:55-08:00",
           "end_time": "2026-12-16T21:59:39-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "47hSZLsFQeSWRFfrvpCmnU",
         "desired_uris": [
@@ -90454,8 +90454,101 @@
           "spotify:track:6ooONDFSbYvPCWSmd1BUUz"
         ],
         "listing": {
+          "broadcast_end": "2026-12-16T21:59:39-08:00",
+          "broadcast_start": "2026-12-16T19:00:55-08:00",
+          "imported_at": "2026-12-17T12:35:39.033318925+00:00",
+          "last_updated": "2026-12-17 12:35 UTC",
           "name": "KEXP - Astral Plane - 2026-12-16",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "John Francis Flynn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342ea4a2d15d9f9abf71236ba",
+              "name": "Mole in the Ground"
+            },
+            {
+              "artists": [
+                "Holly Henderson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317873b667db6d12426745709",
+              "name": "Parade"
+            },
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90986196d15b366f05a844",
+              "name": "Timewaster"
+            },
+            {
+              "artists": [
+                "Moondog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301c5475190479e0e44e69832",
+              "name": "High On A Rocky Ledge"
+            },
+            {
+              "artists": [
+                "The Golden Dawn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734abcdfa8058da68f19f4bf42",
+              "name": "My Time"
+            },
+            {
+              "artists": [
+                "10cc"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f98db5e199f4a79dafe276aa",
+              "name": "Speed Kills"
+            },
+            {
+              "artists": [
+                "Godley & Creme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b6d4b48f6695990140c0cef",
+              "name": "I Pity Inanimate Objects"
+            },
+            {
+              "artists": [
+                "Graham Gouldman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273389ffc15149196cdc763f4f4",
+              "name": "Upstairs Downstairs"
+            },
+            {
+              "artists": [
+                "Roy Budd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c3e8ab03dfd312c66a8dd64",
+              "name": "Get Carter Theme - Alternative Mix 1"
+            },
+            {
+              "artists": [
+                "Shocking Blue"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314644d2d7cf2d09bf288ffee",
+              "name": "Acka Raga"
+            },
+            {
+              "artists": [
+                "Nirvana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333efc0ead416ca1b2b286a99",
+              "name": "Rainbow Chaser"
+            },
+            {
+              "artists": [
+                "Yea-Ming and The Rumours"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731aa734956a16d0a7230b5e51",
+              "name": "Sweet Opiate"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68602/",
+          "station": "KEXP",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/47hSZLsFQeSWRFfrvpCmnU"
         }
       },
       "needs_reconciliation": false
