@@ -142570,7 +142570,7 @@
           "start_time": "2026-12-16T15:00:00-0800",
           "end_time": "2026-12-16T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6xQn5OeN3GyYoGNe2inr9z",
         "desired_uris": [
@@ -142608,8 +142608,105 @@
           "15": "GBHWT0500072"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T17:30:00-0800",
+          "broadcast_start": "2026-12-16T15:00:00-0800",
+          "imported_at": "2026-12-17T12:39:09.733646597+00:00",
+          "last_updated": "2026-12-17 12:39 UTC",
           "name": "KPOO - Wake The Town - 2026-12-16",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Jiving Juniors",
+                "Claude Sang",
+                "Duke Reid & His Group"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f02dcd6aff44094754a44054",
+              "name": "I Wanna Love - feat. Claude Sang - with Duke Reid & His Group"
+            },
+            {
+              "artists": [
+                "Mossman & Zeddse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273823e9cb3b44ec0b303342cdd",
+              "name": "Money Pockets"
+            },
+            {
+              "artists": [
+                "The Diamonds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4390c65a94260513b82d95d",
+              "name": "Expo '67 -Silhouette"
+            },
+            {
+              "artists": [
+                "Roy Panton",
+                "Friends"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735aa0e7a2216e0514d3da55d5",
+              "name": "Beware Rudie"
+            },
+            {
+              "artists": [
+                "Tartans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f604146ea371fa6f4a8e6ee3",
+              "name": "What You Gonna Do Now"
+            },
+            {
+              "artists": [
+                "Lennie Hibbert"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341583413ce8f86bc9a3a101d",
+              "name": "Village Soul"
+            },
+            {
+              "artists": [
+                "Phyllis Dillon",
+                "Hopeton Lewis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309ca4d6af7336078723609ae",
+              "name": "Get On the Right Track - with Hopeton Lewis"
+            },
+            {
+              "artists": [
+                "The Caribbeats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732fd0f4c26cf4473f14c0d167",
+              "name": "Addams Family Ska"
+            },
+            {
+              "artists": [
+                "Bob Marley & The Wailers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a46323e38f615cbf8dce1637",
+              "name": "Bend Down Low"
+            },
+            {
+              "artists": [
+                "Delroy Wilson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373f48de52d1162dd8a00a260",
+              "name": "Dancing Mood"
+            },
+            {
+              "artists": [
+                "The Shades"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335057fbf18c9a3867e5a88ee",
+              "name": "I Know a Girl"
+            },
+            {
+              "artists": [
+                "Rick Silva"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca4b3743801a26d8b738812b",
+              "name": "Deep In My Soul"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23509098/Wake-The-Town",
+          "station": "KPOO",
+          "track_count": 15,
+          "url": "https://open.spotify.com/playlist/6xQn5OeN3GyYoGNe2inr9z"
         }
       },
       "needs_reconciliation": false
