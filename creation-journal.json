@@ -67323,7 +67323,7 @@
           "start_time": "2026-12-16T22:00:00-0800",
           "end_time": "2026-12-17T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7kstSJIKaOfs9BDMdc27f9",
         "desired_uris": [
@@ -67387,8 +67387,101 @@
           "28": "QT6EV2560419"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T00:00:00-0800",
+          "broadcast_start": "2026-12-16T22:00:00-0800",
+          "imported_at": "2026-12-17T12:46:08.491565233+00:00",
+          "last_updated": "2026-12-17 12:46 UTC",
           "name": "KALX - FREEFORM - 2026-12-16 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mike Clement"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273133ef9d1d11a79bcf470083a",
+              "name": "Polka Dots and Ray Bans"
+            },
+            {
+              "artists": [
+                "Doug Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304cfafe6ce7970e9c99d6fac",
+              "name": "Reflections"
+            },
+            {
+              "artists": [
+                "Sade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d6c05fb48d5834d425128bf",
+              "name": "Nothing Can Come Between Us"
+            },
+            {
+              "artists": [
+                "Squirrel Nut Zippers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734cc77ca435ae3a4d2d5a29fd",
+              "name": "Twilight - Remastered 2016"
+            },
+            {
+              "artists": [
+                "Martin Denny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367a2e9886c96d33d25e2247f",
+              "name": "Violetta"
+            },
+            {
+              "artists": [
+                "Béla Fleck and the Flecktones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273581ebb9a997a414f4eeb30b9",
+              "name": "Blu-Bop"
+            },
+            {
+              "artists": [
+                "John Lurie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c3f85fb13a3b123cbbcba02",
+              "name": "End Titles"
+            },
+            {
+              "artists": [
+                "Mötley Crüe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9dcca18dd8a9e562490baa8",
+              "name": "Home Sweet Home"
+            },
+            {
+              "artists": [
+                "My Chemical Romance"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0c0ef1157d2b44f4761c086",
+              "name": "Cemetery Drive - 2025 Mix"
+            },
+            {
+              "artists": [
+                "The Rolling Stones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306b22c84b37f280cbacdeffb",
+              "name": "Start Me Up - Remastered 2021"
+            },
+            {
+              "artists": [
+                "Queen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730fc1849d81665bec87d84943",
+              "name": "Crazy Little Thing Called Love"
+            },
+            {
+              "artists": [
+                "The Beatles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ce8b4e42588bf18182a1ad2",
+              "name": "Sexy Sadie - Remastered 2009"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23499164/FREEFORM",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/7kstSJIKaOfs9BDMdc27f9"
         }
       },
       "needs_reconciliation": false
