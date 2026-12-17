@@ -90267,7 +90267,7 @@
           "start_time": "2026-12-16T16:00:23-08:00",
           "end_time": "2026-12-16T19:00:55-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1twXSN970YHzcWnbZ3avPf",
         "desired_uris": [
@@ -90307,8 +90307,103 @@
           "spotify:track:1knUACOt5yfNAYn7gnYQVt"
         ],
         "listing": {
+          "broadcast_end": "2026-12-16T19:00:55-08:00",
+          "broadcast_start": "2026-12-16T16:00:23-08:00",
+          "imported_at": "2026-12-17T12:34:57.532322365+00:00",
+          "last_updated": "2026-12-17 12:34 UTC",
           "name": "KEXP - Drive Time - 2026-12-16",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Cure"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c5403179fecdb3842785e29",
+              "name": "Cold"
+            },
+            {
+              "artists": [
+                "Pond"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273171bd0187368a4789437067e",
+              "name": "All I Want For Xmas (Is A Tascam 388)"
+            },
+            {
+              "artists": [
+                "Fleet Foxes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733818b4c636e2a7fdea3bf965",
+              "name": "White Winter Hymnal"
+            },
+            {
+              "artists": [
+                "Real Estate"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce232f93379cb33a6643db82",
+              "name": "Snow Days"
+            },
+            {
+              "artists": [
+                "Broadcast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368824c32a03189f40a97f499",
+              "name": "Winter Now"
+            },
+            {
+              "artists": [
+                "Melody's Echo Chamber"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273754762244676594ad2de9604",
+              "name": "In The Stars"
+            },
+            {
+              "artists": [
+                "Brian Eno",
+                "John Cale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365841ebf0a2ec0d568db4d0f",
+              "name": "Spinning Away"
+            },
+            {
+              "artists": [
+                "J Boogie's Dubtronic Science"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357d4b2d5f013838ca99bff37",
+              "name": "Dance of The Snowflake"
+            },
+            {
+              "artists": [
+                "Cocteau Twins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe6211303e796f3d5b7a0e02",
+              "name": "Iceblink Luck"
+            },
+            {
+              "artists": [
+                "!!!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f324c395a1ffc02a0537a5d8",
+              "name": "And Anyway It’s Christmas"
+            },
+            {
+              "artists": [
+                "Say She She"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273303f9cdd338a4418492ab999",
+              "name": "Purple Snowflakes"
+            },
+            {
+              "artists": [
+                "Giorgio Moroder",
+                "David Bowie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737988823e7312381cde5e9d78",
+              "name": "Cat People (Putting Out Fire)"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68601/",
+          "station": "KEXP",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/1twXSN970YHzcWnbZ3avPf"
         }
       },
       "needs_reconciliation": false
