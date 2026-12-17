@@ -142790,7 +142790,7 @@
           "start_time": "2026-12-16T18:00:00-0800",
           "end_time": "2026-12-16T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "30aRGOvaWvAaaEvgovJnY6",
         "desired_uris": [
@@ -142834,8 +142834,107 @@
           "18": "DEAM88800022"
         },
         "listing": {
+          "broadcast_end": "2026-12-16T20:00:00-0800",
+          "broadcast_start": "2026-12-16T18:00:00-0800",
+          "imported_at": "2026-12-17T12:40:32.704049004+00:00",
+          "last_updated": "2026-12-17 12:40 UTC",
           "name": "KPOO - Voices of the Native Nations - 2026-12-16",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Clark Tenakhongva"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394bc2636da4b8da8bb839f1f",
+              "name": "Prophecy"
+            },
+            {
+              "artists": [
+                "R. Carlos Nakai",
+                "William Eaton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337a1635af4f2144e4ff25a88",
+              "name": "Hunter's Twilight"
+            },
+            {
+              "artists": [
+                "Jerry Alfred & The Medicine Beat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273780686e13b185d53af63d973",
+              "name": "The Watchman"
+            },
+            {
+              "artists": [
+                "Louie Gonnie",
+                "Dewey Gonnie",
+                "Logan Yazzie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f123b78dde003133f9515e6",
+              "name": "All Along Echoing Paths"
+            },
+            {
+              "artists": [
+                "R. Carlos Nakai"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c678c463d86d22c0894c650",
+              "name": "Song for the Morning Star"
+            },
+            {
+              "artists": [
+                "Joanne Shenandoah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273980e62622187705083f4222b",
+              "name": "Peace and Power"
+            },
+            {
+              "artists": [
+                "Girls of Angeli"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273298835c2873a874915d7bae0",
+              "name": "Junná"
+            },
+            {
+              "artists": [
+                "Peter Kater",
+                "Kevin Locke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a543dfe3ce14e80a29a2a64b",
+              "name": "Honoring The North (feat. Kevin Locke)"
+            },
+            {
+              "artists": [
+                "Joanne Shenandoah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ad260cc64e536a623c93b37",
+              "name": "Seeking Light"
+            },
+            {
+              "artists": [
+                "Peter Kater",
+                "Kevin Locke",
+                "Paul McCandless"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a543dfe3ce14e80a29a2a64b",
+              "name": "Trials Of Winter (feat. Paul McCandless, Kevin Locke)"
+            },
+            {
+              "artists": [
+                "Joy Harjo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a19d1b0463a6afbd8a110585",
+              "name": "Earth House"
+            },
+            {
+              "artists": [
+                "Randy Wood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a61060c0edc1322e8155ab0",
+              "name": "Look How the Stars Shine for You"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23509825/Voices-of-the-Native-Nations",
+          "station": "KPOO",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/30aRGOvaWvAaaEvgovJnY6"
         }
       },
       "needs_reconciliation": false
