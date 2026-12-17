@@ -90563,7 +90563,7 @@
           "start_time": "2026-12-16T21:59:39-08:00",
           "end_time": "2026-12-17T01:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5u67gHIKEltVlyv7YkhG6C",
         "desired_uris": [
@@ -90609,8 +90609,104 @@
           "spotify:track:3sSit5dpluhKW1rbTTzdZH"
         ],
         "listing": {
+          "broadcast_end": "2026-12-17T01:00:00-08:00",
+          "broadcast_start": "2026-12-16T21:59:39-08:00",
+          "imported_at": "2026-12-17T12:36:21.595496731+00:00",
+          "last_updated": "2026-12-17 12:36 UTC",
           "name": "KEXP - Variety Mix - 2026-12-16 9:59pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "A Vision Of Crimson"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273347a247616dd95b0ce93ebd6",
+              "name": "Christmas Is Coming"
+            },
+            {
+              "artists": [
+                "Kelela"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d50d35e0d748b6ea4e955fe8",
+              "name": "Blue Light (unplugged)"
+            },
+            {
+              "artists": [
+                "Sparklmami"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7181c8d7f4adbf3b3b959c6",
+              "name": "grounded"
+            },
+            {
+              "artists": [
+                "Thee Oh Sees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d6941d7f615781a48cb1991",
+              "name": "Transparent World"
+            },
+            {
+              "artists": [
+                "Isaia Huron",
+                "Elijah Fox"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b053f2a01df767a1c4970cd3",
+              "name": "Palate cleanser"
+            },
+            {
+              "artists": [
+                "Morphine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9f780a9c4c69d657b187f56",
+              "name": "Pretty Face"
+            },
+            {
+              "artists": [
+                "Resavoir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273763725716304cadbf068e255",
+              "name": "Cirrostratus"
+            },
+            {
+              "artists": [
+                "Anthony Calonico"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbc7c5ba1e7614b805c9e4c0",
+              "name": "Hillside"
+            },
+            {
+              "artists": [
+                "Logic1000"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d55aff1d9660931056bc9288",
+              "name": "The Way I Change"
+            },
+            {
+              "artists": [
+                "Jill Scott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e23473a0322d2428b591ba2",
+              "name": "Pressha"
+            },
+            {
+              "artists": [
+                "Erykah Badu",
+                "The Alchemist",
+                "Steve Lacy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309f94e5a4dce3beb3c27c4f1",
+              "name": "To The Moon (Plan C) - feat. Steve Lacy"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68603/",
+          "station": "KEXP",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/5u67gHIKEltVlyv7YkhG6C"
         }
       },
       "needs_reconciliation": false
