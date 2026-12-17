@@ -71036,7 +71036,7 @@
           "start_time": "2026-12-17T02:00:00-0800",
           "end_time": "2026-12-17T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6U4vgwwlXW6QP19C5crkid",
         "desired_uris": [
@@ -71056,8 +71056,59 @@
           "6": "US33R0511118"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T03:00:00-0800",
+          "broadcast_start": "2026-12-17T02:00:00-0800",
+          "imported_at": "2026-12-17T12:50:19.466560177+00:00",
+          "last_updated": "2026-12-17 12:50 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-17",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "T.O.S.H."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c75fc95acc93463dc7c7c3a",
+              "name": "Aero Space Age Inferno - Live, Winter Gardens, Morecambe, September 2022"
+            },
+            {
+              "artists": [
+                "Straight Up"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d678224bb310bd4754f7d8e",
+              "name": "Fire"
+            },
+            {
+              "artists": [
+                "Eloy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ed15d8cacd100a24ffde8ea",
+              "name": "Floating"
+            },
+            {
+              "artists": [
+                "Exploding Zones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f9c8f803df31ec43b9504e7",
+              "name": "Brighter Space"
+            },
+            {
+              "artists": [
+                "Hot Lunch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1ca399f34f0c04d058c9d83",
+              "name": "Human Reissue"
+            },
+            {
+              "artists": [
+                "Drunk Horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27307175a7a8d469ff3694a1348",
+              "name": "Strange Transgressors"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23511513/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 6,
+          "url": "https://open.spotify.com/playlist/6U4vgwwlXW6QP19C5crkid"
         }
       },
       "needs_reconciliation": false
