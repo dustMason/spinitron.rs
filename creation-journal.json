@@ -72596,7 +72596,7 @@
           "start_time": "2026-12-17T22:00:00-0800",
           "end_time": "2026-12-18T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0hJBuq8cbP2skYRLHAkHhf",
         "desired_uris": [
@@ -72660,8 +72660,101 @@
           "28": "DEG932601783"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T00:00:00-0800",
+          "broadcast_start": "2026-12-17T22:00:00-0800",
+          "imported_at": "2026-12-18T12:12:02.794082473+00:00",
+          "last_updated": "2026-12-18 12:12 UTC",
           "name": "KALX - FREEFORM - 2026-12-17 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Black Marble"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c86efc8dcb2d511254b6ff96",
+              "name": "It Always Comes to Me"
+            },
+            {
+              "artists": [
+                "Belly of the Heart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739eb7e4aed1959c72bbf3896c",
+              "name": "Piccadilly"
+            },
+            {
+              "artists": [
+                "Cast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398d2b5f9e0c3d00e6bc423da",
+              "name": "Alright"
+            },
+            {
+              "artists": [
+                "Teenage Fanclub"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e32a95fc6e00235c714788e",
+              "name": "Everything Flows"
+            },
+            {
+              "artists": [
+                "Pavement"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be9d429ee70a53f8ba2e6a2c",
+              "name": "Shady Lane/J Vs. S - Remastered"
+            },
+            {
+              "artists": [
+                "Circa Waves"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e4bb5c3bd3c0e6ac3c953a46",
+              "name": "Le Bateau"
+            },
+            {
+              "artists": [
+                "Close Lobsters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bdf159ed0c2915d22ff49dbd",
+              "name": "Sewer Pipe Dream"
+            },
+            {
+              "artists": [
+                "Echo & the Bunnymen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac3c6b9e1431a93333de893b",
+              "name": "Nothing Lasts Forever"
+            },
+            {
+              "artists": [
+                "The Waterboys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f74c4e155d96ffed4b759b59",
+              "name": "This Is the Sea - 2004 Remaster"
+            },
+            {
+              "artists": [
+                "Yo La Tengo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aeab02c26a630fc706b7ec60",
+              "name": "Cherry Chapstick"
+            },
+            {
+              "artists": [
+                "Angela Autumn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730daca34f4d1e443c6c3f8502",
+              "name": "Heavy Tobacco"
+            },
+            {
+              "artists": [
+                "Warren Zevon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273719d1d37e0e4ecf4d01c99cb",
+              "name": "Tenderness on the Block"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23515701/FREEFORM",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/0hJBuq8cbP2skYRLHAkHhf"
         }
       },
       "needs_reconciliation": false
