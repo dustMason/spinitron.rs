@@ -72769,7 +72769,7 @@
           "start_time": "2026-12-18T00:00:00-0800",
           "end_time": "2026-12-18T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6L30EipZKruXomnxPWHU6B",
         "desired_uris": [
@@ -72824,8 +72824,104 @@
           "24": "USMRG2177521"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T02:00:00-0800",
+          "broadcast_start": "2026-12-18T00:00:00-0800",
+          "imported_at": "2026-12-18T12:12:44.530695208+00:00",
+          "last_updated": "2026-12-18 12:12 UTC",
           "name": "KALX - princeps - 2026-12-18",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Swans",
+                "Karen O"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e721e0f37e8b68203a2a3480",
+              "name": "Song for a Warrior"
+            },
+            {
+              "artists": [
+                "PJ Harvey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ea4af8437d78b607f30c8f0",
+              "name": "Long Snake Moan"
+            },
+            {
+              "artists": [
+                "Chelsea Wolfe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d5e03b246faf0e6ff653d47",
+              "name": "Appalachia"
+            },
+            {
+              "artists": [
+                "Come"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ca463746c5c9f0c16c34d8d",
+              "name": "Submerge"
+            },
+            {
+              "artists": [
+                "Virgin Prunes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d4f080460f8f1798c9445fdb",
+              "name": "Caucasian Walk - 2004 Remaster"
+            },
+            {
+              "artists": [
+                "Sonic Youth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad727f82cb593812b6c97d18",
+              "name": "Death Valley '69 (W/ Lydia Lunch)"
+            },
+            {
+              "artists": [
+                "Blackouts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6b4af545e2a60d58f710e64",
+              "name": "Idiot"
+            },
+            {
+              "artists": [
+                "A Split-Second"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331e1a8e56caddf88e3c3fa67",
+              "name": "The Colosseum Crash - Inside Out Remix"
+            },
+            {
+              "artists": [
+                "Odor Eater"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340cb79fa5e4ee1d8cc4ecae7",
+              "name": "Ishmael"
+            },
+            {
+              "artists": [
+                "Helium Vola"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d39d9006cac0917113633893",
+              "name": "Omnis mundi creatura"
+            },
+            {
+              "artists": [
+                "Hammock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734511c3903f69c802e9ad446d",
+              "name": "Inbreaking"
+            },
+            {
+              "artists": [
+                "Eraldo Bernocchi",
+                "Harold Budd",
+                "Robin Guthrie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6a6d01335fb146004709a13",
+              "name": "Stay With Me"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23516091/princeps",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/6L30EipZKruXomnxPWHU6B"
         }
       },
       "needs_reconciliation": false
