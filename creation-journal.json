@@ -147491,7 +147491,7 @@
           "start_time": "2026-12-17T18:00:00-0800",
           "end_time": "2026-12-17T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3kRv7dfp9SjNfBhYmC2Nys",
         "desired_uris": [
@@ -147524,8 +147524,105 @@
           "13": "USJH31110851"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T20:00:00-0800",
+          "broadcast_start": "2026-12-17T18:00:00-0800",
+          "imported_at": "2026-12-18T12:16:58.190794585+00:00",
+          "last_updated": "2026-12-18 12:16 UTC",
           "name": "KPOO - Pajaro Latinoamericano - 2026-12-17",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Silvio Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731175f15b1bc3d5988b4aa963",
+              "name": "El Necio"
+            },
+            {
+              "artists": [
+                "Jimena Ruiz Echazú"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ffd98c706f1539abe04494d",
+              "name": "Mi Unicornio Azul"
+            },
+            {
+              "artists": [
+                "Daniel Viglietti",
+                "Grupo De Experimentación Sonora Del ICAIC"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd1ea957ab5927cd309d8449",
+              "name": "Canción del elegido - Remasterizado"
+            },
+            {
+              "artists": [
+                "Jorge Do Prado"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ad6822a39ef0bcabc0f5e32",
+              "name": "Hoy Mi Deber"
+            },
+            {
+              "artists": [
+                "Los Miserables"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379a616da0f39f68b2affcfbe",
+              "name": "Te Doy Una Canción"
+            },
+            {
+              "artists": [
+                "Septeto Son De Nipe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735205690fbdbf8d0b06ec6f55",
+              "name": "Rabo De Nube"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731bebc91ead2ca5fb52210c64",
+              "name": "Curandera"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ca2964542a0e053db7f45dc",
+              "name": "Las Moiras"
+            },
+            {
+              "artists": [
+                "La Nadia Matilde"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f0b046e23be993fbc6e3f9f0",
+              "name": "En el claro de la luna"
+            },
+            {
+              "artists": [
+                "Manuel García",
+                "Guillamino"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee5182763ea500954cc5a8be",
+              "name": "Santiago de Chile"
+            },
+            {
+              "artists": [
+                "Lali Barenys",
+                "Carles Beltran",
+                "Namina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324bef9cce6d5446b187f16fe",
+              "name": "Días y Flores"
+            },
+            {
+              "artists": [
+                "Tony Camargo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e890eb720697df4f2448e4c",
+              "name": "El Año Viejo"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23514882/Pajaro-Latinoamericano",
+          "station": "KPOO",
+          "track_count": 13,
+          "url": "https://open.spotify.com/playlist/3kRv7dfp9SjNfBhYmC2Nys"
         }
       },
       "needs_reconciliation": false
