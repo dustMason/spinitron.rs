@@ -71328,7 +71328,7 @@
           "start_time": "2026-12-17T07:00:00-0800",
           "end_time": "2026-12-17T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7iTxuCQ4GxzXTc8PoSE3Sc",
         "desired_uris": [
@@ -71390,8 +71390,103 @@
           "27": "USSM17300275"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T09:00:00-0800",
+          "broadcast_start": "2026-12-17T07:00:00-0800",
+          "imported_at": "2026-12-18T12:06:32.139516772+00:00",
+          "last_updated": "2026-12-18 12:06 UTC",
           "name": "KALX - FREEFORM - 2026-12-17",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Lost Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f3b446cc256a14bd9bdb46f",
+              "name": "Corre Corre"
+            },
+            {
+              "artists": [
+                "Courtney Barnett",
+                "Kurt Vile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e707360eea3fb0cfcc617da0",
+              "name": "Fear Is Like a Forest"
+            },
+            {
+              "artists": [
+                "Squeeze"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf13f97e47a90e55008a6fc3",
+              "name": "Slap & Tickle"
+            },
+            {
+              "artists": [
+                "Robot Slide"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373b8d104ba95371d70fc19ee",
+              "name": "Afternoons Dark"
+            },
+            {
+              "artists": [
+                "Dionne Warwick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27364ec8eeee5a2b8817f8e28c0",
+              "name": "As Long as There's an Apple Tree"
+            },
+            {
+              "artists": [
+                "Marina Herlop",
+                "Adri GOOR"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c83d8f230414d764b19ac92",
+              "name": "Vas volant"
+            },
+            {
+              "artists": [
+                "Bad Bunny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
+              "name": "PIToRRO DE COCO"
+            },
+            {
+              "artists": [
+                "Shygirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273386f243bc8f40a2669ba7aa6",
+              "name": "Real"
+            },
+            {
+              "artists": [
+                "Rising Appalachia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8a9078855240b62b5b132d7",
+              "name": "Come Undone"
+            },
+            {
+              "artists": [
+                "Noah Kahan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d879855b819250d3d00a1a38",
+              "name": "Headed North"
+            },
+            {
+              "artists": [
+                "Elia y Elizabeth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273190bf15cc51f6aad2329e2e6",
+              "name": "En Donde Estas"
+            },
+            {
+              "artists": [
+                "The Supremes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734849db11f51c065c138e20e8",
+              "name": "Children's Christmas Song"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23512340/FREEFORM",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/7iTxuCQ4GxzXTc8PoSE3Sc"
         }
       },
       "needs_reconciliation": false
