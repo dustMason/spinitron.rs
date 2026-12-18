@@ -147123,7 +147123,7 @@
           "start_time": "2026-12-17T11:00:00-0800",
           "end_time": "2026-12-17T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0HdSoyv4suVTNR3ztF3qVN",
         "desired_uris": [
@@ -147147,8 +147147,75 @@
           "8": "USSPI5200081"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T15:00:00-0800",
+          "broadcast_start": "2026-12-17T11:00:00-0800",
+          "imported_at": "2026-12-18T12:14:49.901079842+00:00",
+          "last_updated": "2026-12-18 12:14 UTC",
           "name": "KPOO - KPOO Public Affairs Programming - 2026-12-17",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Minister King X Pyeface",
+                "Louis C. Powell Jr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b085f999ed3313b237630fa",
+              "name": "The STRIKE soundtrack California Prison Focus The Menticide Project"
+            },
+            {
+              "artists": [
+                "Yussef Dayes",
+                "Venna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399bf8dadd13c9264eeec0e45",
+              "name": "Black Classical Music / Afro Cubanism (feat. Venna) - Live From Malibu"
+            },
+            {
+              "artists": [
+                "GmoneyDt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f082e93b61700e7e7498735d",
+              "name": "MAKE CRASH CHASE ME"
+            },
+            {
+              "artists": [
+                "Tom Morello: the Nightwatchman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273623368f45d47277c6e04f307",
+              "name": "Union Town"
+            },
+            {
+              "artists": [
+                "Bensound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea21cd53b7cf22433dd722c1",
+              "name": "Adventure"
+            },
+            {
+              "artists": [
+                "Tom Morello: the Nightwatchman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273623368f45d47277c6e04f307",
+              "name": "Union Town"
+            },
+            {
+              "artists": [
+                "Bensound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea21cd53b7cf22433dd722c1",
+              "name": "Adventure"
+            },
+            {
+              "artists": [
+                "Jesse Belvin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a33558e06b88b06b103e1fa",
+              "name": "Baby Don't Go"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23513235/KPOO-Public-Affairs-Programming",
+          "station": "KPOO",
+          "track_count": 8,
+          "url": "https://open.spotify.com/playlist/0HdSoyv4suVTNR3ztF3qVN"
         }
       },
       "needs_reconciliation": false
