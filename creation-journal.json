@@ -71732,7 +71732,7 @@
           "start_time": "2026-12-17T12:30:00-0800",
           "end_time": "2026-12-17T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6x8iwBxfPlEBQo2GhwxXza",
         "desired_uris": [
@@ -71795,8 +71795,108 @@
           "28": "USL4R2626678"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T15:00:00-0800",
+          "broadcast_start": "2026-12-17T12:30:00-0800",
+          "imported_at": "2026-12-18T12:08:35.026925025+00:00",
+          "last_updated": "2026-12-18 12:08 UTC",
           "name": "KALX - No Motion Picture - 2026-12-17",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "A Hell Below"
+            },
+            {
+              "artists": [
+                "Charlie Haden",
+                "Elvis Costello"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738305cbef1d0919a2a4e4d9a7",
+              "name": "You Win Again"
+            },
+            {
+              "artists": [
+                "Deodato"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ae355fd5872ba3809ea5214",
+              "name": "Carly & Carole"
+            },
+            {
+              "artists": [
+                "Elanor Moss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d76339289f137c23fd7bb2c8",
+              "name": "Clothes in a Hotel Sink"
+            },
+            {
+              "artists": [
+                "Joni Mitchell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732f36eed11db9698cb1064e78",
+              "name": "Jericho - Live at Universal Amphitheatre, Los Angeles, CA, 8/14-17, 1974"
+            },
+            {
+              "artists": [
+                "Julian Lage",
+                "John Medeski",
+                "Jorge Roeder",
+                "Kenny Wollesen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308bd7602c9ed1843110c3317",
+              "name": "Solid Air"
+            },
+            {
+              "artists": [
+                "Oregon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc1db2c2f33e2ded06bacd0d",
+              "name": "Roots in the Sky"
+            },
+            {
+              "artists": [
+                "Monty Alexander",
+                "Luke Sellick",
+                "Jason Brown",
+                "Bobby Thomas Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7fd178a2ccdb81b8a3a6389",
+              "name": "Marcus Garvey"
+            },
+            {
+              "artists": [
+                "The Durutti Column"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306863efd26b96b3d1b7e43eb",
+              "name": "Your Shadow at Morning"
+            },
+            {
+              "artists": [
+                "Maserati"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ca579394fae9d83849a14bb",
+              "name": "There Will Always Be Someone Behind You - Remastered"
+            },
+            {
+              "artists": [
+                "Michael Bierylo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273921d140c97e778ba8a0ff922",
+              "name": "Cloud Chorus"
+            },
+            {
+              "artists": [
+                "The Mermen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab50f823dd39e31f0f66ad73",
+              "name": "Do You Hear What I Hear"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23513631/No-Motion-Picture",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/6x8iwBxfPlEBQo2GhwxXza"
         }
       },
       "needs_reconciliation": false
