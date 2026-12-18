@@ -147637,7 +147637,7 @@
           "start_time": "2026-12-17T20:00:00-0800",
           "end_time": "2026-12-17T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5skRIn7uMLL11dGkDBgNqs",
         "desired_uris": [
@@ -147703,8 +147703,108 @@
           "29": "USNO19200343"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T22:00:00-0800",
+          "broadcast_start": "2026-12-17T20:00:00-0800",
+          "imported_at": "2026-12-18T12:17:39.792685578+00:00",
+          "last_updated": "2026-12-18 12:17 UTC",
           "name": "KPOO - Da Madd Houze - 2026-12-17",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Manhattan School Of Music Afro-Cuban Jazz Orchestra Conducted by Bobby Sananbria"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c213819f8b41f4e62ed59cd",
+              "name": "Autumn Leaves"
+            },
+            {
+              "artists": [
+                "BNYX®",
+                "Jack Harlow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273caa979b861928de6b11b6e3a",
+              "name": "Motion (with Jack Harlow)"
+            },
+            {
+              "artists": [
+                "Bacon The General",
+                "Stevie Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f3d9a044c82a0ff635495a8",
+              "name": "COD"
+            },
+            {
+              "artists": [
+                "J Crvze"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a02e4e0b4557ce38f4f437e9",
+              "name": "All Night"
+            },
+            {
+              "artists": [
+                "2TELA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c758a532f20e230dbff02aa",
+              "name": "Gajde"
+            },
+            {
+              "artists": [
+                "J Crvze"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a02e4e0b4557ce38f4f437e9",
+              "name": "All Night"
+            },
+            {
+              "artists": [
+                "Brannue Life",
+                "Kittylicious",
+                "Saint Anthony"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d2aec7f0c7119569f78d1ab",
+              "name": "Higher (feat. Kittylicious & Saint Anthony)"
+            },
+            {
+              "artists": [
+                "Joslyn Sky"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c3dca5c59f0a1ef3b530ebe",
+              "name": "You Got It"
+            },
+            {
+              "artists": [
+                "Bruce Aisher",
+                "Basti Lourenz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739710cd963b78f784b9fc40fe",
+              "name": "Flowers - Basti Lourenz Remix"
+            },
+            {
+              "artists": [
+                "Rauw Alejandro",
+                "Grand Theft Auto VI"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344ccd312ed8ef76018e22b8b",
+              "name": "Macacoa 2000 (from GTAVI: The Album)"
+            },
+            {
+              "artists": [
+                "Matthew Vintrell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273379696b5885ae0704bd46d5b",
+              "name": "Holla!"
+            },
+            {
+              "artists": [
+                "Tame Impala",
+                "JENNIE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7c031ce9d06b131f8563676",
+              "name": "Dracula (with JENNIE)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23515411/Da-Madd-Houze",
+          "station": "KPOO",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/5skRIn7uMLL11dGkDBgNqs"
         }
       },
       "needs_reconciliation": false
