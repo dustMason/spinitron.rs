@@ -94850,7 +94850,7 @@
           "start_time": "2026-12-17T10:05:26-08:00",
           "end_time": "2026-12-17T13:01:28-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4bKiK1QpG26mzwfhrg6vbR",
         "desired_uris": [
@@ -94890,8 +94890,101 @@
           "spotify:track:0Aj8EagrPfDoOe5OlUdrLC"
         ],
         "listing": {
+          "broadcast_end": "2026-12-17T13:01:28-08:00",
+          "broadcast_start": "2026-12-17T10:05:26-08:00",
+          "imported_at": "2026-12-18T12:20:26.256745996+00:00",
+          "last_updated": "2026-12-18 12:20 UTC",
           "name": "KEXP - The Midday Show - 2026-12-17",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The White Stripes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ca14aa8a50549ed686cd87b",
+              "name": "Jolene"
+            },
+            {
+              "artists": [
+                "Waxahatchee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da263d37f197545edc71ea80",
+              "name": "Light of a Clear Blue Morning"
+            },
+            {
+              "artists": [
+                "Dolly Parton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737fad1327fda63bea0e059072",
+              "name": "Coat of Many Colors"
+            },
+            {
+              "artists": [
+                "Cheap Trick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec987cbf286003f43c9ebdcd",
+              "name": "ELO Kiddies - Single Version"
+            },
+            {
+              "artists": [
+                "New York Dolls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273802255bd535533c0e2ba5ad2",
+              "name": "Personality Crisis"
+            },
+            {
+              "artists": [
+                "Patti Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbab74c35a2a9f51af127037",
+              "name": "Ask the Angels"
+            },
+            {
+              "artists": [
+                "D'Angelo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3dcd9c800f6a4c110339ee2",
+              "name": "Sugah Daddy"
+            },
+            {
+              "artists": [
+                "Beck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7fc5b50ff71f92809db9d79",
+              "name": "Paper Tiger"
+            },
+            {
+              "artists": [
+                "Charlotte Gainsbourg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739452b7dd6298a632b7aaa35e",
+              "name": "IRM"
+            },
+            {
+              "artists": [
+                "Bill Withers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372641ed682401fc46c18ac12",
+              "name": "Lonely Town, Lonely Street"
+            },
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273522088789d49e216d9818292",
+              "name": "All Along the Watchtower"
+            },
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273522088789d49e216d9818292",
+              "name": "Crosstown Traffic"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68609/",
+          "station": "KEXP",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/4bKiK1QpG26mzwfhrg6vbR"
         }
       },
       "needs_reconciliation": false
