@@ -72099,7 +72099,7 @@
           "start_time": "2026-12-17T17:00:00-0800",
           "end_time": "2026-12-17T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "66eh3dYX6whl9VVN0be5Id",
         "desired_uris": [
@@ -72147,8 +72147,101 @@
           "20": "USCA29900807"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T18:00:00-0800",
+          "broadcast_start": "2026-12-17T17:00:00-0800",
+          "imported_at": "2026-12-18T12:09:57.931003302+00:00",
+          "last_updated": "2026-12-18 12:09 UTC",
           "name": "KALX - Dealer's Choice - 2026-12-17",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Laurie Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273963e398b489cd99b022e4ea0",
+              "name": "Happy-Go-Lively"
+            },
+            {
+              "artists": [
+                "The Clovers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3c40c6e8154ae2cfa345ef9",
+              "name": "Devil or Angel"
+            },
+            {
+              "artists": [
+                "The Platters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e3b143a43c2a65158a59a94",
+              "name": "My Prayer"
+            },
+            {
+              "artists": [
+                "The Shirelles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27371d1a5dd0e70dc6fcff0a757",
+              "name": "The Dance Is Over"
+            },
+            {
+              "artists": [
+                "The Five Satins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac19c6552524d207aac1277b",
+              "name": "(I'll Remember) In The Still Of The Night"
+            },
+            {
+              "artists": [
+                "The Fleetwoods"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337558b80ccddb88af1817ccd",
+              "name": "Come Softly To Me"
+            },
+            {
+              "artists": [
+                "David Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732fc91210ef83472c0cb65e99",
+              "name": "Gay Spirits - Remastered"
+            },
+            {
+              "artists": [
+                "Elvis Presley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fff6b0a441b0d673ee820528",
+              "name": "Blue Suede Shoes - Remastered"
+            },
+            {
+              "artists": [
+                "Dion & The Belmonts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a609132064a415169a915cc",
+              "name": "A Teenager In Love"
+            },
+            {
+              "artists": [
+                "Dinah Washington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a78eaacc0d1eca994d3ffd38",
+              "name": "What A Diff'rence A Day Made"
+            },
+            {
+              "artists": [
+                "The Penguins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edb3ba8cca2a9c45ca61126b",
+              "name": "Earth Angel"
+            },
+            {
+              "artists": [
+                "The Skyliners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c6f1dfb29a5c7b9750fe5db",
+              "name": "Since I Don't Have You"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23514567/Dealer-s-Choice",
+          "station": "KALX",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/66eh3dYX6whl9VVN0be5Id"
         }
       },
       "needs_reconciliation": false
