@@ -71123,7 +71123,7 @@
           "start_time": "2026-12-17T03:00:00-0800",
           "end_time": "2026-12-17T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2hoqWuXlAjEvKE2qyQt7hm",
         "desired_uris": [
@@ -71219,8 +71219,101 @@
           "44": "UKQC92520003"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T07:00:00-0800",
+          "broadcast_start": "2026-12-17T03:00:00-0800",
+          "imported_at": "2026-12-18T12:05:48.459922234+00:00",
+          "last_updated": "2026-12-18 12:05 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-17 3:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Odd Nosdam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fac7c82073492183740a8147",
+              "name": "Deepsimple"
+            },
+            {
+              "artists": [
+                "10cc"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd4e414e73a35d56f0e0c08d",
+              "name": "Don't Hang Up"
+            },
+            {
+              "artists": [
+                "Godley & Creme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccf4b7d1603b8f21c3ed8125",
+              "name": "Freeze Frame"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "In The Ranks Of Death Pt 1"
+            },
+            {
+              "artists": [
+                "Mavis Staples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735192e5522a338a79a0c0c319",
+              "name": "I Belong To The Band"
+            },
+            {
+              "artists": [
+                "Hot Lunch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1ca399f34f0c04d058c9d83",
+              "name": "Gimme Skelter"
+            },
+            {
+              "artists": [
+                "The Linda Lindas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310fb1010838a88051010df10",
+              "name": "Everybody Told Me"
+            },
+            {
+              "artists": [
+                "Todd Novak's Hamster Ranch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b7223446c89c47113684ff0",
+              "name": "Iron Man"
+            },
+            {
+              "artists": [
+                "Death Valley Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3dbd99fc59ee892e55f41a1",
+              "name": "Basic Witch"
+            },
+            {
+              "artists": [
+                "Jackie DeShannon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359d3200662bdc4390a01298c",
+              "name": "Down By The Riverside"
+            },
+            {
+              "artists": [
+                "Maisy Owen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27321d3903d5a5438bae33e7dbf",
+              "name": "It All Ends the Same"
+            },
+            {
+              "artists": [
+                "Emma Swift"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edd55ef9c72491df50c92522",
+              "name": "Down And Out In Party City"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23511677/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/2hoqWuXlAjEvKE2qyQt7hm"
         }
       },
       "needs_reconciliation": false
