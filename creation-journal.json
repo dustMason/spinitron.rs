@@ -71562,7 +71562,7 @@
           "start_time": "2026-12-17T09:30:00-0800",
           "end_time": "2026-12-17T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0Q31yya4lPsc2AqjSJ3Rae",
         "desired_uris": [
@@ -71616,8 +71616,108 @@
           "24": "USMRG2689701"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T12:00:00-0800",
+          "broadcast_start": "2026-12-17T09:30:00-0800",
+          "imported_at": "2026-12-18T12:07:53.442899768+00:00",
+          "last_updated": "2026-12-18 12:07 UTC",
           "name": "KALX - The Lysergic Listen - 2026-12-17",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Kris Davis Trio",
+                "Robert Hurst",
+                "Johnathan Blake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c581315cda772da252ecded",
+              "name": "Congestion Pricing"
+            },
+            {
+              "artists": [
+                "Modney"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4f5c7a1ac45cde5b3fb0c07",
+              "name": "Julian Charrière"
+            },
+            {
+              "artists": [
+                "Eric Whitacre",
+                "Eric Whitacre Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338bd32e34b2d14df81871912",
+              "name": "Enjoy The Silence"
+            },
+            {
+              "artists": [
+                "Grantley Marshall",
+                "Elizabeth Fraser",
+                "Robert Del Naja",
+                "Andrew Vowles",
+                "VOCES8"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd1245a6c72f6aa37b18b652",
+              "name": "Teardrop"
+            },
+            {
+              "artists": [
+                "This Mortal Coil"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273201a9af6d3296d20a205adb5",
+              "name": "Song To The Siren - Remastered"
+            },
+            {
+              "artists": [
+                "George Smerin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739972045d4e719884bdfbff31",
+              "name": "Mad World - Kora Version"
+            },
+            {
+              "artists": [
+                "The Crooked Jades"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ec1c384da4afb0fe827c4c9",
+              "name": "Beautiful World"
+            },
+            {
+              "artists": [
+                "Mary Gauthier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbbbba7922d1f04b74e6610a",
+              "name": "Alcohol and Adderall"
+            },
+            {
+              "artists": [
+                "Bandwave"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273517b01fccce9eb290b8bd220",
+              "name": "Lilah"
+            },
+            {
+              "artists": [
+                "Josh Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f20e0c445b6d0e550d11eb35",
+              "name": "Strays"
+            },
+            {
+              "artists": [
+                "Bolbec"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f1ce15f6627042f5c37e84c",
+              "name": "À L'instar Du Flair"
+            },
+            {
+              "artists": [
+                "Sosyete '25"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d20e59a7ebff5d0ebecfae8",
+              "name": "Bir Anda"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23512817/The-Lysergic-Listen",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/0Q31yya4lPsc2AqjSJ3Rae"
         }
       },
       "needs_reconciliation": false
