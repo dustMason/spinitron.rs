@@ -94550,7 +94550,7 @@
           "start_time": "2026-12-17T05:00:00-08:00",
           "end_time": "2026-12-17T07:04:03-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7GPZUmnVnrzUe9ALpX8F5A",
         "desired_uris": [
@@ -94576,8 +94576,105 @@
           "spotify:track:4eHbdreAnSOrDDsFfc4Fpm"
         ],
         "listing": {
+          "broadcast_end": "2026-12-17T07:04:03-08:00",
+          "broadcast_start": "2026-12-17T05:00:00-08:00",
+          "imported_at": "2026-12-18T12:19:03.597158330+00:00",
+          "last_updated": "2026-12-18 12:19 UTC",
           "name": "KEXP - Early - 2026-12-17",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Yesterday's New Quintet",
+                "Madlib"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331a7bbe07e0e0943d351db0c",
+              "name": "The One Who Knows"
+            },
+            {
+              "artists": [
+                "Dolly Parton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737fad1327fda63bea0e059072",
+              "name": "Coat of Many Colors"
+            },
+            {
+              "artists": [
+                "Dolly Parton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273220f3b1f40e3276662155f16",
+              "name": "I Will Always Love You"
+            },
+            {
+              "artists": [
+                "Sonny Rollins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319d9b2d8f296f97d144b0523",
+              "name": "St. Thomas"
+            },
+            {
+              "artists": [
+                "Sonny Rollins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319d9b2d8f296f97d144b0523",
+              "name": "You Don't Know What Love Is - Rudy Van Gelder Rudy Van Gelder Remastered 2006 / Shared ISRC"
+            },
+            {
+              "artists": [
+                "Parliament"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273777c5fdae315d921a3784f21",
+              "name": "Mothership Connection (Star Child)"
+            },
+            {
+              "artists": [
+                "Public Enemy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8f140fb5889195c4d5cb14d",
+              "name": "Public Enemy No. 1"
+            },
+            {
+              "artists": [
+                "Beastie Boys",
+                "Q-Tip"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273436a305db8bd85b820da3e5a",
+              "name": "Get It Together"
+            },
+            {
+              "artists": [
+                "Arrested Development"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734be225a31e2e5bb6cfa921f6",
+              "name": "People Everyday"
+            },
+            {
+              "artists": [
+                "Don McLean"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730085dd4362653ef4c54ebbeb",
+              "name": "American Pie"
+            },
+            {
+              "artists": [
+                "Ebo Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395c2db41b2c8152cf9560504",
+              "name": "Heaven"
+            },
+            {
+              "artists": [
+                "Ebo Taylor",
+                "Adrian Younge",
+                "Ali Shaheed Muhammad"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730035a4af962494315b2b4624",
+              "name": "Feeling"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68605/",
+          "station": "KEXP",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/7GPZUmnVnrzUe9ALpX8F5A"
         }
       },
       "needs_reconciliation": false
