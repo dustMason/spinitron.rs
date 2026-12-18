@@ -146970,7 +146970,7 @@
           "start_time": "2026-12-17T09:00:00-0800",
           "end_time": "2026-12-17T11:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1ZXT4OGbkDNncg68NaER7P",
         "desired_uris": [
@@ -147014,8 +147014,101 @@
           "18": "USAT10003471"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T11:00:00-0800",
+          "broadcast_start": "2026-12-17T09:00:00-0800",
+          "imported_at": "2026-12-18T12:14:08.524379497+00:00",
+          "last_updated": "2026-12-18 12:14 UTC",
           "name": "KPOO - JIVIN' AROUND - 2026-12-17",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273347a247616dd95b0ce93ebd6",
+              "name": "Santa Claus Go Straight To The Ghetto"
+            },
+            {
+              "artists": [
+                "Willie Tee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735cfd65925457c90fda05885e",
+              "name": "Teasin' You"
+            },
+            {
+              "artists": [
+                "Gene Chandler"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b92393547eb5b0d44a175539",
+              "name": "What Now"
+            },
+            {
+              "artists": [
+                "The Cashmeres"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fa4c4a9e268017d3d122c2f",
+              "name": "I Believe in St. Nick"
+            },
+            {
+              "artists": [
+                "The Bar-Kays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e064d2667b354bd56691389",
+              "name": "Soul Finger - 2006 Remaster; Remastered"
+            },
+            {
+              "artists": [
+                "Rachid Taha"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273671f4fb522764279f84987d4",
+              "name": "Ya Rayah"
+            },
+            {
+              "artists": [
+                "Barbara Lynn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5a36d13348370c3605130a1",
+              "name": "Oh! Baby (We Got a Good Thing Goin')"
+            },
+            {
+              "artists": [
+                "Bill Doggett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394d29d876dc7670300906a6d",
+              "name": "Hold It"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27386f82fb042656bda9b2ce811",
+              "name": "I'm Movin' On"
+            },
+            {
+              "artists": [
+                "Ella Fitzgerald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731209c27327cbaa7e5b08c467",
+              "name": "Have Yourself A Merry Little Christmas"
+            },
+            {
+              "artists": [
+                "The Whispers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d504f6e2f5566d382a6c4bb8",
+              "name": "This Christmas"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b056fd27d069a32838b243a3",
+              "name": "Christmas Time Is Here"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23512816/JIVIN-AROUND",
+          "station": "KPOO",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/1ZXT4OGbkDNncg68NaER7P"
         }
       },
       "needs_reconciliation": false
