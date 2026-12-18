@@ -71911,7 +71911,7 @@
           "start_time": "2026-12-17T15:00:00-0800",
           "end_time": "2026-12-17T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7DrLVU0Rqm2KHizeuE7kSU",
         "desired_uris": [
@@ -71987,8 +71987,104 @@
           "35": "USSM18000402"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T17:00:00-0800",
+          "broadcast_start": "2026-12-17T15:00:00-0800",
+          "imported_at": "2026-12-18T12:09:16.245165482+00:00",
+          "last_updated": "2026-12-18 12:09 UTC",
           "name": "KALX - Lucky Lucky You - 2026-12-17",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mike Cooper",
+                "Pierre Bastien",
+                "Mark Cunningham"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fe3d442a0d7a83d30821077",
+              "name": "AUDITORY AMBIGUITY"
+            },
+            {
+              "artists": [
+                "Lau Ro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303257114b4009621243355ad",
+              "name": "Mito do Fim 2"
+            },
+            {
+              "artists": [
+                "Karate Boogaloo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0e0e9e7d8eabdc14eccd6f7",
+              "name": "Butterfly"
+            },
+            {
+              "artists": [
+                "The Beach Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e53d342c933a9138b2b51f71",
+              "name": "God Only Knows - Remastered 1999"
+            },
+            {
+              "artists": [
+                "Mark Orton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e76fb59d64aa5817a48642c2",
+              "name": "Candlepin Bowling"
+            },
+            {
+              "artists": [
+                "The Cleaners From Venus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367010a5fb619bae9825688b9",
+              "name": "Mercury Girl"
+            },
+            {
+              "artists": [
+                "The Association"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318e944ae35659c4d9637465e",
+              "name": "Cherish"
+            },
+            {
+              "artists": [
+                "Yoko Ono",
+                "The Apples In Stereo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732be59280452752241f481f74",
+              "name": "Nobody Sees Me Like You Do"
+            },
+            {
+              "artists": [
+                "This Mortal Coil"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733dbc54661f4a11a05d1a47f5",
+              "name": "Meniscus - Remastered"
+            },
+            {
+              "artists": [
+                "Cocteau Twins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6b0f753e88e790454850c81",
+              "name": "Orange Appled"
+            },
+            {
+              "artists": [
+                "Kate Fagan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d37b50ea8f7a6697ed704553",
+              "name": "Come Over"
+            },
+            {
+              "artists": [
+                "Jane Siberry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3f7d539dcea739dd9a6c055",
+              "name": "One More Colour"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23514122/Lucky-Lucky-You",
+          "station": "KALX",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/7DrLVU0Rqm2KHizeuE7kSU"
         }
       },
       "needs_reconciliation": false
