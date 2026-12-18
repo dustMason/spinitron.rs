@@ -71501,7 +71501,7 @@
           "start_time": "2026-12-17T09:00:00-0800",
           "end_time": "2026-12-17T09:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3jPPG4P9EhUE2dCRunEqjk",
         "desired_uris": [
@@ -71515,8 +71515,39 @@
           "3": "UKEZT2400006"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T09:30:00-0800",
+          "broadcast_start": "2026-12-17T09:00:00-0800",
+          "imported_at": "2026-12-18T12:07:11.292407303+00:00",
+          "last_updated": "2026-12-18 12:07 UTC",
           "name": "KALX - North Gate Radio - 2026-12-17",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Harold Melvin & The Blue Notes",
+                "Teddy Pendergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733deff5d6bfa4a307bc8eb36d",
+              "name": "Where Are All My Friends (feat. Teddy Pendergrass)"
+            },
+            {
+              "artists": [
+                "Pierce Murphy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d5cf09e2b91838e22086516",
+              "name": "Bide No Time"
+            },
+            {
+              "artists": [
+                "Shane Ivers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335506b115194004aeb30fc41",
+              "name": "Slide Kilter"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23512765/North-Gate-Radio",
+          "station": "KALX",
+          "track_count": 3,
+          "url": "https://open.spotify.com/playlist/3jPPG4P9EhUE2dCRunEqjk"
         }
       },
       "needs_reconciliation": false
