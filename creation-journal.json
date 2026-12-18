@@ -147230,7 +147230,7 @@
           "start_time": "2026-12-17T15:00:00-0800",
           "end_time": "2026-12-17T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6TVRXDb5hbMML82fSEKA9Q",
         "desired_uris": [
@@ -147318,8 +147318,101 @@
           "40": "USFI88900110"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T17:30:00-0800",
+          "broadcast_start": "2026-12-17T15:00:00-0800",
+          "imported_at": "2026-12-18T12:15:34.665445639+00:00",
+          "last_updated": "2026-12-18 12:15 UTC",
           "name": "KPOO - Blues and Oldies - 2026-12-17",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730641344ff7a0966710bf43c8",
+              "name": "Border Song (Holy Moses) - 2018 Mono Remaster"
+            },
+            {
+              "artists": [
+                "The Staple Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300eec1197f0ef37d9b0f0ccb",
+              "name": "Who Took The Merry Out Of Christmas"
+            },
+            {
+              "artists": [
+                "Dolly Parton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b38f229912151ab149f7930",
+              "name": "Hard Candy Christmas"
+            },
+            {
+              "artists": [
+                "James Booker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273250f7a792deb9337634a6390",
+              "name": "Gonzo"
+            },
+            {
+              "artists": [
+                "Camille Howard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d404a3f46954ce87915f6d2",
+              "name": "X-Temporaneous Boogie"
+            },
+            {
+              "artists": [
+                "Dionne Warwick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0be43faca3781767bf85067",
+              "name": "This Girl's In Love with You"
+            },
+            {
+              "artists": [
+                "James Brown & The Famous Flames"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fdb43cc8ed9246648666655e",
+              "name": "Please Come Home For Christmas"
+            },
+            {
+              "artists": [
+                "James Booker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273250f7a792deb9337634a6390",
+              "name": "Gonzo"
+            },
+            {
+              "artists": [
+                "Lester Williams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a726795732380569b28f5528",
+              "name": "I Can't Lose With The Stuff I Use"
+            },
+            {
+              "artists": [
+                "Oldies But Goodies Holiday Players"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b15df64b9430ff64cfe4d21a",
+              "name": "Cool Yule"
+            },
+            {
+              "artists": [
+                "The Uniques"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739395e8eae97266fd72dda5c3",
+              "name": "Merry Christmas Darling (And A Happy New Year Too)"
+            },
+            {
+              "artists": [
+                "The Spaniels"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c737c29aa6c5e8a8bde62031",
+              "name": "Please Don't Tease"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23514199/Blues-and-Oldies",
+          "station": "KPOO",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/6TVRXDb5hbMML82fSEKA9Q"
         }
       },
       "needs_reconciliation": false
