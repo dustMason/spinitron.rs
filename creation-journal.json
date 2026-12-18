@@ -94693,7 +94693,7 @@
           "start_time": "2026-12-17T07:04:03-08:00",
           "end_time": "2026-12-17T10:05:26-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0PZStOQUGazdCYF7mgwmXI",
         "desired_uris": [
@@ -94737,8 +94737,105 @@
           "spotify:track:0J569qfRzrvr6cxM716sSm"
         ],
         "listing": {
+          "broadcast_end": "2026-12-17T10:05:26-08:00",
+          "broadcast_start": "2026-12-17T07:04:03-08:00",
+          "imported_at": "2026-12-18T12:19:44.792502783+00:00",
+          "last_updated": "2026-12-18 12:19 UTC",
           "name": "KEXP - The Morning Show - 2026-12-17",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Jim Carroll Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1b135cb4788c2ff7b529f93",
+              "name": "People Who Died"
+            },
+            {
+              "artists": [
+                "The Power Station"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273816b71725b4826dd2a4f7269",
+              "name": "Get It On (Bang a Gong) - 2005 Remaster"
+            },
+            {
+              "artists": [
+                "Dolly Parton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349cb2d53994caada391cf39e",
+              "name": "9 to 5"
+            },
+            {
+              "artists": [
+                "Dolly Parton",
+                "Linda Ronstadt",
+                "Emmylou Harris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c86ffd84dadfc6adb7a9017e",
+              "name": "After the Gold Rush - 2015 Remaster"
+            },
+            {
+              "artists": [
+                "Dolly Parton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273220f3b1f40e3276662155f16",
+              "name": "Jolene"
+            },
+            {
+              "artists": [
+                "Bob Dylan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ca88d5178d1ac6f679f144f",
+              "name": "I Want You"
+            },
+            {
+              "artists": [
+                "Yusuf / Cat Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7248738c2f7ce3b5584b15d",
+              "name": "Miles From Nowhere"
+            },
+            {
+              "artists": [
+                "The Frames",
+                "Glen Hansard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d29ee9a36f4492bd0cb2ca50",
+              "name": "Lay Me Down"
+            },
+            {
+              "artists": [
+                "Blood, Sweat & Tears"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27321cc849fda119fe2255e1af1",
+              "name": "You've Made Me So Very Happy"
+            },
+            {
+              "artists": [
+                "Hot Chocolate"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e687afeddd33dc2ee402b536",
+              "name": "You Sexy Thing"
+            },
+            {
+              "artists": [
+                "Three Dog Night",
+                "London Symphony Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5a116dc6612fcb164643427",
+              "name": "Mama Told Me Not to Come"
+            },
+            {
+              "artists": [
+                "Three Dog Night"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365fdd77aa811f496e6df7fd8",
+              "name": "Shambala"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68606/",
+          "station": "KEXP",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/0PZStOQUGazdCYF7mgwmXI"
         }
       },
       "needs_reconciliation": false
