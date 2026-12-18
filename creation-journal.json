@@ -147427,7 +147427,7 @@
           "start_time": "2026-12-17T17:30:00-0800",
           "end_time": "2026-12-17T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5cN2VrPCmwJEiZu5i2LMkr",
         "desired_uris": [
@@ -147441,8 +147441,42 @@
           "3": "USBAS0300116"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T18:00:00-0800",
+          "broadcast_start": "2026-12-17T17:30:00-0800",
+          "imported_at": "2026-12-18T12:16:15.862903789+00:00",
+          "last_updated": "2026-12-18 12:16 UTC",
           "name": "KPOO - KPOO Community News - 2026-12-17",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Los Hombres Calientes",
+                "Phillip Manuel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273536effc9261c3e40246e0f35",
+              "name": "Brazilian Sugar (feat. Phillip Manuel)"
+            },
+            {
+              "artists": [
+                "Los Hombres Calientes",
+                "Phillip Manuel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273536effc9261c3e40246e0f35",
+              "name": "Mulher Bahiana (feat. Phillip Manuel) - Bahia, Brazil"
+            },
+            {
+              "artists": [
+                "Los Hombres Calientes",
+                "Irvin Mayfield",
+                "Bill Summers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273536effc9261c3e40246e0f35",
+              "name": "Vodou Love Call (feat. Phillip Manuel)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23514787/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 3,
+          "url": "https://open.spotify.com/playlist/5cN2VrPCmwJEiZu5i2LMkr"
         }
       },
       "needs_reconciliation": false
