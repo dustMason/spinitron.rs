@@ -95299,7 +95299,7 @@
           "start_time": "2026-12-17T19:00:00-08:00",
           "end_time": "2026-12-17T22:00:04-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2C5sXvIrupySn7XQGGsAFW",
         "desired_uris": [
@@ -95335,8 +95335,103 @@
           "spotify:track:3hH5qLhzQy271uaV1tADgS"
         ],
         "listing": {
+          "broadcast_end": "2026-12-17T22:00:04-08:00",
+          "broadcast_start": "2026-12-17T19:00:00-08:00",
+          "imported_at": "2026-12-18T12:22:30.192118950+00:00",
+          "last_updated": "2026-12-18 12:22 UTC",
           "name": "KEXP - Eastern Echoes - 2026-12-17",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Dabda"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273801c01b84206424da631b607",
+              "name": "Playing Winter"
+            },
+            {
+              "artists": [
+                "Toro y Moi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733df8f8eea7e7fd9494d35bae",
+              "name": "Keynote"
+            },
+            {
+              "artists": [
+                "Plash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5f7bd62b651abd58a060b17",
+              "name": "here2"
+            },
+            {
+              "artists": [
+                "Plash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5f7bd62b651abd58a060b17",
+              "name": "aea"
+            },
+            {
+              "artists": [
+                "toe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac889bc0cba98f1957387d55",
+              "name": "Yoru Wa Akeru"
+            },
+            {
+              "artists": [
+                "Stones Taro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9cfdf768e5750bc8a0cf940",
+              "name": "Prismatic Surface"
+            },
+            {
+              "artists": [
+                "Kamui Wada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf8e4636db248776d44f9766",
+              "name": "Luv Thing"
+            },
+            {
+              "artists": [
+                "DJ BORING",
+                "Miso Extra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348bbc5ebeb4defda45cd7e3f",
+              "name": "Waste Another Day (feat. Miso Extra)"
+            },
+            {
+              "artists": [
+                "HYUKOH",
+                "Yu Su"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a2166c710b16c03de41570a",
+              "name": "KoK"
+            },
+            {
+              "artists": [
+                "Junko Yagami"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273613535ad298da84c39bf92c5",
+              "name": "COMMUNICATION - Extended Club Mix"
+            },
+            {
+              "artists": [
+                "CASIOPEA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273648478cb25e3e302454e40e1",
+              "name": "タイム・リミット"
+            },
+            {
+              "artists": [
+                "Balming Tiger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab9284856f45e3fe87e769d6",
+              "name": "Gongbu"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68612/",
+          "station": "KEXP",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/2C5sXvIrupySn7XQGGsAFW"
         }
       },
       "needs_reconciliation": false
