@@ -94999,7 +94999,7 @@
           "start_time": "2026-12-17T13:01:28-08:00",
           "end_time": "2026-12-17T16:02:39-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4NhEvUdXNoAg5aXWcQfktX",
         "desired_uris": [
@@ -95041,8 +95041,101 @@
           "spotify:track:0yVxhYqGFfwGeZRyqUERWx"
         ],
         "listing": {
+          "broadcast_end": "2026-12-17T16:02:39-08:00",
+          "broadcast_start": "2026-12-17T13:01:28-08:00",
+          "imported_at": "2026-12-18T12:21:07.498582346+00:00",
+          "last_updated": "2026-12-18 12:21 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-17",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "D'Angelo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3dcd9c800f6a4c110339ee2",
+              "name": "Really Love"
+            },
+            {
+              "artists": [
+                "Sonny Rollins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319d9b2d8f296f97d144b0523",
+              "name": "St. Thomas"
+            },
+            {
+              "artists": [
+                "Country Joe & The Fish"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273001d8526513bb190bf2cb42e",
+              "name": "The Fish Cheer / I-Feel-Like-I’m-Fixin’-To Die Rag"
+            },
+            {
+              "artists": [
+                "The Ronettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734694c5b97d3a88efb5fc71b5",
+              "name": "When I Saw You"
+            },
+            {
+              "artists": [
+                "John Lennon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399581550ef9746ca582bb3cc",
+              "name": "Crippled Inside - Remastered 2010"
+            },
+            {
+              "artists": [
+                "Bill Withers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372641ed682401fc46c18ac12",
+              "name": "Lean on Me"
+            },
+            {
+              "artists": [
+                "Dolly Parton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb597cdfe9d8097430682e91",
+              "name": "I Don't Want to Throw Rice"
+            },
+            {
+              "artists": [
+                "Martha Reeves & The Vandellas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc466e0c9ac165ac85ddbedf",
+              "name": "Dancing In The Street"
+            },
+            {
+              "artists": [
+                "Bonnie Tyler"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b7cb5d995d595d2e6acc7167ec",
+              "name": "Holding Out For A Hero"
+            },
+            {
+              "artists": [
+                "Gloria Gaynor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b7b225c27eb3f66534db8122ea",
+              "name": "I Will Survive"
+            },
+            {
+              "artists": [
+                "Cat Power"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732736ccdab976af82419e42ab",
+              "name": "Try Me"
+            },
+            {
+              "artists": [
+                "Television"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318b36d985b0ae01163ca9cf6",
+              "name": "Venus"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68610/",
+          "station": "KEXP",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/4NhEvUdXNoAg5aXWcQfktX"
         }
       },
       "needs_reconciliation": false
