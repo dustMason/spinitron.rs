@@ -72256,7 +72256,7 @@
           "start_time": "2026-12-17T18:00:00-0800",
           "end_time": "2026-12-17T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0kyE3CPnTQZORZUkj9hscf",
         "desired_uris": [
@@ -72306,8 +72306,105 @@
           "21": "USUM71807087"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T20:00:00-0800",
+          "broadcast_start": "2026-12-17T18:00:00-0800",
+          "imported_at": "2026-12-18T12:10:39.797395988+00:00",
+          "last_updated": "2026-12-18 12:10 UTC",
           "name": "KALX - FREEFORM - 2026-12-17 6:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Fela Kuti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344faa79cb92834c802683f27",
+              "name": "Zombie"
+            },
+            {
+              "artists": [
+                "Yaa Naara"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3272f7e0c805ba73d47b233",
+              "name": "Aguro"
+            },
+            {
+              "artists": [
+                "Curtis Mayfield"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273410ad92537aec07ab1bf1da7",
+              "name": "Tripping Out"
+            },
+            {
+              "artists": [
+                "Afrofuturistics",
+                "Levi Stress"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc250b71b612f2b9308b4669",
+              "name": "These Things Happen"
+            },
+            {
+              "artists": [
+                "Quincy Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c6abaf3c6372cda5a30dd81",
+              "name": "Tell Me A Bedtime Story"
+            },
+            {
+              "artists": [
+                "Aesop Rock",
+                "Blockhead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de89ff547b57cf8f2c4387ae",
+              "name": "The Bag"
+            },
+            {
+              "artists": [
+                "Open Mike Eagle",
+                "Kenny Segal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ecd7e8489a4a549caa0e2be0",
+              "name": "DOOMED!"
+            },
+            {
+              "artists": [
+                "寺内タケシ",
+                "Blue Jeans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730fe1a961862d9863b564bbb7",
+              "name": "Touryanse"
+            },
+            {
+              "artists": [
+                "Caetano Veloso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273220687a29baab0f59cd556e0",
+              "name": "Irene - Remastered 2006"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c5fab7e361544acaf60c414",
+              "name": "Psychedelic Shack"
+            },
+            {
+              "artists": [
+                "The Drin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e11cd65ed998d277f4a4d45",
+              "name": "Ward Them Off (Apotropaics)"
+            },
+            {
+              "artists": [
+                "Dr. Dog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ea899c9d4e2c8b6348999dd",
+              "name": "Fat Dog"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23514806/FREEFORM",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/0kyE3CPnTQZORZUkj9hscf"
         }
       },
       "needs_reconciliation": false
