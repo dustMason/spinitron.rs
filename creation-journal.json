@@ -95150,7 +95150,7 @@
           "start_time": "2026-12-17T16:02:39-08:00",
           "end_time": "2026-12-17T19:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1IrAlah4Do0s25Z7f3h74j",
         "desired_uris": [
@@ -95189,8 +95189,102 @@
           "spotify:track:41onDks2UPbyjer5fMeUWf"
         ],
         "listing": {
+          "broadcast_end": "2026-12-17T19:00:00-08:00",
+          "broadcast_start": "2026-12-17T16:02:39-08:00",
+          "imported_at": "2026-12-18T12:21:48.870324794+00:00",
+          "last_updated": "2026-12-18 12:21 UTC",
           "name": "KEXP - Drive Time - 2026-12-17",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Madonna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391d080c66f2425c23c6eadf8",
+              "name": "Swim"
+            },
+            {
+              "artists": [
+                "Blur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394983882a5effd77742a9f52",
+              "name": "Coffee & TV"
+            },
+            {
+              "artists": [
+                "Ebo Taylor",
+                "Uhuru-Yenzu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eda573802b07bfd9e4c1ac9d",
+              "name": "Love And Death"
+            },
+            {
+              "artists": [
+                "Willie Colón"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273554405692660a000f154d28d",
+              "name": "Willie Whopper"
+            },
+            {
+              "artists": [
+                "Channel One"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346524ca3eac2efc3ba381c1a",
+              "name": "Color Dubbing"
+            },
+            {
+              "artists": [
+                "Sir Mix-A-Lot"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f82c7e4376cf8267fb396b7d",
+              "name": "Baby Got Back"
+            },
+            {
+              "artists": [
+                "Gang Gang Dance"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8d1557c61fbc5ce6baa7311",
+              "name": "Blue Nile"
+            },
+            {
+              "artists": [
+                "Gang Gang Dance"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8d1557c61fbc5ce6baa7311",
+              "name": "Vacuum"
+            },
+            {
+              "artists": [
+                "Duran Duran"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316c75e2dd2654d7d03f2c556",
+              "name": "The Chauffeur - 2009 Remaster"
+            },
+            {
+              "artists": [
+                "Duran Duran"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a754dd5389e1e5004fca140",
+              "name": "Rio"
+            },
+            {
+              "artists": [
+                "The Power Station"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273816b71725b4826dd2a4f7269",
+              "name": "Get It On (Bang a Gong) - 2005 Remaster"
+            },
+            {
+              "artists": [
+                "CAKE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338c44888655cc7d2e10122ba",
+              "name": "The Distance"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68611/",
+          "station": "KEXP",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/1IrAlah4Do0s25Z7f3h74j"
         }
       },
       "needs_reconciliation": false
