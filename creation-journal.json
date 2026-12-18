@@ -95446,7 +95446,7 @@
           "start_time": "2026-12-17T22:00:04-08:00",
           "end_time": "2026-12-18T00:56:30-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0ka5ecnQlqg0nUlArCv3qN",
         "desired_uris": [
@@ -95482,8 +95482,106 @@
           "spotify:track:0WzaYJL9duVO57Pwk8pzcu"
         ],
         "listing": {
+          "broadcast_end": "2026-12-18T00:56:30-08:00",
+          "broadcast_start": "2026-12-17T22:00:04-08:00",
+          "imported_at": "2026-12-18T12:23:12.434531761+00:00",
+          "last_updated": "2026-12-18 12:23 UTC",
           "name": "KEXP - Variety Mix - 2026-12-17 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Sweet Tee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738613d2c48f7a0707ba9b2c2c",
+              "name": "Let the Jingle Bells Rock"
+            },
+            {
+              "artists": [
+                "The Whole Darn Family"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273763dc0a64f937aed963faf03",
+              "name": "Seven Minutes Of Funk"
+            },
+            {
+              "artists": [
+                "Nappy Nina",
+                "Swarvy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332ce004bda295a979771719b",
+              "name": "WELL DONE"
+            },
+            {
+              "artists": [
+                "Cor.Ece",
+                "Bad Colours"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376a4b1ba422785a33d69f91b",
+              "name": "Say Yea"
+            },
+            {
+              "artists": [
+                "Victoria Monét",
+                "Chlöe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396c1d798f17bede9a5457507",
+              "name": "Lose Myself (feat. Chlöe)"
+            },
+            {
+              "artists": [
+                "Cyanca"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273975080ad2ba1fe867a3fb284",
+              "name": "Elevator Bae"
+            },
+            {
+              "artists": [
+                "Tierra Whack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273392f5d72b8ce4dc3d3311356",
+              "name": "BET HER"
+            },
+            {
+              "artists": [
+                "AMXXR",
+                "Pete Rock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ba79cc0b23a7ffb6559bc12",
+              "name": "Run The World"
+            },
+            {
+              "artists": [
+                "ZURI"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730463a3de3f4f6c6b134fb2f5",
+              "name": "GO!"
+            },
+            {
+              "artists": [
+                "Azymuth",
+                "Jaime e Nair"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e589b0bcfa8db1a63a8cbc32",
+              "name": "Tudo Que Voce Podia Ser - Alternate Mix"
+            },
+            {
+              "artists": [
+                "Serebii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733607eca09d2f010047142845",
+              "name": "Somebody Waits"
+            },
+            {
+              "artists": [
+                "Erykah Badu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273565896bfadad3e79bafed225",
+              "name": "Hello"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68613/",
+          "station": "KEXP",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/0ka5ecnQlqg0nUlArCv3qN"
         }
       },
       "needs_reconciliation": false
