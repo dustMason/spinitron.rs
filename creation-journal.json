@@ -72419,7 +72419,7 @@
           "start_time": "2026-12-17T20:00:00-0800",
           "end_time": "2026-12-17T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6Ef8dQHnVO5Xl0bUUSxAwV",
         "desired_uris": [
@@ -72480,8 +72480,108 @@
           "27": "QT6FK2651768"
         },
         "listing": {
+          "broadcast_end": "2026-12-17T22:00:00-0800",
+          "broadcast_start": "2026-12-17T20:00:00-0800",
+          "imported_at": "2026-12-18T12:11:21.474825106+00:00",
+          "last_updated": "2026-12-18 12:11 UTC",
           "name": "KALX - All the Earnest Young Men - 2026-12-17",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Crabapples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273053185343c3a636881fbd214",
+              "name": "All the Earnest Young Men"
+            },
+            {
+              "artists": [
+                "Rehash Neu Klang"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399f9983e60abb2cc2b7f42f6",
+              "name": "no men (end of a rope)"
+            },
+            {
+              "artists": [
+                "Tia Rosa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e88bc089d055f6c8b901f16",
+              "name": "Longest Day"
+            },
+            {
+              "artists": [
+                "Bee Vamp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9c3cdde67b0a147538d523b",
+              "name": "Valium Girls"
+            },
+            {
+              "artists": [
+                "Scritti Politti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d4be2491e34ea13ea19b21ed",
+              "name": "Messthetics"
+            },
+            {
+              "artists": [
+                "BASIC",
+                "Chris Forsyth",
+                "Douglas McCombs",
+                "Mikel Patrick Avery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737dc13f6495f644e3ae9c3046",
+              "name": "It Ignites"
+            },
+            {
+              "artists": [
+                "Sun Ra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b7499ea1c643457dfee404a",
+              "name": "The Satellites Are Spinning"
+            },
+            {
+              "artists": [
+                "Stereolab"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349a68a1743c7dbfd2669a06f",
+              "name": "The Flower Called Nowhere"
+            },
+            {
+              "artists": [
+                "Mulatu Astatke",
+                "Hoodna Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f1ce15f6627042f5c37e84c",
+              "name": "Tension"
+            },
+            {
+              "artists": [
+                "Chastity Belt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308046179412e6e836de6e3de",
+              "name": "Pavement"
+            },
+            {
+              "artists": [
+                "Pavement"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6bece75d38e73fb78085b3b",
+              "name": "Grounded"
+            },
+            {
+              "artists": [
+                "Scrawl",
+                "Marcy Mays",
+                "Sue Harshe",
+                "Carolyn O'Leary"
+              ],
+              "image_url": "https://i.scdn.co/image/77b96a2b59582dac64bffbc5dea3c3cf13a92960",
+              "name": "1=1"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23515288/All-the-Earnest-Young-Men",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/6Ef8dQHnVO5Xl0bUUSxAwV"
         }
       },
       "needs_reconciliation": false
