@@ -153262,7 +153262,7 @@
           "start_time": "2026-12-18T22:00:00-0800",
           "end_time": "2026-12-19T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "26HjRv9z3JDNqmhEKeFTYw",
         "desired_uris": [
@@ -153349,8 +153349,108 @@
           "40": "USBC17500117"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T02:00:00-0800",
+          "broadcast_start": "2026-12-18T22:00:00-0800",
+          "imported_at": "2026-12-19T11:53:17.618624391+00:00",
+          "last_updated": "2026-12-19 11:53 UTC",
           "name": "KPOO - GHETTO GUMBO - 2026-12-18",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Armani White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339ba6041277a3db44531f2d7",
+              "name": "COST."
+            },
+            {
+              "artists": [
+                "Dre Hill",
+                "O.T. Genasis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365dfd82ee103b21775b52734",
+              "name": "NO SLEEP"
+            },
+            {
+              "artists": [
+                "Trap Dickey",
+                "Key Glock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735aaf504464c5f66d2ddf7418",
+              "name": "Down South (feat. Key Glock)"
+            },
+            {
+              "artists": [
+                "Sounds Of Blackness"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382b0df12732a6153dfe78b73",
+              "name": "Optimistic"
+            },
+            {
+              "artists": [
+                "Veezy Smash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732623582c8370aa6afd99bdeb",
+              "name": "Piranha"
+            },
+            {
+              "artists": [
+                "Beast Reality",
+                "Ayo Cheetah",
+                "Xzibit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b788b2281faf0874ead3b4f2",
+              "name": "Merry Muthafuckin' Xmas"
+            },
+            {
+              "artists": [
+                "Chance the Rapper",
+                "Jeremih"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0b4f2d1ea1ac3236e1246d9",
+              "name": "I'm Your Santa"
+            },
+            {
+              "artists": [
+                "Death Row All Stars",
+                "Tha Dogg Pound",
+                "JANE HANDCOCK"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a12a34eea5a74626d2fdd837",
+              "name": "Christmas on Death Row"
+            },
+            {
+              "artists": [
+                "Afroman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27355bb1044761f801ec92adffb",
+              "name": "12 J's of X-Mas"
+            },
+            {
+              "artists": [
+                "Afroman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273392f4e466ce1f04e5e42c801",
+              "name": "12 J's Of Christmas"
+            },
+            {
+              "artists": [
+                "Mac Minister"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381718d9cb80b414467244d55",
+              "name": "Ya'll Ready - (Explicit) Album Version"
+            },
+            {
+              "artists": [
+                "Dorrough Music"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273328c0009bec59a671e31edcd",
+              "name": "I Want (Hood Christmas Anthem)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23520924/GHETTO-GUMBO",
+          "station": "KPOO",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/26HjRv9z3JDNqmhEKeFTYw"
         }
       },
       "needs_reconciliation": false
