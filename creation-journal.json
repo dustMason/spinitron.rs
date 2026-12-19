@@ -98430,7 +98430,7 @@
           "start_time": "2026-12-18T19:01:30-08:00",
           "end_time": "2026-12-18T22:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7JdleoVPMIoaxSbbhd8EPW",
         "desired_uris": [
@@ -98471,8 +98471,101 @@
           "spotify:track:1nFJePtdP2TxDjbP31ahrG"
         ],
         "listing": {
+          "broadcast_end": "2026-12-18T22:00:00-08:00",
+          "broadcast_start": "2026-12-18T19:01:30-08:00",
+          "imported_at": "2026-12-19T11:47:47.155146594+00:00",
+          "last_updated": "2026-12-19 11:47 UTC",
           "name": "KEXP - The Continent - 2026-12-18",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "ARKA'N ASRAFOKOR"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d15121b0c84237d58d298ec",
+              "name": "Final Tournament"
+            },
+            {
+              "artists": [
+                "Ohgod"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9fa2c44ab178cec2811ce85",
+              "name": "Jouska"
+            },
+            {
+              "artists": [
+                "Vale of Amonition"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e747cfc770e674ac396115f",
+              "name": "Sons Of The Moribund"
+            },
+            {
+              "artists": [
+                "Dividing the Element"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d21ef7b2a9ac40d67b3bab6",
+              "name": "Kumba Kumusha"
+            },
+            {
+              "artists": [
+                "Last Year's Tragedy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8e4b7ba5171bac39b8ddf23",
+              "name": "Mammoth"
+            },
+            {
+              "artists": [
+                "ARKA'N ASRAFOKOR"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d15121b0c84237d58d298ec",
+              "name": "Angry God of Earth"
+            },
+            {
+              "artists": [
+                "LohArano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273423d42dbd8096d51b53967ed",
+              "name": "Devl"
+            },
+            {
+              "artists": [
+                "Ruff Majik"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c17c7a1e103f394f9e39ae63",
+              "name": "She's Still a Goth"
+            },
+            {
+              "artists": [
+                "Znous"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324ff25506fef4826e66e6cac",
+              "name": "Sidi Arbi"
+            },
+            {
+              "artists": [
+                "The Talon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342cf65c63de1a94740592960",
+              "name": "At Pains"
+            },
+            {
+              "artists": [
+                "Acid Magus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5c1c22e78d8592447b38359",
+              "name": "Emperor"
+            },
+            {
+              "artists": [
+                "ALTRA-MAL"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310dbd98c11325bb5a1b2e07a",
+              "name": "GHUBULUZA"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68620/",
+          "station": "KEXP",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/7JdleoVPMIoaxSbbhd8EPW"
         }
       },
       "needs_reconciliation": false
