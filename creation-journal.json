@@ -74122,7 +74122,7 @@
           "start_time": "2026-12-18T17:00:00-0800",
           "end_time": "2026-12-18T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6e9EvlaEdUGLpXUksHdNLn",
         "desired_uris": [
@@ -74193,8 +74193,105 @@
           "32": "UKFGV2500261"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T18:00:00-0800",
+          "broadcast_start": "2026-12-18T17:00:00-0800",
+          "imported_at": "2026-12-19T11:39:36.440141391+00:00",
+          "last_updated": "2026-12-19 11:39 UTC",
           "name": "KALX - Shortrave - 2026-12-18",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Lorna Dune"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6bf62b044074723a2a957f0",
+              "name": "Cha-cha-channel"
+            },
+            {
+              "artists": [
+                "Yael Naim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a05bc7ccdbdc4b399e965798",
+              "name": "Wow"
+            },
+            {
+              "artists": [
+                "Terrace Martin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b48adbfdd0cf901fe07fef9",
+              "name": "Organic Poison"
+            },
+            {
+              "artists": [
+                "Conclave",
+                "Toribio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8defb1de7f5f6762acd40cc",
+              "name": "Time and Space"
+            },
+            {
+              "artists": [
+                "Alewya"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ee28f525d2cbe7813e242d2",
+              "name": "Cairo FM"
+            },
+            {
+              "artists": [
+                "L'Eclair",
+                "INES"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b76dc57318188fedb001f95",
+              "name": "Lovin N Affection"
+            },
+            {
+              "artists": [
+                "Warung"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4021b5330cbef7ed527a0e6",
+              "name": "You Need"
+            },
+            {
+              "artists": [
+                "Danny L Harle",
+                "Oklou",
+                "MNEK"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27360af044c0d51c34d104fc1c9",
+              "name": "Crystallise My Tears"
+            },
+            {
+              "artists": [
+                "lovetempo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d21c00b8ca0a26848a119fa",
+              "name": "Never the Same"
+            },
+            {
+              "artists": [
+                "Ibrahim Alfa Jnr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1e844893b3761f449159e45",
+              "name": "Latent"
+            },
+            {
+              "artists": [
+                "Los Pulpitos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f671cccae7eab7d7cc389e9e",
+              "name": "Mola Mola"
+            },
+            {
+              "artists": [
+                "Boards of Canada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b754d636b22aceef8c10912",
+              "name": "Prophecy At 1420 MHz"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23519673/Shortrave",
+          "station": "KALX",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/6e9EvlaEdUGLpXUksHdNLn"
         }
       },
       "needs_reconciliation": false
