@@ -97509,7 +97509,7 @@
           "start_time": "2026-12-18T00:56:30-08:00",
           "end_time": "2026-12-18T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "218Ahgck1beGlBSIihtKyj",
         "desired_uris": [
@@ -97564,8 +97564,102 @@
           "spotify:track:3mPCKqWHVslcCDpaETMj9D"
         ],
         "listing": {
+          "broadcast_end": "2026-12-18T05:00:00-08:00",
+          "broadcast_start": "2026-12-18T00:56:30-08:00",
+          "imported_at": "2026-12-19T11:43:43.218762293+00:00",
+          "last_updated": "2026-12-19 11:43 UTC",
           "name": "KEXP - Variety Mix - 2026-12-18",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Herb Alpert"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a626ff0d843198c9ec656c17",
+              "name": "Making Love In The Rain"
+            },
+            {
+              "artists": [
+                "Ramsey Lewis Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef465e1984851e51892f71bc",
+              "name": "Christmas Blues"
+            },
+            {
+              "artists": [
+                "Four Tet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b811a3dbefba16d8decc355",
+              "name": "Human Voice"
+            },
+            {
+              "artists": [
+                "Overmono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733765e063414d9cc901ac7a53",
+              "name": "Banshee"
+            },
+            {
+              "artists": [
+                "Ahamefule J. Oluo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a06207cf66550aae11aca4b",
+              "name": "Phantom Orchid"
+            },
+            {
+              "artists": [
+                "Terrace Martin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273323bec2ca67a97f1311a5de2",
+              "name": "Soulection"
+            },
+            {
+              "artists": [
+                "Nate Mercereau"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396a238966ec00e48550c05a6",
+              "name": "This Simulation Is A Good One"
+            },
+            {
+              "artists": [
+                "DJ Quik"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc3ce2b787ae2ca365f974f0",
+              "name": "Quik's Groove III"
+            },
+            {
+              "artists": [
+                "Esperanza Spalding"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d0bdc59a47cf5b39a5d68a9",
+              "name": "I Know You Know"
+            },
+            {
+              "artists": [
+                "Yesterday's New Quintet",
+                "Madlib"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731def020682fd9af962536f1c",
+              "name": "The Meaning Of Love (Instrumental)"
+            },
+            {
+              "artists": [
+                "DāM-FunK"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739286343d40458149fb2988fa",
+              "name": "10 West"
+            },
+            {
+              "artists": [
+                "BALTHVS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313c510ce86038b8cee6dc6cd",
+              "name": "Eternal Flow"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68614/",
+          "station": "KEXP",
+          "track_count": 49,
+          "url": "https://open.spotify.com/playlist/218Ahgck1beGlBSIihtKyj"
         }
       },
       "needs_reconciliation": false
