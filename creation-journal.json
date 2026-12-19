@@ -97969,7 +97969,7 @@
           "start_time": "2026-12-18T09:59:48-08:00",
           "end_time": "2026-12-18T13:00:09-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0I9uA6LABXK4QnebixyWga",
         "desired_uris": [
@@ -98008,8 +98008,103 @@
           "spotify:track:629hfciqKiTlQuUW8m2FSN"
         ],
         "listing": {
+          "broadcast_end": "2026-12-18T13:00:09-08:00",
+          "broadcast_start": "2026-12-18T09:59:48-08:00",
+          "imported_at": "2026-12-19T11:45:45.487582461+00:00",
+          "last_updated": "2026-12-19 11:45 UTC",
           "name": "KEXP - The Midday Show - 2026-12-18",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Blackwater Holylight"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ae15664d8f47e24fc1639de",
+              "name": "Heavy, Why?"
+            },
+            {
+              "artists": [
+                "Russian Circles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737540118e6b0cc263a01f3c17",
+              "name": "Empath"
+            },
+            {
+              "artists": [
+                "Metric"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ba923d0303075146f7bed95",
+              "name": "Victim Of Luck"
+            },
+            {
+              "artists": [
+                "All Them Witches"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f294a47d018fc8b2dc758c9",
+              "name": "Angel On The Wayside"
+            },
+            {
+              "artists": [
+                "José González"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba8068d4ad145d53675a104a",
+              "name": "Against The Dying Of The Light"
+            },
+            {
+              "artists": [
+                "ACTORS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273884d8f2329949236d8607453",
+              "name": "In Real Life"
+            },
+            {
+              "artists": [
+                "@"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c5a4e456d268a2f5abd1de6",
+              "name": "Autosmile"
+            },
+            {
+              "artists": [
+                "Orville Peck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf13201166536cf4bee6747d",
+              "name": "Too Little, Too Late"
+            },
+            {
+              "artists": [
+                "Thee Oh Sees",
+                "Osees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273066cdfb629270b54955ed098",
+              "name": "SYRINGE"
+            },
+            {
+              "artists": [
+                "The Linda Lindas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310fb1010838a88051010df10",
+              "name": "Everybody Told Me"
+            },
+            {
+              "artists": [
+                "Steve Lacy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ea9ba86cd9506a004bab042",
+              "name": "the feeling"
+            },
+            {
+              "artists": [
+                "Steve Lacy",
+                "Cecile Believe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ea9ba86cd9506a004bab042",
+              "name": "lovesexdrugbomb (feat. Cecile Believe)"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68617/",
+          "station": "KEXP",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/0I9uA6LABXK4QnebixyWga"
         }
       },
       "needs_reconciliation": false
