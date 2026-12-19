@@ -74839,7 +74839,7 @@
           "start_time": "2026-12-19T00:00:00-0800",
           "end_time": "2026-12-19T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5No1f7C7eJFCNMIWoVpYZk",
         "desired_uris": [
@@ -74889,8 +74889,104 @@
           "21": "AUOBW1800011"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T02:00:00-0800",
+          "broadcast_start": "2026-12-19T00:00:00-0800",
+          "imported_at": "2026-12-19T11:43:00.114311992+00:00",
+          "last_updated": "2026-12-19 11:43 UTC",
           "name": "KALX - Go Fish - 2026-12-19",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Specials"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341c81ed591fbfee101d40dbb",
+              "name": "Friday Night, Saturday Morning"
+            },
+            {
+              "artists": [
+                "Club Foot Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736088e393cd90b334704d8c97",
+              "name": "Kidnapped Coed"
+            },
+            {
+              "artists": [
+                "Savant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7c2225a6ecd7cd60d76928d",
+              "name": "Indifference"
+            },
+            {
+              "artists": [
+                "Luxury Skin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5599fa419804116e1561a9b",
+              "name": "Hole in My Head"
+            },
+            {
+              "artists": [
+                "Kool Keith",
+                "Mike Redman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a027441b0186a755a2f5d77",
+              "name": "Extended Lunchbreak"
+            },
+            {
+              "artists": [
+                "The World Sinks Except Japan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273047757a7ad6662896790268d",
+              "name": "Bataar Gaeditt"
+            },
+            {
+              "artists": [
+                "Kiku",
+                "Blixa Bargeld",
+                "Black Cracker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27311fb08663b369db889a5cfc6",
+              "name": "Sleeping Bull (Woke)"
+            },
+            {
+              "artists": [
+                "Vanishing Twin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273787772bfe16950fbfe145193",
+              "name": "Hazama"
+            },
+            {
+              "artists": [
+                "R. Mutt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273061239d19c7e5a9b2bd5b9b4",
+              "name": "Diferença"
+            },
+            {
+              "artists": [
+                "Dreamcrusher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cec4d20c93b847381cd776ff",
+              "name": "Peach and Black"
+            },
+            {
+              "artists": [
+                "German Shepherds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273996de5e1daef1abf4626c5ab",
+              "name": "Armageddon Man"
+            },
+            {
+              "artists": [
+                "Beekeepers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273254fb06beaeece10655a7191",
+              "name": "Varroa Mites"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23521291/Go-Fish",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/5No1f7C7eJFCNMIWoVpYZk"
         }
       },
       "needs_reconciliation": false
