@@ -73778,7 +73778,7 @@
           "start_time": "2026-12-18T12:00:00-0800",
           "end_time": "2026-12-18T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0c3mkjcyeCZNLGIkjsPUwI",
         "desired_uris": [
@@ -73851,8 +73851,107 @@
           "33": "US33X2625302"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T15:00:00-0800",
+          "broadcast_start": "2026-12-18T12:00:00-0800",
+          "imported_at": "2026-12-19T11:38:15.573371246+00:00",
+          "last_updated": "2026-12-19 11:38 UTC",
           "name": "KALX - Last Of The Independents - 2026-12-18",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Forgotten Roads"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732996cadebab1838597fe456e",
+              "name": "Dedushka"
+            },
+            {
+              "artists": [
+                "DakhaBrakha"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335bb39130a073ea78919fe3b",
+              "name": "Plach"
+            },
+            {
+              "artists": [
+                "Kitka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6b0be58cc16a96571536430",
+              "name": "Zaklykannja Vesny"
+            },
+            {
+              "artists": [
+                "Nduduzo Makhathini",
+                "Robin Fassie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733615cd9f10af64503fd9614c",
+              "name": "Kuzodlula"
+            },
+            {
+              "artists": [
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd0069b3e02e49852c694fa7",
+              "name": "Children´s World"
+            },
+            {
+              "artists": [
+                "Houston Person"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325da9c6ee5720dc7bf1d4478",
+              "name": "Don’t Get Around Much Anymore"
+            },
+            {
+              "artists": [
+                "Will Bernard",
+                "Freelance Subversives",
+                "John Medeski"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300a596feae238b844bd8198c",
+              "name": "Action Figure"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350e582ee5978aae37c04c92e",
+              "name": "Calm & Cool"
+            },
+            {
+              "artists": [
+                "Ezra Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d02e8be17bfe4eb4afb2141",
+              "name": "Black Flag"
+            },
+            {
+              "artists": [
+                "Aesop Rock",
+                "Blockhead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f422d4f00a6598f569317843",
+              "name": "Church Key"
+            },
+            {
+              "artists": [
+                "Gil Scott-Heron",
+                "Makaya McCraven"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eed5de3c069dd7d57ec1a73f",
+              "name": "People of the Light"
+            },
+            {
+              "artists": [
+                "Gil Scott-Heron",
+                "Makaya McCraven"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eed5de3c069dd7d57ec1a73f",
+              "name": "Where Did the Night Go"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23518491/Last-Of-The-Independents",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/0c3mkjcyeCZNLGIkjsPUwI"
         }
       },
       "needs_reconciliation": false
