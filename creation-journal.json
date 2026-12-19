@@ -73605,7 +73605,7 @@
           "start_time": "2026-12-18T10:00:00-0800",
           "end_time": "2026-12-18T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1Ft0gJoPp3okkDRzZl2n6n",
         "desired_uris": [
@@ -73665,8 +73665,105 @@
           "27": "QT4K52688632"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T12:00:00-0800",
+          "broadcast_start": "2026-12-18T10:00:00-0800",
+          "imported_at": "2026-12-19T11:37:34.742332527+00:00",
+          "last_updated": "2026-12-19 11:37 UTC",
           "name": "KALX - All Cats Are Beautiful - 2026-12-18",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Deeperwalk",
+                "dEEPoint"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739af458bda70980cb9b44df0b",
+              "name": "One Day - dEEPoint RETAPE"
+            },
+            {
+              "artists": [
+                "Tashi Wada",
+                "Julia Holter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cab3aee1bff74537afd2cbbc",
+              "name": "Time of Birds"
+            },
+            {
+              "artists": [
+                "Jeremiah Chiu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337baadc9ae36e14b953e09b3",
+              "name": "Non-narrative"
+            },
+            {
+              "artists": [
+                "Joshua Hill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319ff9fdc7147a2657956e30d",
+              "name": "Mask Of The Sun"
+            },
+            {
+              "artists": [
+                "Sagan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd4097848d2b1971fbce54ad",
+              "name": "Self-Described"
+            },
+            {
+              "artists": [
+                "Remko Scha And The Machines"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ced669e478fcc3561f1fea5",
+              "name": "Stride"
+            },
+            {
+              "artists": [
+                "Blacks' Myths"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7c89253a861a96e1db950a4",
+              "name": "Upper South"
+            },
+            {
+              "artists": [
+                "Etnica"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6470765bcc373473ceb89f5",
+              "name": "Mystical Appearance In Goa"
+            },
+            {
+              "artists": [
+                "Kid Koala"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3136cd619faf683b1a4c59e",
+              "name": "Scurvy"
+            },
+            {
+              "artists": [
+                "IROIRO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348905382d25909e861929fba",
+              "name": "Nanashi"
+            },
+            {
+              "artists": [
+                "Mike Cooper",
+                "Pierre Bastien",
+                "Mark Cunningham"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fe3d442a0d7a83d30821077",
+              "name": "KUPA KUBANA"
+            },
+            {
+              "artists": [
+                "Mali Obomsawin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731def830a10f5628fc087f89f",
+              "name": "Automatic"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23517995/All-Cats-Are-Beautiful",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/1Ft0gJoPp3okkDRzZl2n6n"
         }
       },
       "needs_reconciliation": false
