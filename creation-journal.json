@@ -152637,6 +152637,73 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23518460": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23518460,
+          "title": "La Verdad Musical (The Musical Truth)",
+          "url": "https://spinitron.com/KPOO/pl/23518460/La-Verdad-Musical-The-Musical-Truth",
+          "start_time": "2026-12-18T12:00:00-0800",
+          "end_time": "2026-12-18T15:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:0Xom4vD4ps0yV2L1G2V1xh",
+          "spotify:track:4QQJ3YGgoPnkTSMVHssBqD",
+          "spotify:track:0vitMRx54az1vw9ky5JYWQ",
+          "spotify:track:5TcSGZs6jZXLJReBDM109i",
+          "spotify:track:4XpZRMOcWNXRyBlXshElux",
+          "spotify:track:3ewarG7B8FZStTOh7BFRbh",
+          "spotify:track:6vWe8xNFPQe3IhhDW3Du3I",
+          "spotify:track:7IS6iRKmQz78se9B0WBdMO",
+          "spotify:track:5avCNx3xAhp5js8dXThaGm",
+          "spotify:track:2xoUkG4YMHtRcU8zvYABzg",
+          "spotify:track:6CfvFbmQ4jVTd03K25viHP",
+          "spotify:track:04asLZVZNKSKPFcRPk2JiO",
+          "spotify:track:6pWxMtxclNPrNdveiipBaU",
+          "spotify:track:3hv88i6jnvawtmhTRCqjx1",
+          "spotify:track:4Y4U6zFeeNq5Nae7RgWBUY",
+          "spotify:track:4FudPPXIPGDTuc20GyBd0m",
+          "spotify:track:0CewRfzCxo4E8h2bfuvQIz",
+          "spotify:track:6PzMJcmczFI78o5bEjJ9ir",
+          "spotify:track:6Bbq0XC1rBt2IaGCv1hRCW",
+          "spotify:track:24qioxXspawGnmuE4x9cLA",
+          "spotify:track:1FX0eXVsksQnTXEmDpmGXi",
+          "spotify:track:6FxjvmfQuS4DUuUC0yC4bo"
+        ],
+        "source_isrcs": {
+          "1": "US3DF2070449",
+          "2": "BZA001500007",
+          "3": "USHM22464582",
+          "4": "USHB19819407",
+          "5": "QMAAK2558175",
+          "6": "QMAAK2203371",
+          "7": "QMAAK2203364",
+          "8": "QMAAK2203365",
+          "9": "QMAAK2203366",
+          "10": "QZTRX2275518",
+          "11": "USSD19600101",
+          "12": "USW972200497",
+          "13": "USCGJ1064268",
+          "14": "USJH31110861",
+          "15": "USWR39700008",
+          "16": "QMAAK2542374",
+          "17": "QMFMG1363922",
+          "18": "USHM92116329",
+          "19": "USW972200477",
+          "20": "USW972400632",
+          "21": "QT2MS2500006",
+          "22": "USSM19914215"
+        },
+        "listing": {
+          "name": "KPOO - La Verdad Musical (The Musical Truth) - 2026-12-18",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
