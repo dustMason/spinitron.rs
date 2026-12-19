@@ -153067,7 +153067,7 @@
           "start_time": "2026-12-18T18:00:00-0800",
           "end_time": "2026-12-18T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5d5WQaLz3GqimAzwuY28FE",
         "desired_uris": [
@@ -153151,8 +153151,103 @@
           "38": "USRC11700413"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T21:00:00-0800",
+          "broadcast_start": "2026-12-18T18:00:00-0800",
+          "imported_at": "2026-12-19T11:52:35.769210225+00:00",
+          "last_updated": "2026-12-19 11:52 UTC",
           "name": "KPOO - Beats Me - 2026-12-18",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "After 7"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27312a4885f6c3dce6f636127d8",
+              "name": "Runnin' Out"
+            },
+            {
+              "artists": [
+                "Andy Stokes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a130cedb1822369478e78651",
+              "name": "Promise"
+            },
+            {
+              "artists": [
+                "Brian McKnight"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310db85be35a98cdbc770fea4",
+              "name": "Forever - Radio Edit"
+            },
+            {
+              "artists": [
+                "Chanté Moore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322f7531ccb1d1efc513cbc9a",
+              "name": "Real One"
+            },
+            {
+              "artists": [
+                "Charlie Wilson",
+                "Pitbull"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f08ab6496f122e1774cf62f5",
+              "name": "Good Time (feat. Pitbull)"
+            },
+            {
+              "artists": [
+                "Childish Gambino"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c29562d6e8c1f55bb1311d5",
+              "name": "Redbone"
+            },
+            {
+              "artists": [
+                "Keith Sweat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273033d3d93b9e28228fda876d5",
+              "name": "Do Wrong Tonight"
+            },
+            {
+              "artists": [
+                "TLC",
+                "Snoop Dogg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332c6e19cda94ec7675e9285c",
+              "name": "Way Back (Extended Version)"
+            },
+            {
+              "artists": [
+                "Trey Songz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b4928a63710559681271c75",
+              "name": "Nobody Else but You"
+            },
+            {
+              "artists": [
+                "Tamar Braxton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef512c1c3c05a3c4bbe82a84",
+              "name": "My Man"
+            },
+            {
+              "artists": [
+                "Sevyn Streeter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfdfd679d67076a20f2318cd",
+              "name": "Before I Do"
+            },
+            {
+              "artists": [
+                "Mary J. Blige"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372354c00ffbd946d792ccc2f",
+              "name": "U + Me (Love Lesson)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23520005/Beats-Me",
+          "station": "KPOO",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/5d5WQaLz3GqimAzwuY28FE"
         }
       },
       "needs_reconciliation": false
