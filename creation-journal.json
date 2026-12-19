@@ -152648,7 +152648,7 @@
           "start_time": "2026-12-18T12:00:00-0800",
           "end_time": "2026-12-18T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2BQyFacuC5OhOI3udN5n9s",
         "desired_uris": [
@@ -152700,8 +152700,110 @@
           "22": "USSM19914215"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T15:00:00-0800",
+          "broadcast_start": "2026-12-18T12:00:00-0800",
+          "imported_at": "2026-12-19T11:50:33.136173062+00:00",
+          "last_updated": "2026-12-19 11:50 UTC",
           "name": "KPOO - La Verdad Musical (The Musical Truth) - 2026-12-18",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Riddim Doctors",
+                "Sikiru Adepoju",
+                "Saminu Adepoju",
+                "Peter Fujii",
+                "Femi Ojetunde",
+                "Douglas Val Serrant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d63190ca6c080627586af12a",
+              "name": "Palm Wine"
+            },
+            {
+              "artists": [
+                "Calypso Rose",
+                "Manu Chao"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a411ea0987dd598d09b1767f",
+              "name": "Leave Me Alone (feat. Manu Chao)"
+            },
+            {
+              "artists": [
+                "Ras Mo Moses"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273adb55a0fa9ef0fb60009bf26",
+              "name": "Son La / The Sound"
+            },
+            {
+              "artists": [
+                "Mykal Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273514ab0723be5ec55ee484aad",
+              "name": "Short Temper - Live / 1996"
+            },
+            {
+              "artists": [
+                "Dave Stryker",
+                "Jared Gold",
+                "McClenty Hunter Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27356e6ca863d18398bf4d8e3bf",
+              "name": "Blue Fire"
+            },
+            {
+              "artists": [
+                "Joe McCarthy's New York Afro Bop Alliance Big Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a198cada0f01f032048e4044",
+              "name": "Waltz of the Flowers"
+            },
+            {
+              "artists": [
+                "Joe McCarthy's New York Afro Bop Alliance Big Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a198cada0f01f032048e4044",
+              "name": "Overture"
+            },
+            {
+              "artists": [
+                "Joe McCarthy's New York Afro Bop Alliance Big Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a198cada0f01f032048e4044",
+              "name": "March"
+            },
+            {
+              "artists": [
+                "Joe McCarthy's New York Afro Bop Alliance Big Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a198cada0f01f032048e4044",
+              "name": "Dance of the Sugar Plum Fairy"
+            },
+            {
+              "artists": [
+                "Grupo Mapeye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a889f0c9a9177f0275e8c61b",
+              "name": "Sin Reyes no hay tradición"
+            },
+            {
+              "artists": [
+                "Gilberto Santa Rosa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d10e2af2496fb655bdf73c8f",
+              "name": "No Quiero Na' Regala'o"
+            },
+            {
+              "artists": [
+                "Sonido Solar",
+                "Eddie Palmieri"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ebace96f9505c118955f209",
+              "name": "Picadillo"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23518460/La-Verdad-Musical-The-Musical-Truth",
+          "station": "KPOO",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/2BQyFacuC5OhOI3udN5n9s"
         }
       },
       "needs_reconciliation": false
