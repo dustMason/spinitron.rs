@@ -74306,7 +74306,7 @@
           "start_time": "2026-12-18T18:00:00-0800",
           "end_time": "2026-12-18T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6mCXvW7aK9G4c5VkKf2XyF",
         "desired_uris": [
@@ -74340,8 +74340,102 @@
           "13": "QT6G32655598"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T20:00:00-0800",
+          "broadcast_start": "2026-12-18T18:00:00-0800",
+          "imported_at": "2026-12-19T11:40:17.094691781+00:00",
+          "last_updated": "2026-12-19 11:40 UTC",
           "name": "KALX - FREEFORM - 2026-12-18 6:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Steeleye Span"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe939b238d9ac2226963f940",
+              "name": "Gaudete - 2009 Remaster"
+            },
+            {
+              "artists": [
+                "Jim Nollman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e160d42bfff42841228f91d9",
+              "name": "Silent Night (Shakuhachi and Wolf)"
+            },
+            {
+              "artists": [
+                "Vashti Bunyan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa75bc2cbc0003e7ef6add7a",
+              "name": "Rainbow River"
+            },
+            {
+              "artists": [
+                "Hiroshi Yoshimura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9d0d885187cf705bdf6ebe9",
+              "name": "Melting Wind"
+            },
+            {
+              "artists": [
+                "Dream Crease"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec86a92f8e45a945c263ee8c",
+              "name": "Quick Before Night Arrives"
+            },
+            {
+              "artists": [
+                "Kali Malone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736153a93ea0494f7ef19650ab",
+              "name": "Heavy With Fruit"
+            },
+            {
+              "artists": [
+                "IROIRO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348905382d25909e861929fba",
+              "name": "Nanashi"
+            },
+            {
+              "artists": [
+                "Big Black"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273521b7d2c73ef8ec3530216a5",
+              "name": "Bazooka Joe"
+            },
+            {
+              "artists": [
+                "Scorn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e73371391a4dcfb58ee2a5f8",
+              "name": "Out Of"
+            },
+            {
+              "artists": [
+                "Sleaford Mods",
+                "Sue Tompkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad0b4617ca4e020f48f2474c",
+              "name": "Cato"
+            },
+            {
+              "artists": [
+                "Skinny Puppy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6bb4d60b8eeb0e530549701",
+              "name": "Dig It - 12\" Anthology Mix"
+            },
+            {
+              "artists": [
+                "Ministry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce61f3f0fc2339e7a083375f",
+              "name": "Destruction"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23519869/FREEFORM",
+          "station": "KALX",
+          "track_count": 13,
+          "url": "https://open.spotify.com/playlist/6mCXvW7aK9G4c5VkKf2XyF"
         }
       },
       "needs_reconciliation": false
