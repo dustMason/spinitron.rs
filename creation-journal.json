@@ -153016,7 +153016,7 @@
           "start_time": "2026-12-18T17:30:00-0800",
           "end_time": "2026-12-18T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5Pddpwcl4VzOXbo2gAoKgv",
         "desired_uris": [
@@ -153028,8 +153028,31 @@
           "2": "USMO16582590"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T18:00:00-0800",
+          "broadcast_start": "2026-12-18T17:30:00-0800",
+          "imported_at": "2026-12-19T11:51:54.519110279+00:00",
+          "last_updated": "2026-12-19 11:51 UTC",
           "name": "KPOO - KPOO Community News - 2026-12-18",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f06367f9a07d24fc9c641a9",
+              "name": "Ain't Too Proud To Beg"
+            },
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fcab9e91ba01cfc5fc6c192b",
+              "name": "Ain't That Peculiar - Single Version / Mono"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23519859/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/5Pddpwcl4VzOXbo2gAoKgv"
         }
       },
       "needs_reconciliation": false
