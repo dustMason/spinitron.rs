@@ -98570,6 +98570,56 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68621": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68621,
+          "title": "Street Sounds",
+          "url": "https://api.kexp.org/v2/shows/68621/",
+          "start_time": "2026-12-18T22:00:00-08:00",
+          "end_time": "2026-12-19T01:00:14-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1MXT23WK4ZOhajQXPCEb7s",
+          "spotify:track:4hDKQKIKBKcOJWICgBMtQq",
+          "spotify:track:3vZO25GdYuqFrR1kzZADnp",
+          "spotify:track:320EsL0jSczc4LnDy7lKe3",
+          "spotify:track:1jVdrIvODvfIowkGykEqfa",
+          "spotify:track:7112WRQXlBGe4Os43yw8gV",
+          "spotify:track:4PmMVdIFpJTB9WQbmILf4p",
+          "spotify:track:3MbBa8FMMgp9D39s7Cozl9",
+          "spotify:track:4eT8MOHlnz15aSwMmmtRj4",
+          "spotify:track:0QnGI4OgY8ReggLWvEXdgD",
+          "spotify:track:67t2pIIrrdBWFr0u8y4L1b",
+          "spotify:track:1RXEb6UTxJ05RffnAWfUOE",
+          "spotify:track:3GKL13lkM5nRc4zC1lIOrR",
+          "spotify:track:4nq1qTFK6U8tjpAPeRjgba",
+          "spotify:track:362ychdHc0vMXhUE50PuoN",
+          "spotify:track:1xPW9rS8dkuJP46WBTqU2C",
+          "spotify:track:0TlLq3lA83rQOYtrqBqSct",
+          "spotify:track:3YHnWmYWrxSoEb2sMzuFty",
+          "spotify:track:57CrjgdO5a1RJOAGXk8YF8",
+          "spotify:track:3umJExJml0XrE3BcGtAoCU",
+          "spotify:track:5OsVXAWDMK7v37MwKEDjcD",
+          "spotify:track:4USWxDtF8lnLTTaQDs2mQa",
+          "spotify:track:2ZQUUUWo4XU7EI7WiT6yLn",
+          "spotify:track:47ZmGnh3ydxAlR3lHhzPuK",
+          "spotify:track:18Mh3v6rBCCpcNYzyaA2RN",
+          "spotify:track:7dltD9eEX7X1zk8JJ9BS0e",
+          "spotify:track:32WDVNZXIAuu7EqncTTKjH",
+          "spotify:track:7ktOcCYTypSCkMoYppOyTe",
+          "spotify:track:39Gxez6G1bcaXDILmD4UNq"
+        ],
+        "listing": {
+          "name": "KEXP - Street Sounds - 2026-12-18",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
