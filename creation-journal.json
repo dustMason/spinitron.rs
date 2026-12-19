@@ -74450,7 +74450,7 @@
           "start_time": "2026-12-18T20:00:00-0800",
           "end_time": "2026-12-18T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2wXUCrupogBuxfVrRXHypj",
         "desired_uris": [
@@ -74531,8 +74531,102 @@
           "38": "QMDA72663457"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T22:00:00-0800",
+          "broadcast_start": "2026-12-18T20:00:00-0800",
+          "imported_at": "2026-12-19T11:40:58.191121383+00:00",
+          "last_updated": "2026-12-19 11:40 UTC",
           "name": "KALX - FREEFORM - 2026-12-18 8:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Tomorrow Tomorrow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c508aa344a9425fa9531ba7",
+              "name": "Dwelling"
+            },
+            {
+              "artists": [
+                "Farrah C. Barry",
+                "Michael J. Barry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8d477979dccd19fa54d1e81",
+              "name": "choose your destiny"
+            },
+            {
+              "artists": [
+                "Broadcast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1f4430a591d48203c661819",
+              "name": "Creation Day The Travel Flute Way"
+            },
+            {
+              "artists": [
+                "Little Joy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738dd16aaa83eb017b60ba0ad6",
+              "name": "With Strangers"
+            },
+            {
+              "artists": [
+                "Boards of Canada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f497660a1c41cb83c94a9066",
+              "name": "Diving Station"
+            },
+            {
+              "artists": [
+                "The Ruby Suns"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309866a6473cd6441b0373e0c",
+              "name": "Kenya Dig It?"
+            },
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396465a44ab5a0fc6e5c32a38",
+              "name": "DruuuuM"
+            },
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396465a44ab5a0fc6e5c32a38",
+              "name": "Souuuun: D"
+            },
+            {
+              "artists": [
+                "Cavendish Music"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ab5ae619ac1a23fd700636f",
+              "name": "Floatdown"
+            },
+            {
+              "artists": [
+                "Brenda Walker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396fc17c168ddb05150fa6fdc",
+              "name": "Since I Fell For You"
+            },
+            {
+              "artists": [
+                "Tall Dwarfs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343e950aafed79d609665bc64",
+              "name": "The Brain That Wouldn't Die"
+            },
+            {
+              "artists": [
+                "The Thugs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c10af806930efbc9ac6e847c",
+              "name": "Giant Anaconda Attack"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23520302/FREEFORM",
+          "station": "KALX",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/2wXUCrupogBuxfVrRXHypj"
         }
       },
       "needs_reconciliation": false
