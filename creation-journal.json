@@ -98277,7 +98277,7 @@
           "start_time": "2026-12-18T16:01:46-08:00",
           "end_time": "2026-12-18T19:01:30-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "52YQP0LNcohAAymcgmjaou",
         "desired_uris": [
@@ -98320,8 +98320,102 @@
           "spotify:track:2w9liMSRv3edqM67cGUamD"
         ],
         "listing": {
+          "broadcast_end": "2026-12-18T19:01:30-08:00",
+          "broadcast_start": "2026-12-18T16:01:46-08:00",
+          "imported_at": "2026-12-19T11:47:06.615794491+00:00",
+          "last_updated": "2026-12-19 11:47 UTC",
           "name": "KEXP - Drive Time - 2026-12-18",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "World News"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273764c81fdbdd1e62eed31d937",
+              "name": "Everything Is Coming up Roses"
+            },
+            {
+              "artists": [
+                "Fcukers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27386b7c80f34422c3c287f698e",
+              "name": "I Like It Like That"
+            },
+            {
+              "artists": [
+                "This Is Lorelei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c456875e0df6d8195f4b5545",
+              "name": "Billy Came Back"
+            },
+            {
+              "artists": [
+                "Ladytron"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379f7d2f5e874893865e690cb",
+              "name": "I Believe in You"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Karen O"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d100df0be7285a2f1176c7a",
+              "name": "Blue Shadows (feat. Karen O)"
+            },
+            {
+              "artists": [
+                "PISS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27364dd93c7a3c89fa6dac3f7f6",
+              "name": "i wanted to be a singer"
+            },
+            {
+              "artists": [
+                "Beck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e1f6678773ab073197f4b70",
+              "name": "Bleed"
+            },
+            {
+              "artists": [
+                "Caroline Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392dac5b7002b6da9ba53159c",
+              "name": "Yip Yip Yow"
+            },
+            {
+              "artists": [
+                "The Black Tones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394e97bc0f9159b65b37a4dd3",
+              "name": "Brain Brain"
+            },
+            {
+              "artists": [
+                "Leon Bridges"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb0c51f02a25bef0a34f3dd1",
+              "name": "Illusion"
+            },
+            {
+              "artists": [
+                "Blondshell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273836c66cf24753c5df45db449",
+              "name": "Heart Has To Work So Hard"
+            },
+            {
+              "artists": [
+                "Blondshell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e992eda3bc64b59979db7ca4",
+              "name": "Fur Elise"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68619/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/52YQP0LNcohAAymcgmjaou"
         }
       },
       "needs_reconciliation": false
