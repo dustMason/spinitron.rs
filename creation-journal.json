@@ -150198,7 +150198,7 @@
           "start_time": "2026-12-18T09:00:00-0800",
           "end_time": "2026-12-18T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5EYyLwE2MRumZHcRjFmm7F",
         "desired_uris": [
@@ -150270,8 +150270,106 @@
           "39": "QMEU31503274"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T12:00:00-0800",
+          "broadcast_start": "2026-12-18T09:00:00-0800",
+          "imported_at": "2026-12-19T11:49:11.914355421+00:00",
+          "last_updated": "2026-12-19 11:49 UTC",
           "name": "KPOO - Cuba Canta - 2026-12-18",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Eddie Palmieri"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c28000a03974a12ad823dbc",
+              "name": "Bailare Tu Son"
+            },
+            {
+              "artists": [
+                "Pupi Y Su Charanga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273344275fcb026a00f08249dc8",
+              "name": "La Ruñidera"
+            },
+            {
+              "artists": [
+                "Chi Hua Hua Allstars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c7844e05fb8bc5ba370750f",
+              "name": "Oyelo Pollo"
+            },
+            {
+              "artists": [
+                "Ray Barretto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273022a1e2fa0d9fb8e72391c25",
+              "name": "Cumbamba"
+            },
+            {
+              "artists": [
+                "Ray Barretto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273022a1e2fa0d9fb8e72391c25",
+              "name": "Cumbamba"
+            },
+            {
+              "artists": [
+                "La Playa Sextet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737df7712142f2df0fd13055ab",
+              "name": "Yo Se Quién Tu Eres"
+            },
+            {
+              "artists": [
+                "La Playa Sextet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737df7712142f2df0fd13055ab",
+              "name": "Yo Se Quién Tu Eres"
+            },
+            {
+              "artists": [
+                "Willie Rosario and His Orchestra",
+                "Frank Figueroa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba9ed4cad51a5d0b5149ced2",
+              "name": "Que Humanidad"
+            },
+            {
+              "artists": [
+                "Tito Puente"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308af7ab6ca7e13bed5795445",
+              "name": "Tito On Timbales"
+            },
+            {
+              "artists": [
+                "Héctor Lavoe",
+                "Willie Colón",
+                "Yomo Toro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313e70f64c34593619e1e9ea3",
+              "name": "Esta Navidad"
+            },
+            {
+              "artists": [
+                "Willie Colón",
+                "Héctor Lavoe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313e70f64c34593619e1e9ea3",
+              "name": "Popurrí Navideño / Estrella De Oriente (De Tierras Lejanas) / Noche De Paz / La Virgen María / La Tierra Mía"
+            },
+            {
+              "artists": [
+                "Willie Colón",
+                "Héctor Lavoe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313e70f64c34593619e1e9ea3",
+              "name": "Popurrí Navideño / Estrella De Oriente (De Tierras Lejanas) / Noche De Paz / La Virgen María / La Tierra Mía"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23507165/Cuba-Canta",
+          "station": "KPOO",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/5EYyLwE2MRumZHcRjFmm7F"
         }
       },
       "needs_reconciliation": false
