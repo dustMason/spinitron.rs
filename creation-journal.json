@@ -98119,7 +98119,7 @@
           "start_time": "2026-12-18T13:00:09-08:00",
           "end_time": "2026-12-18T16:01:46-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5bh2gtoByrNYKxZngke4d6",
         "desired_uris": [
@@ -98168,8 +98168,101 @@
           "spotify:track:4EJ3hgzvsx1EAcNeoUd0d8"
         ],
         "listing": {
+          "broadcast_end": "2026-12-18T16:01:46-08:00",
+          "broadcast_start": "2026-12-18T13:00:09-08:00",
+          "imported_at": "2026-12-19T11:46:26.100391775+00:00",
+          "last_updated": "2026-12-19 11:46 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-18",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Jesse Welles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a32b1d74a13b387df00cd271",
+              "name": "Masks Off"
+            },
+            {
+              "artists": [
+                "Arlo Parks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732484ff82a37d8d94d21a0f4b",
+              "name": "2SIDED"
+            },
+            {
+              "artists": [
+                "Getdown Services"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f792df378fd3d1ffaffd5d5",
+              "name": "The Radiator"
+            },
+            {
+              "artists": [
+                "Getdown Services"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efd984b69fc5e4256e7fe234",
+              "name": "I Can't Die Like That"
+            },
+            {
+              "artists": [
+                "Slayyyter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313823d6fa982add5b750bf15",
+              "name": "DANCE..."
+            },
+            {
+              "artists": [
+                "Greg Freeman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a900283332c7e44e8959ece3",
+              "name": "Indu"
+            },
+            {
+              "artists": [
+                "Chelsea Wolfe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339ce86d5b00ee28529d9ef94",
+              "name": "Seethe"
+            },
+            {
+              "artists": [
+                "Chelsea Wolfe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7e0fb0930b034a6f7fca635",
+              "name": "The Dark"
+            },
+            {
+              "artists": [
+                "Bonobo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd6e0f2e911f3d04f576aba9",
+              "name": "Cycles"
+            },
+            {
+              "artists": [
+                "Protomartyr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea6e230375039568a2c13000",
+              "name": "Sounds We Cannot Hear"
+            },
+            {
+              "artists": [
+                "Sera Cahoone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378e44e5319ce456beb38afb0",
+              "name": "Pulling Up Roots"
+            },
+            {
+              "artists": [
+                "Mitski"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be1cdc30c83c5822adac15a9",
+              "name": "Cats"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68618/",
+          "station": "KEXP",
+          "track_count": 43,
+          "url": "https://open.spotify.com/playlist/5bh2gtoByrNYKxZngke4d6"
         }
       },
       "needs_reconciliation": false
