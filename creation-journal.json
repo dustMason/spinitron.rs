@@ -73966,7 +73966,7 @@
           "start_time": "2026-12-18T15:00:00-0800",
           "end_time": "2026-12-18T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5ndOQDnW3AFooMDGTMGuAw",
         "desired_uris": [
@@ -74012,8 +74012,102 @@
           "19": "USA2P2637734"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T17:00:00-0800",
+          "broadcast_start": "2026-12-18T15:00:00-0800",
+          "imported_at": "2026-12-19T11:38:56.082107845+00:00",
+          "last_updated": "2026-12-19 11:38 UTC",
           "name": "KALX - by my eye - 2026-12-18",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Dar Disku",
+                "Asha Puthli"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b9a263ac3067f8925ea3bc3",
+              "name": "Baar Baar"
+            },
+            {
+              "artists": [
+                "Shay Hazan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f1ce15f6627042f5c37e84c",
+              "name": "Remove the Talk - Batov Edit"
+            },
+            {
+              "artists": [
+                "Azia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273351a0b37d310e27beb044725",
+              "name": "Navo Desam Kam"
+            },
+            {
+              "artists": [
+                "Omar Khorshid"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b99a46b242cce85f57657fc0",
+              "name": "Pop Corn"
+            },
+            {
+              "artists": [
+                "Mariah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd9a6c23a30e86f9e39fa9cf",
+              "name": "Shinzo No Tobira"
+            },
+            {
+              "artists": [
+                "Hako Yamasaki"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c087752204922dc158ce7cf",
+              "name": "Utaitaino"
+            },
+            {
+              "artists": [
+                "The Thugs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c10af806930efbc9ac6e847c",
+              "name": "A Pale Green Island"
+            },
+            {
+              "artists": [
+                "ARAGON"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739857a22e4f3f21eb6f73f459",
+              "name": "Teami no Onpu"
+            },
+            {
+              "artists": [
+                "L'Rain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ea5a26ce4370090fc6698f4",
+              "name": "glass ceiling"
+            },
+            {
+              "artists": [
+                "Broadcast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c3de8e565af66615e89872a",
+              "name": "Spirit House"
+            },
+            {
+              "artists": [
+                "Lau Ro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303257114b4009621243355ad",
+              "name": "Mito do Fim"
+            },
+            {
+              "artists": [
+                "The Durutti Column"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306863efd26b96b3d1b7e43eb",
+              "name": "Echoes in the Memory"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23519184/by-my-eye",
+          "station": "KALX",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/5ndOQDnW3AFooMDGTMGuAw"
         }
       },
       "needs_reconciliation": false
