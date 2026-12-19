@@ -74641,7 +74641,7 @@
           "start_time": "2026-12-18T22:00:00-0800",
           "end_time": "2026-12-19T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "77fz0LFeV7XGvLFp4F4m8d",
         "desired_uris": [
@@ -74687,8 +74687,102 @@
           "19": "GBUM72603070"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T00:00:00-0800",
+          "broadcast_start": "2026-12-18T22:00:00-0800",
+          "imported_at": "2026-12-19T11:41:38.623598683+00:00",
+          "last_updated": "2026-12-19 11:41 UTC",
           "name": "KALX - FREEFORM - 2026-12-18 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Dinosaur Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe3dbfcf44a164486d513d07",
+              "name": "Start Choppin'"
+            },
+            {
+              "artists": [
+                "Velocity Girl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376ab88e3874371740ac22dd6",
+              "name": "Why Should I Be Nice To You?"
+            },
+            {
+              "artists": [
+                "Hop Along"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736e5aca90fbb35de5e0d27c70",
+              "name": "Sister Cities"
+            },
+            {
+              "artists": [
+                "MJ Lenderman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273167e429b8c9284a10b90cb9d",
+              "name": "Knockin - Live"
+            },
+            {
+              "artists": [
+                "Asobi Seksu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8863ff57a0012a299611bb7",
+              "name": "It's Too Late"
+            },
+            {
+              "artists": [
+                "Shygirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e1128b0f3ecbe0f572e72cd",
+              "name": "Alyse"
+            },
+            {
+              "artists": [
+                "The Unicorns"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732561bfe95a05d5f1b84156b0",
+              "name": "Les Os"
+            },
+            {
+              "artists": [
+                "Silver Jews"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325191c5b6270c93029d1c896",
+              "name": "Smith & Jones Forever"
+            },
+            {
+              "artists": [
+                "Adrianne Lenker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e08ca407b4d7275e7da6320",
+              "name": "vampire empire - live"
+            },
+            {
+              "artists": [
+                "Sifter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318c04c149d3464572f072103",
+              "name": "Noisy Ghost"
+            },
+            {
+              "artists": [
+                "Helvetia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e911610f14c62a469dfc3d1a",
+              "name": "Pink Finish"
+            },
+            {
+              "artists": [
+                "Denzel Curry",
+                "Kenny Beats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273922a12ba0b5a66f034dc9959",
+              "name": "DIET_"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23520731/FREEFORM",
+          "station": "KALX",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/77fz0LFeV7XGvLFp4F4m8d"
         }
       },
       "needs_reconciliation": false
