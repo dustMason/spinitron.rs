@@ -97674,7 +97674,7 @@
           "start_time": "2026-12-18T05:00:00-08:00",
           "end_time": "2026-12-18T07:01:21-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "68EZU7JupOmkRJYRtN8RTC",
         "desired_uris": [
@@ -97709,8 +97709,102 @@
           "spotify:track:6pY88I8vkB0sY3Za4LuTYE"
         ],
         "listing": {
+          "broadcast_end": "2026-12-18T07:01:21-08:00",
+          "broadcast_start": "2026-12-18T05:00:00-08:00",
+          "imported_at": "2026-12-19T11:44:23.769658054+00:00",
+          "last_updated": "2026-12-19 11:44 UTC",
           "name": "KEXP - Early - 2026-12-18",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Captain & Tennille"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e21a289d04d5f3d623807bee",
+              "name": "Love Will Keep Us Together"
+            },
+            {
+              "artists": [
+                "Joy Division"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b7973c70d6b2f8006ad49ffd9f",
+              "name": "Love Will Tear Us Apart"
+            },
+            {
+              "artists": [
+                "The Contours"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379f14d038789f0e298ec9ca8",
+              "name": "Do You Love Me"
+            },
+            {
+              "artists": [
+                "Genesis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da85dd2a59ffff7a6817b720",
+              "name": "I Can't Dance"
+            },
+            {
+              "artists": [
+                "The Clash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b70c259d791d847f805feb4776",
+              "name": "Should I Stay or Should I Go"
+            },
+            {
+              "artists": [
+                "Public Service Broadcasting"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273372a52c6f2983bdb85fe8406",
+              "name": "Go!"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273818c45ca29446e7352ba187f",
+              "name": "Get Up (I Feel Like Being A) Sex Machine"
+            },
+            {
+              "artists": [
+                "Weezer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4f9accdc0fb8ddee29e32b7",
+              "name": "Tired Of Sex"
+            },
+            {
+              "artists": [
+                "Cardi B",
+                "Megan Thee Stallion"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a761e55b720a0778f2170dc9",
+              "name": "WAP (feat. Megan Thee Stallion)"
+            },
+            {
+              "artists": [
+                "Melvins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a0c7244ea500810695543a6",
+              "name": "I'm Dry"
+            },
+            {
+              "artists": [
+                "Talking Heads"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273874328096de13649dd64c790",
+              "name": "Heaven"
+            },
+            {
+              "artists": [
+                "Squirrel Nut Zippers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d482eb720ab7e61d474c1a8b",
+              "name": "Hell"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68615/",
+          "station": "KEXP",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/68EZU7JupOmkRJYRtN8RTC"
         }
       },
       "needs_reconciliation": false
