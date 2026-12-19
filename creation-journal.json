@@ -73445,7 +73445,7 @@
           "start_time": "2026-12-18T07:00:00-0800",
           "end_time": "2026-12-18T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5t7u0jZqQTQLSGzxN9GCx0",
         "desired_uris": [
@@ -73494,8 +73494,103 @@
           "21": "GBF087800744"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T09:00:00-0800",
+          "broadcast_start": "2026-12-18T07:00:00-0800",
+          "imported_at": "2026-12-19T11:36:54.066965109+00:00",
+          "last_updated": "2026-12-19 11:36 UTC",
           "name": "KALX - FREEFORM - 2026-12-18",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Haruomi Hosono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733af48613b19da7eb6758d587",
+              "name": "Happy Holiday"
+            },
+            {
+              "artists": [
+                "Yukihiro Takahashi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b2f09d4647f49844ae685df",
+              "name": "ドアを開ければ ･･････ - 2021 Remastering For Grand Espoir"
+            },
+            {
+              "artists": [
+                "Metro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c8daea0dccbc9df9126d301",
+              "name": "Brownstone Express"
+            },
+            {
+              "artists": [
+                "Hiroshi Yoshimura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9d0d885187cf705bdf6ebe9",
+              "name": "Sunrise"
+            },
+            {
+              "artists": [
+                "Kelela",
+                "PinkPantheress"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315c00fa655da7d2b186a470c",
+              "name": "the bridge"
+            },
+            {
+              "artists": [
+                "Juweeriya Janno",
+                "Sven Kacirek"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735700bd06b6c267dbf34a37d7",
+              "name": "Rogaal"
+            },
+            {
+              "artists": [
+                "Kali Malone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736153a93ea0494f7ef19650ab",
+              "name": "Sounding A Void"
+            },
+            {
+              "artists": [
+                "Roger Doyle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e549cd2cc33b160b1ad47fc",
+              "name": "Further Ado"
+            },
+            {
+              "artists": [
+                "Operating Theatre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733956f58b6f11badcd3605ac2",
+              "name": "Rampwalk"
+            },
+            {
+              "artists": [
+                "Fontaines D.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbecc7ddcbffd09181ce01ba",
+              "name": "Happy For You"
+            },
+            {
+              "artists": [
+                "KZA (Force Of Nature)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342bdf83e19aaaf9812d9c069",
+              "name": "Electronic Unversity"
+            },
+            {
+              "artists": [
+                "The Style Council"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273751eb073e4ae87d28fc118f3",
+              "name": "Waiting"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23517459/FREEFORM",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/5t7u0jZqQTQLSGzxN9GCx0"
         }
       },
       "needs_reconciliation": false
