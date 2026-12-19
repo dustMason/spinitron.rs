@@ -98580,7 +98580,7 @@
           "start_time": "2026-12-18T22:00:00-08:00",
           "end_time": "2026-12-19T01:00:14-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6CdbuV2BaOTRLYTzhAdGzW",
         "desired_uris": [
@@ -98615,8 +98615,110 @@
           "spotify:track:39Gxez6G1bcaXDILmD4UNq"
         ],
         "listing": {
+          "broadcast_end": "2026-12-19T01:00:14-08:00",
+          "broadcast_start": "2026-12-18T22:00:00-08:00",
+          "imported_at": "2026-12-19T11:48:27.748623408+00:00",
+          "last_updated": "2026-12-19 11:48 UTC",
           "name": "KEXP - Street Sounds - 2026-12-18",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Game",
+                "Jeremih",
+                "Young Thug",
+                "Sevyn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf69d989dc832451c3d8b6a5",
+              "name": "Oh I (feat. Jeremih, Young Thug & Sevyn)"
+            },
+            {
+              "artists": [
+                "Dear Silas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739baea3cb9404fdb31b7fd3ad",
+              "name": "I Ain't Stressin' Today"
+            },
+            {
+              "artists": [
+                "Fugees",
+                "Ms. Lauryn Hill",
+                "Wyclef Jean",
+                "Pras"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b7865be7f7fcc05faec6137",
+              "name": "Ready or Not"
+            },
+            {
+              "artists": [
+                "Da Brat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b70ae1f880d4255fb7518fc0a4",
+              "name": "Funkdafied"
+            },
+            {
+              "artists": [
+                "Gang Starr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273acfce7e508dc7b92f073abca",
+              "name": "Just To Get A Rep"
+            },
+            {
+              "artists": [
+                "Run–D.M.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2a168906a5672f98a7b3b0f",
+              "name": "King of Rock"
+            },
+            {
+              "artists": [
+                "The Game",
+                "50 Cent"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1d860ab1ba847e778b2796d",
+              "name": "How We Do"
+            },
+            {
+              "artists": [
+                "The LOX",
+                "DMX",
+                "Lil' Kim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a85379368b7605e58a0e2ae",
+              "name": "Money, Power & Respect (feat. DMX & Lil' Kim)"
+            },
+            {
+              "artists": [
+                "Slick Rick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb70fad34a7f9f088d99322c",
+              "name": "It's A Boy"
+            },
+            {
+              "artists": [
+                "Nas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273886d823ecbfcbe661a6b0ab9",
+              "name": "Street Dreams"
+            },
+            {
+              "artists": [
+                "Beanie Sigel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0f4b4f9865b9ad808342c91",
+              "name": "Beanie (Mack B****)"
+            },
+            {
+              "artists": [
+                "Outkast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa769e35e297a20f214d0c64",
+              "name": "Player's Ball"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68621/",
+          "station": "KEXP",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/6CdbuV2BaOTRLYTzhAdGzW"
         }
       },
       "needs_reconciliation": false
