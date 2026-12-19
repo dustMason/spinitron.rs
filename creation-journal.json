@@ -97819,7 +97819,7 @@
           "start_time": "2026-12-18T07:01:21-08:00",
           "end_time": "2026-12-18T09:59:48-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2JH5zLDMRBufjK9sffD83x",
         "desired_uris": [
@@ -97860,8 +97860,101 @@
           "spotify:track:6ZvGoVg3aaOB0cXyQTvF3E"
         ],
         "listing": {
+          "broadcast_end": "2026-12-18T09:59:48-08:00",
+          "broadcast_start": "2026-12-18T07:01:21-08:00",
+          "imported_at": "2026-12-19T11:45:04.585758600+00:00",
+          "last_updated": "2026-12-19 11:45 UTC",
           "name": "KEXP - The Morning Show - 2026-12-18",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Jesse Welles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391fc4f4221013d104dbeebf5",
+              "name": "No Kings"
+            },
+            {
+              "artists": [
+                "Kermit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325440ce722ccf10e4d000c3d",
+              "name": "Rainbow Connection - From \"The Muppet Movie\"/Soundtrack Version"
+            },
+            {
+              "artists": [
+                "Westside Cowboy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359b4c22ba76349483371d480",
+              "name": "Pin Up Boys"
+            },
+            {
+              "artists": [
+                "World News"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273764c81fdbdd1e62eed31d937",
+              "name": "Don't Want to Know"
+            },
+            {
+              "artists": [
+                "Madonna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391d080c66f2425c23c6eadf8",
+              "name": "Ray of Light"
+            },
+            {
+              "artists": [
+                "Suki Waterhouse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1277199bf4a7b3f4724fb12",
+              "name": "Back in Love"
+            },
+            {
+              "artists": [
+                "Imperial Teen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d68cbe23d112171c8937dc63",
+              "name": "Overdrive"
+            },
+            {
+              "artists": [
+                "Fontaines D.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbecc7ddcbffd09181ce01ba",
+              "name": "Marianne"
+            },
+            {
+              "artists": [
+                "Interpol"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9d4720ac4088a6c58960235",
+              "name": "See Out Loud"
+            },
+            {
+              "artists": [
+                "Gurriers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb290fc0ce4c3f3410bdfc72",
+              "name": "Party Lines"
+            },
+            {
+              "artists": [
+                "Russian Blue"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734467851b1a01671b6eceb709",
+              "name": "This is the Sound of What Was"
+            },
+            {
+              "artists": [
+                "Gurriers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f0855947e414529be925dfd",
+              "name": "Nobody's Coming To Save You"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68616/",
+          "station": "KEXP",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/2JH5zLDMRBufjK9sffD83x"
         }
       },
       "needs_reconciliation": false
