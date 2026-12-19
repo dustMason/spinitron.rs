@@ -73240,7 +73240,7 @@
           "start_time": "2026-12-18T03:00:00-0800",
           "end_time": "2026-12-18T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5z5O6SQaOdo0DxTAPTFjNQ",
         "desired_uris": [
@@ -73336,8 +73336,101 @@
           "44": "CAM269380026"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T07:00:00-0800",
+          "broadcast_start": "2026-12-18T03:00:00-0800",
+          "imported_at": "2026-12-19T11:36:13.498211600+00:00",
+          "last_updated": "2026-12-19 11:36 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-18 3:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "cootie catcher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1ad7219e469a49a4ccbcd82",
+              "name": "Straight drop"
+            },
+            {
+              "artists": [
+                "Starcleaner Reunion"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8e73f5838c4ce4ed2ce3fbc",
+              "name": "Brittle on my Finger"
+            },
+            {
+              "artists": [
+                "Pixies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367b1e90642787fe722e01af2",
+              "name": "Dig for Fire"
+            },
+            {
+              "artists": [
+                "The Tandems"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273378a00e7d5fb44a3a39bf6fc",
+              "name": "The Rising Surf"
+            },
+            {
+              "artists": [
+                "BOAT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27307a1a8647fd159a13e5531e7",
+              "name": "Lately (I've Been On My Back)"
+            },
+            {
+              "artists": [
+                "The Exbats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1557373b5f0b440963065b4",
+              "name": "Put Down Your Fights"
+            },
+            {
+              "artists": [
+                "Darrell Banks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c0b0a556837d5fd7d2f1021",
+              "name": "Open the Door to Your Heart"
+            },
+            {
+              "artists": [
+                "Eric Morris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368da7a428ecd19c313ba6d94",
+              "name": "If I Didn't Love You"
+            },
+            {
+              "artists": [
+                "The Pyramids"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c8acb7e875acc31e92089f7",
+              "name": "Contact"
+            },
+            {
+              "artists": [
+                "The Original Surfaris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b503368e078809cfba48a79c",
+              "name": "Surfs Up"
+            },
+            {
+              "artists": [
+                "The Essex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273378a00e7d5fb44a3a39bf6fc",
+              "name": "Cemetery Stomp"
+            },
+            {
+              "artists": [
+                "Boy Harsher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a30ac42529d47e0abeebfc94",
+              "name": "Falling ~"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23516719/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/5z5O6SQaOdo0DxTAPTFjNQ"
         }
       },
       "needs_reconciliation": false
