@@ -62036,7 +62036,7 @@
           "start_time": "2026-12-18T09:00:00-0800",
           "end_time": "2026-12-18T10:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3T8SmU0XO5CNNsjhP6Ky3O",
         "desired_uris": [
@@ -62074,8 +62074,106 @@
           "15": "SE5Q52300776"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T10:00:00-0800",
+          "broadcast_start": "2026-12-18T09:00:00-0800",
+          "imported_at": "2026-12-19T11:35:32.950176303+00:00",
+          "last_updated": "2026-12-19 11:35 UTC",
           "name": "KALX - Earthlines - 2026-12-18",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Alessi Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ac897f7feb71470bc9a7222",
+              "name": "Seabird"
+            },
+            {
+              "artists": [
+                "Mid-Air Thief"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273978da07b260f80bcc4ba02a4",
+              "name": "These Chains"
+            },
+            {
+              "artists": [
+                "Bacilos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1f4c211ce1ef95454bbbcc4",
+              "name": "Caraluna"
+            },
+            {
+              "artists": [
+                "Radiohead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8b444df094279e70d0ed856",
+              "name": "No Surprises"
+            },
+            {
+              "artists": [
+                "Aweminus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc3a3bc57cbe7645e1cbb7d7",
+              "name": "Sea Shanty"
+            },
+            {
+              "artists": [
+                "Calle 13",
+                "Totó La Momposina",
+                "Susana Baca",
+                "Maria Rita"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316c24c88236c87c148bb4329",
+              "name": "Latinoamérica (feat. Totó la Momposina, Susana Baca & Maria Rita)"
+            },
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b36949bee43217351961ffbc",
+              "name": "Mercy Mercy Me (The Ecology)"
+            },
+            {
+              "artists": [
+                "Monsieur Periné",
+                "Bejuco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8628ffe2de083ec8940de89",
+              "name": "Jardín del Paraíso (feat. Bejuco)"
+            },
+            {
+              "artists": [
+                "Destroy Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3be61a8080304315a6dfdca",
+              "name": "Amor divino"
+            },
+            {
+              "artists": [
+                "Michael Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342d5a048a254a1ca50e85715",
+              "name": "Planet Earth / Earth Song - Immortal Version"
+            },
+            {
+              "artists": [
+                "Michael Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379b8d5f5821bddae3bc5e6a9",
+              "name": "Planet Earth - Poem"
+            },
+            {
+              "artists": [
+                "Gorillaz",
+                "Little Dragon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734960e8b13691e5570337d4d8",
+              "name": "Empire Ants (feat. Little Dragon)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23482790/Earthlines",
+          "station": "KALX",
+          "track_count": 15,
+          "url": "https://open.spotify.com/playlist/3T8SmU0XO5CNNsjhP6Ky3O"
         }
       },
       "needs_reconciliation": false
