@@ -152818,7 +152818,7 @@
           "start_time": "2026-12-18T15:00:00-0800",
           "end_time": "2026-12-18T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "282QmXYOhKLdJQV040SzXD",
         "desired_uris": [
@@ -152907,8 +152907,101 @@
           "41": "USFI87000457"
         },
         "listing": {
+          "broadcast_end": "2026-12-18T17:30:00-0800",
+          "broadcast_start": "2026-12-18T15:00:00-0800",
+          "imported_at": "2026-12-19T11:51:13.924421597+00:00",
+          "last_updated": "2026-12-19 11:51 UTC",
           "name": "KPOO - Living For the Weekend - 2026-12-18",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Controllers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f9580f87c1fff627f3a86e1",
+              "name": "Somebody's Gotta Win"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385aae93928cd217806d39c88",
+              "name": "Something He Can Feel"
+            },
+            {
+              "artists": [
+                "Ohio Players"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef36e8640d5b240fb772bcd2",
+              "name": "Let's Do It"
+            },
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b07c34d33eeaeca8fcf8d205",
+              "name": "Let's Get Married"
+            },
+            {
+              "artists": [
+                "The Spinners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a68fdfa471fae05e5c1242ae",
+              "name": "One of a Kind (Love Affair)"
+            },
+            {
+              "artists": [
+                "The Sylvers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4513f52eb6e5fefbcd37faf",
+              "name": "Wish That I Could Talk to You"
+            },
+            {
+              "artists": [
+                "Margie Joseph"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb58db61b2a7556dfc1d8a4d",
+              "name": "Stop! In The Name Of Love"
+            },
+            {
+              "artists": [
+                "The Whispers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273811ed607422d8737eca453db",
+              "name": "There's a Love for Everyone"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732de103f08a0be58326e90b16",
+              "name": "Make It Funky, Parts 1, 2, 3 & 4"
+            },
+            {
+              "artists": [
+                "Soul Searchers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358e8624872d1e52ba0742569",
+              "name": "It's All in Your Mind"
+            },
+            {
+              "artists": [
+                "The O'Jays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bc09ea8d6c7db1993dfb77d",
+              "name": "Love Train"
+            },
+            {
+              "artists": [
+                "KC & The Sunshine Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732419deb2637e80711aee1f93",
+              "name": "Sound Your Funky Horn"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23519186/Living-For-the-Weekend",
+          "station": "KPOO",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/282QmXYOhKLdJQV040SzXD"
         }
       },
       "needs_reconciliation": false
