@@ -154135,7 +154135,7 @@
           "start_time": "2026-12-19T15:00:00-0800",
           "end_time": "2026-12-19T16:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "15aFuE7xCbbsHj6kELmjXd",
         "desired_uris": [
@@ -154173,8 +154173,108 @@
           "15": "PEMG98503012"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T16:00:00-0800",
+          "broadcast_start": "2026-12-19T15:00:00-0800",
+          "imported_at": "2026-12-20T11:47:47.439875456+00:00",
+          "last_updated": "2026-12-20 11:47 UTC",
           "name": "KPOO - Andanzas - 2026-12-19",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Kronos Quartet",
+                "Café Tacvba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ea1ae3efc15f6e37166a055",
+              "name": "12/12"
+            },
+            {
+              "artists": [
+                "Kronos Quartet",
+                "Alejandro Flores",
+                "Efrén Vargas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ea1ae3efc15f6e37166a055",
+              "name": "El Llorar (Crying)"
+            },
+            {
+              "artists": [
+                "Pablo Milanés",
+                "Silvio Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273426916b03ed278cbfeb5b449",
+              "name": "Oleo de Mujer Con Sombrero"
+            },
+            {
+              "artists": [
+                "MAVICHI GRUPO",
+                "Jordy Vasquez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273429ce8e453e33cd2c8cde335",
+              "name": "El Sabor de Mi Pueblo"
+            },
+            {
+              "artists": [
+                "A Filetta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af85db63447dcc4f0db9b081",
+              "name": "Sumiglia"
+            },
+            {
+              "artists": [
+                "Ensamble B11"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dafe4967b140d04015c3a4ab",
+              "name": "Los cueros"
+            },
+            {
+              "artists": [
+                "Calle Cuatro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27351eb3811ba29e0150443f773",
+              "name": "Causas y Azares"
+            },
+            {
+              "artists": [
+                "Los De Abajo",
+                "Rita Guerrero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c76e69d47a8f0c622602ebe",
+              "name": "Esto No Es una Elegía"
+            },
+            {
+              "artists": [
+                "Macha Y El Bloque Depresivo",
+                "Luciano Cardoso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5b247d60a5294c2a85c6fd7",
+              "name": "Pequeña Serenata Diurna"
+            },
+            {
+              "artists": [
+                "Maria Mulata"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f786a7d1d09343acd6812556",
+              "name": "Cangrejito"
+            },
+            {
+              "artists": [
+                "Fanfare Ciocarlia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce0704c5c2d7cb69560c3c74",
+              "name": "Moliendo Café"
+            },
+            {
+              "artists": [
+                "Barcelona Gipsy balKan Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a208afcb80b127759f155907",
+              "name": "Od Ebra do Dunava"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23524173/Andanzas",
+          "station": "KPOO",
+          "track_count": 15,
+          "url": "https://open.spotify.com/playlist/15aFuE7xCbbsHj6kELmjXd"
         }
       },
       "needs_reconciliation": false
