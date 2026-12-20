@@ -75777,7 +75777,7 @@
           "start_time": "2026-12-19T12:00:00-0800",
           "end_time": "2026-12-19T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4oZSQc6yUtvebkSgx1hbmI",
         "desired_uris": [
@@ -75852,8 +75852,106 @@
           "36": "QTAEW2654385"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T15:00:00-0800",
+          "broadcast_start": "2026-12-19T12:00:00-0800",
+          "imported_at": "2026-12-20T12:01:01.829005829+00:00",
+          "last_updated": "2026-12-20 12:01 UTC",
           "name": "KALX - Sounds like Rock and/or Roll - 2026-12-19",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "BASIC",
+                "Chris Forsyth",
+                "Douglas McCombs",
+                "Mikel Patrick Avery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737dc13f6495f644e3ae9c3046",
+              "name": "Index of Memories"
+            },
+            {
+              "artists": [
+                "The Almighty Easter Bunny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a00167c0ef1de77b8f96f6fb",
+              "name": "Only Embers Left In The Land Scorched By Greed"
+            },
+            {
+              "artists": [
+                "Mac Dre",
+                "Coolio",
+                "The Mac"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739499dbca52260d603a2f82f8",
+              "name": "California Livin'"
+            },
+            {
+              "artists": [
+                "The Lovemakers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f72012d2b5c8ef8cbd021592",
+              "name": "Internet Girlfriend"
+            },
+            {
+              "artists": [
+                "Longstocking"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b5aae96ef7665b6cc229b8ef",
+              "name": "Never Nowhere"
+            },
+            {
+              "artists": [
+                "Ella Fitzgerald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731209c27327cbaa7e5b08c467",
+              "name": "Have Yourself A Merry Little Christmas"
+            },
+            {
+              "artists": [
+                "Scorpions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8aebf7e3acf14e5d4cdc866",
+              "name": "The Sails of Charon - 2015 - Remaster"
+            },
+            {
+              "artists": [
+                "Secret Chiefs 3"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735594fdefd01a2dab6aecdacd",
+              "name": "The 4 (Creat Ishraqi Sun)"
+            },
+            {
+              "artists": [
+                "The Muffs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738407d58329fbe3ebbb409cc6",
+              "name": "North Pole"
+            },
+            {
+              "artists": [
+                "Fontaines D.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbecc7ddcbffd09181ce01ba",
+              "name": "Six Shot Morning"
+            },
+            {
+              "artists": [
+                "Gang Of Four"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bc24b6400fb40a0a034e215",
+              "name": "Return The Gift"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328c4788c966d036bea4d5a6b",
+              "name": "Santa Claus"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23523609/Sounds-like-Rock-and-or-Roll",
+          "station": "KALX",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/4oZSQc6yUtvebkSgx1hbmI"
         }
       },
       "needs_reconciliation": false
