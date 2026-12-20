@@ -153946,7 +153946,7 @@
           "start_time": "2026-12-19T12:00:00-0800",
           "end_time": "2026-12-19T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4Z6p82MUI28tumUqjbTE6Z",
         "desired_uris": [
@@ -154020,8 +154020,107 @@
           "33": "USNO10164909"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T15:00:00-0800",
+          "broadcast_start": "2026-12-19T12:00:00-0800",
+          "imported_at": "2026-12-20T11:47:05.650062870+00:00",
+          "last_updated": "2026-12-20 11:47 UTC",
           "name": "KPOO - En Clave - 2026-12-19",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "El Micha",
+                "Gilberto Santa Rosa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be2f7045cd8601031930fbe2",
+              "name": "Suma y Resta"
+            },
+            {
+              "artists": [
+                "Afro-Cuban All Stars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734feaf0d8a260b69381272487",
+              "name": "Tumba Pala Cocuyé"
+            },
+            {
+              "artists": [
+                "Bobby Cruz",
+                "Ricardo \"Richie\" Ray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4068f271205546d67a93e55",
+              "name": "El Diferente"
+            },
+            {
+              "artists": [
+                "Grupo Saboreo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273035a9642d36adf49c9e93b45",
+              "name": "La Vamo a Tumba"
+            },
+            {
+              "artists": [
+                "Santiago All Stars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4b4c5fe4c5f833884953a49",
+              "name": "Preparen Candela"
+            },
+            {
+              "artists": [
+                "Luis \"Perico\" Ortiz",
+                "Rubén Blades",
+                "Roberto Lugo",
+                "Conjunto Quisqueya"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342fda71d5f92c2d7a3beedfc",
+              "name": "Homenaje (Rafael Ithier) [feat. Ruben Blades, Roberto Lugo & Conjunto Quisqueya]"
+            },
+            {
+              "artists": [
+                "Bobby Quesada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce791dda24f9663a4f801f7f",
+              "name": "Bataola Boogaloo"
+            },
+            {
+              "artists": [
+                "Acerina Y Su Danzonera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273655a111984ae76d65435fa7c",
+              "name": "Los 50 Millones"
+            },
+            {
+              "artists": [
+                "Acerina Y Su Danzonera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362e40f28eda1c8758c1e6124",
+              "name": "Serenata de Schubert"
+            },
+            {
+              "artists": [
+                "Celina Y Reutilio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273319c4ab3f597d28ce75681ca",
+              "name": "San Lázaro"
+            },
+            {
+              "artists": [
+                "Los Compadres"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382da1e74025f8c41d27ffd31",
+              "name": "El vendedor de agua"
+            },
+            {
+              "artists": [
+                "La Sonora Matancera",
+                "Carlos Argentino"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb1689d78ae673063df54548",
+              "name": "Ay! Cosita Linda"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23523542/En-Clave",
+          "station": "KPOO",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/4Z6p82MUI28tumUqjbTE6Z"
         }
       },
       "needs_reconciliation": false
