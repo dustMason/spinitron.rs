@@ -99777,7 +99777,7 @@
           "start_time": "2026-12-19T18:00:47-08:00",
           "end_time": "2026-12-19T21:00:44-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3TCgpqK31ngPTQaDVEjd21",
         "desired_uris": [
@@ -99821,8 +99821,101 @@
           "spotify:track:2KIBhMu5hN13rjjotG3PcQ"
         ],
         "listing": {
+          "broadcast_end": "2026-12-19T21:00:44-08:00",
+          "broadcast_start": "2026-12-19T18:00:47-08:00",
+          "imported_at": "2026-12-20T11:56:09.269825445+00:00",
+          "last_updated": "2026-12-20 11:56 UTC",
           "name": "KEXP - Audioasis - 2026-12-19",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Screaming Trees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730740f56b582fd27a0b1e1118",
+              "name": "Winter Song"
+            },
+            {
+              "artists": [
+                "Wild Powwers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bca82212b43176c58e3b0fcc",
+              "name": "Evergreen"
+            },
+            {
+              "artists": [
+                "Silkworm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736583e7e103d189f7ba70d9c0",
+              "name": "Merry Christmas"
+            },
+            {
+              "artists": [
+                "The Pharmacy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318ed8b1bce9749a9367c746e",
+              "name": "Little Toys On A Shelf"
+            },
+            {
+              "artists": [
+                "The Rallies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d7ecc407b0db568d4cbd5f0",
+              "name": "Have It Forever"
+            },
+            {
+              "artists": [
+                "LAKE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd90575a584a3f845c06c53e",
+              "name": "Christmas Island"
+            },
+            {
+              "artists": [
+                "Poor Moon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733932655a0596cd3e04f6d4e9",
+              "name": "Holiday"
+            },
+            {
+              "artists": [
+                "The Young Evils"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e073fce73ea9f4a8238059f5",
+              "name": "High Holiday"
+            },
+            {
+              "artists": [
+                "Aage Birch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4276466ab50962662225e2f",
+              "name": "Alone On Christmas Eve"
+            },
+            {
+              "artists": [
+                "Rose City Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327c7cecbf30f378b0e96e9f3",
+              "name": "Evergreen"
+            },
+            {
+              "artists": [
+                "Star Anna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734bdea97522f7990f27f804ef",
+              "name": "Silent Night"
+            },
+            {
+              "artists": [
+                "Brite Futures"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f14670dd9e279daf40b1c7f8",
+              "name": "Last Christmas"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68630/",
+          "station": "KEXP",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/3TCgpqK31ngPTQaDVEjd21"
         }
       },
       "needs_reconciliation": false
