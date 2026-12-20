@@ -75604,7 +75604,7 @@
           "start_time": "2026-12-19T10:00:00-0800",
           "end_time": "2026-12-19T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6XOKCtvqWMcGJL3kQGrAOu",
         "desired_uris": [
@@ -75668,8 +75668,101 @@
           "28": "QT4K52688637"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T12:00:00-0800",
+          "broadcast_start": "2026-12-19T10:00:00-0800",
+          "imported_at": "2026-12-20T12:00:20.227579743+00:00",
+          "last_updated": "2026-12-20 12:00 UTC",
           "name": "KALX - being gay = awesome - 2026-12-19",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Gift Horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739189b8fd9d0ef8187f65178a",
+              "name": "Pillar Quality"
+            },
+            {
+              "artists": [
+                "Wednesday"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c054d82baf9b2068a98e8e1",
+              "name": "June 2 - Early Version"
+            },
+            {
+              "artists": [
+                "A Tribe Called Quest"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1ddb9f5f519e0d37bc94a53",
+              "name": "Bonita Applebum"
+            },
+            {
+              "artists": [
+                "Romeo Void"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273563dad175947ff718708ebd8",
+              "name": "Myself to Myself"
+            },
+            {
+              "artists": [
+                "Portraits Of Tracy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273588603e17ec61c5462a0ca9c",
+              "name": "Caught In A Jam"
+            },
+            {
+              "artists": [
+                "Marco Benevento"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f4a70717c8795494e03b0eb",
+              "name": "Sprezzatura"
+            },
+            {
+              "artists": [
+                "Holidays in United States"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb2483ce77c0edaab8aec9eb",
+              "name": "If The Shoe Doesn’t Fit..."
+            },
+            {
+              "artists": [
+                "Life Without Buildings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f557471eedfbd9a7ab55d75b",
+              "name": "14 Days"
+            },
+            {
+              "artists": [
+                "Electric Light Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c18c4e6c2978fb6cbdef85e2",
+              "name": "Turn to Stone"
+            },
+            {
+              "artists": [
+                "Erykah Badu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+              "name": "Didn't Cha Know"
+            },
+            {
+              "artists": [
+                "Cocteau Twins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d2fbff666bf6a9997787214",
+              "name": "Cico Buff"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "Full Spectrum Dominance"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23523051/being-gay-awesome",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/6XOKCtvqWMcGJL3kQGrAOu"
         }
       },
       "needs_reconciliation": false
