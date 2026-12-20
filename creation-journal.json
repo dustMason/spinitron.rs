@@ -154464,7 +154464,7 @@
           "start_time": "2026-12-19T19:00:00-0800",
           "end_time": "2026-12-19T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4ElDeVqziCPiAkbtPNOyRf",
         "desired_uris": [
@@ -154539,8 +154539,111 @@
           "34": "USCAJ0200002"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T22:00:00-0800",
+          "broadcast_start": "2026-12-19T19:00:00-0800",
+          "imported_at": "2026-12-20T11:49:11.219392009+00:00",
+          "last_updated": "2026-12-20 11:49 UTC",
           "name": "KPOO - THE SOUL OF R&B - 2026-12-19",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Justin Bieber",
+                "Drake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
+              "name": "Right Here"
+            },
+            {
+              "artists": [
+                "T-Pain",
+                "B.o.B"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d537424bb92aa2283f62595",
+              "name": "Up Down (Do This All Day) (feat. B.o.B)"
+            },
+            {
+              "artists": [
+                "Tamar Braxton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378562fdf89040907ca8fd3dd",
+              "name": "The One"
+            },
+            {
+              "artists": [
+                "DJ Khaled",
+                "Mary J. Blige",
+                "Fabolous",
+                "Jadakiss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd87a2f68949c8fcbbec91be",
+              "name": "It Ain't Over Til It's Over"
+            },
+            {
+              "artists": [
+                "Eric Benét"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340f751e8fbb41f6d3db6f4ce",
+              "name": "Christmas Without You"
+            },
+            {
+              "artists": [
+                "Keyshia Cole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27353857effcaa850747c918bbc",
+              "name": "Have Yourself A Merry Little Christmas"
+            },
+            {
+              "artists": [
+                "Ametria"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273405e25d6bd6f3a59919d915e",
+              "name": "O Come All Ye Faithful"
+            },
+            {
+              "artists": [
+                "USHER",
+                "Jeezy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738be38d9324cc1ccb94ccafd9",
+              "name": "Love in This Club (feat. Young Jeezy)"
+            },
+            {
+              "artists": [
+                "Mary J. Blige",
+                "Angie Martinez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273928cbca11cb33ce6b27c0b7c",
+              "name": "Christmas In The City"
+            },
+            {
+              "artists": [
+                "Mary J. Blige",
+                "Fabolous"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273caf63447040827051ddf1585",
+              "name": "Breathing (feat. Fabolous)"
+            },
+            {
+              "artists": [
+                "Skylar Blatt",
+                "Chris Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27354a6748366bb975c92ae1eda",
+              "name": "Wake Up (feat. Chris Brown)"
+            },
+            {
+              "artists": [
+                "Doechii",
+                "Kodak Black"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ee85751f6f503fa9a533eba",
+              "name": "What It Is (Block Boy) (with Kodak Black)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23525142/THE-SOUL-OF-R-B",
+          "station": "KPOO",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/4ElDeVqziCPiAkbtPNOyRf"
         }
       },
       "needs_reconciliation": false
