@@ -76146,7 +76146,7 @@
           "start_time": "2026-12-19T17:30:00-0800",
           "end_time": "2026-12-19T18:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7zAhwSeVZFoH6IErccKKLj",
         "desired_uris": [
@@ -76158,8 +76158,31 @@
           "2": "USA298400020"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T18:30:00-0800",
+          "broadcast_start": "2026-12-19T17:30:00-0800",
+          "imported_at": "2026-12-20T12:02:24.835218565+00:00",
+          "last_updated": "2026-12-20 12:02 UTC",
           "name": "KALX - Film Close Ups - 2026-12-19",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "TOTO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734aaada73cc5582628c63d12d",
+              "name": "Prologue"
+            },
+            {
+              "artists": [
+                "TOTO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734aaada73cc5582628c63d12d",
+              "name": "Main Title"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23524733/Film-Close-Ups",
+          "station": "KALX",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/7zAhwSeVZFoH6IErccKKLj"
         }
       },
       "needs_reconciliation": false
