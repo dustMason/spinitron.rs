@@ -98723,6 +98723,55 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68622": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68622,
+          "title": "Mechanical Breakdown",
+          "url": "https://api.kexp.org/v2/shows/68622/",
+          "start_time": "2026-12-19T01:00:14-08:00",
+          "end_time": "2026-12-19T03:09:22-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6q6AtoCTM7i0SWgP6c8UKu",
+          "spotify:track:61baInApgnUPewpgbh7wDY",
+          "spotify:track:67yPaNiAl3HP9xrQBTXrZL",
+          "spotify:track:6wofq7uDionqMHovxfO7vz",
+          "spotify:track:4y8etInTYy5ShbojdKOGa4",
+          "spotify:track:6x3nt9YUljaff1Cq7v9QIy",
+          "spotify:track:03CJMW6upV2In4VvxgIWPk",
+          "spotify:track:40be4TqQ6Ia6eCT7hQdAwR",
+          "spotify:track:4AjSZ2TX7cD7YGsQdwSywe",
+          "spotify:track:3mzc9muucdHpp29d8vWqGf",
+          "spotify:track:0bLqgxWtGepIhIHTU4HeUg",
+          "spotify:track:62GZpaddkIjl869HAOmZR9",
+          "spotify:track:24lBhXOeMkaHBAHQpULase",
+          "spotify:track:105p9yFrL0GQFKyApb08Qa",
+          "spotify:track:3ad7py4UkXyryCr64Efne4",
+          "spotify:track:2T3kRRZZrEK2YzxS60F5Sj",
+          "spotify:track:5ThdtwqYbVdyL1DoDlZ59n",
+          "spotify:track:4vrIe84JL0Bbiu7PeZqnxp",
+          "spotify:track:0HKZvYX8tQfNeQc7LaAm9x",
+          "spotify:track:0DOu2k1YMO3q8DVq2p760A",
+          "spotify:track:2THTI3MVf6AnwWkIWYbj4G",
+          "spotify:track:62UQrpLSkRuvmKvyIcqbrH",
+          "spotify:track:0A7qoIKkOSsF2wvzIaYcel",
+          "spotify:track:7G5Vm7qd7xOoQLh3ByTvpR",
+          "spotify:track:01RYUnzUseavZCqUajXVxw",
+          "spotify:track:6VzE1UWYr5Y44nmxM1FTBA",
+          "spotify:track:1fHaaBkPbPWBeeMVNF4oCN",
+          "spotify:track:4ATxKuVhO2m7TmvZsGy567"
+        ],
+        "listing": {
+          "name": "KEXP - Mechanical Breakdown - 2026-12-19",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
