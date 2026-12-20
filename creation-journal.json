@@ -76197,7 +76197,7 @@
           "start_time": "2026-12-19T18:30:00-0800",
           "end_time": "2026-12-19T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1uX1qJVi8lwdjecmtCJDlX",
         "desired_uris": [
@@ -76270,8 +76270,101 @@
           "32": "USLKU2605004"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T21:00:00-0800",
+          "broadcast_start": "2026-12-19T18:30:00-0800",
+          "imported_at": "2026-12-20T12:03:06.692500070+00:00",
+          "last_updated": "2026-12-20 12:03 UTC",
           "name": "KALX - Tristan Bizarre - 2026-12-19",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Cal Tjader's Modern Mambo Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9ea7796042fe30bc308c997",
+              "name": "Midnight Sun"
+            },
+            {
+              "artists": [
+                "Ercília Costa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734feaea22d311e87b6f05c2bf",
+              "name": "O Meu Filho"
+            },
+            {
+              "artists": [
+                "BAG"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ead160c7f6f2c634461935f",
+              "name": "Floor Phlegm Hue"
+            },
+            {
+              "artists": [
+                "Dougie Poole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f018e0c453055e68ec3ec02",
+              "name": "Nothing on This Earth Can Make Me Smile - Live"
+            },
+            {
+              "artists": [
+                "Magic Tuber Stringband"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389a2221d15007ca930d4aa6c",
+              "name": "Marker of a Drowning"
+            },
+            {
+              "artists": [
+                "Meg and the Wheelers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305c90d02e042c862540b9b7d",
+              "name": "The Hell I Won't"
+            },
+            {
+              "artists": [
+                "L'Rain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ea5a26ce4370090fc6698f4",
+              "name": "glass ceiling"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375a8202af1fc759a90c74add",
+              "name": "Spirit in the Dark - Live at Fillmore West, San Francisco, February 7, 1971"
+            },
+            {
+              "artists": [
+                "White Dune"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b65c92ea9949bb7d1e17b17a",
+              "name": "HOLMIUM"
+            },
+            {
+              "artists": [
+                "HAAi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737367baab27ffb34152c61b84",
+              "name": "Technology"
+            },
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396465a44ab5a0fc6e5c32a38",
+              "name": "Greedy"
+            },
+            {
+              "artists": [
+                "Sterling Holloway"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d897c1143b832479966b407d",
+              "name": "Trust In Me (The Python's Song)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23524957/Tristan-Bizarre",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/1uX1qJVi8lwdjecmtCJDlX"
         }
       },
       "needs_reconciliation": false
