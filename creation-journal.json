@@ -75441,7 +75441,7 @@
           "start_time": "2026-12-19T08:00:00-0800",
           "end_time": "2026-12-19T10:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "64K6tW4haG9KSNNVsoiax1",
         "desired_uris": [
@@ -75491,8 +75491,105 @@
           "21": "USSM10109507"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T10:00:00-0800",
+          "broadcast_start": "2026-12-19T08:00:00-0800",
+          "imported_at": "2026-12-20T11:59:38.140974641+00:00",
+          "last_updated": "2026-12-20 11:59 UTC",
           "name": "KALX - FREEFORM - 2026-12-19 8:00am -0800 [KALX:23522804]",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Alt Jazz Ark Corpus X Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328fead4163ad60050ce07897",
+              "name": "Enclosure"
+            },
+            {
+              "artists": [
+                "Monty Alexander",
+                "Luke Sellick",
+                "Jason Brown",
+                "Bobby Thomas Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7fd178a2ccdb81b8a3a6389",
+              "name": "Mystical Blues"
+            },
+            {
+              "artists": [
+                "O'Donel Levy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d850c2098687808a080c7ef",
+              "name": "I'll Be There - 2024 Remastered Version"
+            },
+            {
+              "artists": [
+                "The Jackson 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b5c7655529a7102aece0de36",
+              "name": "Who's Lovin' You"
+            },
+            {
+              "artists": [
+                "Diana Ross & The Supremes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367c97d796ce01249c545b8c0",
+              "name": "For Once In My Life"
+            },
+            {
+              "artists": [
+                "Dawn Richard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c8108fd43ef3e53de129c63",
+              "name": "pilates"
+            },
+            {
+              "artists": [
+                "Fugees",
+                "Ms. Lauryn Hill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b7865be7f7fcc05faec6137",
+              "name": "Killing Me Softly With His Song"
+            },
+            {
+              "artists": [
+                "Erykah Badu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b5e18a80757ba2f787213d21",
+              "name": "Next Lifetime"
+            },
+            {
+              "artists": [
+                "Kokoroko"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395ee9ba6913b82d4724ec1f7",
+              "name": "Da Du Dah"
+            },
+            {
+              "artists": [
+                "Cleo Sol"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738128b3a01e0246795dfab1a2",
+              "name": "Lost Angel"
+            },
+            {
+              "artists": [
+                "Solange"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8fab319c5faaa6d84ffcfcd",
+              "name": "Bad Girls - Verdine Version"
+            },
+            {
+              "artists": [
+                "Clairo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273193c2fafdce8f116b5ca0a78",
+              "name": "Slow Dance"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23522804/FREEFORM",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/64K6tW4haG9KSNNVsoiax1"
         }
       },
       "needs_reconciliation": false
