@@ -75001,7 +75001,7 @@
           "start_time": "2026-12-19T02:00:00-0800",
           "end_time": "2026-12-19T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "040UvHexH8qgPmi0rX4Oi3",
         "desired_uris": [
@@ -75083,8 +75083,106 @@
           "37": "USBQU2400170"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T06:00:00-0800",
+          "broadcast_start": "2026-12-19T02:00:00-0800",
+          "imported_at": "2026-12-20T11:57:32.884134503+00:00",
+          "last_updated": "2026-12-20 11:57 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-19",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mary Gauthier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352698f2879a8f4cf52b2a138",
+              "name": "Reckoning"
+            },
+            {
+              "artists": [
+                "Whitney Johnson",
+                "Lia Kohl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731cd327437e2fbf0ccfb21fcb",
+              "name": "73|74"
+            },
+            {
+              "artists": [
+                "Lia Kohl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af541eda2b01dd3d10f13ba3",
+              "name": "Plane"
+            },
+            {
+              "artists": [
+                "Landscape"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa44cb654840402cb4ca2a67",
+              "name": "Einstein a Go-Go"
+            },
+            {
+              "artists": [
+                "Landscape"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f46895b61d020d11c48d6ff",
+              "name": "Norman Bates - 2023 Remaster"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b8f9c148e9eead1143c78e6",
+              "name": "Psycho"
+            },
+            {
+              "artists": [
+                "Bernard Herrmann",
+                "The City of Prague Philharmonic Orchestra",
+                "Paul Bateman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734bf5a6b2632711ceb4e4c202",
+              "name": "Prelude - From \"Psycho\""
+            },
+            {
+              "artists": [
+                "The City of Prague Philharmonic Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a180ce1db8863e2810e9aa64",
+              "name": "Main Theme / Murder - From \"Psycho\""
+            },
+            {
+              "artists": [
+                "Bernard Herrmann",
+                "The City of Prague Philharmonic Orchestra",
+                "Paul Bateman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734bf5a6b2632711ceb4e4c202",
+              "name": "Finale - From \"Psycho\""
+            },
+            {
+              "artists": [
+                "Ramones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a88b7e411e6a44a274991190",
+              "name": "Merry Christmas (I Don't Wanna Fight Tonight) - 1999 Remaster"
+            },
+            {
+              "artists": [
+                "Brenda Lee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737845f74d6db14b400fa61cd3",
+              "name": "Rockin' Around The Christmas Tree"
+            },
+            {
+              "artists": [
+                "Standard Errors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cd9845c3932531d54c42329",
+              "name": "Fooled by Randomness"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23521551/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/040UvHexH8qgPmi0rX4Oi3"
         }
       },
       "needs_reconciliation": false
