@@ -99313,7 +99313,7 @@
           "start_time": "2026-12-19T09:00:07-08:00",
           "end_time": "2026-12-19T11:59:10-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5XTLD8MNtlknYho3bQFCLU",
         "desired_uris": [
@@ -99346,8 +99346,108 @@
           "spotify:track:4dJ4dDXVB6Ny0dxW2dJChy"
         ],
         "listing": {
+          "broadcast_end": "2026-12-19T11:59:10-08:00",
+          "broadcast_start": "2026-12-19T09:00:07-08:00",
+          "imported_at": "2026-12-20T11:54:04.697810486+00:00",
+          "last_updated": "2026-12-20 11:54 UTC",
           "name": "KEXP - Positive Vibrations - 2026-12-19",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "King Tubby",
+                "Ring Craft Posse",
+                "Johnny Clarke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c74e9e3343c04121f92d8666",
+              "name": "Dub My World"
+            },
+            {
+              "artists": [
+                "Glen Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27371059d00047f5bdade769735",
+              "name": "Away With The Bad Forward The Good"
+            },
+            {
+              "artists": [
+                "Jack Ruby",
+                "Black Disciples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd706ce7d9f029d1a834be20",
+              "name": "Free Rhodesia"
+            },
+            {
+              "artists": [
+                "Cosmic Idren"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273deb1a2435bd1daa84e9c5ac2",
+              "name": "Compelled"
+            },
+            {
+              "artists": [
+                "Errol Dunkley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273402a1053661068f6387a2034",
+              "name": "A Little Way Different"
+            },
+            {
+              "artists": [
+                "Pebbles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cf7a969fb5b5d67f8f1c3c9",
+              "name": "Positive Vibrations"
+            },
+            {
+              "artists": [
+                "Abel Miller",
+                "Mad Professor",
+                "Ariwa Posse",
+                "Joe Ariwa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3307ea854d84ddc01d98a20",
+              "name": "Everytime I See My Baby"
+            },
+            {
+              "artists": [
+                "Carroll Thompson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344eb2f077c1c31d77496bd8e",
+              "name": "Hopelessly in Love"
+            },
+            {
+              "artists": [
+                "Barry Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736e86b393ddd064a3e10b7909",
+              "name": "Cool Pon Your Corner"
+            },
+            {
+              "artists": [
+                "Jacob Miller",
+                "Fatman Riddim Section"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273412904dc312f279fe9313649",
+              "name": "Peace Treaty Special"
+            },
+            {
+              "artists": [
+                "Freddie McGregor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e71a6a225ed1bd57eb0cc42",
+              "name": "Sitting in the Park"
+            },
+            {
+              "artists": [
+                "Hortense Ellis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273919c4073887591838c7db9d8",
+              "name": "Jah Created the World"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68626/",
+          "station": "KEXP",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/5XTLD8MNtlknYho3bQFCLU"
         }
       },
       "needs_reconciliation": false
