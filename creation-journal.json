@@ -76136,6 +76136,33 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23524733": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23524733,
+          "title": "Film Close Ups",
+          "url": "https://spinitron.com/KALX/pl/23524733/Film-Close-Ups",
+          "start_time": "2026-12-19T17:30:00-0800",
+          "end_time": "2026-12-19T18:30:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3ZVbOoucR474pTT4TZIUmE",
+          "spotify:track:5Jj1XH4JsCfPaa98ZDwTB1"
+        ],
+        "source_isrcs": {
+          "1": "USA298400010",
+          "2": "USA298400020"
+        },
+        "listing": {
+          "name": "KALX - Film Close Ups - 2026-12-19",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
