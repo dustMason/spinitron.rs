@@ -75966,7 +75966,7 @@
           "start_time": "2026-12-19T15:00:00-0800",
           "end_time": "2026-12-19T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2MGpL14bmv9oS1V13HpqOA",
         "desired_uris": [
@@ -76034,8 +76034,104 @@
           "30": "DEB339765104"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T17:30:00-0800",
+          "broadcast_start": "2026-12-19T15:00:00-0800",
+          "imported_at": "2026-12-20T12:01:43.444879280+00:00",
+          "last_updated": "2026-12-20 12:01 UTC",
           "name": "KALX - Hellaciousness - 2026-12-19",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Bassheads"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273620affa46d766639a87de5b0",
+              "name": "Is There Anybody Out There? - Mixed"
+            },
+            {
+              "artists": [
+                "Ibibio Sound Machine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738377ac5fbafebad9549413c8",
+              "name": "Return to Sender"
+            },
+            {
+              "artists": [
+                "Lee \"Scratch\" Perry",
+                "Mouse On Mars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db7bf6b6361bc3940021568f",
+              "name": "Yayaya"
+            },
+            {
+              "artists": [
+                "Santa Sabbath"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b82191775f41d8a519dc114",
+              "name": "Sled in the Sky"
+            },
+            {
+              "artists": [
+                "Josh Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f20e0c445b6d0e550d11eb35",
+              "name": "Idiofone"
+            },
+            {
+              "artists": [
+                "Mandy, Indiana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273515f91e90266ff3cdc78e7c8",
+              "name": "try saying"
+            },
+            {
+              "artists": [
+                "Elliott Sharp",
+                "Carbon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273273f4ca35b79b01d51f19152",
+              "name": "Prime Crime"
+            },
+            {
+              "artists": [
+                "Horse Lords"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d67bb53bab328b4bbc85c247",
+              "name": "Intervention III"
+            },
+            {
+              "artists": [
+                "Vanishing Twin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273787772bfe16950fbfe145193",
+              "name": "So Calm (Case Study House No. 8)"
+            },
+            {
+              "artists": [
+                "Blevin Blectum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273015f0e597bf9f35abb2832e6",
+              "name": "Cromis, Pt. 1"
+            },
+            {
+              "artists": [
+                "Holly Herndon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27393602a8a8b9f345b516f265f",
+              "name": "An Exit"
+            },
+            {
+              "artists": [
+                "upsammy",
+                "Valentina Magaletti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338159d4e18e0242c157241a0",
+              "name": "Some unimaginable World"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23524169/Hellaciousness",
+          "station": "KALX",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/2MGpL14bmv9oS1V13HpqOA"
         }
       },
       "needs_reconciliation": false
