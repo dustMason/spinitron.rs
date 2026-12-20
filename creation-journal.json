@@ -99930,7 +99930,7 @@
           "start_time": "2026-12-19T21:00:44-08:00",
           "end_time": "2026-12-20T00:00:52-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3rzDkcstQqXbvEhK13zdaZ",
         "desired_uris": [
@@ -99972,8 +99972,102 @@
           "spotify:track:3oTyqfH8jAX3aU2hmGO3CT"
         ],
         "listing": {
+          "broadcast_end": "2026-12-20T00:00:52-08:00",
+          "broadcast_start": "2026-12-19T21:00:44-08:00",
+          "imported_at": "2026-12-20T11:56:50.848031369+00:00",
+          "last_updated": "2026-12-20 11:56 UTC",
           "name": "KEXP - Sonic Reducer - 2026-12-19",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Kurt Bloch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5eb635d9452ac8c3c5c4f5f",
+              "name": "Do You Wanna Build A Snowman?"
+            },
+            {
+              "artists": [
+                "Vista Blue"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392e85833f26623fce350f15d",
+              "name": "I Want New Ramones Songs for Christmas"
+            },
+            {
+              "artists": [
+                "The Queers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374ce5525b93da553a21aed3c",
+              "name": "Ramones Christmas"
+            },
+            {
+              "artists": [
+                "Osaka Popstar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273150877241622a1855883128f",
+              "name": "The Christmas that Almost Wasn't"
+            },
+            {
+              "artists": [
+                "Billiam",
+                "Busted Head Racket"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341a99dcab10ee52e3cd949cc",
+              "name": "Bauble Break"
+            },
+            {
+              "artists": [
+                "The Punk Rock Socks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273adc4cfab9b85d954379852b7",
+              "name": "Socks For Christmas"
+            },
+            {
+              "artists": [
+                "Geriatric Unit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6c3d897a4178dae3ade01d0",
+              "name": "Christmas 1977 (The Endless Sickness)"
+            },
+            {
+              "artists": [
+                "Mummula"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ac8eb9aea84d1e4f2f46fe7",
+              "name": "Little Dasher"
+            },
+            {
+              "artists": [
+                "Jingle Punx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273843421deef6b2cbeb499c935",
+              "name": "Its What I Got In My Sack"
+            },
+            {
+              "artists": [
+                "The Toy Dolls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b8c92b2ac35f2586bf02e32",
+              "name": "Credit Crunch Christmas"
+            },
+            {
+              "artists": [
+                "Dråpslag"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aaf8c8341a3b6eddf9b4433c",
+              "name": "Oi! Jul och käng nytt år!"
+            },
+            {
+              "artists": [
+                "Naked Giants"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5d71e9b3242621dcdad89ce",
+              "name": "Merry Christmas To You and Your Dog"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68631/",
+          "station": "KEXP",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/3rzDkcstQqXbvEhK13zdaZ"
         }
       },
       "needs_reconciliation": false
