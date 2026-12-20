@@ -75360,7 +75360,7 @@
           "start_time": "2026-12-19T08:00:00-0800",
           "end_time": "2026-12-19T10:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5Xm7a5ZCkHZSAN0b4x1qiv",
         "desired_uris": [
@@ -75378,8 +75378,55 @@
           "5": "USMRG2689607"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T10:00:00-0800",
+          "broadcast_start": "2026-12-19T08:00:00-0800",
+          "imported_at": "2026-12-20T11:58:56.208005617+00:00",
+          "last_updated": "2026-12-20 11:58 UTC",
           "name": "KALX - FREEFORM - 2026-12-19 8:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Alt Jazz Ark Corpus X Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328fead4163ad60050ce07897",
+              "name": "Enclosure"
+            },
+            {
+              "artists": [
+                "Monty Alexander",
+                "Luke Sellick",
+                "Jason Brown",
+                "Bobby Thomas Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7fd178a2ccdb81b8a3a6389",
+              "name": "Mystical Blues"
+            },
+            {
+              "artists": [
+                "O'Donel Levy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d850c2098687808a080c7ef",
+              "name": "I'll Be There - 2024 Remastered Version"
+            },
+            {
+              "artists": [
+                "The Jackson 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c4693bcc43c775189d447ec",
+              "name": "Who's Lovin' You"
+            },
+            {
+              "artists": [
+                "Dawn Richard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c8108fd43ef3e53de129c63",
+              "name": "pilates"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23522749/FREEFORM",
+          "station": "KALX",
+          "track_count": 5,
+          "url": "https://open.spotify.com/playlist/5Xm7a5ZCkHZSAN0b4x1qiv"
         }
       },
       "needs_reconciliation": false
