@@ -99161,6 +99161,53 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68625": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68625,
+          "title": "Sounds of Survivance",
+          "url": "https://api.kexp.org/v2/shows/68625/",
+          "start_time": "2026-12-19T06:59:35-08:00",
+          "end_time": "2026-12-19T09:00:07-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5U8lhFyza1mVoOCcq7UrtK",
+          "spotify:track:6nRZYP5ldjeltdLolUcGcN",
+          "spotify:track:0PG0X9FzFLhuiisosKnguA",
+          "spotify:track:1NmvONDyFueFzlJZdVT2lw",
+          "spotify:track:1ypth04HIb8MI92FpWphBP",
+          "spotify:track:16d98r0JhqlP8614Q3T8Qz",
+          "spotify:track:5kLhF94EO8gcDU8ssAlo4r",
+          "spotify:track:5XQKOuFQO2gzBUCprN8Efr",
+          "spotify:track:6BC9BhnqT4T5yUyxVJsFCM",
+          "spotify:track:42agmGzcrSAsSTdwbJZUOX",
+          "spotify:track:3YUK2GVrHksgzgkYdYVnMf",
+          "spotify:track:668bBAlbIWfsVKoFDXQGQB",
+          "spotify:track:23hrvdvkIi1X1voQG2bJH9",
+          "spotify:track:1oSxkdw3k0neMVw9JYY0MD",
+          "spotify:track:260ir8KeIOrJ0kYkAlzoOW",
+          "spotify:track:2ILYNQekeH2UcwObY4a0dK",
+          "spotify:track:6KtUBnbXH90nPHTitILcu4",
+          "spotify:track:5hR1a2AYdkP1HXpaTbXVw2",
+          "spotify:track:2xdEurpHCaQesM0WAx3EG2",
+          "spotify:track:244qDJyqOxB1XwRVEnfm0X",
+          "spotify:track:4LkSxKl6g9EQWn63jCYSmT",
+          "spotify:track:43R4sY61Gp49VCRFFojd0m",
+          "spotify:track:6bUvsJ3XKCtgObS1RIO7Z0",
+          "spotify:track:7jxmZn4pMSXoF79iD4isFB",
+          "spotify:track:0IkZtjkFHH5zgd98A0YLYo",
+          "spotify:track:0pqg5uWSIguGpdZSoEGh0X"
+        ],
+        "listing": {
+          "name": "KEXP - Sounds of Survivance - 2026-12-19",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
