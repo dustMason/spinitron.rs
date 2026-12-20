@@ -99623,7 +99623,7 @@
           "start_time": "2026-12-19T14:59:28-08:00",
           "end_time": "2026-12-19T18:00:47-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "61V2zDdZ2lfx1rG9QNQayQ",
         "desired_uris": [
@@ -99666,8 +99666,103 @@
           "spotify:track:42kLuGRNGRl1bHqfCf6qpA"
         ],
         "listing": {
+          "broadcast_end": "2026-12-19T18:00:47-08:00",
+          "broadcast_start": "2026-12-19T14:59:28-08:00",
+          "imported_at": "2026-12-20T11:55:27.344686971+00:00",
+          "last_updated": "2026-12-20 11:55 UTC",
           "name": "KEXP - Variety Mix - 2026-12-19 2:59pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "R.E.M."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735aeaa9f5a8635a3413b95b08",
+              "name": "Begin The Begin"
+            },
+            {
+              "artists": [
+                "Generation X"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d64245eb18975869fb139a3",
+              "name": "Dancing with Myself"
+            },
+            {
+              "artists": [
+                "Scale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e4f2182fadd210e0d25193a",
+              "name": "October"
+            },
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396465a44ab5a0fc6e5c32a38",
+              "name": "Big Brain"
+            },
+            {
+              "artists": [
+                "Muddy Waters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef36ec424af54ddb6b4094f3",
+              "name": "Tom Cat"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b8f9c148e9eead1143c78e6",
+              "name": "Have Love Will Travel"
+            },
+            {
+              "artists": [
+                "GRUB"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b0f7e4db46bc769e870a0da",
+              "name": "The Floor"
+            },
+            {
+              "artists": [
+                "Spacemoth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273caaa6dd8839deca760d28f43",
+              "name": "Telepathic Butterflies"
+            },
+            {
+              "artists": [
+                "Milou Moon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735becc92a674843019ed35a99",
+              "name": "Time"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Karen O"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d100df0be7285a2f1176c7a",
+              "name": "Blue Shadows (feat. Karen O)"
+            },
+            {
+              "artists": [
+                "The Rapture",
+                "Poolside"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef10a31aad025f5dcce5152e",
+              "name": "In The Grace Of Your Love - Poolside Remix"
+            },
+            {
+              "artists": [
+                "Puma Blue"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315da610d440cdbc332e53065",
+              "name": "Desire"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68628/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/61V2zDdZ2lfx1rG9QNQayQ"
         }
       },
       "needs_reconciliation": false
