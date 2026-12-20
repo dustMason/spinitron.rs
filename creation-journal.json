@@ -153465,7 +153465,7 @@
           "start_time": "2026-12-19T02:00:00-0800",
           "end_time": "2026-12-19T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0boLpQiwatmkKGmCNBuv0O",
         "desired_uris": [
@@ -153638,8 +153638,102 @@
           "84": "USIR20080063"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T08:00:00-0800",
+          "broadcast_start": "2026-12-19T02:00:00-0800",
+          "imported_at": "2026-12-20T11:45:41.816251042+00:00",
+          "last_updated": "2026-12-20 11:45 UTC",
           "name": "KPOO - All Night After Hours Show - 2026-12-19",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Chio Panteon Rococo",
+                "Chio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733db8640daed956e7860661c3",
+              "name": "Kenia"
+            },
+            {
+              "artists": [
+                "Courtney John"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d23fcef3de319d8a2f03b1ba",
+              "name": "Here Again"
+            },
+            {
+              "artists": [
+                "Mavado"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ad2c4ada64d7ddd068544c5",
+              "name": "Progress"
+            },
+            {
+              "artists": [
+                "Fantan Mojah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f76fce97c9fe94d1ae530fa2",
+              "name": "Stronger"
+            },
+            {
+              "artists": [
+                "Bob Marley & The Wailers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27387ef6dae7545173089c68f34",
+              "name": "Concrete Jungle"
+            },
+            {
+              "artists": [
+                "Ziggy Marley & The Melody Makers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b63352a443db196dfbd83f79",
+              "name": "I Know You Don't Care About Me - Live"
+            },
+            {
+              "artists": [
+                "Bob Marley & The Wailers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733225207c8e7305bd76cfa710",
+              "name": "Jamming"
+            },
+            {
+              "artists": [
+                "Bob Marley & The Wailers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e0b5fe0454234229e52a491",
+              "name": "Buffalo Soldier - 12\" Mix / Bonus Track"
+            },
+            {
+              "artists": [
+                "Steel Pulse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273082fb191d07d4a2386068a6d",
+              "name": "Ku Klux Klan - 12\" Version"
+            },
+            {
+              "artists": [
+                "Ky-Mani Marley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b30dad7ef3976728e81f9329",
+              "name": "Dear Dad"
+            },
+            {
+              "artists": [
+                "Gregory Isaacs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326f8a0f6a4abe3088c6074ad",
+              "name": "Material Man"
+            },
+            {
+              "artists": [
+                "Black Uhuru"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cad09074b00dc87acde35e5c",
+              "name": "Sinsemilla"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23521514/All-Night-After-Hours-Show",
+          "station": "KPOO",
+          "track_count": 84,
+          "url": "https://open.spotify.com/playlist/0boLpQiwatmkKGmCNBuv0O"
         }
       },
       "needs_reconciliation": false
