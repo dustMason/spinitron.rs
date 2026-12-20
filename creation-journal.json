@@ -154821,7 +154821,7 @@
           "start_time": "2026-12-20T00:00:00-0800",
           "end_time": "2026-12-20T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3Px9tWHaK7KAU8FysJejZB",
         "desired_uris": [
@@ -154873,8 +154873,104 @@
           "22": "USMO16800531"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T02:00:00-0800",
+          "broadcast_start": "2026-12-20T00:00:00-0800",
+          "imported_at": "2026-12-20T11:50:34.825644054+00:00",
+          "last_updated": "2026-12-20 11:50 UTC",
           "name": "KPOO - JJ's Vintage Soul Sounds The 60's - 2026-12-20",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Yvonne Fair",
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331b0ba23c17477f680735b43",
+              "name": "I Found You"
+            },
+            {
+              "artists": [
+                "Dinah Washington",
+                "Brook Benton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342f5ba45e767d2c157ce2ec4",
+              "name": "Baby, You’ve Got What It Takes"
+            },
+            {
+              "artists": [
+                "Ray Charles and His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738412828198f6d1ff978b0c63",
+              "name": "Sticks and Stones"
+            },
+            {
+              "artists": [
+                "The Shirelles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737054ef42a6a786cab1491cae",
+              "name": "Mama Said"
+            },
+            {
+              "artists": [
+                "Harvey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d6d27663e6947caa3264aee",
+              "name": "Any Way You Wanta"
+            },
+            {
+              "artists": [
+                "Four Tops"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0fa62ae53b2aeae3766f13d",
+              "name": "I Can't Help Myself (Sugar Pie, Honey Bunch)"
+            },
+            {
+              "artists": [
+                "Smokey Robinson & The Miracles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a012123f95095ec7a6349cb3",
+              "name": "The Love I Saw In You Was Just A Mirage"
+            },
+            {
+              "artists": [
+                "The Five Stairsteps",
+                "Cubie Burke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4b2642b767f641a15c9fef1",
+              "name": "Don't Change Your Love - Buddha Remastered 2001"
+            },
+            {
+              "artists": [
+                "The Soul Children"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273666d81b1b2aadabfe26a16f8",
+              "name": "The Sweeter He Is - Pt. 1 & 2"
+            },
+            {
+              "artists": [
+                "Eddie Floyd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27351f42d357663ab7048910746",
+              "name": "I've Never Found A Girl (To Love Me Like You Do)"
+            },
+            {
+              "artists": [
+                "The Soul Survivors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27380fb24825d7f6adcba885b08",
+              "name": "Expressway (To Your Heart) - Single Version - 2019 Remaster"
+            },
+            {
+              "artists": [
+                "Martha Reeves & The Vandellas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b3f4c3c6ffc59c2d33f74a5",
+              "name": "I'm Ready For Love"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23526039/JJ-s-Vintage-Soul-Sounds-The-60-s",
+          "station": "KPOO",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/3Px9tWHaK7KAU8FysJejZB"
         }
       },
       "needs_reconciliation": false
