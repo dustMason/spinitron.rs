@@ -99171,7 +99171,7 @@
           "start_time": "2026-12-19T06:59:35-08:00",
           "end_time": "2026-12-19T09:00:07-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6CbiQ6iV7Q5NmfjDqMWEFw",
         "desired_uris": [
@@ -99203,8 +99203,102 @@
           "spotify:track:0pqg5uWSIguGpdZSoEGh0X"
         ],
         "listing": {
+          "broadcast_end": "2026-12-19T09:00:07-08:00",
+          "broadcast_start": "2026-12-19T06:59:35-08:00",
+          "imported_at": "2026-12-20T11:53:22.480048078+00:00",
+          "last_updated": "2026-12-20 11:53 UTC",
           "name": "KEXP - Sounds of Survivance - 2026-12-19",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Casual Healing",
+                "Dub Princess"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c68c66a187081cf47ea0b16f",
+              "name": "Morning Ritual"
+            },
+            {
+              "artists": [
+                "HANISI GARUE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273698cdfcbace03fd0d07b1448",
+              "name": "NIUEANS OF ARIKI STREET - HOME - 01"
+            },
+            {
+              "artists": [
+                "The Brothers Cazimero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7c39930ee69d04a431ef3c4",
+              "name": "Ocean Of Memories"
+            },
+            {
+              "artists": [
+                "Littlejohn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa4597495ada0ed93260e02e",
+              "name": "Sweet Love"
+            },
+            {
+              "artists": [
+                "BADTAB"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ccb50e1891abd81283cee5b",
+              "name": "Sweetness"
+            },
+            {
+              "artists": [
+                "Jada Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f0e44a8c1ce714e988bd83e",
+              "name": "Charades"
+            },
+            {
+              "artists": [
+                "Kamama"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737026744937f0a07a5da0b642",
+              "name": "See You"
+            },
+            {
+              "artists": [
+                "Jimmy Little"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7ce7001a2c6c83500fa9c15",
+              "name": "Under the Milky Way"
+            },
+            {
+              "artists": [
+                "The Deuce Coupes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da5c3b4703724261fa28936a",
+              "name": "Candy Apple Blues"
+            },
+            {
+              "artists": [
+                "Redbone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f35971eef02545ebc484adb",
+              "name": "Niji Trance"
+            },
+            {
+              "artists": [
+                "Redbone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27387c59bde9271c2abed10ce2c",
+              "name": "We Were All Wounded at Wounded Knee"
+            },
+            {
+              "artists": [
+                "Redbone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738be3306724801aa328dccb13",
+              "name": "Wovoka"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68625/",
+          "station": "KEXP",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/6CbiQ6iV7Q5NmfjDqMWEFw"
         }
       },
       "needs_reconciliation": false
