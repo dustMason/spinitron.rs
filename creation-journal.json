@@ -154658,7 +154658,7 @@
           "start_time": "2026-12-19T22:00:00-0800",
           "end_time": "2026-12-20T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4sqyJEINi6gvJ2s2ZJPgOz",
         "desired_uris": [
@@ -154709,8 +154709,104 @@
           "22": "USBR17300001"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T00:00:00-0800",
+          "broadcast_start": "2026-12-19T22:00:00-0800",
+          "imported_at": "2026-12-20T11:49:53.103463277+00:00",
+          "last_updated": "2026-12-20 11:49 UTC",
           "name": "KPOO - Cruising Through the 70's - 2026-12-19",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "John Handy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27307100efeb501cc9a53bb1719",
+              "name": "Hard Work"
+            },
+            {
+              "artists": [
+                "The Blackbyrds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733415cf11ecbe5092a477ac9f",
+              "name": "Walking In Rhythm"
+            },
+            {
+              "artists": [
+                "Hues Corporation"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731600cd20d50f504cfbcac55b",
+              "name": "Rockin' Soul"
+            },
+            {
+              "artists": [
+                "The Dells"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b23075a61d2ffafa70accd4",
+              "name": "The Love We Had (Stays On My Mind) - Single Version"
+            },
+            {
+              "artists": [
+                "Four Tops"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273291c3dc066bd0f056906df33",
+              "name": "Still Water (Peace) / Still Water (Love)"
+            },
+            {
+              "artists": [
+                "Sisters Love"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732176a08e97091cb1b2fe5dfd",
+              "name": "Mr. Fix-It Man Man - Single Version"
+            },
+            {
+              "artists": [
+                "The J.B.'s"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273784416ac66cb9014f5bc4d38",
+              "name": "The Grunt (Part 1)"
+            },
+            {
+              "artists": [
+                "Terry Huff",
+                "Special Delivery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a6753c32dfdcf4b00ecd8cd",
+              "name": "I Destroyed Your Love Part 1"
+            },
+            {
+              "artists": [
+                "Slave",
+                "Jimmy Douglas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb7890d8530c407517cbddfc",
+              "name": "Slide"
+            },
+            {
+              "artists": [
+                "Earth, Wind & Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730faf2fc17446651865ce2282",
+              "name": "September"
+            },
+            {
+              "artists": [
+                "Bill Summers",
+                "Summers Heat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e15c885ba3a2676ac82e2557",
+              "name": "Straight To The Bank"
+            },
+            {
+              "artists": [
+                "G.Q."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315f7ca68ad7c3b1dfb867b1e",
+              "name": "Disco Nights (Rock Freak) - 7\" Version"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23525758/Cruising-Through-the-70-s",
+          "station": "KPOO",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/4sqyJEINi6gvJ2s2ZJPgOz"
         }
       },
       "needs_reconciliation": false
