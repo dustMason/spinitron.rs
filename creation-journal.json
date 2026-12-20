@@ -154289,7 +154289,7 @@
           "start_time": "2026-12-19T16:00:00-0800",
           "end_time": "2026-12-19T19:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0sG9K2sLCzlUjJRmZfREhf",
         "desired_uris": [
@@ -154353,8 +154353,103 @@
           "28": "JMA271702658"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T19:00:00-0800",
+          "broadcast_start": "2026-12-19T16:00:00-0800",
+          "imported_at": "2026-12-20T11:48:29.131201690+00:00",
+          "last_updated": "2026-12-20 11:48 UTC",
           "name": "KPOO - #SaturdayAfternoonReggaeShow - 2026-12-19",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Shane O"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce9f353266e267d8d16ee680",
+              "name": "Wicked People"
+            },
+            {
+              "artists": [
+                "Culture"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273551d783853dc7732e3e3a2de",
+              "name": "Addis Ababa"
+            },
+            {
+              "artists": [
+                "Dezarie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27347b842935703bcb7dd98ba71",
+              "name": "Always Remember You"
+            },
+            {
+              "artists": [
+                "Freddie McKay ‎"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d06b8649bfbfd0f4f4618f6d",
+              "name": "In Times Of Trouble - with Dub"
+            },
+            {
+              "artists": [
+                "Eek-A-Mouse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a24976c6ad4eb2743159b62a",
+              "name": "Terrorists In The City"
+            },
+            {
+              "artists": [
+                "Bob Marley & The Wailers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c40418d1c37d727e8e91b04",
+              "name": "Could You Be Loved"
+            },
+            {
+              "artists": [
+                "Midnite",
+                "Tippy I"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4dbd3490f62dfdae2aefe7d",
+              "name": "Arise Again"
+            },
+            {
+              "artists": [
+                "Mortimer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f46d0d9609f75f2e52145f88",
+              "name": "Lightning"
+            },
+            {
+              "artists": [
+                "Quada",
+                "1vijan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b75f6d20da735b80b4b2458a",
+              "name": "Devastated"
+            },
+            {
+              "artists": [
+                "Original Koffee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b34fb6773b5b8bcb1edd9397",
+              "name": "Toast"
+            },
+            {
+              "artists": [
+                "Eek-A-Mouse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a24976c6ad4eb2743159b62a",
+              "name": "Terrorists In The City"
+            },
+            {
+              "artists": [
+                "Calypso Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a1ba0155adccb084eb3c68b",
+              "name": "Calypso Blues"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23524349/SaturdayAfternoonReggaeShow",
+          "station": "KPOO",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/0sG9K2sLCzlUjJRmZfREhf"
         }
       },
       "needs_reconciliation": false
