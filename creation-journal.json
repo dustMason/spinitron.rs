@@ -98881,7 +98881,7 @@
           "start_time": "2026-12-19T03:09:22-08:00",
           "end_time": "2026-12-19T06:01:20-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5Hvzu4unx5i9V5NB4APrOf",
         "desired_uris": [
@@ -98921,8 +98921,104 @@
           "spotify:track:5pZGuhprytXKB7QRMul3jq"
         ],
         "listing": {
+          "broadcast_end": "2026-12-19T06:01:20-08:00",
+          "broadcast_start": "2026-12-19T03:09:22-08:00",
+          "imported_at": "2026-12-20T11:51:58.934381684+00:00",
+          "last_updated": "2026-12-20 11:51 UTC",
           "name": "KEXP - Variety Mix - 2026-12-19",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Grimes",
+                "Bleachers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d3bfe9eb8958ca1d5b8f457",
+              "name": "Entropy"
+            },
+            {
+              "artists": [
+                "The Chemical Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27329dc59785f4c767fcbfc9e38",
+              "name": "Out Of Control"
+            },
+            {
+              "artists": [
+                "Alchemical Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f224496376a72c04834c0407",
+              "name": "Anytime Sisters Slide"
+            },
+            {
+              "artists": [
+                "L'Rain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ea5a26ce4370090fc6698f4",
+              "name": "borderline"
+            },
+            {
+              "artists": [
+                "Brittany Howard",
+                "Robert Glasper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2812723eb3ac27cd45bd976",
+              "name": "Makings of Tomorrow (from the Netflix Film \"14TH\")"
+            },
+            {
+              "artists": [
+                "Curtis Mayfield"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273775a6bee6c704ec29aec00f4",
+              "name": "Miss Black America"
+            },
+            {
+              "artists": [
+                "Merry Clayton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730328e6014716305b03886f7b",
+              "name": "Gimme Shelter"
+            },
+            {
+              "artists": [
+                "Snoh Aalegra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376f43fb861247fec28b3d7a9",
+              "name": "This That"
+            },
+            {
+              "artists": [
+                "Prince",
+                "The New Power Generation"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27347f56832555bf7d0ea0883e9",
+              "name": "Open Book"
+            },
+            {
+              "artists": [
+                "Wire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b099d03bb44b48861ac62594",
+              "name": "Heartbeat - 2006 Remastered Version"
+            },
+            {
+              "artists": [
+                "The Jesus and Mary Chain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b65ec494e85bf34cd6df1e21",
+              "name": "Cut Dead"
+            },
+            {
+              "artists": [
+                "Majesty Crush"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327154baca7b77fdf57d7e5df",
+              "name": "Cicciolina"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68623/",
+          "station": "KEXP",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/5Hvzu4unx5i9V5NB4APrOf"
         }
       },
       "needs_reconciliation": false
