@@ -98733,7 +98733,7 @@
           "start_time": "2026-12-19T01:00:14-08:00",
           "end_time": "2026-12-19T03:09:22-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4ATs3hePrdAfs8T9zBvLVa",
         "desired_uris": [
@@ -98767,8 +98767,106 @@
           "spotify:track:4ATxKuVhO2m7TmvZsGy567"
         ],
         "listing": {
+          "broadcast_end": "2026-12-19T03:09:22-08:00",
+          "broadcast_start": "2026-12-19T01:00:14-08:00",
+          "imported_at": "2026-12-20T11:51:17.223861004+00:00",
+          "last_updated": "2026-12-20 11:51 UTC",
           "name": "KEXP - Mechanical Breakdown - 2026-12-19",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "R. Missing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1c48c0714d07488f0027b64",
+              "name": "Dance Video Alps"
+            },
+            {
+              "artists": [
+                "Laura Bolt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273704814206a21403f6b283d5e",
+              "name": "Long Time Lover"
+            },
+            {
+              "artists": [
+                "The Ultimate Dreamers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cedfc80957869df178fc2698",
+              "name": "Farewaltz"
+            },
+            {
+              "artists": [
+                "Endless Me"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273236bf8e44621654cb6eaab61",
+              "name": "Kinder des Himmels"
+            },
+            {
+              "artists": [
+                "Balduvian Bears"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3b467fa86aad0565b6fdd29",
+              "name": "Lamentations"
+            },
+            {
+              "artists": [
+                "Leoš Janáček",
+                "Sir Charles Mackerras",
+                "Welsh National Opera Orchestra",
+                "Philip Langridge",
+                "Barry Mora",
+                "Welsh National Opera Chorus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352b9197ed347ed322fa9003e",
+              "name": "Osud (Fate), JW I/5, Act III: Bitter memories! (Živný, Verva, Chorus)"
+            },
+            {
+              "artists": [
+                "Lebanon Hanover"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273763adce8744230ed91475b65",
+              "name": "Far Too Cold"
+            },
+            {
+              "artists": [
+                "Strange Futures"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b17af7e6d8f67df916432d14",
+              "name": "Bad Theories"
+            },
+            {
+              "artists": [
+                "moonvampire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273558000c5e9338d30bf14a6d7",
+              "name": "rumors"
+            },
+            {
+              "artists": [
+                "NEWDRESS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cff59e9043e26a4e3076bb26",
+              "name": "Here We Are"
+            },
+            {
+              "artists": [
+                "Ugly Eyes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d912ca94149abf9bf5650223",
+              "name": "Watching"
+            },
+            {
+              "artists": [
+                "Portion Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273551c2e7dcfac023867ca70e5",
+              "name": "Fistful Of Creds"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68622/",
+          "station": "KEXP",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/4ATs3hePrdAfs8T9zBvLVa"
         }
       },
       "needs_reconciliation": false
