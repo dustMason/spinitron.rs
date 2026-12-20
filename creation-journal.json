@@ -76466,7 +76466,7 @@
           "start_time": "2026-12-20T00:00:00-0800",
           "end_time": "2026-12-20T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5SeOigYKslDkb1wjZD7lWl",
         "desired_uris": [
@@ -76521,8 +76521,106 @@
           "24": "USSM11912672"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T03:00:00-0800",
+          "broadcast_start": "2026-12-20T00:00:00-0800",
+          "imported_at": "2026-12-20T12:04:30.336020271+00:00",
+          "last_updated": "2026-12-20 12:04 UTC",
           "name": "KALX - FORMFREE - 2026-12-20",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "EZO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edb971ec2343773213bf404f",
+              "name": "MR. MIDNIGHT"
+            },
+            {
+              "artists": [
+                "Charlie Barnet & His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd9a6f1190e7607960807836",
+              "name": "The All-Night Record Man"
+            },
+            {
+              "artists": [
+                "Brenda Lee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737845f74d6db14b400fa61cd3",
+              "name": "Rockin' Around The Christmas Tree"
+            },
+            {
+              "artists": [
+                "ELectroLucKS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c91c60ce38f893aa809788a3",
+              "name": "Best Solution"
+            },
+            {
+              "artists": [
+                "Nhã Phương",
+                "Bảo Quốc"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0ea3e1076459627b29317ca",
+              "name": "Vợ Chồng Làm Biếng"
+            },
+            {
+              "artists": [
+                "Losses"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d824c27f8a6fcc5b9ef6f979",
+              "name": "Spirit Crusher II"
+            },
+            {
+              "artists": [
+                "Wild Dogs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737cef9b4b0526d5131431c421",
+              "name": "Born To Rock"
+            },
+            {
+              "artists": [
+                "Sarawest"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d678224bb310bd4754f7d8e",
+              "name": "Space Rider"
+            },
+            {
+              "artists": [
+                "IROIRO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f023636718d6f3e636136768",
+              "name": "Once - Single Mix"
+            },
+            {
+              "artists": [
+                "Eje Eje"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733691fc2b289a299d3ad26e76",
+              "name": "Beja Flor"
+            },
+            {
+              "artists": [
+                "The Bangles",
+                "Susanna Hoffs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304d0aebed44b35c4c3a20eb1",
+              "name": "In Your Room"
+            },
+            {
+              "artists": [
+                "BASIC",
+                "Chris Forsyth",
+                "Douglas McCombs",
+                "Mikel Patrick Avery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b33e9e87192352f1cffab60",
+              "name": "Index of Memories"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23525975/FORMFREE",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/5SeOigYKslDkb1wjZD7lWl"
         }
       },
       "needs_reconciliation": false
