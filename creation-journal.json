@@ -75197,7 +75197,7 @@
           "start_time": "2026-12-19T06:00:00-0800",
           "end_time": "2026-12-19T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "70wqWQT856UCSNohINM4cf",
         "desired_uris": [
@@ -75251,8 +75251,101 @@
           "23": "USAM17200600"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T08:00:00-0800",
+          "broadcast_start": "2026-12-19T06:00:00-0800",
+          "imported_at": "2026-12-20T11:58:14.582188200+00:00",
+          "last_updated": "2026-12-20 11:58 UTC",
           "name": "KALX - nathan hour - 2026-12-19",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Prefab Sprout"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7eeaf4b0eb23bf1330b3f97",
+              "name": "Moving the River"
+            },
+            {
+              "artists": [
+                "Julee Cruise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6212adb4de364a1c633582a",
+              "name": "Mysteries Of Love"
+            },
+            {
+              "artists": [
+                "Suicide"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739707d3e2f2406aab2282cf9e",
+              "name": "Cheree (2019 - Remaster)"
+            },
+            {
+              "artists": [
+                "The Sugarcubes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c406b6ff703fc07c16296633",
+              "name": "Birthday"
+            },
+            {
+              "artists": [
+                "R. Mutt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273061239d19c7e5a9b2bd5b9b4",
+              "name": "Konkret Dance"
+            },
+            {
+              "artists": [
+                "Chat Pile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8f4828563a657fe3fbab989",
+              "name": "PEN I S MALL"
+            },
+            {
+              "artists": [
+                "Mindflayer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273addc8a5f27a89843bf619ed9",
+              "name": "time tunnel/cosmic crypt chronoscape collision course"
+            },
+            {
+              "artists": [
+                "Earth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b7cb5decdb33c4617a28df3",
+              "name": "Seven Angels"
+            },
+            {
+              "artists": [
+                "Flying Saucer Attack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b89f558d1fdac267832604b4",
+              "name": "Always"
+            },
+            {
+              "artists": [
+                "Dirt Buyer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352a1373879f1c67b509fd025",
+              "name": "For Me"
+            },
+            {
+              "artists": [
+                "Joseph Kamaru"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733292825094fbc6f775209768",
+              "name": "Wendo Wa Cebe Cebe"
+            },
+            {
+              "artists": [
+                "Silver Jews"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27345730b3584cdce2249747509",
+              "name": "Secret Knowledge of Back Roads"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23522198/nathan-hour",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/70wqWQT856UCSNohINM4cf"
         }
       },
       "needs_reconciliation": false
