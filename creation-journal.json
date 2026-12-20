@@ -76379,7 +76379,7 @@
           "start_time": "2026-12-19T21:00:00-0800",
           "end_time": "2026-12-20T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "01ptUieyk4vw3t8urgKGWt",
         "desired_uris": [
@@ -76399,8 +76399,59 @@
           "6": "GBAAN0300253"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T00:00:00-0800",
+          "broadcast_start": "2026-12-19T21:00:00-0800",
+          "imported_at": "2026-12-20T12:03:48.219024612+00:00",
+          "last_updated": "2026-12-20 12:03 UTC",
           "name": "KALX - KALX LIVE! with sachi's mirror - 2026-12-19",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Cibo Matto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd95cdf7371a3eb8ccca3799",
+              "name": "Clouds"
+            },
+            {
+              "artists": [
+                "Portishead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732529c50c11cb07f6f9e3ab29",
+              "name": "The Rip"
+            },
+            {
+              "artists": [
+                "Björk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a865a9acd0169c7a014063b0",
+              "name": "Isobel"
+            },
+            {
+              "artists": [
+                "A.C. Marias"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6d3047d460fa140589526b3",
+              "name": "One Of Our Girls Has Gone Missing"
+            },
+            {
+              "artists": [
+                "This Mortal Coil"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0c0a6059fcf050460ab2443",
+              "name": "Late Night - Remastered"
+            },
+            {
+              "artists": [
+                "White Noise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c32d88369226dffa03225a5a",
+              "name": "Love Without Sound"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23525383/KALX-LIVE-with-sachi-s-mirror",
+          "station": "KALX",
+          "track_count": 6,
+          "url": "https://open.spotify.com/playlist/01ptUieyk4vw3t8urgKGWt"
         }
       },
       "needs_reconciliation": false
