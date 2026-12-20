@@ -76369,6 +76369,41 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23525383": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23525383,
+          "title": "KALX LIVE! with sachi's mirror",
+          "url": "https://spinitron.com/KALX/pl/23525383/KALX-LIVE-with-sachi-s-mirror",
+          "start_time": "2026-12-19T21:00:00-0800",
+          "end_time": "2026-12-20T00:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:70u3Gfnip6s8dY4utHYeYG",
+          "spotify:track:5KX2DSPC6aCA0pdDidTmBC",
+          "spotify:track:2FXjdR7wEPcD5u4Ylqfd5i",
+          "spotify:track:37qi9hfTkbglVa35sXK66h",
+          "spotify:track:6pxp5SFnS97AB2HLY14bGK",
+          "spotify:track:4McWloMJ0F9ODgqieCH4mM"
+        ],
+        "source_isrcs": {
+          "1": "USWB19900504",
+          "2": "GBUM70801437",
+          "3": "GBBTF0200250",
+          "4": "GBAJH0502597",
+          "5": "GBAFL1000081",
+          "6": "GBAAN0300253"
+        },
+        "listing": {
+          "name": "KALX - KALX LIVE! with sachi's mirror - 2026-12-19",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
