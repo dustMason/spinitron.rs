@@ -153748,7 +153748,7 @@
           "start_time": "2026-12-19T08:00:00-0800",
           "end_time": "2026-12-19T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1PSC6PKgk3VgvErLlp1FLi",
         "desired_uris": [
@@ -153834,8 +153834,104 @@
           "39": "USSM17400664"
         },
         "listing": {
+          "broadcast_end": "2026-12-19T12:00:00-0800",
+          "broadcast_start": "2026-12-19T08:00:00-0800",
+          "imported_at": "2026-12-20T11:46:23.850656520+00:00",
+          "last_updated": "2026-12-20 11:46 UTC",
           "name": "KPOO - Saturday Morning in Real Time - 2026-12-19",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Brick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2d1d716aa27f5f06c15fd2f",
+              "name": "Dazz - Dazz Disco Mix"
+            },
+            {
+              "artists": [
+                "Cameo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b20ff3354bfdae079579f73",
+              "name": "I Just Want To Be"
+            },
+            {
+              "artists": [
+                "CHIC"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273966507d369a0de6da093d5f1",
+              "name": "Good Times"
+            },
+            {
+              "artists": [
+                "Maze",
+                "Frankie Beverly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27387e2403e2b955f86f8864da4",
+              "name": "Just Us"
+            },
+            {
+              "artists": [
+                "Michael Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734121faee8df82c526cbab2be",
+              "name": "P.Y.T. (Pretty Young Thing)"
+            },
+            {
+              "artists": [
+                "Ohio Players"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3aee89174c4313e4fbbb46e",
+              "name": "Heaven Must Be Like This"
+            },
+            {
+              "artists": [
+                "Beverly Hills Boys",
+                "Luciano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327dea3a60f29ba7a4ed18971",
+              "name": "I Am"
+            },
+            {
+              "artists": [
+                "Capleton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273671b8f21af367507b8b701d1",
+              "name": "Heathen Reign"
+            },
+            {
+              "artists": [
+                "B.B. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e012d57357b306e4f50b7697",
+              "name": "Sweet Sixteen Parts 1 & 2 - Remastered"
+            },
+            {
+              "artists": [
+                "Arthur \"Big Boy\" Crudup"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eab12d3c32863f0d5084e709",
+              "name": "That's All Right"
+            },
+            {
+              "artists": [
+                "Sonny Rhodes",
+                "Sonny Rhodes & The Texas Twisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c449c7d23b82e0afd39d045",
+              "name": "Cigarette Blues"
+            },
+            {
+              "artists": [
+                "Clarence Carter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332a2d4beb2fd15779088c9f3",
+              "name": "Strokin'"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23522765/Saturday-Morning-in-Real-Time",
+          "station": "KPOO",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/1PSC6PKgk3VgvErLlp1FLi"
         }
       },
       "needs_reconciliation": false
