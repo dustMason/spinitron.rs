@@ -103354,7 +103354,7 @@
           "start_time": "2026-12-20T00:00:52-08:00",
           "end_time": "2026-12-20T01:59:50-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3rMOjalFRqho16ITGs2E2Q",
         "desired_uris": [
@@ -103376,8 +103376,101 @@
           "spotify:track:09SKZx1W9ymaiNAJyUOTtk"
         ],
         "listing": {
+          "broadcast_end": "2026-12-20T01:59:50-08:00",
+          "broadcast_start": "2026-12-20T00:00:52-08:00",
+          "imported_at": "2026-12-21T14:37:52.855311400+00:00",
+          "last_updated": "2026-12-21 14:37 UTC",
           "name": "KEXP - Seek & Destroy - 2026-12-20",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Dreadnought"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273986ed5c0a0c8a9641d639008",
+              "name": "Serpents of the Moon"
+            },
+            {
+              "artists": [
+                "Neurosis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273049113d68552cc74ab025190",
+              "name": "We Are Torn Wide Open"
+            },
+            {
+              "artists": [
+                "Neurosis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273049113d68552cc74ab025190",
+              "name": "Mirror Deep"
+            },
+            {
+              "artists": [
+                "Private Prisons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb1c7bfce36a0422992e4337",
+              "name": "Everything/Nothing"
+            },
+            {
+              "artists": [
+                "Spirit Possession"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273134a237433959d4b8e820c96",
+              "name": "Cathedral Speech"
+            },
+            {
+              "artists": [
+                "Fire Magic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d722d0183acb82d498ca6582",
+              "name": "Siege of Eternity"
+            },
+            {
+              "artists": [
+                "GUDSFORLADT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca10cba3fd59711e8cc36701",
+              "name": "To Have Loved"
+            },
+            {
+              "artists": [
+                "Dissimulator"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732466ae966112ae00b73ff52f",
+              "name": "Apophenic Rage"
+            },
+            {
+              "artists": [
+                "Ninth Realm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731bc383d171e47cc9b9cfae93",
+              "name": "Wyrd of Strideborne"
+            },
+            {
+              "artists": [
+                "Besotten"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27371b0413393d13de21b41c632",
+              "name": "Cruentation"
+            },
+            {
+              "artists": [
+                "Blodtår"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a646037077581fa1ddf0bc65",
+              "name": "Monark"
+            },
+            {
+              "artists": [
+                "Miserere Luminis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363817a4447864b19d8491124",
+              "name": "Dans la voie de nos lumières"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68632/",
+          "station": "KEXP",
+          "track_count": 16,
+          "url": "https://open.spotify.com/playlist/3rMOjalFRqho16ITGs2E2Q"
         }
       },
       "needs_reconciliation": false
