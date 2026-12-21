@@ -78086,7 +78086,7 @@
           "start_time": "2026-12-20T21:00:00-0800",
           "end_time": "2026-12-21T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5q2ET2yEwixqIe8VdH5nzo",
         "desired_uris": [
@@ -78161,8 +78161,104 @@
           "34": "QMBZ91425440"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T00:00:00-0800",
+          "broadcast_start": "2026-12-20T21:00:00-0800",
+          "imported_at": "2026-12-21T14:32:51.895547752+00:00",
+          "last_updated": "2026-12-21 14:32 UTC",
           "name": "KALX - Off the Dome - 2026-12-20",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Stevie Wonder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed0ddbe4b2590f448e9845be",
+              "name": "I Love You Too Much"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc6495584fb0e2261ee95868",
+              "name": "Pop Life"
+            },
+            {
+              "artists": [
+                "Herbie Hancock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f1a9e6fa71959b5dbb6d8b4",
+              "name": "Tonight's the Night"
+            },
+            {
+              "artists": [
+                "Tinashe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
+              "name": "Twentyfive Eight"
+            },
+            {
+              "artists": [
+                "COLA REN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b58be3cb2caedbff622c6a9",
+              "name": "What Remains"
+            },
+            {
+              "artists": [
+                "Space Ghost"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c531dd30d5267737664b5a08",
+              "name": "Floating Soul"
+            },
+            {
+              "artists": [
+                "Darone Sassounian"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300f7784c1ea8ee0e8ce18643",
+              "name": "Synthetic Instincts"
+            },
+            {
+              "artists": [
+                "ODD OKODDO",
+                "Ogoya Nengo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27364932607e2cbcf7ccc718eca",
+              "name": "Yore Yore"
+            },
+            {
+              "artists": [
+                "Dj Fantome",
+                "General Yvette"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb3b268c54d8d32d1e4aee3b",
+              "name": "P8 Balola"
+            },
+            {
+              "artists": [
+                "Africa HiTech",
+                "Mark Pritchard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376b27bec2c507ce8f54e29f8",
+              "name": "Footstep"
+            },
+            {
+              "artists": [
+                "KINACT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273431e4d08d80b52cb4d71db53",
+              "name": "Kinshasa La Nuit"
+            },
+            {
+              "artists": [
+                "Ana Lua Caiano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd0e158809eaeace3d33b886",
+              "name": "Duas Mil Horas"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23530376/Off-the-Dome",
+          "station": "KALX",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/5q2ET2yEwixqIe8VdH5nzo"
         }
       },
       "needs_reconciliation": false
