@@ -160006,7 +160006,7 @@
           "start_time": "2026-12-20T15:00:00-0800",
           "end_time": "2026-12-20T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5fqXd9PndHD7M9VqGaQRT5",
         "desired_uris": [
@@ -160090,8 +160090,101 @@
           "38": "USSA49410152"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T18:00:00-0800",
+          "broadcast_start": "2026-12-20T15:00:00-0800",
+          "imported_at": "2026-12-21T14:35:03.204350068+00:00",
+          "last_updated": "2026-12-21 14:35 UTC",
           "name": "KPOO - Weekend Soul sounds - 2026-12-20",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c623beaaf29241e64d458797",
+              "name": "Sex Machine - Pt. 1 & 2"
+            },
+            {
+              "artists": [
+                "100 Proof Aged In Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273790822e5a1e9733a5e7ce39e",
+              "name": "Everything Good Is Bad"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c5fab7e361544acaf60c414",
+              "name": "Take A Stroll Thru Your Mind"
+            },
+            {
+              "artists": [
+                "Isaac Hayes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ba4e940108540fad572d6d5",
+              "name": "I Stand Accused"
+            },
+            {
+              "artists": [
+                "Pegz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730dec8b9dd79b32b64997cdef",
+              "name": "Diligent Music (ft. Planet Asia And Vents)"
+            },
+            {
+              "artists": [
+                "Frank Bey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273981bd51325d9e5edcd332187",
+              "name": "Midnight & Day"
+            },
+            {
+              "artists": [
+                "The Dramatics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27393b32bd292849f632dc05044",
+              "name": "The Devil Is Dope"
+            },
+            {
+              "artists": [
+                "Curtis Mayfield"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be9f1afaf61b95d845fbe7ea",
+              "name": "Move on Up - Extended Version"
+            },
+            {
+              "artists": [
+                "Tower Of Power"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739687f2e7843de1f16664412e",
+              "name": "Back on the Streets Again"
+            },
+            {
+              "artists": [
+                "Bloodstone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273133110ba6cf47d790f5d1720",
+              "name": "We Go a Long Way Back"
+            },
+            {
+              "artists": [
+                "Tavares"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a9660a14dc4d78bf6deeb54",
+              "name": "Whodunit"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370de3def267a4ca716171842",
+              "name": "Don't Play That Song"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23529185/Weekend-Soul-sounds",
+          "station": "KPOO",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/5fqXd9PndHD7M9VqGaQRT5"
         }
       },
       "needs_reconciliation": false
