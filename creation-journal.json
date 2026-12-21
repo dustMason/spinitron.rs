@@ -104229,7 +104229,7 @@
           "start_time": "2026-12-20T18:00:18-08:00",
           "end_time": "2026-12-20T21:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3WibBHQXUvQuEhsBkXPJya",
         "desired_uris": [
@@ -104256,8 +104256,102 @@
           "spotify:track:68QFvhQC28xuIaIxvf66eZ"
         ],
         "listing": {
+          "broadcast_end": "2026-12-20T21:00:00-08:00",
+          "broadcast_start": "2026-12-20T18:00:18-08:00",
+          "imported_at": "2026-12-21T14:42:14.502166003+00:00",
+          "last_updated": "2026-12-21 14:42 UTC",
           "name": "KEXP - Sunday Soul - 2026-12-20",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Steve Marshall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736593805de1a7d1907589f863",
+              "name": "Maintain (12 Inch Disco Version)"
+            },
+            {
+              "artists": [
+                "Lafayette Afro Rock Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27354cbf28ab7627df0e7e9b143",
+              "name": "Voodounon"
+            },
+            {
+              "artists": [
+                "Touch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373b53e5116ea92b1568910fa",
+              "name": "Love Hangover"
+            },
+            {
+              "artists": [
+                "Rev. James Cleveland Presents New Spirit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273833277539103758b40b3d9b6",
+              "name": "He's Alive"
+            },
+            {
+              "artists": [
+                "Electric Jungle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273862b3389064b90b807749153",
+              "name": "Funky Funky Christmas"
+            },
+            {
+              "artists": [
+                "Boncana Maïga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e09e0b05e7e2471351963eb3",
+              "name": "Koyma Hondo"
+            },
+            {
+              "artists": [
+                "DeRobert & The Half-Truths"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350f6b3d43c926dd3ddba3bdf",
+              "name": "Peace on Earth"
+            },
+            {
+              "artists": [
+                "Billy Paul",
+                "J*Ski"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d0a94f4a3bca0dc2e865af4",
+              "name": "Only the Strong Survive - J*Ski Re-Edit"
+            },
+            {
+              "artists": [
+                "Village People"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2a6a89d8a88704d822fa494",
+              "name": "Fire Island"
+            },
+            {
+              "artists": [
+                "Nate Calhoun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c64929fb1ea079ddbb8deb81",
+              "name": "Funktown"
+            },
+            {
+              "artists": [
+                "truth®"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1b03576ab12d61c5b5e71ae",
+              "name": "International Dancing - 2014 Remastered Version"
+            },
+            {
+              "artists": [
+                "Eko"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c26706aab35430cb34be87e3",
+              "name": "M'Ongele M'Am"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68638/",
+          "station": "KEXP",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/3WibBHQXUvQuEhsBkXPJya"
         }
       },
       "needs_reconciliation": false
