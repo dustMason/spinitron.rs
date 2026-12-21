@@ -103651,7 +103651,7 @@
           "start_time": "2026-12-20T06:02:06-08:00",
           "end_time": "2026-12-20T09:00:17-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1fv9qeriaY7wzvpZKVP997",
         "desired_uris": [
@@ -103742,8 +103742,104 @@
           "spotify:track:4Z5fczWuBtIO47yfLhkLzc"
         ],
         "listing": {
+          "broadcast_end": "2026-12-20T09:00:17-08:00",
+          "broadcast_start": "2026-12-20T06:02:06-08:00",
+          "imported_at": "2026-12-21T14:39:33.347370039+00:00",
+          "last_updated": "2026-12-21 14:39 UTC",
           "name": "KEXP - Pacific Notions - 2026-12-20",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Antarctic Wastelands",
+                "Good Weather For An Airstrike"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273809b03f9e11c934cdedede93",
+              "name": "South Lantau on a Monday"
+            },
+            {
+              "artists": [
+                "Biggi Hilmars",
+                "Jon Hopkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c212e3f597e2e1d3189004e4",
+              "name": "Magic"
+            },
+            {
+              "artists": [
+                "Rose Riebl Piano Studio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27355e1a45483b2c11618dd9582",
+              "name": "Moment III"
+            },
+            {
+              "artists": [
+                "Anenon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf00565dcb1f05dfcbf3601d",
+              "name": "Last Sun 2"
+            },
+            {
+              "artists": [
+                "Jogging House"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352f9c5afbb47ed086a65a9db",
+              "name": "Breather 1"
+            },
+            {
+              "artists": [
+                "Tewksbury"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c71cb90db9c0f8ba31e68fc",
+              "name": "Corridors"
+            },
+            {
+              "artists": [
+                "Eileen Mc Loughlin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a3a92d81237e56aeae599586",
+              "name": "Movement 1"
+            },
+            {
+              "artists": [
+                "Volodja Brodsky"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e256b957e0c5afe11e6eafed",
+              "name": "A Passing Thought"
+            },
+            {
+              "artists": [
+                "aus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ae515fbcd954bebd3c63e47",
+              "name": "amami"
+            },
+            {
+              "artists": [
+                "Ben Seretan",
+                "John Thayer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4ef3607feb4aeb2f7068c85",
+              "name": "Stradella Bass System"
+            },
+            {
+              "artists": [
+                "Lumtz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737eb4dc33f0f014f394006b5c",
+              "name": "libretas"
+            },
+            {
+              "artists": [
+                "Jean-Michel Blais"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352b9acdaeebdf0f724128ac3",
+              "name": "la chambre des possibles"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68634/",
+          "station": "KEXP",
+          "track_count": 85,
+          "url": "https://open.spotify.com/playlist/1fv9qeriaY7wzvpZKVP997"
         }
       },
       "needs_reconciliation": false
