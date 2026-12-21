@@ -76822,7 +76822,7 @@
           "start_time": "2026-12-20T06:00:00-0800",
           "end_time": "2026-12-20T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1wujdJXniMStJOJxmQ8OFD",
         "desired_uris": [
@@ -76876,8 +76876,102 @@
           "23": "USSUB2147006"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T08:00:00-0800",
+          "broadcast_start": "2026-12-20T06:00:00-0800",
+          "imported_at": "2026-12-21T14:27:11.879391012+00:00",
+          "last_updated": "2026-12-21 14:27 UTC",
           "name": "KALX - saturn valley! - 2026-12-20",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sugar Pie DeSanto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e88ad10ebfbd0712d5d6a761",
+              "name": "Use What You Got"
+            },
+            {
+              "artists": [
+                "Nourished by Time"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc9fe94e5fc355e873671735",
+              "name": "Romance In Me"
+            },
+            {
+              "artists": [
+                "Portraits Of Tracy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff6d317a03fa16043aa586cf",
+              "name": "Caught In A Jam"
+            },
+            {
+              "artists": [
+                "Dengue Fever"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c422f2e6e913b1c0c1f3c1c3",
+              "name": "I'm Sixteen"
+            },
+            {
+              "artists": [
+                "Mutiny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b432c6b1e3776a862249039",
+              "name": "Funk 'N' Bop - 7\" Version"
+            },
+            {
+              "artists": [
+                "Brittany Howard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738cddf417dd16e0298e977be5",
+              "name": "Prove It To You - Instrumental"
+            },
+            {
+              "artists": [
+                "Japanese Breakfast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e280ed04a8e7cf1ad8acf4ad",
+              "name": "Machinist"
+            },
+            {
+              "artists": [
+                "Edgar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730dd35fa735bccd352ec6b205",
+              "name": "Teoría"
+            },
+            {
+              "artists": [
+                "Chloé Caillet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273803b15a805f41210bae8d90e",
+              "name": "Bad Bara"
+            },
+            {
+              "artists": [
+                "Minyo Crusaders",
+                "朝倉さや"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738964f1cac00a4c6bcf5b514f",
+              "name": "Shigesa Bushi"
+            },
+            {
+              "artists": [
+                "Joey Quiñones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273980e10b54d5d0143ae565c61",
+              "name": "Soul Steady Situation"
+            },
+            {
+              "artists": [
+                "Polobi & the Gwo Ka Masters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a24b30165fd90ca8101cc70c",
+              "name": "Okipayason"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23527087/saturn-valley",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/1wujdJXniMStJOJxmQ8OFD"
         }
       },
       "needs_reconciliation": false
