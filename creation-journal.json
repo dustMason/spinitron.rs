@@ -1326,7 +1326,7 @@
           "start_time": "2026-12-21T00:00:00-0800",
           "end_time": "2026-12-21T01:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3RsBv9X4BtnE17DVeH9yhm",
         "desired_uris": [
@@ -1370,8 +1370,109 @@
           "18": "USBWK2600073"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T01:00:00-0800",
+          "broadcast_start": "2026-12-21T00:00:00-0800",
+          "imported_at": "2026-12-21T14:31:26.608793199+00:00",
+          "last_updated": "2026-12-21 14:31 UTC",
           "name": "KALX - Yo! KALX Raps - 2026-12-21",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sudan Archives"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d4f4f08b825bbec03df3336f",
+              "name": "DEAD"
+            },
+            {
+              "artists": [
+                "Danny Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731407307c20f16f7e15c59b64",
+              "name": "Starburst"
+            },
+            {
+              "artists": [
+                "Grmmr.126"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273707c1d7b2e21095922472b2f",
+              "name": "Midnight Loop"
+            },
+            {
+              "artists": [
+                "Confucius MC",
+                "Bastien Keb"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac8d3ec4cab39420c46c5813",
+              "name": "Eyes To See"
+            },
+            {
+              "artists": [
+                "Ana Tijoux",
+                "Dj Dacel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730aef1f19a1db577b38a48058",
+              "name": "VINOS Y VINILOS"
+            },
+            {
+              "artists": [
+                "Black Milk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273425a57abf319574e994f205a",
+              "name": "Dreams Not Only Made At Night"
+            },
+            {
+              "artists": [
+                "Che Noir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f1db40f1601c0637e922845",
+              "name": "Grandma's Cookies"
+            },
+            {
+              "artists": [
+                "Dawn Richard",
+                "Big Freedia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c8108fd43ef3e53de129c63",
+              "name": "a creole culture intro"
+            },
+            {
+              "artists": [
+                "Your Old Droog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ebdc39927bb96d2fdf0d849a",
+              "name": "You Know How That Go"
+            },
+            {
+              "artists": [
+                "Fly Anakin",
+                "Domo Genesis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff7319b0dc47c89a426b6ba9",
+              "name": "Sandwich Bag Boys"
+            },
+            {
+              "artists": [
+                "Tom Morello",
+                "KNEECAP"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef367ddbd61709ac9fa941e0",
+              "name": "Unconquered (feat. KNEECAP)"
+            },
+            {
+              "artists": [
+                "Chong Wizard",
+                "Nolan The Ninja",
+                ".Tetsuo",
+                "Doseone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273887612a931b87e9ff6d659a7",
+              "name": "Good For Health, Bad For Education"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23178313/Yo-KALX-Raps",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/3RsBv9X4BtnE17DVeH9yhm"
         }
       },
       "needs_reconciliation": false
