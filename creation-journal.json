@@ -76986,7 +76986,7 @@
           "start_time": "2026-12-20T08:00:00-0800",
           "end_time": "2026-12-20T10:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6vn0iQigU5kPCbYvc1O25g",
         "desired_uris": [
@@ -77024,8 +77024,110 @@
           "15": "USFF29160412"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T10:00:00-0800",
+          "broadcast_start": "2026-12-20T08:00:00-0800",
+          "imported_at": "2026-12-21T14:27:53.987782466+00:00",
+          "last_updated": "2026-12-21 14:27 UTC",
           "name": "KALX - FREEFORM - 2026-12-20 8:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sosyete '25"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d20e59a7ebff5d0ebecfae8",
+              "name": "Bir Anda"
+            },
+            {
+              "artists": [
+                "Greg Chako"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734321a5c311c8c970f3583c59",
+              "name": "Sulawesi Sky"
+            },
+            {
+              "artists": [
+                "The Christmas Jug Band",
+                "Tim Eschliman (lead vocal)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb48c7d8bc2a7874f1cef4f7",
+              "name": "Santa As Seen On TV - Parody & Arrangement by Tim Eschliman based on Sheik of Araby"
+            },
+            {
+              "artists": [
+                "Sun Ra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734caa1381cd7199e722f6a54a",
+              "name": "The Eternal Sphynx"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Nikki Nair",
+                "Jessy Lanza",
+                "Prentiss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396a50b86881f30743f92f223",
+              "name": "Together (feat. Nikki Nair, Jessy Lanza & Prentiss)"
+            },
+            {
+              "artists": [
+                "Ebo Taylor",
+                "Adrian Younge",
+                "Ali Shaheed Muhammad"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730035a4af962494315b2b4624",
+              "name": "Get Up"
+            },
+            {
+              "artists": [
+                "Ardeshir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273157d9485b441f64230658009",
+              "name": "East of the Village"
+            },
+            {
+              "artists": [
+                "Various Artists"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273524183bab360fae8e9a1e5b0",
+              "name": "Ping sha luo yan (Wild Geese Descend on the Smooth Sand)"
+            },
+            {
+              "artists": [
+                "Mike Cooper",
+                "Pierre Bastien",
+                "Mark Cunningham"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fe3d442a0d7a83d30821077",
+              "name": "SONGKHLA"
+            },
+            {
+              "artists": [
+                "Nicholas Payton",
+                "Butcher Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273923994f2a27fe6b5d7f47e38",
+              "name": "So What"
+            },
+            {
+              "artists": [
+                "The Ronettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730899a5627109fbfd913f1727",
+              "name": "Sleigh Ride"
+            },
+            {
+              "artists": [
+                "Tangerine Dream"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305f95553dae080eb9cc0f325",
+              "name": "Sunrise in the Third System"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23527588/FREEFORM",
+          "station": "KALX",
+          "track_count": 15,
+          "url": "https://open.spotify.com/playlist/6vn0iQigU5kPCbYvc1O25g"
         }
       },
       "needs_reconciliation": false
