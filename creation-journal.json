@@ -103854,7 +103854,7 @@
           "start_time": "2026-12-20T09:00:17-08:00",
           "end_time": "2026-12-20T12:00:52-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4chSRlIsRxtOyUgt9kgSjr",
         "desired_uris": [
@@ -103901,8 +103901,103 @@
           "spotify:track:6wOu8TyJ5iOfEsR4SHZ3I7"
         ],
         "listing": {
+          "broadcast_end": "2026-12-20T12:00:52-08:00",
+          "broadcast_start": "2026-12-20T09:00:17-08:00",
+          "imported_at": "2026-12-21T14:40:19.585116481+00:00",
+          "last_updated": "2026-12-21 14:40 UTC",
           "name": "KEXP - The Roadhouse - 2026-12-20",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "James Brown & The Famous Flames"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d3df358418d3cf65e6c8322",
+              "name": "Let's Make Christmas Mean Something This Year"
+            },
+            {
+              "artists": [
+                "William Bell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d8b85a78ab75150fe643326",
+              "name": "Everyday Will Be Like A Holiday"
+            },
+            {
+              "artists": [
+                "Brook Benton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb4f59b899dfc3f2a426d88d",
+              "name": "Soul Santa"
+            },
+            {
+              "artists": [
+                "Otis Redding"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27345713a34053456e3a375511e",
+              "name": "Merry Christmas Baby"
+            },
+            {
+              "artists": [
+                "Smokey Robinson & The Miracles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f616349750ab0af15d56cc27",
+              "name": "Santa Claus Is Coming To Town"
+            },
+            {
+              "artists": [
+                "The Supremes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7236d2934293e64197ad529",
+              "name": "Little Bright Star"
+            },
+            {
+              "artists": [
+                "Charles Brown",
+                "Johnny Moore's 3 Blazers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273afab21aad77919868cfd9b72",
+              "name": "Merry Christmas Baby"
+            },
+            {
+              "artists": [
+                "ジョニー・オーティス",
+                "Esther Phillips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733814d739df75ed72b6f253bf",
+              "name": "Far Away Christmas Blues"
+            },
+            {
+              "artists": [
+                "Felix Gross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733814d739df75ed72b6f253bf",
+              "name": "Love For Christmas"
+            },
+            {
+              "artists": [
+                "Charlie Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f6813410d7b9e2d6a585d44",
+              "name": "White Christmas"
+            },
+            {
+              "artists": [
+                "John Lee Hooker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372234380fed65a3760af7665",
+              "name": "Blues For Christmas"
+            },
+            {
+              "artists": [
+                "Jimmy Witherspoon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b78bdc28a9bb9cdf0798bb9a",
+              "name": "How I Hate to See Christmas Come Around"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68635/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/4chSRlIsRxtOyUgt9kgSjr"
         }
       },
       "needs_reconciliation": false
