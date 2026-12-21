@@ -77142,7 +77142,7 @@
           "start_time": "2026-12-20T10:00:00-0800",
           "end_time": "2026-12-20T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4BBlR9AvlolNpoHGYlyQ5M",
         "desired_uris": [
@@ -77152,8 +77152,24 @@
           "1": "USA2P2313408"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T12:00:00-0800",
+          "broadcast_start": "2026-12-20T10:00:00-0800",
+          "imported_at": "2026-12-21T14:28:36.159397351+00:00",
+          "last_updated": "2026-12-21 14:28 UTC",
           "name": "KALX - FREEFORM - 2026-12-20 10:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Torquetts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db0aca8d0d9626f729bb88aa",
+              "name": "Blue Coral"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23528017/FREEFORM",
+          "station": "KALX",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/4BBlR9AvlolNpoHGYlyQ5M"
         }
       },
       "needs_reconciliation": false
