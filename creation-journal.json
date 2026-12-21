@@ -77184,7 +77184,7 @@
           "start_time": "2026-12-20T10:00:00-0800",
           "end_time": "2026-12-20T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2eb6iiZ1UWHhgXGNEfVCsh",
         "desired_uris": [
@@ -77239,8 +77239,107 @@
           "24": "GBE8H2680001"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T12:00:00-0800",
+          "broadcast_start": "2026-12-20T10:00:00-0800",
+          "imported_at": "2026-12-21T14:29:18.748085202+00:00",
+          "last_updated": "2026-12-21 14:29 UTC",
           "name": "KALX - FREEFORM - 2026-12-20 10:00am -0800 [KALX:23528038]",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Torquetts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db0aca8d0d9626f729bb88aa",
+              "name": "Blue Coral"
+            },
+            {
+              "artists": [
+                "Charlie McAlister"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e692eddeb1e7d25c03f04d4",
+              "name": "Mississippi Luau"
+            },
+            {
+              "artists": [
+                "John K. Almeida",
+                "Joe Keawe",
+                "Joe Keawe's Harmony Hawaiians"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ced3d464b73d77f00d74f9a4",
+              "name": "Across the Sea - Hula Tempo"
+            },
+            {
+              "artists": [
+                "The Squires"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a50772fcbe41d6f9a630052b",
+              "name": "I'll Love You Forever - Mono"
+            },
+            {
+              "artists": [
+                "Lester Flatt",
+                "Earl Scruggs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391b1ddf809f8733f6d25a986",
+              "name": "Lonesome Road Blues"
+            },
+            {
+              "artists": [
+                "Chat Pile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab1229a45362b56b4d06a405",
+              "name": "Shrine"
+            },
+            {
+              "artists": [
+                "Killing Joke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c5fe8dbe1a0bcf999bbb0683",
+              "name": "The Fanatic - Live 'Lyon Truck 20/5/89'"
+            },
+            {
+              "artists": [
+                "Big Black"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273521b7d2c73ef8ec3530216a5",
+              "name": "Passing Complexion"
+            },
+            {
+              "artists": [
+                "Descendents"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a01694879d606fc80d39c70e",
+              "name": "Good Good Things"
+            },
+            {
+              "artists": [
+                "Jim Horton",
+                "Rich Gold",
+                "John Bischoff",
+                "David Behrman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a30149ef8ca44777087545b3",
+              "name": "Blind Lemon"
+            },
+            {
+              "artists": [
+                "Black Pus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7daf196e75c8c78a3a96b3c",
+              "name": "A Better Man"
+            },
+            {
+              "artists": [
+                "Lou Reed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b76ad3818a93316616776f9",
+              "name": "Metal Machine Music, Pt. 4"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23528038/FREEFORM",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/2eb6iiZ1UWHhgXGNEfVCsh"
         }
       },
       "needs_reconciliation": false
