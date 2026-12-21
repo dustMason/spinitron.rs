@@ -103485,7 +103485,7 @@
           "start_time": "2026-12-20T01:59:50-08:00",
           "end_time": "2026-12-20T06:02:06-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "58UmyPgtwq79mIcCFpoTgh",
         "desired_uris": [
@@ -103542,8 +103542,101 @@
           "spotify:track:6Tm90eCVppmQV7mQMtLrwN"
         ],
         "listing": {
+          "broadcast_end": "2026-12-20T06:02:06-08:00",
+          "broadcast_start": "2026-12-20T01:59:50-08:00",
+          "imported_at": "2026-12-21T14:38:35.935121327+00:00",
+          "last_updated": "2026-12-21 14:38 UTC",
           "name": "KEXP - Variety Mix - 2026-12-20",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Coscradh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734204681effab9fd437aad563",
+              "name": "Carving the Causeway to the Otherworld"
+            },
+            {
+              "artists": [
+                "Rosetta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273868f107b2863899100556dac",
+              "name": "The Pale Cast of Thought"
+            },
+            {
+              "artists": [
+                "Sleater-Kinney"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f10a3124e2043c4238e92065",
+              "name": "Dig Me Out"
+            },
+            {
+              "artists": [
+                "DIIV"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392eb21c31a0d59b7fe4f3483",
+              "name": "Kid"
+            },
+            {
+              "artists": [
+                "Twisted Teens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d3cb1617c4102f951a24e8b",
+              "name": "Be An Angel"
+            },
+            {
+              "artists": [
+                "Minutemen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732355a03528a6707c35365b1e",
+              "name": "Corona"
+            },
+            {
+              "artists": [
+                "Special Interest"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332c9ec838067b56c1a1049a8",
+              "name": "(Herman's) House"
+            },
+            {
+              "artists": [
+                "Protomartyr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea6e230375039568a2c13000",
+              "name": "The Knife Dream"
+            },
+            {
+              "artists": [
+                "Warpaint"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735fa9073b3d0a6e263c5406b8",
+              "name": "Love Is to Die"
+            },
+            {
+              "artists": [
+                "Bodywash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd9d72ef164b9266d1b37d3b",
+              "name": "Widow’s Peak"
+            },
+            {
+              "artists": [
+                "Racing Mount Pleasant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273930e112d0b97c2e6150a7111",
+              "name": "Swimmers"
+            },
+            {
+              "artists": [
+                "Awning"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378abe7079ddfff2ad63640e8",
+              "name": "Little Green Book"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68633/",
+          "station": "KEXP",
+          "track_count": 51,
+          "url": "https://open.spotify.com/playlist/58UmyPgtwq79mIcCFpoTgh"
         }
       },
       "needs_reconciliation": false
