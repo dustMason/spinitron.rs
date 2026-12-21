@@ -159786,7 +159786,7 @@
           "start_time": "2026-12-20T12:00:00-0800",
           "end_time": "2026-12-20T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6KBjGkuSsEZrLnwJX7l5ZQ",
         "desired_uris": [
@@ -159888,8 +159888,110 @@
           "47": "USUYG1060604"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T15:00:00-0800",
+          "broadcast_start": "2026-12-20T12:00:00-0800",
+          "imported_at": "2026-12-21T14:34:20.564384294+00:00",
+          "last_updated": "2026-12-21 14:34 UTC",
           "name": "KPOO - Hip Hop For The People - 2026-12-20",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Lak"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b897d4d45008dcbb7481c41",
+              "name": "Black Men Rock (Remix)"
+            },
+            {
+              "artists": [
+                "Lak"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eae788a8365500a50334666d",
+              "name": "Invent"
+            },
+            {
+              "artists": [
+                "Alia Sharrief"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273365a530d8f53e98f5c26251e",
+              "name": "My Girls Rock"
+            },
+            {
+              "artists": [
+                "Lateef The Truthspeaker",
+                "The Grouch",
+                "Del The Funky Homosapien"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f0ad5fd69ce4de381b08066",
+              "name": "Oakland - feat. Del The Funky Homosapien & The Grouch"
+            },
+            {
+              "artists": [
+                "Lucy Pearl",
+                "Snoop Dogg",
+                "Q-Tip"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737faa4455bdba540c4599ed6c",
+              "name": "You"
+            },
+            {
+              "artists": [
+                "Loove Moore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735eeab7606b60e79e1074e008",
+              "name": "All I Really Want (radio edit)"
+            },
+            {
+              "artists": [
+                "Loove Moore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe874f9dfa01c1c8c5a975e2",
+              "name": "IM FROM THE YADADA"
+            },
+            {
+              "artists": [
+                "MacArthur Maze",
+                "DJ D Sharp",
+                "Champ Green",
+                "D. Bledsoe",
+                "Blvck Achilles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e4826e06ea3d0f7e476ae6b",
+              "name": "Blvck Saturdays (feat. Champ Green, D.Bledsoe & Blvck Achilles)"
+            },
+            {
+              "artists": [
+                "MacArthur Maze",
+                "JANE HANDCOCK"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a11a9cd45128ae0dab6d86be",
+              "name": "Cream (feat. JANE HANDCOCK)"
+            },
+            {
+              "artists": [
+                "Gold Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736932d5582578cd5fce89b697",
+              "name": "Like Us"
+            },
+            {
+              "artists": [
+                "Liyah Dalani"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee1060715ed5add69117d35f",
+              "name": "Stargaze"
+            },
+            {
+              "artists": [
+                "G.C. Martin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f9114b4ea4aefa89efff35d",
+              "name": "Patience"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23528394/Hip-Hop-For-The-People",
+          "station": "KPOO",
+          "track_count": 47,
+          "url": "https://open.spotify.com/playlist/6KBjGkuSsEZrLnwJX7l5ZQ"
         }
       },
       "needs_reconciliation": false
