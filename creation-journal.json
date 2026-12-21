@@ -159606,7 +159606,7 @@
           "start_time": "2026-12-20T02:00:00-0800",
           "end_time": "2026-12-20T05:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0nbQPxlw72YF7QHm74942Y",
         "desired_uris": [
@@ -159676,8 +159676,102 @@
           "32": "USMO10500328"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T05:00:00-0800",
+          "broadcast_start": "2026-12-20T02:00:00-0800",
+          "imported_at": "2026-12-21T14:33:37.690801692+00:00",
+          "last_updated": "2026-12-21 14:33 UTC",
           "name": "KPOO - BLUES TIL SUNRISE - 2026-12-20",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Barry White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa3252b7843a8a3426cc34bf",
+              "name": "Oh Love, Well We Finally Made It"
+            },
+            {
+              "artists": [
+                "Rufus & Chaka Khan",
+                "Chaka Khan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342291128b404448866c8a557",
+              "name": "You Got The Love"
+            },
+            {
+              "artists": [
+                "B.T. Express"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ef257e97c59104fa83788a2",
+              "name": "Give It What You Got"
+            },
+            {
+              "artists": [
+                "Evelyn \"Champagne\" King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7f9b0734d2b66884fdf1305",
+              "name": "Shame - 12\" Version"
+            },
+            {
+              "artists": [
+                "The Isley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273860a7b33b67ed33fdd24e805",
+              "name": "Groove with You, Pts. 1 & 2"
+            },
+            {
+              "artists": [
+                "The Isley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273860a7b33b67ed33fdd24e805",
+              "name": "Groove with You, Pt. 1 - Single Version"
+            },
+            {
+              "artists": [
+                "Tavares"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736886a37f19dd9680085f3fde",
+              "name": "Heaven Must Be Missing An Angel - Pt. 1"
+            },
+            {
+              "artists": [
+                "The Jackson 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b26c68bdff804fc9a9535d8f",
+              "name": "Forever Came Today"
+            },
+            {
+              "artists": [
+                "George McCrae"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27351b519bd9159006a4411cacc",
+              "name": "I Can't Leave You Alone - 2012 Remaster"
+            },
+            {
+              "artists": [
+                "Rufus Thomas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ea3bd1dca26886437ac9934",
+              "name": "Sixty Minute Man"
+            },
+            {
+              "artists": [
+                "The Stylistics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d32e5e966996d457e69bf58e",
+              "name": "Stop, Look, Listen - To Your Heart"
+            },
+            {
+              "artists": [
+                "The O'Jays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f47ddc9a784c4502e446f36",
+              "name": "Put Your Hands Together"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23526449/BLUES-TIL-SUNRISE",
+          "station": "KPOO",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/0nbQPxlw72YF7QHm74942Y"
         }
       },
       "needs_reconciliation": false
