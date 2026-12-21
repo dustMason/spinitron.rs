@@ -104012,7 +104012,7 @@
           "start_time": "2026-12-20T12:00:52-08:00",
           "end_time": "2026-12-20T15:00:19-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3lEch0PEgjtNOKBEMJ05YL",
         "desired_uris": [
@@ -104058,8 +104058,106 @@
           "spotify:track:55gISxV37mffOW2DbSskT3"
         ],
         "listing": {
+          "broadcast_end": "2026-12-20T15:00:19-08:00",
+          "broadcast_start": "2026-12-20T12:00:52-08:00",
+          "imported_at": "2026-12-21T14:41:02.918613919+00:00",
+          "last_updated": "2026-12-21 14:41 UTC",
           "name": "KEXP - Variety Mix - 2026-12-20 12:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Delvon Lamarr Organ Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27311f6594f07a3e0b95904cec6",
+              "name": "Cold As Weiss"
+            },
+            {
+              "artists": [
+                "Masego"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739eff6f6f0dc7f3eed2682e6a",
+              "name": "Favorite Tings"
+            },
+            {
+              "artists": [
+                "Lady Wray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e763bb97b3984f066dafaf13",
+              "name": "Under The Sun"
+            },
+            {
+              "artists": [
+                "Milou Moon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735becc92a674843019ed35a99",
+              "name": "Time"
+            },
+            {
+              "artists": [
+                "Air"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f4dc15877a3c43f611a2709",
+              "name": "Sexy Boy"
+            },
+            {
+              "artists": [
+                "Tyler, The Creator",
+                "Jerry Paper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303280595fae8116501896327",
+              "name": "Hot Chocolate (feat. Jerry Paper)"
+            },
+            {
+              "artists": [
+                "The Bamboos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c954fafdc4308c09c6d0171",
+              "name": "Hello Sunshine"
+            },
+            {
+              "artists": [
+                "Leon Bridges"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb0c51f02a25bef0a34f3dd1",
+              "name": "Light the Way"
+            },
+            {
+              "artists": [
+                "Finn Rees",
+                "Close Counters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273348b687e5aef3e48b61d2290",
+              "name": "Feel The Sun - Close Counters Remix"
+            },
+            {
+              "artists": [
+                "Skinshape",
+                "The Horus All Stars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be4efe4d2d97c720be3c1eca",
+              "name": "N'Téro Dub"
+            },
+            {
+              "artists": [
+                "Skinshape",
+                "The Horus All Stars",
+                "Modou Toure"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365047a7f19a31f94b1e42d12",
+              "name": "N'Téro"
+            },
+            {
+              "artists": [
+                "SUN ATLAS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273808232d2ee36ea48f841b954",
+              "name": "Follow Your Sun"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68636/",
+          "station": "KEXP",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/3lEch0PEgjtNOKBEMJ05YL"
         }
       },
       "needs_reconciliation": false
