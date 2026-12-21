@@ -160387,7 +160387,7 @@
           "start_time": "2026-12-20T22:00:00-0800",
           "end_time": "2026-12-21T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1b8cK50co5mN2ubLzhXe89",
         "desired_uris": [
@@ -160521,8 +160521,103 @@
           "63": "GBKYW1410219"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T02:00:00-0800",
+          "broadcast_start": "2026-12-20T22:00:00-0800",
+          "imported_at": "2026-12-21T14:36:28.529922639+00:00",
+          "last_updated": "2026-12-21 14:36 UTC",
           "name": "KPOO - From The Vaults Record Shop Oldies - 2026-12-20",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f06367f9a07d24fc9c641a9",
+              "name": "Get Ready"
+            },
+            {
+              "artists": [
+                "The Cookies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736528e0543b6f6f0c7a487458",
+              "name": "Don't Say Nothin' Bad (About My Baby)"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736506e351b719b6f122e60ea2",
+              "name": "The Way You Do The Things You Do"
+            },
+            {
+              "artists": [
+                "Marvin Gaye",
+                "Tammi Terrell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df5efb734e08c8acdbf9634f",
+              "name": "You're All I Need To Get By"
+            },
+            {
+              "artists": [
+                "Charlie Rich"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27354612f949ff1baee561eb8b3",
+              "name": "Mohair Sam"
+            },
+            {
+              "artists": [
+                "Art Neville"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a726795732380569b28f5528",
+              "name": "Oooh-Whee Baby - Saxophone Solo"
+            },
+            {
+              "artists": [
+                "Jesse Belvin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4a2b7e28d4956554f6b4099",
+              "name": "I Want You With Me At Christmas"
+            },
+            {
+              "artists": [
+                "The Jackson 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a80e17c84ea1570f32ba5d9",
+              "name": "Up On The House Top"
+            },
+            {
+              "artists": [
+                "Frankie Lymon",
+                "The Teenagers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732429428d9dc6c6356ceeae98",
+              "name": "It's Christmas Once Again"
+            },
+            {
+              "artists": [
+                "Pee Wee Crayton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc6251ccce296440baf9ad17",
+              "name": "Texas Hop"
+            },
+            {
+              "artists": [
+                "The Cellos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f93311e1cf2e9312e6597a3f",
+              "name": "Under Your Spell"
+            },
+            {
+              "artists": [
+                "Betty Carter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349c2e035a32d0ed0456a15bb",
+              "name": "Baby, It's Cold Outside - Remastered"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23530689/From-The-Vaults-Record-Shop-Oldies",
+          "station": "KPOO",
+          "track_count": 63,
+          "url": "https://open.spotify.com/playlist/1b8cK50co5mN2ubLzhXe89"
         }
       },
       "needs_reconciliation": false
