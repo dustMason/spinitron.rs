@@ -77894,7 +77894,7 @@
           "start_time": "2026-12-20T18:00:00-0800",
           "end_time": "2026-12-20T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6Il14wWsUhbYxPSKIrIGAq",
         "desired_uris": [
@@ -77976,8 +77976,102 @@
           "37": "GBCFB2500599"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T21:00:00-0800",
+          "broadcast_start": "2026-12-20T18:00:00-0800",
+          "imported_at": "2026-12-21T14:32:08.976846522+00:00",
+          "last_updated": "2026-12-21 14:32 UTC",
           "name": "KALX - in search of - 2026-12-20",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Larrison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273558b9b38aafd9e4c33acd82f",
+              "name": "Water Montage"
+            },
+            {
+              "artists": [
+                "Larrison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273558b9b38aafd9e4c33acd82f",
+              "name": "Wake / The City / Sleep"
+            },
+            {
+              "artists": [
+                "Larrison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273558b9b38aafd9e4c33acd82f",
+              "name": "On Glass II"
+            },
+            {
+              "artists": [
+                "The Catburgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b99e40139426ee2449c8b46b",
+              "name": "I've Got a Friend"
+            },
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c798254ac294f96f42c16c85",
+              "name": "Put the Lights On the Tree"
+            },
+            {
+              "artists": [
+                "Hermanos Gutiérrez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f3a9cedd778597ac88c73e5",
+              "name": "Los Ojos Del Cóndor"
+            },
+            {
+              "artists": [
+                "The Human League"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273941dc7ce282ebe025e63d210",
+              "name": "Love Action (I Believe in Love)"
+            },
+            {
+              "artists": [
+                "Boy Harsher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a30ac42529d47e0abeebfc94",
+              "name": "Faulty"
+            },
+            {
+              "artists": [
+                "Ministry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8d68cd5ea344fd3ade4e646",
+              "name": "Revenge"
+            },
+            {
+              "artists": [
+                "HAAi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737367baab27ffb34152c61b84",
+              "name": "Depth Perception"
+            },
+            {
+              "artists": [
+                "System Of A Down"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27307bc7d2a745636c356b4d0aa",
+              "name": "X"
+            },
+            {
+              "artists": [
+                "Turkey",
+                "Alice Glass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d1f46d81c472f62eb2915f6",
+              "name": "Rosey Cheeks"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23529765/in-search-of",
+          "station": "KALX",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/6Il14wWsUhbYxPSKIrIGAq"
         }
       },
       "needs_reconciliation": false
