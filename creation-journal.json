@@ -160632,7 +160632,7 @@
           "start_time": "2026-12-21T02:00:00-0800",
           "end_time": "2026-12-21T05:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "53ILRcSsUJjmRUlrRP7qSk",
         "desired_uris": [
@@ -160752,8 +160752,102 @@
           "56": "USC4R2334125"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T05:00:00-0800",
+          "broadcast_start": "2026-12-21T02:00:00-0800",
+          "imported_at": "2026-12-21T14:37:10.875477353+00:00",
+          "last_updated": "2026-12-21 14:37 UTC",
           "name": "KPOO - Music Variety - 2026-12-21",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5acd527c31694c6bd1578b6",
+              "name": "Don't Leave Me - Digitally remastered"
+            },
+            {
+              "artists": [
+                "Bob Brady",
+                "The Conchords"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315bb8eafc9588328f027a01a",
+              "name": "Everybody's Goin' to the Love-In"
+            },
+            {
+              "artists": [
+                "Shirley Ellis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315bb8eafc9588328f027a01a",
+              "name": "Soul Time - Single Version"
+            },
+            {
+              "artists": [
+                "J. Blackfoot"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8f15160ba0033659ba51861",
+              "name": "Taxi - Live"
+            },
+            {
+              "artists": [
+                "The Spellbinders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315bb8eafc9588328f027a01a",
+              "name": "Help Me (Get Myself Back Together Again)"
+            },
+            {
+              "artists": [
+                "The Flamingos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326a1141b3de0aea7bd40f6c4",
+              "name": "A Kiss From Your Lips"
+            },
+            {
+              "artists": [
+                "The Incredibles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5acd527c31694c6bd1578b6",
+              "name": "There's Nothing Else to Say"
+            },
+            {
+              "artists": [
+                "Little Richard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5acd527c31694c6bd1578b6",
+              "name": "A Little Bit of Something (Beats a Whole Lot of Nothing)"
+            },
+            {
+              "artists": [
+                "Solomon Burke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337b881404908970a810dc9da",
+              "name": "Medley: If You Need Me, Tonight's The Night, I Almost Lost My Mind - Live"
+            },
+            {
+              "artists": [
+                "Archie Bell & The Drells"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de590731db0c0ed6753bbe94",
+              "name": "Sometimes I Wonder - Mono"
+            },
+            {
+              "artists": [
+                "Bettye LaVette"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e4bdab82c1134abc531eeb69",
+              "name": "Waiting for Tomorrow"
+            },
+            {
+              "artists": [
+                "The Astors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc061f1fe4b875258a84bde3",
+              "name": "Daddy Didn't Tell Me"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23531368/Music-Variety",
+          "station": "KPOO",
+          "track_count": 56,
+          "url": "https://open.spotify.com/playlist/53ILRcSsUJjmRUlrRP7qSk"
         }
       },
       "needs_reconciliation": false
