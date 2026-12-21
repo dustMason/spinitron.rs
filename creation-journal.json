@@ -104219,6 +104219,48 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68638": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68638,
+          "title": "Sunday Soul",
+          "url": "https://api.kexp.org/v2/shows/68638/",
+          "start_time": "2026-12-20T18:00:18-08:00",
+          "end_time": "2026-12-20T21:00:00-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6Pq8p6Hjbe3MSuXt3p2G7l",
+          "spotify:track:2UvslJLEM6kfNNeDvp5jDj",
+          "spotify:track:6YfsyqLpcnXUPkgOlfCpc9",
+          "spotify:track:4vpzLtaPbXgtIIx4pFWCIP",
+          "spotify:track:1tK6dIhdiPdQptlmJY9DTn",
+          "spotify:track:0FRLyEkqXyOjXj3lygm0ig",
+          "spotify:track:0Zaeqdbt0OoPC3EWMpZEdT",
+          "spotify:track:5cd8YrGBWPyHTeqZIsoKrU",
+          "spotify:track:60vgQUQ0UyEJ8dI1vNZPM0",
+          "spotify:track:7yMlzp1HXse5TIgeIWJk5T",
+          "spotify:track:2P4Kaeg7zHJBqtNqsjqdk7",
+          "spotify:track:2cS6b8jWq9MsWV3d94OlOA",
+          "spotify:track:01fmcnyn8i8uc0huG81GCB",
+          "spotify:track:37bc9uAsVQ2OLZbmxyyrih",
+          "spotify:track:6xATUKF9VxzmEpM2kFLBma",
+          "spotify:track:46ZRIE5qdXS8cedn0BKXdT",
+          "spotify:track:0BWZi606xsNJw0BlctcIst",
+          "spotify:track:1ZwCPeObaj3YRS0cfsE3Sk",
+          "spotify:track:6irHcFTsh2TRDrkpjer7hX",
+          "spotify:track:3z5fvIbKC1cyPSRhgE4g2Z",
+          "spotify:track:68QFvhQC28xuIaIxvf66eZ"
+        ],
+        "listing": {
+          "name": "KEXP - Sunday Soul - 2026-12-20",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
