@@ -160199,7 +160199,7 @@
           "start_time": "2026-12-20T19:00:00-0800",
           "end_time": "2026-12-20T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2Aq1LRyMi5HIhaP1sBqMHM",
         "desired_uris": [
@@ -160277,8 +160277,102 @@
           "35": "USESK1296223"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T22:00:00-0800",
+          "broadcast_start": "2026-12-20T19:00:00-0800",
+          "imported_at": "2026-12-21T14:35:46.741838951+00:00",
+          "last_updated": "2026-12-21 14:35 UTC",
           "name": "KPOO - Sounds of the City - 2026-12-20",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Kleeer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e37d27f60ec58d822d4cbd4",
+              "name": "Tonight"
+            },
+            {
+              "artists": [
+                "Charles Mingus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed205df0a37cfd8d127c299d",
+              "name": "Pithecanthropus Erectus"
+            },
+            {
+              "artists": [
+                "Duke Ellington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7699c619e0bf11de6f0a639",
+              "name": "Overture"
+            },
+            {
+              "artists": [
+                "Duke Ellington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ef4d45faf71055dbab0a382",
+              "name": "Arabesque Cookie (Arabian Dance)"
+            },
+            {
+              "artists": [
+                "Duke Ellington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ef4d45faf71055dbab0a382",
+              "name": "Peanut Brittle Brigade (March)"
+            },
+            {
+              "artists": [
+                "John Coltrane Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fe28fd56a929ca289f6534e",
+              "name": "Greensleeves"
+            },
+            {
+              "artists": [
+                "Jimmy Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736231ac90676a882ef1769e99",
+              "name": "God Rest Ye Merry Gentlemen - Trio Version"
+            },
+            {
+              "artists": [
+                "Jimmy Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736231ac90676a882ef1769e99",
+              "name": "Santa Claus Is Coming To Town"
+            },
+            {
+              "artists": [
+                "Jimmy Smith",
+                "Wes Montgomery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736231ac90676a882ef1769e99",
+              "name": "Baby, It's Cold Outside"
+            },
+            {
+              "artists": [
+                "SBTRKT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732db7e04e3e5e89a0cfcf6226",
+              "name": "Heatwave"
+            },
+            {
+              "artists": [
+                "Stanley Turrentine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f27dc359770c63c0abfb3247",
+              "name": "Pieces Of Dreams"
+            },
+            {
+              "artists": [
+                "John Coltrane Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273051da334fcb7ed4b42b85c4a",
+              "name": "Out Of This World"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23530111/Sounds-of-the-City",
+          "station": "KPOO",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/2Aq1LRyMi5HIhaP1sBqMHM"
         }
       },
       "needs_reconciliation": false
