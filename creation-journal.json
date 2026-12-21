@@ -77553,7 +77553,7 @@
           "start_time": "2026-12-20T15:00:00-0800",
           "end_time": "2026-12-20T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1QEY22ugEzanMa83PvLB7E",
         "desired_uris": [
@@ -77623,8 +77623,102 @@
           "31": "QZNWX2577208"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T18:00:00-0800",
+          "broadcast_start": "2026-12-20T15:00:00-0800",
+          "imported_at": "2026-12-21T14:30:43.949982423+00:00",
+          "last_updated": "2026-12-21 14:30 UTC",
           "name": "KALX - FREEFORM - 2026-12-20 3:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Joseph Dee Bradshaw"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbee419768871efdecf7420d",
+              "name": "The Opening"
+            },
+            {
+              "artists": [
+                "Sun Ra",
+                "Sun Ra Arkestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273940ec08e8adf9efe0d282783",
+              "name": "Rocket Number Nine Take Off For The Planet Venus"
+            },
+            {
+              "artists": [
+                "Yma Sumac"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304084b7aa1cab632472a6c03",
+              "name": "Fuego Sobre Los Andes"
+            },
+            {
+              "artists": [
+                "Gazing Into Space"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa2a1c70d1200b36a18d347b",
+              "name": "Avoiding Goodbye"
+            },
+            {
+              "artists": [
+                "Bala Zaaku"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3272f7e0c805ba73d47b233",
+              "name": "Sama Noli Remix"
+            },
+            {
+              "artists": [
+                "Swamp Dogg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c84c4eb19d9df5db6483c0ed",
+              "name": "Lonely"
+            },
+            {
+              "artists": [
+                "Joseph Kamaru"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733292825094fbc6f775209768",
+              "name": "Wendo Wa Cebe Cebe"
+            },
+            {
+              "artists": [
+                "Sunny & The Sunliners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315e80e175bffefa710b0e7bb",
+              "name": "I Can Remember"
+            },
+            {
+              "artists": [
+                "Margie Joseph"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb58db61b2a7556dfc1d8a4d",
+              "name": "Same Thing"
+            },
+            {
+              "artists": [
+                "The Jive Five"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730024533c7a4e26697b176e0e",
+              "name": "My True Story"
+            },
+            {
+              "artists": [
+                "Michael Hurley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd7d6de4be15128a70586805",
+              "name": "You Get Down by the Pool Hall Clickety Clack (Sister Song)"
+            },
+            {
+              "artists": [
+                "Scott Hirsch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273242ef15c6de36e416a200669",
+              "name": "Rose's Song"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23529087/FREEFORM",
+          "station": "KALX",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/1QEY22ugEzanMa83PvLB7E"
         }
       },
       "needs_reconciliation": false
