@@ -104366,7 +104366,7 @@
           "start_time": "2026-12-20T21:00:00-08:00",
           "end_time": "2026-12-21T00:00:18-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3RcjQC0fVrHMol2Amtmvz5",
         "desired_uris": [
@@ -104405,8 +104405,103 @@
           "spotify:track:3G8BxS4JYAGPWVtSL58LcB"
         ],
         "listing": {
+          "broadcast_end": "2026-12-21T00:00:18-08:00",
+          "broadcast_start": "2026-12-20T21:00:00-08:00",
+          "imported_at": "2026-12-21T14:42:56.547526869+00:00",
+          "last_updated": "2026-12-21 14:42 UTC",
           "name": "KEXP - Expansions - 2026-12-20",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Zach Tenorio",
+                "Kosta G"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d5539b6a1de2965f478fbc1",
+              "name": "Linus and Lucy"
+            },
+            {
+              "artists": [
+                "Orqid"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273210239c8677cce8d7df6d696",
+              "name": "Civilizations"
+            },
+            {
+              "artists": [
+                "Stephen Lopkin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733255e9885a0ca4645297e248",
+              "name": "Resent"
+            },
+            {
+              "artists": [
+                "Weval"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730032c3a10530895f7e0ca7e0",
+              "name": "Forever"
+            },
+            {
+              "artists": [
+                "Alpine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd94609683445192c2f1e977",
+              "name": "Lovers 2 - Intro"
+            },
+            {
+              "artists": [
+                "Philippa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273863f289ee70f081b91178664",
+              "name": "And I Got It From"
+            },
+            {
+              "artists": [
+                "Arthur Hnatek"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf00e53a952732a6a3d516a2",
+              "name": "Sunder"
+            },
+            {
+              "artists": [
+                "Lemon Melon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27364f737dc125766514b6a47ed",
+              "name": "The Christmas Winners"
+            },
+            {
+              "artists": [
+                "393AD"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273741010922a75e85b80b68714",
+              "name": "Filament"
+            },
+            {
+              "artists": [
+                "Santiago Salazar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c61c0ae32d64a1887366bb6e",
+              "name": "Sonar Of The Heart"
+            },
+            {
+              "artists": [
+                "Stephen Lopkin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733255e9885a0ca4645297e248",
+              "name": "G-7-5"
+            },
+            {
+              "artists": [
+                "Ricardo Villalobos",
+                "goat (JP)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735952b3dd926259b4344d6c64",
+              "name": "Orin - Ricardo Villalobos Variation"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68639/",
+          "station": "KEXP",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/3RcjQC0fVrHMol2Amtmvz5"
         }
       },
       "needs_reconciliation": false
