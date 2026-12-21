@@ -76635,7 +76635,7 @@
           "start_time": "2026-12-20T03:00:00-0800",
           "end_time": "2026-12-20T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4A4xnHtrGHjFJs1nYDjSUp",
         "desired_uris": [
@@ -76713,8 +76713,101 @@
           "35": "USJ5G2335710"
         },
         "listing": {
+          "broadcast_end": "2026-12-20T06:00:00-0800",
+          "broadcast_start": "2026-12-20T03:00:00-0800",
+          "imported_at": "2026-12-21T14:26:29.861563565+00:00",
+          "last_updated": "2026-12-21 14:26 UTC",
           "name": "KALX - FREEFORM - 2026-12-20",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Barbra Streisand"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a8c83a95f63ffc51d794775",
+              "name": "Queen Bee"
+            },
+            {
+              "artists": [
+                "Fleetwood Mac"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d26138bad83453cdf7d13c3",
+              "name": "Never Going Back Again - 2002 Remaster"
+            },
+            {
+              "artists": [
+                "The Cowboys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b8a896b5de225fd38435ff3",
+              "name": "FM Radio Whispers"
+            },
+            {
+              "artists": [
+                "Nora Kelly Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732747c6ac8ce3eec2acc10181",
+              "name": "Trial By Fire"
+            },
+            {
+              "artists": [
+                "Sugar Candy Mountain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273929c599271c20541811d4031",
+              "name": "Who I Am"
+            },
+            {
+              "artists": [
+                "Allah-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fe822f5868d8a310d28d4e0",
+              "name": "Muzzy"
+            },
+            {
+              "artists": [
+                "Cincinnati Joe and Mad Lydia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d678224bb310bd4754f7d8e",
+              "name": "Get It Together"
+            },
+            {
+              "artists": [
+                "Fontaines D.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c4688b113331888f31f8dea",
+              "name": "Tongue"
+            },
+            {
+              "artists": [
+                "Ibibio Sound Machine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738377ac5fbafebad9549413c8",
+              "name": "Burning in Lagos"
+            },
+            {
+              "artists": [
+                "Sababa 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375e580dcaa0960f14a0ee8a7",
+              "name": "Lizarb"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273677596de4359509a30ffd011",
+              "name": "Cast Your Fate to the Wind"
+            },
+            {
+              "artists": [
+                "Sababa 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375e580dcaa0960f14a0ee8a7",
+              "name": "Lizarb"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23526558/FREEFORM",
+          "station": "KALX",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/4A4xnHtrGHjFJs1nYDjSUp"
         }
       },
       "needs_reconciliation": false
