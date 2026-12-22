@@ -79477,7 +79477,7 @@
           "start_time": "2026-12-21T17:00:00-0800",
           "end_time": "2026-12-21T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0xKyuyRrULYgMRg7UrZ9I1",
         "desired_uris": [
@@ -79509,8 +79509,106 @@
           "12": "DEBL61006332"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T18:00:00-0800",
+          "broadcast_start": "2026-12-21T17:00:00-0800",
+          "imported_at": "2026-12-22T13:54:19.328005651+00:00",
+          "last_updated": "2026-12-22 13:54 UTC",
           "name": "KALX - Take Five - 2026-12-21",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Roy Hargrove",
+                "Christian McBride"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27380f53d7abdf7513fb80ac089",
+              "name": "Frosty The Snowman"
+            },
+            {
+              "artists": [
+                "Hank Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27393da24dba85bb35879dda562",
+              "name": "Pines Cones And Holly Berries"
+            },
+            {
+              "artists": [
+                "Wes Montgomery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315b5aaabe0fddb3c324f6652",
+              "name": "Snowfall"
+            },
+            {
+              "artists": [
+                "The Modern Jazz Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395325542388a222e06a4d76a",
+              "name": "God Rest 'Ye Merry, Gentlemen - Live"
+            },
+            {
+              "artists": [
+                "Joe Pass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2eb1327c4a038374081f37a",
+              "name": "Angels We Have Heard on High / Joy to the World"
+            },
+            {
+              "artists": [
+                "Herbie Hancock",
+                "Eliane Elias"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737043ab9107b8ba1d5f5db5e6",
+              "name": "I'll Be Home For Christmas"
+            },
+            {
+              "artists": [
+                "Christian McBride Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273855ce919c3fe4faf16c18fb7",
+              "name": "Santa Claus, Go Straight to the Ghetto"
+            },
+            {
+              "artists": [
+                "Leif Shires",
+                "Pat Coil",
+                "Jacob Jezioro",
+                "Danny Gottlieb"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bb2cc339ae1336f9e84005e",
+              "name": "You're a Mean One, Mr. Grinch"
+            },
+            {
+              "artists": [
+                "Duke Pearson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273496a5af4a1858f41d6b9e6a7",
+              "name": "Jingle Bells"
+            },
+            {
+              "artists": [
+                "Duke Ellington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7699c619e0bf11de6f0a639",
+              "name": "Overture"
+            },
+            {
+              "artists": [
+                "John Coltrane Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a3d4884d3433efed2c4a0563",
+              "name": "Greensleeves - Take 4"
+            },
+            {
+              "artists": [
+                "McCoy Tyner Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273644840f8a0eeba3eba257ae4",
+              "name": "Stille Nacht (Silent Night)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23534544/Take-Five",
+          "station": "KALX",
+          "track_count": 12,
+          "url": "https://open.spotify.com/playlist/0xKyuyRrULYgMRg7UrZ9I1"
         }
       },
       "needs_reconciliation": false
