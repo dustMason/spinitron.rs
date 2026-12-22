@@ -163939,7 +163939,7 @@
           "start_time": "2026-12-21T12:00:00-0800",
           "end_time": "2026-12-21T13:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "521Qc1THRjkYS5MGvJIOxv",
         "desired_uris": [
@@ -163985,8 +163985,103 @@
           "19": "USMC16352060"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T13:00:00-0800",
+          "broadcast_start": "2026-12-21T12:00:00-0800",
+          "imported_at": "2026-12-22T13:45:56.928690310+00:00",
+          "last_updated": "2026-12-22 13:45 UTC",
           "name": "KPOO - Let Me Touch Your Mind - 2026-12-21",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "B.B. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a04649cc2ddb348a9e08f23",
+              "name": "The Thrill Is Gone"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a8ab0dcc6d553c6c8b9d0ed",
+              "name": "A Fool for You"
+            },
+            {
+              "artists": [
+                "Etta James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737649604d1b27be1c78c466e9",
+              "name": "I'd Rather Go Blind"
+            },
+            {
+              "artists": [
+                "Bobby \"Blue\" Bland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736eaada286e6726cb0713e6a0",
+              "name": "Stormy Monday Blues"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a0ac2244a12032bec429a1e",
+              "name": "Skylark"
+            },
+            {
+              "artists": [
+                "Lowell Fulson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbabe513e30d2b73714622fe",
+              "name": "Reconsider Baby"
+            },
+            {
+              "artists": [
+                "Jimmy Witherspoon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328dc4331baee9cea15f37d54",
+              "name": "Trouble In Mind"
+            },
+            {
+              "artists": [
+                "Chuck Berry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737cacd4e030d99ee5c7359aee",
+              "name": "Wee Wee Hours"
+            },
+            {
+              "artists": [
+                "Slim Harpo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed1e872f24ecd5e6c95a1adb",
+              "name": "Rainin' In My Heart"
+            },
+            {
+              "artists": [
+                "Barbara Lynn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736da7fd15c8c2d010786a56f6",
+              "name": "You'll Lose A Good Thing"
+            },
+            {
+              "artists": [
+                "Big Joe Turner",
+                "Van 'Piano Man' Walls Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305e2a2f6672fb68c3f3214ca",
+              "name": "Chains of Love"
+            },
+            {
+              "artists": [
+                "Johnny Ace",
+                "The Beale Streeters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cf116a69354b83b4ff46ce1",
+              "name": "The Clock"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23533457/Let-Me-Touch-Your-Mind",
+          "station": "KPOO",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/521Qc1THRjkYS5MGvJIOxv"
         }
       },
       "needs_reconciliation": false
