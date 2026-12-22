@@ -164096,7 +164096,7 @@
           "start_time": "2026-12-21T13:00:00-0800",
           "end_time": "2026-12-21T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6NUYTGFTLstWyD6WKocQfy",
         "desired_uris": [
@@ -164160,8 +164160,106 @@
           "28": "FRX872184157"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T15:00:00-0800",
+          "broadcast_start": "2026-12-21T13:00:00-0800",
+          "imported_at": "2026-12-22T13:46:39.029221559+00:00",
+          "last_updated": "2026-12-22 13:46 UTC",
           "name": "KPOO - Soul Explosion - 2026-12-21",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Lightnin' Hopkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd126b6c60d639fd2b44bcde",
+              "name": "Going Home Blues (Going Back and Talk to Mama)"
+            },
+            {
+              "artists": [
+                "The Otis Rush Blues Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c97055808997bebfd2e92095",
+              "name": "It's A Mean Old World"
+            },
+            {
+              "artists": [
+                "Koko Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738202c8abddf0ea5487dac9a0",
+              "name": "I Can Love You Like A Woman (Or I Can Fight You Like A Man)"
+            },
+            {
+              "artists": [
+                "Lowell Fulson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c5d080ea43b40b3e91409892",
+              "name": "Get On Down (Them Update Blues)"
+            },
+            {
+              "artists": [
+                "Sonny Rhodes",
+                "Sonny Rhodes & The Texas Twisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c449c7d23b82e0afd39d045",
+              "name": "Cigarette Blues"
+            },
+            {
+              "artists": [
+                "B.B. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d57ff05b7e84b53452e9982e",
+              "name": "Sweet Little Angel"
+            },
+            {
+              "artists": [
+                "Memphis Slim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343ec8d15adc000e121984faf",
+              "name": "I'll Just Keep On Singin' The Blues"
+            },
+            {
+              "artists": [
+                "Sunnyland Slim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d990dae8fd1272ce9b5f959d",
+              "name": "Sad & Lonesome"
+            },
+            {
+              "artists": [
+                "Otis Spann",
+                "James Cotton",
+                "Johnny Young",
+                "Big Walter Horton",
+                "Johnny Shines"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f21a6b43fe8773b43b02e76",
+              "name": "Nobody Knows My Troubles"
+            },
+            {
+              "artists": [
+                "Faye Carol"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb218812ce6b6301fb3ca925",
+              "name": "I'm Gonna Do What They Do To Me"
+            },
+            {
+              "artists": [
+                "Big Time Sarah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e9e2cc8b3271328873881a0",
+              "name": "Don't Make Me Pay"
+            },
+            {
+              "artists": [
+                "Arthur \"Big Boy\" Crudup"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eab12d3c32863f0d5084e709",
+              "name": "That's All Right"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23533710/Soul-Explosion",
+          "station": "KPOO",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/6NUYTGFTLstWyD6WKocQfy"
         }
       },
       "needs_reconciliation": false
