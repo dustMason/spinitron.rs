@@ -104754,7 +104754,7 @@
           "start_time": "2026-12-21T03:00:12-08:00",
           "end_time": "2026-12-21T05:00:08-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "74Bli04h2HIzI24viTjyVW",
         "desired_uris": [
@@ -104790,8 +104790,101 @@
           "spotify:track:5MHzzq83TsYra5xmVQLWT1"
         ],
         "listing": {
+          "broadcast_end": "2026-12-21T05:00:08-08:00",
+          "broadcast_start": "2026-12-21T03:00:12-08:00",
+          "imported_at": "2026-12-22T13:38:38.394741261+00:00",
+          "last_updated": "2026-12-22 13:38 UTC",
           "name": "KEXP - Variety Mix - 2026-12-21",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Syd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273483ac2e3a136bfa8e199b4e7",
+              "name": "My Love"
+            },
+            {
+              "artists": [
+                "Superchunk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c0bedf891cc4b3e89f4bad7",
+              "name": "Shortest Day of the Year - No Tinsel Mix"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "In The Ranks Of Death Pt 1"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273105086205323b81177c709d4",
+              "name": "Mary Don't You Weep - Piano & A Microphone 1983 Version"
+            },
+            {
+              "artists": [
+                "Junior Wells"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccd866143b7a13cd919598b4",
+              "name": "Eagle Rock"
+            },
+            {
+              "artists": [
+                "Orchestra Baobab"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ad030f92a14042543784ce4",
+              "name": "Sibam"
+            },
+            {
+              "artists": [
+                "Rotary Connection"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8c9f7e3f40afdf0f4e82520",
+              "name": "Silent Night"
+            },
+            {
+              "artists": [
+                "79.5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372842711f881c7593db2bd46",
+              "name": "Facing East"
+            },
+            {
+              "artists": [
+                "Massive Attack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732fcb0a3c7a66e516b11cd26e",
+              "name": "Exchange"
+            },
+            {
+              "artists": [
+                "Clarence Carter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e3a3905212e41e889b746f3",
+              "name": "Back Door Santa"
+            },
+            {
+              "artists": [
+                "TV On The Radio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273217de86bedd48dfaf5a05167",
+              "name": "Tonight"
+            },
+            {
+              "artists": [
+                "Bob James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b60af1192fefe6df58d24a90",
+              "name": "Nautilus"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68642/",
+          "station": "KEXP",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/74Bli04h2HIzI24viTjyVW"
         }
       },
       "needs_reconciliation": false
