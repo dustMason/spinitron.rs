@@ -78464,7 +78464,7 @@
           "start_time": "2026-12-21T01:00:00-0800",
           "end_time": "2026-12-21T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0VQ3xQFK9F6PavPerUSszg",
         "desired_uris": [
@@ -78598,8 +78598,101 @@
           "63": "DER801100444"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T07:00:00-0800",
+          "broadcast_start": "2026-12-21T01:00:00-0800",
+          "imported_at": "2026-12-22T13:50:09.681493004+00:00",
+          "last_updated": "2026-12-22 13:50 UTC",
           "name": "KALX - FREEFORM - 2026-12-21",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Cameron Winter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f7045289e0dc19f1d45aa5d",
+              "name": "Love Takes Miles - Live at Carnegie Hall"
+            },
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273712c76b4152918fb8d37c53d",
+              "name": "To The Workers of The Rock River Valley Region, I have an idea concerning your predicament, and it involves an inner tube, bath mats, and 21 able-bodied men"
+            },
+            {
+              "artists": [
+                "Should"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273abae0ce42147dac3340cdbc9",
+              "name": "This House I'm Living In"
+            },
+            {
+              "artists": [
+                "Atlas Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350883e12ee4cafcaa63bd2a1",
+              "name": "Octoberland"
+            },
+            {
+              "artists": [
+                "Blood, Sweat & Tears"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322cc5991858c66335a4d9ffd",
+              "name": "Sometimes In Winter"
+            },
+            {
+              "artists": [
+                "Acetone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273235f4ea6b15ca66ff23d18e0",
+              "name": "Vibrato"
+            },
+            {
+              "artists": [
+                "Yo La Tengo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f00d48ee488c62bc46d2418",
+              "name": "Autumn Sweater"
+            },
+            {
+              "artists": [
+                "Lael Neale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f0c137c26cb699c5c2b785d1",
+              "name": "Picasso’s Wife"
+            },
+            {
+              "artists": [
+                "Twisted Teens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d3cb1617c4102f951a24e8b",
+              "name": "I Spend My Time Crying"
+            },
+            {
+              "artists": [
+                "Interpol"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6736211326f7a21dbb9fdb4",
+              "name": "This Mirror Weighs a Ton"
+            },
+            {
+              "artists": [
+                "The Strokes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f71abcb4d9ba0fbbc62fe867",
+              "name": "I'll Try Anything Once (\"You Only Live Once\" demo) - Heart In a Cage B-Side"
+            },
+            {
+              "artists": [
+                "Dirty Projectors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328f844b0afeeb2492be74022",
+              "name": "Swing Lo Magellan"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23531249/FREEFORM",
+          "station": "KALX",
+          "track_count": 63,
+          "url": "https://open.spotify.com/playlist/0VQ3xQFK9F6PavPerUSszg"
         }
       },
       "needs_reconciliation": false
