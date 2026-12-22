@@ -104616,7 +104616,7 @@
           "start_time": "2026-12-21T00:58:23-08:00",
           "end_time": "2026-12-21T03:00:12-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0LGcNcKR4fJYjTXTGUAfBP",
         "desired_uris": [
@@ -104641,8 +104641,105 @@
           "spotify:track:52WNA8FQgTvbW61R6AvPbT"
         ],
         "listing": {
+          "broadcast_end": "2026-12-21T03:00:12-08:00",
+          "broadcast_start": "2026-12-21T00:58:23-08:00",
+          "imported_at": "2026-12-22T13:37:57.165038849+00:00",
+          "last_updated": "2026-12-22 13:37 UTC",
           "name": "KEXP - Jazz Theatre - 2026-12-21",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee6f8c77386e684ff28edb8b",
+              "name": "Equinox"
+            },
+            {
+              "artists": [
+                "Henry Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273243ffba93565a26618c90496",
+              "name": "Soft Spirit"
+            },
+            {
+              "artists": [
+                "Sessa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e86337fe9a473622e3ae3e6e",
+              "name": "Gestos Naturais"
+            },
+            {
+              "artists": [
+                "Kiefer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310b1746a530e044b1dcd7bae",
+              "name": "Entr’acte"
+            },
+            {
+              "artists": [
+                "Herbie Hancock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273726860f1d1e201e000aa3c7e",
+              "name": "Spiraling Prism"
+            },
+            {
+              "artists": [
+                "Nala Sinephro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6d52246a013b10185e0f55b",
+              "name": "Continuum 3"
+            },
+            {
+              "artists": [
+                "Harlan Silverman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738cbc410c39d98ed3d1a88cc3",
+              "name": "Shadow in the Trees"
+            },
+            {
+              "artists": [
+                "Resavoir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273763725716304cadbf068e255",
+              "name": "Earth from Above"
+            },
+            {
+              "artists": [
+                "Greg Foat",
+                "Art Themen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381ae129745659a3a08573bcc",
+              "name": "Fresh Snow"
+            },
+            {
+              "artists": [
+                "Keith Jarrett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b6534616d95facf42acee29",
+              "name": "Shenandoah"
+            },
+            {
+              "artists": [
+                "Charlie Hunter",
+                "Corey Fonville",
+                "Andrew Randazzo",
+                "DJ Harrison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2debbbf19b740dc3d231ac3",
+              "name": "Snoqualmie"
+            },
+            {
+              "artists": [
+                "Duke Jordan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375d1fe518735d92e36d7b607",
+              "name": "Here's that rainy day"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68641/",
+          "station": "KEXP",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/0LGcNcKR4fJYjTXTGUAfBP"
         }
       },
       "needs_reconciliation": false
