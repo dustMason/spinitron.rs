@@ -164444,7 +164444,7 @@
           "start_time": "2026-12-21T18:00:00-0800",
           "end_time": "2026-12-21T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3x9RjaKF6OOByyQ4Jk2qjF",
         "desired_uris": [
@@ -164490,8 +164490,101 @@
           "19": "USY1R2076911"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T21:00:00-0800",
+          "broadcast_start": "2026-12-21T18:00:00-0800",
+          "imported_at": "2026-12-22T13:48:01.996534232+00:00",
+          "last_updated": "2026-12-22 13:48 UTC",
           "name": "KPOO - Wheels - 2026-12-21",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Pharoah Sanders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27330cb5dc5fb8405984e4b50f7",
+              "name": "Hum Allah Hum Allah Hum Allah"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273644aec058f5a108fac6ec0fb",
+              "name": "Christmas Time Is Here - Vocal"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273644aec058f5a108fac6ec0fb",
+              "name": "O Tannenbaum - Remastered 2012"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273644aec058f5a108fac6ec0fb",
+              "name": "What Child Is This - Remastered 2012"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273644aec058f5a108fac6ec0fb",
+              "name": "My Little Drum - Remastered 2012"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273644aec058f5a108fac6ec0fb",
+              "name": "Linus And Lucy - Remastered 2012"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273644aec058f5a108fac6ec0fb",
+              "name": "Christmas Time Is Here - Instrumental"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357a3f25ad56f9f88cd76a80e",
+              "name": "Skating"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273644aec058f5a108fac6ec0fb",
+              "name": "Hark, The Herald Angels Sing - Remastered 2012"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357a3f25ad56f9f88cd76a80e",
+              "name": "Christmas Is Coming"
+            },
+            {
+              "artists": [
+                "Tuck & Patti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733692699911d6f5617854e7da",
+              "name": "Time After Time"
+            },
+            {
+              "artists": [
+                "Tuck & Patti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733692699911d6f5617854e7da",
+              "name": "Takes My Breath Away"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23534893/Wheels",
+          "station": "KPOO",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/3x9RjaKF6OOByyQ4Jk2qjF"
         }
       },
       "needs_reconciliation": false
