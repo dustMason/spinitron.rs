@@ -58,6 +58,41 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:22932318": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 22932318,
+          "title": "Information Overload",
+          "url": "https://spinitron.com/KALX/pl/22932318/Information-Overload",
+          "start_time": "2026-12-22T00:00:00-0800",
+          "end_time": "2026-12-22T01:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:7amRkBiWD2L47e7eKeiIjl",
+          "spotify:track:1t2KXTInokDwzwXkg66Spd",
+          "spotify:track:7aKM1iOqwAaAdHvKrre80G",
+          "spotify:track:5UhS39ExQl1DLfFTVe3eY4",
+          "spotify:track:3Y9tu0vssINKFcA90JiLHb",
+          "spotify:track:1Hv9N5WMyxiZqn2pVJqa8B"
+        ],
+        "source_isrcs": {
+          "1": "USSM10310645",
+          "2": "QZJCP2300059",
+          "3": "QZK6P2393148",
+          "4": "ZA42A1301586",
+          "5": "USC4R1201097",
+          "6": "GBBLY1702361"
+        },
+        "listing": {
+          "name": "KALX - Information Overload - 2026-12-22",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KALX:23002025": {
       "entry": {
         "station": "KALX",
