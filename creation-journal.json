@@ -105677,7 +105677,7 @@
           "start_time": "2026-12-21T19:00:00-08:00",
           "end_time": "2026-12-21T22:00:13-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6HjaK2eMHZ8TulIp7YvWYo",
         "desired_uris": [
@@ -105722,8 +105722,101 @@
           "spotify:track:3nCxt513BB1lUyQlDwC150"
         ],
         "listing": {
+          "broadcast_end": "2026-12-21T22:00:13-08:00",
+          "broadcast_start": "2026-12-21T19:00:00-08:00",
+          "imported_at": "2026-12-22T13:42:51.865876972+00:00",
+          "last_updated": "2026-12-22 13:42 UTC",
           "name": "KEXP - El Sonido - 2026-12-21",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Ela Minus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732118a561b4d57911437445a9",
+              "name": "megapunk"
+            },
+            {
+              "artists": [
+                "El Ruido Inmersivo de los Sueños"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732545c29495a88d19b79b8d18",
+              "name": "Ofrenda"
+            },
+            {
+              "artists": [
+                "Sampicotres"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d46f79452b388b340de62945",
+              "name": "Petricor"
+            },
+            {
+              "artists": [
+                "María Del Pilar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1ef2c0e990d0d478b492a3a",
+              "name": "Enjoy the Silence"
+            },
+            {
+              "artists": [
+                "Manu Chao"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372c5875a8e4b49075978cd04",
+              "name": "La despedida"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ca2964542a0e053db7f45dc",
+              "name": "Nidra"
+            },
+            {
+              "artists": [
+                "Edgar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730dd35fa735bccd352ec6b205",
+              "name": "Panteón"
+            },
+            {
+              "artists": [
+                "Quiero Club"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273839e577aab38469e1c4d7390",
+              "name": "Let Da Music"
+            },
+            {
+              "artists": [
+                "Acidez de Marcela"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739559c440d0d69d26d708d41b",
+              "name": "EL PEOR DÍA DE MI VIDA - Escena I"
+            },
+            {
+              "artists": [
+                "Remei de Ca la Fresca"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea15649ed949a7625cfd9a23",
+              "name": "Tot el que volem és okupar-te el xalet"
+            },
+            {
+              "artists": [
+                "Vera Fischer Era Clubber"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733eab3294a87fe4cdfac3adcb",
+              "name": "A Gata Agora"
+            },
+            {
+              "artists": [
+                "La Bande-Son Imaginaire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af0b8d248c625560b943644b",
+              "name": "Macabre"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68648/",
+          "station": "KEXP",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/6HjaK2eMHZ8TulIp7YvWYo"
         }
       },
       "needs_reconciliation": false
