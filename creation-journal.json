@@ -78968,7 +78968,7 @@
           "start_time": "2026-12-21T22:00:00-0800",
           "end_time": "2026-12-22T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1BT7vGMwEU442Wvj01DvHb",
         "desired_uris": [
@@ -79022,8 +79022,102 @@
           "23": "USX9P2564740"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T00:00:00-0800",
+          "broadcast_start": "2026-12-21T22:00:00-0800",
+          "imported_at": "2026-12-22T13:53:37.559592938+00:00",
+          "last_updated": "2026-12-22 13:53 UTC",
           "name": "KALX - FREEFORM - 2026-12-21 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "María Terremoto",
+                "Raül Refree"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379ef4fc2db1f1237d710e4ef",
+              "name": "Seguiriya de los valientes - Original song from the film La Bola Negra"
+            },
+            {
+              "artists": [
+                "Credit Card"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273833637ff93ab8763c2e1f702",
+              "name": "This is a Debt You Can Never Repay"
+            },
+            {
+              "artists": [
+                "The Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310d9c9b0db7ca2702b2f8242",
+              "name": "Missiles"
+            },
+            {
+              "artists": [
+                "Beth Orton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e4a5e603382192041251dadb",
+              "name": "Haunted Satellite"
+            },
+            {
+              "artists": [
+                "Mohammad-Reza Shajarian"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303b4137b26d562276c9cc802",
+              "name": "Desert"
+            },
+            {
+              "artists": [
+                "Anna Andreu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732173fc2ba9e13e1ed258986b",
+              "name": "Canción del Jinete"
+            },
+            {
+              "artists": [
+                "Isaac Sherman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363ad02bb811096fa473d31f3",
+              "name": "Ocean Park"
+            },
+            {
+              "artists": [
+                "Xeno & Oaklander"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377c249071ce6b23d7df76a61",
+              "name": "Strange Fellows"
+            },
+            {
+              "artists": [
+                "Kiss Facility"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273969600a508b4355b69736f52",
+              "name": "Lynch"
+            },
+            {
+              "artists": [
+                "Björk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361340a8868455be0d958fb39",
+              "name": "Unravel"
+            },
+            {
+              "artists": [
+                "CIA Debutante"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ade4151d4f5ea30380daeb4d",
+              "name": "Flesh Microchip Repair"
+            },
+            {
+              "artists": [
+                "Marziah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a54df5999ee9a420918b1e80",
+              "name": "Raftam Ke Raftam"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23532700/FREEFORM",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/1BT7vGMwEU442Wvj01DvHb"
         }
       },
       "needs_reconciliation": false
