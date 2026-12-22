@@ -164433,6 +164433,67 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23534893": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23534893,
+          "title": "Wheels",
+          "url": "https://spinitron.com/KPOO/pl/23534893/Wheels",
+          "start_time": "2026-12-21T18:00:00-0800",
+          "end_time": "2026-12-21T21:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:71DfiueMJMIs8D0djEgiyz",
+          "spotify:track:06Pfxmp9TtC2H00apclouT",
+          "spotify:track:4YhY2qHdBmSX33uj8ms0oq",
+          "spotify:track:1KYp6R9KfYSna86gFkIhq0",
+          "spotify:track:2UZ8JJZjOBXBCNpYg6ZFYm",
+          "spotify:track:5N96qwzTDhbf2y6FWAVz4c",
+          "spotify:track:3Y9tu0vssINKFcA90JiLHb",
+          "spotify:track:1rGZUPEI3iq6HYmI0V6a98",
+          "spotify:track:3WneO6zhskTAI00NpB11Nf",
+          "spotify:track:27G2J0W9IASTlFsQRcedNf",
+          "spotify:track:7wlTPJPN7muo07fftjAZfp",
+          "spotify:track:1WZga1z8NCIAOHw4p1ZAwa",
+          "spotify:track:4yaUd9sg0TcUUQSB8HN5ea",
+          "spotify:track:40LhzVyYJuvXW17fvrRL33",
+          "spotify:track:6FVhemcg4doTBI9J1Vpf00",
+          "spotify:track:775E33eGg7p5BCvJtU8FP4",
+          "spotify:track:7ve4Gzms1u0wW0EhMi6CXu",
+          "spotify:track:0rek4Bhkgmy9yAgXwI71w7",
+          "spotify:track:0jtt4YD9QC0py4zKIqtJ2i"
+        ],
+        "source_isrcs": {
+          "1": "USMC16991136",
+          "2": "USC4R1201098",
+          "3": "USC4R1201093",
+          "4": "USC4R1201094",
+          "5": "USC4R1201095",
+          "6": "USC4R1201096",
+          "7": "USC4R1201097",
+          "8": "USFI86600066",
+          "9": "USC4R1201100",
+          "10": "USFI86600068",
+          "11": "USWH18801156",
+          "12": "USWH18801154",
+          "13": "USWH18901082",
+          "14": "USFF28810610",
+          "15": "USFF28810611",
+          "16": "USFF28810614",
+          "17": "USPR36806017",
+          "18": "USVR19910881",
+          "19": "USY1R2076911"
+        },
+        "listing": {
+          "name": "KPOO - Wheels - 2026-12-21",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
