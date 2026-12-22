@@ -163928,6 +163928,67 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23533457": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23533457,
+          "title": "Let Me Touch Your Mind",
+          "url": "https://spinitron.com/KPOO/pl/23533457/Let-Me-Touch-Your-Mind",
+          "start_time": "2026-12-21T12:00:00-0800",
+          "end_time": "2026-12-21T13:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:4NQfrmGs9iQXVQI9IpRhjM",
+          "spotify:track:2vhdNKVRer1P1q2A1tBoWE",
+          "spotify:track:1kPBT8S2wJFNAyBMnGVZgL",
+          "spotify:track:2tbQD6nra1asjyOzmjRiqJ",
+          "spotify:track:7sZxWcKKCRCvICA2PJczc1",
+          "spotify:track:6KSa2Y1HnG0XlPQfEN4Xgi",
+          "spotify:track:1UbxjgNA9FX7RiIOffZ9SA",
+          "spotify:track:2mTAYUi0cPPW1bZmc2URHx",
+          "spotify:track:14FyLrYh5z7P4unfoFYMkV",
+          "spotify:track:5CEREcGR5WaLt40YzTQ62e",
+          "spotify:track:6qK1DFwFOTJsdGysPuynex",
+          "spotify:track:5pfSRWkInUfdGuzJpSNUoX",
+          "spotify:track:7JPgCJSTHT83JBmSPw3dvo",
+          "spotify:track:1WeX8wcU8FDEZxWurJLU0r",
+          "spotify:track:1AY4VsWt46vt7meN1V7ho7",
+          "spotify:track:5G9HHisaNXfioEAG9JxggB",
+          "spotify:track:0zua3AgS0p6MmOZx2nyHFB",
+          "spotify:track:2to0RfW6C5tSkIbfRZx3NZ",
+          "spotify:track:21SP5PYTLcth1BjKfqyKBO"
+        ],
+        "source_isrcs": {
+          "1": "USMC16946144",
+          "2": "DELV41800871",
+          "3": "USMC16746346",
+          "4": "USMC16147875",
+          "5": "FR2X42135561",
+          "6": "USMC15445367",
+          "7": "USFI86700038",
+          "8": "GBDAG1802637",
+          "9": "GBQKL1300161",
+          "10": "FR2X41923160",
+          "11": "DEU241078555",
+          "12": "GBKYW1393020",
+          "13": "GBBLY0600182",
+          "14": "FR6V81745005",
+          "15": "USMC15909836",
+          "16": "GBBLY0600173",
+          "17": "QMFMF2009692",
+          "18": "US2Y30610021",
+          "19": "USMC16352060"
+        },
+        "listing": {
+          "name": "KPOO - Let Me Touch Your Mind - 2026-12-21",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
