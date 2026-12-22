@@ -104516,7 +104516,7 @@
           "start_time": "2026-12-21T00:00:18-08:00",
           "end_time": "2026-12-21T00:58:23-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3Ln1gnXT58Nstn3W30JhAk",
         "desired_uris": [
@@ -104530,8 +104530,78 @@
           "spotify:track:2BSjHcyVsGiWP5XYFj1eNH"
         ],
         "listing": {
+          "broadcast_end": "2026-12-21T00:58:23-08:00",
+          "broadcast_start": "2026-12-21T00:00:18-08:00",
+          "imported_at": "2026-12-22T13:37:16.163862490+00:00",
+          "last_updated": "2026-12-22 13:37 UTC",
           "name": "KEXP - Midnight in a Perfect World - 2026-12-21",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Tommy Vercetti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dae3677d2d43d47ffcbb7180",
+              "name": "Pressure Drop"
+            },
+            {
+              "artists": [
+                "Booka Shade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273754612251d2686b6c6e504ca",
+              "name": "Love Inc"
+            },
+            {
+              "artists": [
+                "N-You-Up",
+                "Boogie Vice",
+                "Joshua Morris",
+                "Rafael"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7f0ec015a9fdd41ab8442d1",
+              "name": "All By Design - Rafael Extended Remix"
+            },
+            {
+              "artists": [
+                "Adana Twins",
+                "Glowal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27302224f8da6945745382baf04",
+              "name": "My Computer"
+            },
+            {
+              "artists": [
+                "Qubiko"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1c325bfc39333e169787992",
+              "name": "Desire - Original Mix"
+            },
+            {
+              "artists": [
+                "Alesso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a501477c8e3f925fd2f7f8b9",
+              "name": "Get Your Groove On"
+            },
+            {
+              "artists": [
+                "Stephan Crown",
+                "EiZer G"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b829b927ffe3e25df7650be9",
+              "name": "Bouncing - Original Mix"
+            },
+            {
+              "artists": [
+                "STAY GOLDEN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273277b25913b151e3ba0c2e1d2",
+              "name": "Silent Covenant"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68640/",
+          "station": "KEXP",
+          "track_count": 8,
+          "url": "https://open.spotify.com/playlist/3Ln1gnXT58Nstn3W30JhAk"
         }
       },
       "needs_reconciliation": false
