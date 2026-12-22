@@ -78707,7 +78707,7 @@
           "start_time": "2026-12-21T07:00:00-0800",
           "end_time": "2026-12-21T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4qQm5lL45FgJPJaBSKpAvG",
         "desired_uris": [
@@ -78765,8 +78765,103 @@
           "26": "USNCB2625410"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T09:00:00-0800",
+          "broadcast_start": "2026-12-21T07:00:00-0800",
+          "imported_at": "2026-12-22T13:50:51.265585297+00:00",
+          "last_updated": "2026-12-22 13:50 UTC",
           "name": "KALX - Old & New Dreams - 2026-12-21",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Kali Malone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736153a93ea0494f7ef19650ab",
+              "name": "Heavy With Fruit"
+            },
+            {
+              "artists": [
+                "The Tokens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738585080307c568b6ff4746d3",
+              "name": "Grey City Day"
+            },
+            {
+              "artists": [
+                "Stan Getz",
+                "Laurindo Almeida"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342170c23154882ac02972a1b",
+              "name": "Maracatu-Too (feat. Laurindo Almeida)"
+            },
+            {
+              "artists": [
+                "Joshua Hill",
+                "James Hillman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319ff9fdc7147a2657956e30d",
+              "name": "An Opening Prayer"
+            },
+            {
+              "artists": [
+                "Ojooba Ha"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27383f0a78938dadd6f8ca84590",
+              "name": "Polhaee Shakastah"
+            },
+            {
+              "artists": [
+                "Sagittarius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab88d637e090747e96aa2019",
+              "name": "Glass"
+            },
+            {
+              "artists": [
+                "Robert Wyatt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273992e8df1f0e66c231a33a3af",
+              "name": "The United States Of Amnesia"
+            },
+            {
+              "artists": [
+                "Michael Rother"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e0ea6cef9d3413cf69b7a8f",
+              "name": "Karussell"
+            },
+            {
+              "artists": [
+                "Dream Crease"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec86a92f8e45a945c263ee8c",
+              "name": "Hoja Volante"
+            },
+            {
+              "artists": [
+                "Frankie Valli & The Four Seasons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3f869e1536f44c2839c828e",
+              "name": "Mrs. Stately's Garden"
+            },
+            {
+              "artists": [
+                "Frank Sinatra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d8e6802e8108a879302787d",
+              "name": "The Train - 2022 Mix"
+            },
+            {
+              "artists": [
+                "Wendy & Bonnie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef03a351b17260a733b77204",
+              "name": "The Winter is Cold"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23532272/Old-New-Dreams",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/4qQm5lL45FgJPJaBSKpAvG"
         }
       },
       "needs_reconciliation": false
