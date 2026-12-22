@@ -78876,7 +78876,7 @@
           "start_time": "2026-12-21T12:00:00-0800",
           "end_time": "2026-12-21T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2VGOLH2m3HNeeRLMaLFQPP",
         "desired_uris": [
@@ -78949,8 +78949,104 @@
           "34": "LA0000191690"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T15:00:00-0800",
+          "broadcast_start": "2026-12-21T12:00:00-0800",
+          "imported_at": "2026-12-22T13:51:32.871710788+00:00",
+          "last_updated": "2026-12-22 13:51 UTC",
           "name": "KALX - Hot Lasagna - 2026-12-21",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Shai"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27353259d98d9ea48356d02962f",
+              "name": "The Place Where You Belong"
+            },
+            {
+              "artists": [
+                "The Sterling Jubilee Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273580c153ce97309a642281a5e",
+              "name": "Benediction"
+            },
+            {
+              "artists": [
+                "Marianne Faithfull",
+                "Sly Dunbar",
+                "Robbie Shakespeare"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738af5c582ccfefcba8f7a938f",
+              "name": "Lola R. For Ever"
+            },
+            {
+              "artists": [
+                "Stereo Total"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b36cd752e561119d846bab3",
+              "name": "Comme un garçon"
+            },
+            {
+              "artists": [
+                "The Standells"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea3ca24a95f98c4f0da0429e",
+              "name": "Try It"
+            },
+            {
+              "artists": [
+                "mHz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac39e29bc858c22308f2776b",
+              "name": "Pierpont 1 + Pierpont 2"
+            },
+            {
+              "artists": [
+                "Red Spirit Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739bed524b3129f91f8ecbf6e1",
+              "name": "Southern Rock"
+            },
+            {
+              "artists": [
+                "Brenda Hutchinson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d9e9dd86a1ace57904ce033",
+              "name": "Wordplay"
+            },
+            {
+              "artists": [
+                "A.R. Rahman",
+                "Nithyasree Mahadevan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733121e551656100b8af106185",
+              "name": "Sowkiyama Kannae (From \"Sangamam\")"
+            },
+            {
+              "artists": [
+                "Buddy Ace"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca1b418942f0acf18cfd79f8",
+              "name": "Love of Mine"
+            },
+            {
+              "artists": [
+                "Sleepy Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c7d97bca6f3e853028b5aab",
+              "name": "Me, My Baby And My Cadillac"
+            },
+            {
+              "artists": [
+                "The Sensational Harmonizers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a20683fd6a45a669503bf833",
+              "name": "The Last Mile Of The Way"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23533452/Hot-Lasagna",
+          "station": "KALX",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/2VGOLH2m3HNeeRLMaLFQPP"
         }
       },
       "needs_reconciliation": false
