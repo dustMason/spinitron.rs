@@ -79789,7 +79789,7 @@
           "start_time": "2026-12-21T20:00:00-0800",
           "end_time": "2026-12-21T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0I1dHIimx7jy9pPRK12EkE",
         "desired_uris": [
@@ -79848,8 +79848,104 @@
           "26": "QMAAK2458294"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T22:00:00-0800",
+          "broadcast_start": "2026-12-21T20:00:00-0800",
+          "imported_at": "2026-12-22T13:55:42.620919192+00:00",
+          "last_updated": "2026-12-22 13:55 UTC",
           "name": "KALX - Fly Stereophonic - Yr Christmas Catalogue - 2026-12-21",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Kitka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27321ea2d9f7262c2fa1d260512",
+              "name": "Byla Cesta"
+            },
+            {
+              "artists": [
+                "Adele Bertei",
+                "Beth B",
+                "Richard Edson",
+                "Scott B"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273834429e9724f0ee657a637e3",
+              "name": "Black Box Disco"
+            },
+            {
+              "artists": [
+                "Moviola"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee7e11592a59656fd85ed8ff",
+              "name": "Kid Familiar"
+            },
+            {
+              "artists": [
+                "Madness"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273607b0acd32f9615ad7ea3cdc",
+              "name": "Michael Caine"
+            },
+            {
+              "artists": [
+                "The T-Bones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a3330d36736075af7e593b0",
+              "name": "Forty Five (Colt 45 Theme)"
+            },
+            {
+              "artists": [
+                "The Peanuts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323c1aa377fcb9dd3c7870420",
+              "name": "キャンディー・ムーン"
+            },
+            {
+              "artists": [
+                "A Tribe Called Quest"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f38c6b37a21334e22005b1f7",
+              "name": "Excursions"
+            },
+            {
+              "artists": [
+                "Death Valley Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5657edda8c045744c3fc446",
+              "name": "How Losing Everything in the Fire Taught Me to Love Myself"
+            },
+            {
+              "artists": [
+                "Timbuk 3"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b52b199744a1cf62626b4aa2",
+              "name": "All I Want For Christmas (Is World Peace)"
+            },
+            {
+              "artists": [
+                "M / Robin Scott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a2f0db0d0824bb5b0ff4c2ef",
+              "name": "M Factor - Single Version"
+            },
+            {
+              "artists": [
+                "David Bowie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7ca36f6a58a6f173cad4992",
+              "name": "V-2 Schneider - 1999 Remaster"
+            },
+            {
+              "artists": [
+                "Sweeping Promises"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731202a359bc1c2774bc1eb704",
+              "name": "Does He Want To Be The Weatherman?"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23535219/Fly-Stereophonic-Yr-Christmas-Catalogue",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/0I1dHIimx7jy9pPRK12EkE"
         }
       },
       "needs_reconciliation": false
