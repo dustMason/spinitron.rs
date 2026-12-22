@@ -105524,7 +105524,7 @@
           "start_time": "2026-12-21T16:01:01-08:00",
           "end_time": "2026-12-21T19:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7iyPtzK5f6B1xKIUfZR2Jr",
         "desired_uris": [
@@ -105567,8 +105567,102 @@
           "spotify:track:0fXb46dC6HAhkmcwMw2YH9"
         ],
         "listing": {
+          "broadcast_end": "2026-12-21T19:00:00-08:00",
+          "broadcast_start": "2026-12-21T16:01:01-08:00",
+          "imported_at": "2026-12-22T13:42:09.715717144+00:00",
+          "last_updated": "2026-12-22 13:42 UTC",
           "name": "KEXP - Drive Time - 2026-12-21",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Neil Young",
+                "Crazy Horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6fec9d0d66f1959bc393d8b",
+              "name": "Winterlong"
+            },
+            {
+              "artists": [
+                "AURORA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376ddf1eef19aa582227a68bc",
+              "name": "Winter Bird"
+            },
+            {
+              "artists": [
+                "Digital Mystikz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273deb1a2435bd1daa84e9c5ac2",
+              "name": "Misty Winter"
+            },
+            {
+              "artists": [
+                "Johnny Cash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c26357620e211089bf6b45e9",
+              "name": "I See A Darkness"
+            },
+            {
+              "artists": [
+                "Bill Callahan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6588eca47e1b2c424f6c045",
+              "name": "Jim Cain"
+            },
+            {
+              "artists": [
+                "Angie McMahon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273129b091517b878d210a3e5d7",
+              "name": "Making It Through"
+            },
+            {
+              "artists": [
+                "José González"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba8068d4ad145d53675a104a",
+              "name": "Against The Dying Of The Light"
+            },
+            {
+              "artists": [
+                "Brandi Carlile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273000573df38b9b732eade9b5c",
+              "name": "Black Hole Sun"
+            },
+            {
+              "artists": [
+                "Radiohead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739293c743fa542094336c5e12",
+              "name": "Black Star"
+            },
+            {
+              "artists": [
+                "Hurray For The Riff Raff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d25b57dccdafb57b9aee06af",
+              "name": "Little Black Star"
+            },
+            {
+              "artists": [
+                "Dear Pola"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a9e6436767525ce97fbb34a",
+              "name": "Little Things"
+            },
+            {
+              "artists": [
+                "George Winston"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a53c85001fa71ed7e15630fc",
+              "name": "The Holly and The Ivy"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68647/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/7iyPtzK5f6B1xKIUfZR2Jr"
         }
       },
       "needs_reconciliation": false
