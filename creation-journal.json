@@ -104899,7 +104899,7 @@
           "start_time": "2026-12-21T05:00:08-08:00",
           "end_time": "2026-12-21T07:01:36-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4807rw6rFcvfi08Bqp7peD",
         "desired_uris": [
@@ -104933,8 +104933,103 @@
           "spotify:track:4JaVO17AIgz14CmmPSIx4P"
         ],
         "listing": {
+          "broadcast_end": "2026-12-21T07:01:36-08:00",
+          "broadcast_start": "2026-12-21T05:00:08-08:00",
+          "imported_at": "2026-12-22T13:39:19.997435133+00:00",
+          "last_updated": "2026-12-22 13:39 UTC",
           "name": "KEXP - Early - 2026-12-21",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Brandee Younger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6b315c48195ed90dfab5a89",
+              "name": "Tickled Pink"
+            },
+            {
+              "artists": [
+                "St Germain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e570fc1d95bbf490f8d05cd",
+              "name": "Rose rouge"
+            },
+            {
+              "artists": [
+                "Nina Simone",
+                "dublon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273599b3b5cfc26e22abb4eae01",
+              "name": "Tell Me More And More And Then Some - dublon Remix / Extended Edit"
+            },
+            {
+              "artists": [
+                "Luscious Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b385f4e4ec6c8d03cd1c2fd",
+              "name": "Under Your Skin - Aquatic Mix"
+            },
+            {
+              "artists": [
+                "Shabazz Palaces"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eeeeb22c9e71adc45bc6bd9",
+              "name": "Heliocentric Immortality Manifesto H.I.M."
+            },
+            {
+              "artists": [
+                "Fatboy Slim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332922d86fcf090a1a6d4deb0",
+              "name": "Right Here, Right Now"
+            },
+            {
+              "artists": [
+                "Party Dozen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334671880be8a3e299d95d2f4",
+              "name": "21 Bum Salute"
+            },
+            {
+              "artists": [
+                "SALVIA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a765e499633df90f6acd591",
+              "name": "You and Me"
+            },
+            {
+              "artists": [
+                "Wolf Alice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273789ef6189aa0777e70bf50b4",
+              "name": "White Horses"
+            },
+            {
+              "artists": [
+                "The Beach Boys",
+                "Royal Philharmonic Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad3d008a0940bdb6588c7319",
+              "name": "Don’t Worry Baby"
+            },
+            {
+              "artists": [
+                "Twin Temple"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361f6863f8d14a82dbd37d4d5",
+              "name": "Possessed"
+            },
+            {
+              "artists": [
+                "Brooke Combe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c438c4926283a3a41b0f817",
+              "name": "Passing Faces"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68643/",
+          "station": "KEXP",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/4807rw6rFcvfi08Bqp7peD"
         }
       },
       "needs_reconciliation": false
