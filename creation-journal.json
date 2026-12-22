@@ -79061,7 +79061,7 @@
           "start_time": "2026-12-21T15:00:00-0800",
           "end_time": "2026-12-21T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5vAucUimttjrildbBxWkXC",
         "desired_uris": [
@@ -79111,8 +79111,102 @@
           "21": "USNO12600308"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T17:00:00-0800",
+          "broadcast_start": "2026-12-21T15:00:00-0800",
+          "imported_at": "2026-12-22T13:52:13.983346631+00:00",
+          "last_updated": "2026-12-22 13:52 UTC",
           "name": "KALX - No Motion Picture - 2026-12-21",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sean Mason"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a01fbabb3bd6a0f6201ba5d3",
+              "name": "This or That"
+            },
+            {
+              "artists": [
+                "Pink Floyd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739eee212bba82bed8da96a8f7",
+              "name": "A Pillow of Winds"
+            },
+            {
+              "artists": [
+                "Kevin Ayers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f14e9fadc5d14bbaacdc7fd",
+              "name": "The Lady Rachel"
+            },
+            {
+              "artists": [
+                "Chris Joss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734dfbef32085e582c6a1efca6",
+              "name": "Tune Down"
+            },
+            {
+              "artists": [
+                "Matter Baby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d28fda3dc204c1ea1060a61",
+              "name": "days&days"
+            },
+            {
+              "artists": [
+                "Andre Mateo",
+                "Anthony Ferraro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b09fdd82eb1a821d8bb2bf54",
+              "name": "Reciprocity"
+            },
+            {
+              "artists": [
+                "The Mermen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab50f823dd39e31f0f66ad73",
+              "name": "We Three Kings"
+            },
+            {
+              "artists": [
+                "Allah-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fe822f5868d8a310d28d4e0",
+              "name": "Caldera II"
+            },
+            {
+              "artists": [
+                "Cannonball Adderley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f81ed1bf84b3585a8492d3d",
+              "name": "Bangoon (aka Alison's Uncle)"
+            },
+            {
+              "artists": [
+                "Art Blakey & The Jazz Messengers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab20c5705c9f61fc0321d86b",
+              "name": "Celine"
+            },
+            {
+              "artists": [
+                "Wayne Shorter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301f924e9514426c95d5008e8",
+              "name": "Atlantis"
+            },
+            {
+              "artists": [
+                "Weather Report"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273201b5ec3ca4fecfc4c7dc92e",
+              "name": "Barbary Coast"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23534185/No-Motion-Picture",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/5vAucUimttjrildbBxWkXC"
         }
       },
       "needs_reconciliation": false
