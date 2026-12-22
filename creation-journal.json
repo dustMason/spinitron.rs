@@ -79467,6 +79467,53 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23534544": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23534544,
+          "title": "Take Five",
+          "url": "https://spinitron.com/KALX/pl/23534544/Take-Five",
+          "start_time": "2026-12-21T17:00:00-0800",
+          "end_time": "2026-12-21T18:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:0VOJUhubC6lAmmnceT9Ssj",
+          "spotify:track:2UzhDDHGO6Bnx6jjJrmxvD",
+          "spotify:track:2G2qaSWX1K1TDuZ8dMea4N",
+          "spotify:track:4bZVEL3lFUJfbz7pr0SRUk",
+          "spotify:track:3ZtqRGAm0Q3hUjRKKGoDeA",
+          "spotify:track:1Lb6KkoqzncWyuZLaf2d9p",
+          "spotify:track:5mbv1nbZFNJe9AIKUnLyMX",
+          "spotify:track:7aGuUVok9BTAjqUd4Vyzcd",
+          "spotify:track:0c0lIZp5HdDzhXIXnUUmC7",
+          "spotify:track:3pZvvT5nZbg3pjxKfDAv50",
+          "spotify:track:2NhvQE8TGRkNgRi7HkLJqH",
+          "spotify:track:0KQAYJfL6HiSoB44VrsPTO"
+        ],
+        "source_isrcs": {
+          "1": "USPR39630105",
+          "2": "USGR10400902",
+          "3": "USC4R1301730",
+          "4": "DER411100004",
+          "5": "US5541102302",
+          "6": "USNPD0714151",
+          "7": "USMAR1409010",
+          "8": "QMQME2200105",
+          "9": "USBN26900126",
+          "10": "USSM10303979",
+          "11": "USGR10111070",
+          "12": "DEBL61006332"
+        },
+        "listing": {
+          "name": "KALX - Take Five - 2026-12-21",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
