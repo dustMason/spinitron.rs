@@ -78086,7 +78086,7 @@
           "start_time": "2026-12-21T09:00:00-0800",
           "end_time": "2026-12-21T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "76UlhLlJcBFTNLKI4skUMU",
         "desired_uris": [
@@ -78168,8 +78168,101 @@
           "37": "USNO12300330"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T12:00:00-0800",
+          "broadcast_start": "2026-12-21T09:00:00-0800",
+          "imported_at": "2026-12-22T13:49:27.855729958+00:00",
+          "last_updated": "2026-12-22 13:49 UTC",
           "name": "KALX - Signals in the Noise Floor - 2026-12-21",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Little Dragon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7364e167386b545baf17eac",
+              "name": "Ritual Union"
+            },
+            {
+              "artists": [
+                "Lazy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27355975bc3bc0b8cf7b9f41831",
+              "name": "Crush"
+            },
+            {
+              "artists": [
+                "Velocity Girl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376ab88e3874371740ac22dd6",
+              "name": "I Don't Care If You Go"
+            },
+            {
+              "artists": [
+                "@"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c5a4e456d268a2f5abd1de6",
+              "name": "Autosmile"
+            },
+            {
+              "artists": [
+                "The Innocence Mission"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343adb472436415c9805e4687",
+              "name": "Rain (Setting Out in the Leaf Boat)"
+            },
+            {
+              "artists": [
+                "Olivia Chaney"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273728418d1976020e1bda732e2",
+              "name": "Art of Losing"
+            },
+            {
+              "artists": [
+                "Nothing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319848dd29dea227271dcd16b",
+              "name": "cannibal world"
+            },
+            {
+              "artists": [
+                "Kindrid"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6b9bcce3cfe9e20e10cf587",
+              "name": "Demise"
+            },
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396465a44ab5a0fc6e5c32a38",
+              "name": "Continuation"
+            },
+            {
+              "artists": [
+                "Westside Cowboy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359b4c22ba76349483371d480",
+              "name": "Kick Stones (The Boys)"
+            },
+            {
+              "artists": [
+                "The Golden Seals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b38cd34d515ff4aac60a26a",
+              "name": "Independence Day"
+            },
+            {
+              "artists": [
+                "The Shutes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369f14bd739d0b4499870f5b4",
+              "name": "Bright Blue Berlin Sky"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23530168/Signals-in-the-Noise-Floor",
+          "station": "KALX",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/76UlhLlJcBFTNLKI4skUMU"
         }
       },
       "needs_reconciliation": false
