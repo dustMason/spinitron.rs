@@ -105362,7 +105362,7 @@
           "start_time": "2026-12-21T12:59:44-08:00",
           "end_time": "2026-12-21T16:01:01-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5z8p1Zoegnhm3khLvvbguo",
         "desired_uris": [
@@ -105412,8 +105412,104 @@
           "spotify:track:7hv52SkT7F1LPr5Rt2GX93"
         ],
         "listing": {
+          "broadcast_end": "2026-12-21T16:01:01-08:00",
+          "broadcast_start": "2026-12-21T12:59:44-08:00",
+          "imported_at": "2026-12-22T13:41:27.895416092+00:00",
+          "last_updated": "2026-12-22 13:41 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-21",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Dean & Britta",
+                "Sonic Boom",
+                "Dean Wareham",
+                "Britta Phillips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5e495832ca30fee5f654876",
+              "name": "Snow"
+            },
+            {
+              "artists": [
+                "Fleet Foxes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733818b4c636e2a7fdea3bf965",
+              "name": "White Winter Hymnal"
+            },
+            {
+              "artists": [
+                "The Boy Least Likely To"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cfe2079aef800b5dd7628624",
+              "name": "The First Snowflake"
+            },
+            {
+              "artists": [
+                "Say She She"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273303f9cdd338a4418492ab999",
+              "name": "Purple Snowflakes"
+            },
+            {
+              "artists": [
+                "Broadcast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368824c32a03189f40a97f499",
+              "name": "Winter Now"
+            },
+            {
+              "artists": [
+                "Khruangbin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1d39af8be908a652c364eef",
+              "name": "Christmas Time Is Here"
+            },
+            {
+              "artists": [
+                "The Raveonettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c5d8f69d359ff0e15beadd54",
+              "name": "SNOWSTORM"
+            },
+            {
+              "artists": [
+                "Harry Nilsson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a45f491045c94fa9854b3656",
+              "name": "Listen, The Snow Is Falling"
+            },
+            {
+              "artists": [
+                "John Cale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fa7e14abd47843bddfd5c88d",
+              "name": "A Child’s Christmas In Wales - Fragments"
+            },
+            {
+              "artists": [
+                "Ben Folds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273731f42103aa5c0893b6663a4",
+              "name": "Sleepwalking Through Christmas"
+            },
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90986196d15b366f05a844",
+              "name": "Timewaster"
+            },
+            {
+              "artists": [
+                "bloococoon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f1080edf515c8eee0bc513cc",
+              "name": "Kiss The Ground"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68646/",
+          "station": "KEXP",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/5z8p1Zoegnhm3khLvvbguo"
         }
       },
       "needs_reconciliation": false
