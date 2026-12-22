@@ -68,7 +68,7 @@
           "start_time": "2026-12-22T00:00:00-0800",
           "end_time": "2026-12-22T01:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0wmce7uwetHDDYOSfp6bbf",
         "desired_uris": [
@@ -88,8 +88,64 @@
           "6": "GBBLY1702361"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T01:00:00-0800",
+          "broadcast_start": "2026-12-22T00:00:00-0800",
+          "imported_at": "2026-12-22T13:52:55.227601158+00:00",
+          "last_updated": "2026-12-22 13:52 UTC",
           "name": "KALX - Information Overload - 2026-12-22",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Franz Xaver Gruber",
+                "The Tabernacle Choir at Temple Square",
+                "John Longhurst",
+                "Columbia Percussion Ensemble",
+                "Jerold D. Ottley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b1c805959c0ba444209651a",
+              "name": "Silent Night"
+            },
+            {
+              "artists": [
+                "Coil"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f07d734f08acbe5da24094b4",
+              "name": "A White Rainbow"
+            },
+            {
+              "artists": [
+                "Passed Recordings",
+                "Sky Lore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a395cfd814b5f868ab06fdb3",
+              "name": "Marley's Ghost"
+            },
+            {
+              "artists": [
+                "Ferrante & Teicher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d55195ef29d158f3a10ac9fe",
+              "name": "Jingle Bells"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273644aec058f5a108fac6ec0fb",
+              "name": "Christmas Time Is Here - Instrumental"
+            },
+            {
+              "artists": [
+                "The Residents"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339865029bb45aa7267566170",
+              "name": "Santa Dog '78"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/22932318/Information-Overload",
+          "station": "KALX",
+          "track_count": 6,
+          "url": "https://open.spotify.com/playlist/0wmce7uwetHDDYOSfp6bbf"
         }
       },
       "needs_reconciliation": false
