@@ -163746,7 +163746,7 @@
           "start_time": "2026-12-21T09:00:00-0800",
           "end_time": "2026-12-21T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4SigKsZCUp4dp4tYt5AugA",
         "desired_uris": [
@@ -163826,8 +163826,105 @@
           "36": "USBN28900413"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T12:00:00-0800",
+          "broadcast_start": "2026-12-21T09:00:00-0800",
+          "imported_at": "2026-12-22T13:45:15.380929424+00:00",
+          "last_updated": "2026-12-22 13:45 UTC",
           "name": "KPOO - The Power of Blues Compels You - 2026-12-21",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Ella Fitzgerald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306bc289bc0d9818e22ce5345",
+              "name": "How Long, How Long Blues"
+            },
+            {
+              "artists": [
+                "Howlin' Wolf",
+                "Eric Clapton",
+                "Charlie Watts",
+                "Bill Wyman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738486530de7b90693af0976cd",
+              "name": "Worried About My Baby"
+            },
+            {
+              "artists": [
+                "Nora Jean Bruso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d147f93afd326557b11eaeda",
+              "name": "I've Got Two Men"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331b0ba23c17477f680735b43",
+              "name": "I've Got Money"
+            },
+            {
+              "artists": [
+                "Jackie Shane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737fb5480829388e826739137b",
+              "name": "Any Other Way"
+            },
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bfdcc5707e04f9418d2b69d",
+              "name": "Voodoo Child (Slight Return)"
+            },
+            {
+              "artists": [
+                "Lady Bianca"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731481a88edc616fe60fdddc93",
+              "name": "Ugly Man Song"
+            },
+            {
+              "artists": [
+                "Armelia McQueen",
+                "Nell Carter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dcc4f65126f732fcdbd333aa",
+              "name": "Find Out What They Like"
+            },
+            {
+              "artists": [
+                "Ike & Tina Turner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a70f1ebc6bee4161880a699c",
+              "name": "Early In The Morning"
+            },
+            {
+              "artists": [
+                "Esther Phillips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342da561229953fdaaddaee43",
+              "name": "You Could Have Had Me, Baby"
+            },
+            {
+              "artists": [
+                "Bobby \"Blue\" Bland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c95f28bb7cdd70e86b351a2",
+              "name": "Dust Got In Daddy's Eyes"
+            },
+            {
+              "artists": [
+                "The Coasters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739575f9e13bbc403b829eb8cc",
+              "name": "Three Cool Cats"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23532778/The-Power-of-Blues-Compels-You",
+          "station": "KPOO",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/4SigKsZCUp4dp4tYt5AugA"
         }
       },
       "needs_reconciliation": false
