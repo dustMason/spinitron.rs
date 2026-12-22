@@ -105831,7 +105831,7 @@
           "start_time": "2026-12-21T22:00:13-08:00",
           "end_time": "2026-12-22T01:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2nlQtuQXoBMP7SUlTugI58",
         "desired_uris": [
@@ -105868,8 +105868,107 @@
           "spotify:track:5kf7Qe0vmpoBsRcMfBiV0W"
         ],
         "listing": {
+          "broadcast_end": "2026-12-22T01:00:00-08:00",
+          "broadcast_start": "2026-12-21T22:00:13-08:00",
+          "imported_at": "2026-12-22T13:43:34.093361422+00:00",
+          "last_updated": "2026-12-22 13:43 UTC",
           "name": "KEXP - Variety Mix - 2026-12-21 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Helado Tropical",
+                "Helado Negro",
+                "Reyna Tropical"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737afec93c5a9d6a95fa001e20",
+              "name": "Soledad"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "Alluvial Fan"
+            },
+            {
+              "artists": [
+                "Strange Fruit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739871cc036f1d566441f83a97",
+              "name": "Iridescent"
+            },
+            {
+              "artists": [
+                "Natural Magic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736aae3545dfc5f3a97213824a",
+              "name": "Ride"
+            },
+            {
+              "artists": [
+                "Panda Bear"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b3f670c879cc74b80872b7b",
+              "name": "Alsatian Darn"
+            },
+            {
+              "artists": [
+                "Julia Holter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392ecc684b66e024ce255d58c",
+              "name": "Fantasy"
+            },
+            {
+              "artists": [
+                "FAUZIA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f98c5c86b53a373f4405b79e",
+              "name": "Without me"
+            },
+            {
+              "artists": [
+                "Harmony Index"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394f2e1d668bacf762c16c617",
+              "name": "Don't Pretend"
+            },
+            {
+              "artists": [
+                "Jump Source",
+                "Patrick Holland",
+                "Priori",
+                "Harmony Index"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323e1bb9ad0ea953f2eb3ed81",
+              "name": "A Dull Knife (feat. Harmony Index)"
+            },
+            {
+              "artists": [
+                "Loidis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369b2f787671f3c81e0b3ec4a",
+              "name": "Towlift"
+            },
+            {
+              "artists": [
+                "Bruce",
+                "fka boursin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c215c8d423656d1227f4b506",
+              "name": "The Price - fka boursin's Boomkat Mix"
+            },
+            {
+              "artists": [
+                "fka boursin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e410db07b552b3e2de09cb3",
+              "name": "From Space Between"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68649/",
+          "station": "KEXP",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/2nlQtuQXoBMP7SUlTugI58"
         }
       },
       "needs_reconciliation": false
