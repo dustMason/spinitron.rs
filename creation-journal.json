@@ -164588,6 +164588,74 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23535487": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23535487,
+          "title": "Grinders Grooveyard",
+          "url": "https://spinitron.com/KPOO/pl/23535487/Grinders-Grooveyard",
+          "start_time": "2026-12-21T21:00:00-0800",
+          "end_time": "2026-12-22T00:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:0lYyayygk8xNDUIxBgE1vV",
+          "spotify:track:1S7lxioAmF6TklfKkpDBsy",
+          "spotify:track:4Ate8jCflphJLuHQyQb1vf",
+          "spotify:track:6LPiSYlucwTQDBJtyttvO9",
+          "spotify:track:6Vt6pTtW7cYTnZvYzCnUjj",
+          "spotify:track:196fSpLf8GpyaJSg46WWlw",
+          "spotify:track:5buDxUhcMScUlZrhCmqNHi",
+          "spotify:track:7DVRH6GDrmfzxAXpeNXVnG",
+          "spotify:track:4yabwNkChXdAcTfaiEOyKo",
+          "spotify:track:2akUccC6qV8lj2UCu9oCKM",
+          "spotify:track:1zqTqZsPW33xiIRzQexP6f",
+          "spotify:track:0OGuFr5LNPBS0n1CIGS7vr",
+          "spotify:track:0PTa6t4nXOwufGd0XyPwjn",
+          "spotify:track:4l1Z9L2l0bBSHFxYtReBUk",
+          "spotify:track:1JIBPjrrq6dXQblwbbKDMV",
+          "spotify:track:3Xprr5brSHhNPyFP3Mtyct",
+          "spotify:track:6RzlnAcDVxIxVa5tMLf2lJ",
+          "spotify:track:3GWn4H5mye7gBkfjKFVINO",
+          "spotify:track:6zvRtiO5RHFVHjhOcfdJMM",
+          "spotify:track:3X5lCDg1oKPipImjHBvhE2",
+          "spotify:track:3y8i3WqE21HZvXfUSZ42zM",
+          "spotify:track:1MRzWYjol5UCEYFt9a2jjh",
+          "spotify:track:3EQcLjwS37RkTeWj3OXyx8"
+        ],
+        "source_isrcs": {
+          "1": "USNO19200343",
+          "2": "USBN20500014",
+          "3": "USAT20108487",
+          "4": "USPG19290022",
+          "5": "FRZ029100550",
+          "6": "USCGH1402922",
+          "7": "USX9P1341055",
+          "9": "USCGH0656450",
+          "10": "USFI86100104",
+          "11": "GBCWU0600620",
+          "12": "USCGJ1528804",
+          "13": "USFI88600042",
+          "14": "USFI85500041",
+          "15": "USFI85700032",
+          "16": "USFI85600057",
+          "17": "USFI85500363",
+          "18": "GBHS41204658",
+          "19": "CA6SG1200045",
+          "20": "USFI87800269",
+          "21": "ADA010901427",
+          "22": "US4B90757401",
+          "23": "USGR10400832"
+        },
+        "listing": {
+          "name": "KPOO - Grinders Grooveyard - 2026-12-21",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
