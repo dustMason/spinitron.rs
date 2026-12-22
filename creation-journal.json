@@ -164274,7 +164274,7 @@
           "start_time": "2026-12-21T15:00:00-0800",
           "end_time": "2026-12-21T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0nOytUgRTm9yvPMVcia6VI",
         "desired_uris": [
@@ -164330,8 +164330,106 @@
           "24": "DEG932501672"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T18:00:00-0800",
+          "broadcast_start": "2026-12-21T15:00:00-0800",
+          "imported_at": "2026-12-22T13:47:20.734898414+00:00",
+          "last_updated": "2026-12-22 13:47 UTC",
           "name": "KPOO - Gramophoney Baloney - 2026-12-21",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Coro De Ruada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1b0da167daa97a6a3b4f838",
+              "name": "Foliada de Orense (Galicia, Spain)"
+            },
+            {
+              "artists": [
+                "Bud Powell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737551abb4a6e05cd7159d2c7a",
+              "name": "Get Happy"
+            },
+            {
+              "artists": [
+                "Coleman Hawkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d35513da36cc5826135167db",
+              "name": "Indian Summer"
+            },
+            {
+              "artists": [
+                "Lester Young"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7e84c8cbce9eb49aa8b40fb",
+              "name": "Just Cooling - Remastered 1995"
+            },
+            {
+              "artists": [
+                "Billie Holiday"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399ae8316804e6388d168bf8d",
+              "name": "Good Morning Heartache"
+            },
+            {
+              "artists": [
+                "Artur Schnabel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b198c930c77b3caf29486b72",
+              "name": "Piano Sonata No. 11 in B-Flat Major, Op. 22: II. Adagio con molta espressione"
+            },
+            {
+              "artists": [
+                "Various Artists"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2fa6b4e1ba4fb204825760a",
+              "name": "Saint-Saens Carnival Of The Animals - Aquarium"
+            },
+            {
+              "artists": [
+                "Ludwig van Beethoven",
+                "Artur Schnabel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340820f10331d72af1df429dc",
+              "name": "Piano Sonata No.24 in F-Sharp Major, Op.78, ILB 185: I. Adagio cantabile - Allegro ma non troppo"
+            },
+            {
+              "artists": [
+                "Efthimios N. Kristou"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cafd16898ab3ad0525015f14",
+              "name": "Kavadari"
+            },
+            {
+              "artists": [
+                "Will Hudson",
+                "Art Tatum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374faf787f5b5a30d4a442b17",
+              "name": "Moon Glow: Moonglow"
+            },
+            {
+              "artists": [
+                "Ludwig van Beethoven",
+                "Pablo Casals",
+                "Alfred Cortot",
+                "Jacques Thibaud"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730340007b6f2af35d9a8e9172",
+              "name": "Piano Trio No. 7 in B-Flat Major, Op. 97 \"Archduke\": I. Allegro moderato"
+            },
+            {
+              "artists": [
+                "Oscar Peterson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e325d35d984061df3b5383aa",
+              "name": "Get Happy"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23534234/Gramophoney-Baloney",
+          "station": "KPOO",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/0nOytUgRTm9yvPMVcia6VI"
         }
       },
       "needs_reconciliation": false
