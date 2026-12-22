@@ -79623,7 +79623,7 @@
           "start_time": "2026-12-21T18:00:00-0800",
           "end_time": "2026-12-21T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "11A3nSele1YKDFFRNFxMNn",
         "desired_uris": [
@@ -79679,8 +79679,102 @@
           "25": "NLM572500630"
         },
         "listing": {
+          "broadcast_end": "2026-12-21T20:00:00-0800",
+          "broadcast_start": "2026-12-21T18:00:00-0800",
+          "imported_at": "2026-12-22T13:55:00.930153478+00:00",
+          "last_updated": "2026-12-22 13:55 UTC",
           "name": "KALX - FREEFORM - 2026-12-21 6:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Bonobo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b033087945225272e885808c",
+              "name": "Cirrus"
+            },
+            {
+              "artists": [
+                "Lau Ro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303257114b4009621243355ad",
+              "name": "Mito do Fim 2"
+            },
+            {
+              "artists": [
+                "The Sandpipers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a54352ad32c78f88826e1b3",
+              "name": "Louie, Louie"
+            },
+            {
+              "artists": [
+                "Galaxie 500"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ba025609697c77365b8c3b6",
+              "name": "Blue Thunder (w/Sax)"
+            },
+            {
+              "artists": [
+                "Exploding Zones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f9c8f803df31ec43b9504e7",
+              "name": "Portal"
+            },
+            {
+              "artists": [
+                "Clinic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c4890aa77f74980d7db76c3",
+              "name": "Wild In The Streets"
+            },
+            {
+              "artists": [
+                "Peel Dream Magazine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d0fc08bb4f757b7ef7143cde",
+              "name": "Believer"
+            },
+            {
+              "artists": [
+                "Tangerine Dream"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733030127aa74c630d40f4327e",
+              "name": "Phaedra"
+            },
+            {
+              "artists": [
+                "untitled (halo)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8a3f1123dd2fa8c5bda0b34",
+              "name": "aimee lou wood freestyle"
+            },
+            {
+              "artists": [
+                "Floating Points",
+                "San Francisco Ballet Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d29699a86f26f0e1df161d16",
+              "name": "Movement 4 - Zeus’ Command"
+            },
+            {
+              "artists": [
+                "The Bookshop Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b50bdeb6b570d473119b1bb",
+              "name": "Faith in Weather (Inspired by The Seven Ravens folk tale)"
+            },
+            {
+              "artists": [
+                "Pharoahe Monch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730110f5b07234c3961e71f97c",
+              "name": "Simon Says"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23534838/FREEFORM",
+          "station": "KALX",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/11A3nSele1YKDFFRNFxMNn"
         }
       },
       "needs_reconciliation": false
