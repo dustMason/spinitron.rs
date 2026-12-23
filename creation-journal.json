@@ -110166,7 +110166,7 @@
           "start_time": "2026-12-22T13:00:14-08:00",
           "end_time": "2026-12-22T16:00:01-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7I8TJEfpetdXXtq19ro30T",
         "desired_uris": [
@@ -110198,8 +110198,101 @@
           "spotify:track:7wRCGiDKBqcQpW5fjUQuoN"
         ],
         "listing": {
+          "broadcast_end": "2026-12-22T16:00:01-08:00",
+          "broadcast_start": "2026-12-22T13:00:14-08:00",
+          "imported_at": "2026-12-23T13:25:17.632364421+00:00",
+          "last_updated": "2026-12-23 13:25 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-22",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Dolly Dots"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357024ef60de424dd02314c9e",
+              "name": "P.S."
+            },
+            {
+              "artists": [
+                "MIA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273304c9cee359dfed6819f05ee",
+              "name": "Love Me Right"
+            },
+            {
+              "artists": [
+                "Erykah Badu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0ea9746f6d9b5132f2f4e2a",
+              "name": "Boogie Nights / All Night - Live"
+            },
+            {
+              "artists": [
+                "Paprika Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273510cd3869c342004de93d73c",
+              "name": "Come with Me - The Chill"
+            },
+            {
+              "artists": [
+                "Lyn Christopher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733eaaeb557b70eba1db6e0f11",
+              "name": "Take Me With You"
+            },
+            {
+              "artists": [
+                "Earth, Wind & Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3cb0abf31f87e6c85dd0119",
+              "name": "December (Based on \"September\")"
+            },
+            {
+              "artists": [
+                "Stevie Wonder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734849db11f51c065c138e20e8",
+              "name": "Someday At Christmas"
+            },
+            {
+              "artists": [
+                "Michael Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b74bf21c7e4f56758610949",
+              "name": "Off the Wall"
+            },
+            {
+              "artists": [
+                "Boney M."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e30549049e3f943711a1640e",
+              "name": "Feliz Navidad"
+            },
+            {
+              "artists": [
+                "The Waitresses"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c879a7828a0e73d1b96ddd7a",
+              "name": "Christmas Wrapping"
+            },
+            {
+              "artists": [
+                "Tuxedo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320ff2e274b2caf4786dadb72",
+              "name": "Wonderful Christmastime"
+            },
+            {
+              "artists": [
+                "Breakestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d59f09bf39b0174081c410f",
+              "name": "Let the Bells Ring"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68654/",
+          "station": "KEXP",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/7I8TJEfpetdXXtq19ro30T"
         }
       },
       "needs_reconciliation": false
