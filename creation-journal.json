@@ -109852,7 +109852,7 @@
           "start_time": "2026-12-22T07:00:28-08:00",
           "end_time": "2026-12-22T10:00:20-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0buFmwQLQvotWiLM2dFLy8",
         "desired_uris": [
@@ -109899,8 +109899,101 @@
           "spotify:track:05HElY3EVth4SMuOJOGusl"
         ],
         "listing": {
+          "broadcast_end": "2026-12-22T10:00:20-08:00",
+          "broadcast_start": "2026-12-22T07:00:28-08:00",
+          "imported_at": "2026-12-23T13:23:53.428251291+00:00",
+          "last_updated": "2026-12-23 13:23 UTC",
           "name": "KEXP - The Morning Show - 2026-12-22",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Grandaddy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d13aa1414f367ac47e17579",
+              "name": "A.M. 180"
+            },
+            {
+              "artists": [
+                "Telekinesis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7e0c755d36f759643de031e",
+              "name": "Please Ask for Help"
+            },
+            {
+              "artists": [
+                "Tea Eater"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734349b437dff9f40374deae70",
+              "name": "Large Marge"
+            },
+            {
+              "artists": [
+                "The Go! Team"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b41dc77dbb8b8f4f5300f9bc",
+              "name": "Ladyflash"
+            },
+            {
+              "artists": [
+                "Sour Widows"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273499da257201c9c797a9675ae",
+              "name": "Her Garden"
+            },
+            {
+              "artists": [
+                "Weezer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273345536847e60f622ee0eae96",
+              "name": "Undone - The Sweater Song"
+            },
+            {
+              "artists": [
+                "Caroline Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392dac5b7002b6da9ba53159c",
+              "name": "Valery (please don’t be mad at me)"
+            },
+            {
+              "artists": [
+                "Land of Talk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c2b51197e4173a4ed4e1668",
+              "name": "Dogs"
+            },
+            {
+              "artists": [
+                "Pale Jay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b128ea3a01bce894d2ee504",
+              "name": "Rodeo"
+            },
+            {
+              "artists": [
+                "Black Pumas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b78008fa0713ff7e5445566b",
+              "name": "Fire"
+            },
+            {
+              "artists": [
+                "Freddie Scott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340517168f6e36d1ed6d1db97",
+              "name": "(You) Got What I Need"
+            },
+            {
+              "artists": [
+                "Biz Markie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731960be23ca49f8e0639000ca",
+              "name": "Just a Friend"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68652/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/0buFmwQLQvotWiLM2dFLy8"
         }
       },
       "needs_reconciliation": false
