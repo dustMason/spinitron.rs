@@ -109550,7 +109550,7 @@
           "start_time": "2026-12-22T01:00:00-08:00",
           "end_time": "2026-12-22T05:00:21-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "41piFKlXwjWNAUmwAAhrBE",
         "desired_uris": [
@@ -109591,8 +109591,105 @@
           "spotify:track:1Szz2K6zjz3tbHJFfuIb4E"
         ],
         "listing": {
+          "broadcast_end": "2026-12-22T05:00:21-08:00",
+          "broadcast_start": "2026-12-22T01:00:00-08:00",
+          "imported_at": "2026-12-23T13:22:29.414624945+00:00",
+          "last_updated": "2026-12-23 13:22 UTC",
           "name": "KEXP - Variety Mix - 2026-12-22",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Hidden Spheres"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f44fbd97b568bf04c9feed8e",
+              "name": "Float"
+            },
+            {
+              "artists": [
+                "Shabazz Palaces"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eeeeb22c9e71adc45bc6bd9",
+              "name": "Heliocentric Immortality Manifesto H.I.M."
+            },
+            {
+              "artists": [
+                "Facta",
+                "K-Lone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3c144e4a3c645c1a45298c4",
+              "name": "Ssslink"
+            },
+            {
+              "artists": [
+                "Barry Can't Swim",
+                "Erick the Architect"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7287a572ea458bf9e35782a",
+              "name": "5432! (feat. Erick the Architect)"
+            },
+            {
+              "artists": [
+                "Bonobo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd6e0f2e911f3d04f576aba9",
+              "name": "Drift"
+            },
+            {
+              "artists": [
+                "Yukimi",
+                "Little Dragon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388b96077771ba9d06cd1f39b",
+              "name": "Solen"
+            },
+            {
+              "artists": [
+                "L'Eclair"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316f2db3bc2538bcd79f264d3",
+              "name": "Night Shift"
+            },
+            {
+              "artists": [
+                "Rupa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333ba10ea93facb1819ab53d4",
+              "name": "Aaj Shanibar"
+            },
+            {
+              "artists": [
+                "Tierra Whack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273392f5d72b8ce4dc3d3311356",
+              "name": "BET HER"
+            },
+            {
+              "artists": [
+                "The Jesus and Mary Chain",
+                "Shane MacGowan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318a189fe4d34dd7cb401f042",
+              "name": "I'll Be Your Handbag"
+            },
+            {
+              "artists": [
+                "Chanpan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ac58b27b7a0aae59e65fff8",
+              "name": "speculations"
+            },
+            {
+              "artists": [
+                "Cimm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca650ba29cb1916cafe8f845",
+              "name": "Neck & Neck"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68650/",
+          "station": "KEXP",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/41piFKlXwjWNAUmwAAhrBE"
         }
       },
       "needs_reconciliation": false
