@@ -110621,7 +110621,7 @@
           "start_time": "2026-12-22T22:01:02-08:00",
           "end_time": "2026-12-23T01:00:38-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0wdY0AmQcatMV2Mrxy5bMH",
         "desired_uris": [
@@ -110660,8 +110660,103 @@
           "spotify:track:5IInb5Pmard39yh1RPwxQU"
         ],
         "listing": {
+          "broadcast_end": "2026-12-23T01:00:38-08:00",
+          "broadcast_start": "2026-12-22T22:01:02-08:00",
+          "imported_at": "2026-12-23T13:27:24.425235887+00:00",
+          "last_updated": "2026-12-23 13:27 UTC",
           "name": "KEXP - Variety Mix - 2026-12-22 10:01pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Shabaka",
+                "André 3000"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea4daeb5e32583e67b37a199",
+              "name": "To The Moon (feat. André 3000)"
+            },
+            {
+              "artists": [
+                "David Shire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f869b80249c8b2b24a2d9cb1",
+              "name": "Theme From The Conversation"
+            },
+            {
+              "artists": [
+                "Dungen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737cadac4808ea80397f3a94c4",
+              "name": "Snurra På Hjulet"
+            },
+            {
+              "artists": [
+                "Deerhunter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d02d7424dd0e0c8566b1e66",
+              "name": "Nothing Ever Happened"
+            },
+            {
+              "artists": [
+                "The Brian Jonestown Massacre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273536e67fb3f1f7d7b223358da",
+              "name": "Fingertips"
+            },
+            {
+              "artists": [
+                "DAIISTAR"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349d9e52615fa5de2250b99a3",
+              "name": "Heathens Gate"
+            },
+            {
+              "artists": [
+                "GIFT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8412fae6b98937b2b56841e",
+              "name": "Every Step"
+            },
+            {
+              "artists": [
+                "hazy waters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273868d91f46514969f101f93ee",
+              "name": "take me home"
+            },
+            {
+              "artists": [
+                "Small Shake",
+                "Fur Trader"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e51557ab2cb516391a8c3ebb",
+              "name": "Sometimes You Have to Work on Christmas (Sometimes)"
+            },
+            {
+              "artists": [
+                "Babehoven"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ab850fc55410bfce3f0cab0",
+              "name": "Three Reds"
+            },
+            {
+              "artists": [
+                "Death Cab for Cutie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac5899ddc449d1e54a1b8880",
+              "name": "Transatlanticism"
+            },
+            {
+              "artists": [
+                "Nick Cave & The Bad Seeds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b74c2f5b02045a217c7ae29fe9",
+              "name": "Fifteen Feet of Pure White Snow"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68657/",
+          "station": "KEXP",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/0wdY0AmQcatMV2Mrxy5bMH"
         }
       },
       "needs_reconciliation": false
