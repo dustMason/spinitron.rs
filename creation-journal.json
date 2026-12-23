@@ -170485,7 +170485,7 @@
           "start_time": "2026-12-22T16:00:00-0800",
           "end_time": "2026-12-22T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2DmZ3zoRn4jkbf3TVk6yuk",
         "desired_uris": [
@@ -170507,8 +170507,67 @@
           "7": "USMO17082640"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T18:00:00-0800",
+          "broadcast_start": "2026-12-22T16:00:00-0800",
+          "imported_at": "2026-12-23T13:31:38.046099815+00:00",
+          "last_updated": "2026-12-23 13:31 UTC",
           "name": "KPOO - Wake Up Everybody - 2026-12-22",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Mariah Carey",
+                "The Clark Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738923b2fb0074a7a01ce01571",
+              "name": "Jesus I Do (feat. The Clark Sisters)"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab717de2d0cedefe5403bae3",
+              "name": "Christmas Is Love"
+            },
+            {
+              "artists": [
+                "Jimmy Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736231ac90676a882ef1769e99",
+              "name": "God Rest Ye Merry Gentlemen - Big Band Version"
+            },
+            {
+              "artists": [
+                "Jimmy Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f776db211864dd8c4121cb5",
+              "name": "Jingle Bells"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734bf591aceb5182aeee5d461f",
+              "name": "Christmas Time - Remastered"
+            },
+            {
+              "artists": [
+                "Mark de Clive-Lowe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357a32b83e3832ad56ebf2a3b",
+              "name": "Imam"
+            },
+            {
+              "artists": [
+                "The Jackson 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308a0fe33e91b991d2c9c9cde",
+              "name": "Christmas Won't Be The Same This Year"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23539497/Wake-Up-Everybody",
+          "station": "KPOO",
+          "track_count": 7,
+          "url": "https://open.spotify.com/playlist/2DmZ3zoRn4jkbf3TVk6yuk"
         }
       },
       "needs_reconciliation": false
