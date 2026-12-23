@@ -68980,7 +68980,7 @@
           "start_time": "2026-12-22T09:00:00-0800",
           "end_time": "2026-12-22T09:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4ZWQKJv0ZsnhSdMJR0aGSN",
         "desired_uris": [
@@ -68990,8 +68990,24 @@
           "1": "USAZL0710336"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T09:30:00-0800",
+          "broadcast_start": "2026-12-22T09:00:00-0800",
+          "imported_at": "2026-12-23T13:13:30.439322135+00:00",
+          "last_updated": "2026-12-23 13:13 UTC",
           "name": "KALX - Fiat Lux Redux - 2026-12-22",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "New Monsoon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337645011fef61a95329d4517",
+              "name": "Song for Marie"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23503413/Fiat-Lux-Redux",
+          "station": "KALX",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/4ZWQKJv0ZsnhSdMJR0aGSN"
         }
       },
       "needs_reconciliation": false
