@@ -170767,7 +170767,7 @@
           "start_time": "2026-12-22T20:00:00-0800",
           "end_time": "2026-12-23T01:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0dM7aRLCPRJVqUL71v1CJ6",
         "desired_uris": [
@@ -170849,8 +170849,107 @@
           "38": "GBUM71600928"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T01:00:00-0800",
+          "broadcast_start": "2026-12-22T20:00:00-0800",
+          "imported_at": "2026-12-23T13:33:02.607917768+00:00",
+          "last_updated": "2026-12-23 13:33 UTC",
           "name": "KPOO - Fingersnaps Salon...Music & Conversation - 2026-12-22",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Nasir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9d3aaaf3a86c09f11fc9985",
+              "name": "whirlwind"
+            },
+            {
+              "artists": [
+                "Sister Sledge",
+                "Dimitri From Paris",
+                "Miles Showell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ea056efbfc4b1507b700db4",
+              "name": "Lost In Music (2018 Remaster) - Dimitri From Paris Remix"
+            },
+            {
+              "artists": [
+                "Isaac Cates",
+                "Ordained"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e71d1cf080714899f188ba1f",
+              "name": "Carol of the Bells"
+            },
+            {
+              "artists": [
+                "John Legend"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398a32c1a2a1f687b3ba914c8",
+              "name": "Pray For Ya"
+            },
+            {
+              "artists": [
+                "Eliane Elias"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f8c57b685568aa331d86fb7",
+              "name": "Running"
+            },
+            {
+              "artists": [
+                "Seal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738814f05bfdc9e7d534d516e3",
+              "name": "Killer - Acoustic"
+            },
+            {
+              "artists": [
+                "Gabin",
+                "Ana Carril Obiols"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367bfe54a76a9471ff963421c",
+              "name": "Azul Añil"
+            },
+            {
+              "artists": [
+                "George Benson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395570172e1bd5b3874b50a99",
+              "name": "Love Ballad"
+            },
+            {
+              "artists": [
+                "Khensy",
+                "Mdcl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d39336b5a7fee5316911e30c",
+              "name": "Hiya Kaya the Return - QB's Bootleg Radio Edit"
+            },
+            {
+              "artists": [
+                "Armand Van Helden",
+                "Roland Clark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273404880ccca81b4e4434f7ea8",
+              "name": "Flowerz (feat. Roland Clark)"
+            },
+            {
+              "artists": [
+                "Dinosaur L"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b0b3eed2664910f10d84f59",
+              "name": "Go Bang (Francois K Mix)"
+            },
+            {
+              "artists": [
+                "Beyoncé"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369a3c061676c2020adfe8315",
+              "name": "COZY"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23540240/Fingersnaps-Salon-Music-Conversation",
+          "station": "KPOO",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/0dM7aRLCPRJVqUL71v1CJ6"
         }
       },
       "needs_reconciliation": false
