@@ -80439,7 +80439,7 @@
           "start_time": "2026-12-22T09:30:00-0800",
           "end_time": "2026-12-22T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "43TR70U9AQL5YHLdHlaPa5",
         "desired_uris": [
@@ -80495,8 +80495,105 @@
           "25": "USA2P2648528"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T12:00:00-0800",
+          "broadcast_start": "2026-12-22T09:30:00-0800",
+          "imported_at": "2026-12-23T13:15:43.522288867+00:00",
+          "last_updated": "2026-12-23 13:15 UTC",
           "name": "KALX - Minute Intervals - 2026-12-22",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Jakob Bro",
+                "Midori Takada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a82ff24cfdf4b5204c346e7c",
+              "name": "Unendable Dream / 終わりなき夢"
+            },
+            {
+              "artists": [
+                "Dream Crease"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec86a92f8e45a945c263ee8c",
+              "name": "Drift From"
+            },
+            {
+              "artists": [
+                "Kali Malone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736153a93ea0494f7ef19650ab",
+              "name": "Bells On A Branch"
+            },
+            {
+              "artists": [
+                "David Moore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388a0458624876c2a82d551c0",
+              "name": "Offering"
+            },
+            {
+              "artists": [
+                "Hello Seahorse!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0f4ee98589b9e3a93817371",
+              "name": "Tres Beau"
+            },
+            {
+              "artists": [
+                "Simon Popp",
+                "Polygonia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f72d76e2678278b14c7e7c89",
+              "name": "Honeydrop"
+            },
+            {
+              "artists": [
+                "Ezekiel Honig"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b6c881a51da5913dd708b7f",
+              "name": "More Human Than Human"
+            },
+            {
+              "artists": [
+                "Eliana Pittman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb9124b5329853b32aa970af",
+              "name": "Vou Pular Neste Carnaval"
+            },
+            {
+              "artists": [
+                "Nubiyan Twist",
+                "The Zawose Queens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcd9f05623f94b1a105976f8",
+              "name": "Mlonje: Voices Joined"
+            },
+            {
+              "artists": [
+                "Xiaolin",
+                "Eli"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b58be3cb2caedbff622c6a9",
+              "name": "Pressure - feat. Eli"
+            },
+            {
+              "artists": [
+                "Matthew Dear"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c91d69d2ce6c04eb3c4ad1e",
+              "name": "The Crush"
+            },
+            {
+              "artists": [
+                "Sam Hui"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b8d06fac667f55dc6ae247e",
+              "name": "Medley : 風中趕路人/ 無情夜冷風"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23537866/Minute-Intervals",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/43TR70U9AQL5YHLdHlaPa5"
         }
       },
       "needs_reconciliation": false
