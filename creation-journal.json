@@ -80608,7 +80608,7 @@
           "start_time": "2026-12-22T12:00:00-0800",
           "end_time": "2026-12-22T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1CdzT2tMjqgZGez79UFhtZ",
         "desired_uris": [
@@ -80683,8 +80683,102 @@
           "35": "USNO12600090"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T15:00:00-0800",
+          "broadcast_start": "2026-12-22T12:00:00-0800",
+          "imported_at": "2026-12-23T13:16:25.638443722+00:00",
+          "last_updated": "2026-12-23 13:16 UTC",
           "name": "KALX - Deep Beats - 2026-12-22",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Lizzy Mercier Descloux"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320ebb31165b3e2e4ec0ae792",
+              "name": "Mission Impossible"
+            },
+            {
+              "artists": [
+                "L. McCullom",
+                "John Alexander's Sterling Jubilee Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363f83732eafdd2f45b99e50b",
+              "name": "Jesus Hits Like the Atom Bomb"
+            },
+            {
+              "artists": [
+                "Tom Waits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddbc5baae5ad5f0b4de990b6",
+              "name": "Chocolate Jesus"
+            },
+            {
+              "artists": [
+                "Kris Kristofferson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f2364f4f76299291f5ad9a80",
+              "name": "Jesus Was a Capricorn (Owed to John Prine)"
+            },
+            {
+              "artists": [
+                "Los Straitjackets"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e36d05e299ce8d77e5d56969",
+              "name": "Feliz Navidad"
+            },
+            {
+              "artists": [
+                "Pink Floyd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db216ca805faf5fe35df4ee6",
+              "name": "Us and Them"
+            },
+            {
+              "artists": [
+                "Hermanos Gutiérrez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733417bb004b022fdf784a253f",
+              "name": "La Danza Del Viento"
+            },
+            {
+              "artists": [
+                "Chaim Tannenbaum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739cddbe10e5afc2db3cdf862e",
+              "name": "Blue Christmas"
+            },
+            {
+              "artists": [
+                "Patsy Cline"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362735a76d3a716639b4a44f1",
+              "name": "In Care Of The Blues"
+            },
+            {
+              "artists": [
+                "Richard Thompson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4d507b75e9e2bd01ac1341a",
+              "name": "Unsung Hero"
+            },
+            {
+              "artists": [
+                "Root Boy Slim & The Sex Change Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e717841d9b1d579b71664efa",
+              "name": "Xmas at K-Mart"
+            },
+            {
+              "artists": [
+                "Rhiannon Giddens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273761c1892de7bd7c94b987eac",
+              "name": "Angel Fire Rise"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23538419/Deep-Beats",
+          "station": "KALX",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/1CdzT2tMjqgZGez79UFhtZ"
         }
       },
       "needs_reconciliation": false
