@@ -80793,7 +80793,7 @@
           "start_time": "2026-12-22T15:00:00-0800",
           "end_time": "2026-12-22T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0LRiugrhO1i5kEmFqdzaeu",
         "desired_uris": [
@@ -80850,8 +80850,101 @@
           "25": "GBEQJ0400003"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T17:00:00-0800",
+          "broadcast_start": "2026-12-22T15:00:00-0800",
+          "imported_at": "2026-12-23T13:17:07.923275277+00:00",
+          "last_updated": "2026-12-23 13:17 UTC",
           "name": "KALX - queen of the cowbell. - 2026-12-22",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb18093a9cd622340a11ea88",
+              "name": "On This Christmas (It Only Gets Better)"
+            },
+            {
+              "artists": [
+                "Los Campesinos!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337469a331fa3ff00b39aa062",
+              "name": "She Crows (Documented Minor Emotional Breakdown #4)"
+            },
+            {
+              "artists": [
+                "Shuggie Otis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd35dbd55abac985dc2245b1",
+              "name": "Strawberry Letter 23 - One Rascal Extended Remix"
+            },
+            {
+              "artists": [
+                "Delirium"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395dd02b1a55ab68e0b712a0f",
+              "name": "Jesahel"
+            },
+            {
+              "artists": [
+                "Shirley Bassey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384d772e45065870232740795",
+              "name": "Jezahel - 2000 Remaster"
+            },
+            {
+              "artists": [
+                "Public Enemy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732acb820332d5f37cd536cc98",
+              "name": "Harder Than You Think"
+            },
+            {
+              "artists": [
+                "Chat Pile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab1229a45362b56b4d06a405",
+              "name": "Intruder"
+            },
+            {
+              "artists": [
+                "Necklace"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bc18442670fff161874318a",
+              "name": "Angel Says"
+            },
+            {
+              "artists": [
+                "My Life With The Thrill Kill Kult"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731956f2ab1da6ca203ff2cca3",
+              "name": "Rivers of Blood, Years of Darkness"
+            },
+            {
+              "artists": [
+                "Credit Card"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375f0708c5cbcb036b8776829",
+              "name": "Harsh Times"
+            },
+            {
+              "artists": [
+                "Liquid Liquid"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d9e9dd86a1ace57904ce033",
+              "name": "Groove To Go"
+            },
+            {
+              "artists": [
+                "Superchunk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c0bedf891cc4b3e89f4bad7",
+              "name": "Shortest Day of the Year - No Tinsel Mix"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23539176/queen-of-the-cowbell",
+          "station": "KALX",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/0LRiugrhO1i5kEmFqdzaeu"
         }
       },
       "needs_reconciliation": false
