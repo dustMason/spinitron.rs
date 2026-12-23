@@ -81418,7 +81418,7 @@
           "start_time": "2026-12-22T22:00:00-0800",
           "end_time": "2026-12-23T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4fNJKwRe1QcWrFs0iCTSXd",
         "desired_uris": [
@@ -81472,8 +81472,105 @@
           "23": "USBN20300528"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T00:00:00-0800",
+          "broadcast_start": "2026-12-22T22:00:00-0800",
+          "imported_at": "2026-12-23T13:19:57.211512048+00:00",
+          "last_updated": "2026-12-23 13:19 UTC",
           "name": "KALX - FREEFORM - 2026-12-22 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Carpenters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eafa3ccf2f56bfbb6f4f1ba5",
+              "name": "This Masquerade"
+            },
+            {
+              "artists": [
+                "Crystal Castles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273379438a3e296d1d19bf8515f",
+              "name": "Tell Me What To Swallow"
+            },
+            {
+              "artists": [
+                "Actress"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27354a6080db2b952597abeb9c4",
+              "name": "Overchord"
+            },
+            {
+              "artists": [
+                "Shygirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273386f243bc8f40a2669ba7aa6",
+              "name": "Déjà Vu"
+            },
+            {
+              "artists": [
+                "Doug Hream Blunt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c8f08ceead9384256f6e13d",
+              "name": "Caribbean Queen"
+            },
+            {
+              "artists": [
+                "ABBA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d08fc99eff4ed52dfce91fa",
+              "name": "The Winner Takes It All"
+            },
+            {
+              "artists": [
+                "Chloé Caillet",
+                "Myd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731190b2589cbe23a4d23e0528",
+              "name": "Lemme Dance"
+            },
+            {
+              "artists": [
+                "Björk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bd598408bc507d070b7ba4c",
+              "name": "Big Time Sensuality"
+            },
+            {
+              "artists": [
+                "Leon Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f50abe1ea98fc515e6296119",
+              "name": "Caravan"
+            },
+            {
+              "artists": [
+                "Chong Wizard",
+                "Nolan The Ninja",
+                ".Tetsuo",
+                "Doseone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273887612a931b87e9ff6d659a7",
+              "name": "Good For Health, Bad For Education"
+            },
+            {
+              "artists": [
+                "Bitter:Sweet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338931c43178d3db7ff55a0fc",
+              "name": "The Mating Game - Yes King Remix"
+            },
+            {
+              "artists": [
+                "Moreno Veloso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738511d82751d82256aa9f5a16",
+              "name": "Enquanto Isso"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23540697/FREEFORM",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/4fNJKwRe1QcWrFs0iCTSXd"
         }
       },
       "needs_reconciliation": false
