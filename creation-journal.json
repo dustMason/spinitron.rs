@@ -169550,7 +169550,7 @@
           "start_time": "2026-12-21T23:00:00-0800",
           "end_time": "2026-12-22T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2Nk16TFKxJZ4DZSigXvx9P",
         "desired_uris": [
@@ -169709,8 +169709,103 @@
           "76": "QMFMG1400308"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T06:00:00-0800",
+          "broadcast_start": "2026-12-21T23:00:00-0800",
+          "imported_at": "2026-12-23T13:28:06.789657464+00:00",
+          "last_updated": "2026-12-23 13:28 UTC",
           "name": "KPOO - Over Nite Sounds - 2026-12-21",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Yves François",
+                "Fran Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ce68d82091c341bf2445d64",
+              "name": "Lester Leaps In"
+            },
+            {
+              "artists": [
+                "Deep Blue Organ Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efbcf894a88936f4efa3c25b",
+              "name": "Goin' to Town"
+            },
+            {
+              "artists": [
+                "King Curtis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efbcf894a88936f4efa3c25b",
+              "name": "Dynamite at Midnight"
+            },
+            {
+              "artists": [
+                "Ted Sirota's Rebel Souls",
+                "Jeff Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273410a6128c7fa37e10e916b92",
+              "name": "Saro-Wiwa"
+            },
+            {
+              "artists": [
+                "Curtis Fuller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efbcf894a88936f4efa3c25b",
+              "name": "Equinox"
+            },
+            {
+              "artists": [
+                "Francine Griffin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efbcf894a88936f4efa3c25b",
+              "name": "It's Crazy"
+            },
+            {
+              "artists": [
+                "George Lewis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efbcf894a88936f4efa3c25b",
+              "name": "Doctor Jazz"
+            },
+            {
+              "artists": [
+                "Malachi Thompson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efbcf894a88936f4efa3c25b",
+              "name": "Black Metropolis"
+            },
+            {
+              "artists": [
+                "Kalaparush"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efbcf894a88936f4efa3c25b",
+              "name": "In My Morning Song"
+            },
+            {
+              "artists": [
+                "Eric Alexander"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efbcf894a88936f4efa3c25b",
+              "name": "Mode for Mabes"
+            },
+            {
+              "artists": [
+                "Bobby \"Blue\" Bland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7f46ab4f8aac0bd83fc6262",
+              "name": "Soon As The Weather Breaks"
+            },
+            {
+              "artists": [
+                "Jesi Terrell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315920c85e310285974cb7c67",
+              "name": "My Man Is a Full Grown Dawg"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23536157/Over-Nite-Sounds",
+          "station": "KPOO",
+          "track_count": 76,
+          "url": "https://open.spotify.com/playlist/2Nk16TFKxJZ4DZSigXvx9P"
         }
       },
       "needs_reconciliation": false
