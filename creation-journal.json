@@ -170107,7 +170107,7 @@
           "start_time": "2026-12-22T09:00:00-0800",
           "end_time": "2026-12-22T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6aUKVaLs3JLXUqO0okAOel",
         "desired_uris": [
@@ -170211,8 +170211,102 @@
           "48": "USAT20403358"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T12:00:00-0800",
+          "broadcast_start": "2026-12-22T09:00:00-0800",
+          "imported_at": "2026-12-23T13:30:14.214690898+00:00",
+          "last_updated": "2026-12-23 13:30 UTC",
           "name": "KPOO - Grown Folks Music - 2026-12-22",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Maceo Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e366dfaa897950cc97e65910",
+              "name": "Daddy's Home"
+            },
+            {
+              "artists": [
+                "Hank Crawford"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273352982d1bfccd3abda5d8cd7",
+              "name": "Winter Wonderland"
+            },
+            {
+              "artists": [
+                "Sammy Davis Jr.",
+                "Carmen McRae"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d68233d6ca44e1ec552aa1c5",
+              "name": "A Fine Romance"
+            },
+            {
+              "artists": [
+                "Nat King Cole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273caa6d0adb4c4d72e825f4123",
+              "name": "The Christmas Song (Merry Christmas To You) - Remastered 1999"
+            },
+            {
+              "artists": [
+                "Kevan Peabody"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338084cfe271544688cdfb0ac",
+              "name": "Cookies & Candles"
+            },
+            {
+              "artists": [
+                "Nancy Wilson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cfd1fac52d769813ef4ce7b",
+              "name": "The Christmas Waltz"
+            },
+            {
+              "artists": [
+                "Frank Sinatra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d0eed536fac59181fe4796e",
+              "name": "I've Got The World On A String"
+            },
+            {
+              "artists": [
+                "Jimmy Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f776db211864dd8c4121cb5",
+              "name": "Jingle Bells"
+            },
+            {
+              "artists": [
+                "Steve Lawrence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab1218e267d12bafd9f88ad2",
+              "name": "Now That We're In Love (From Whiffs)"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d4110362da043673812d1d55",
+              "name": "Till There Was You"
+            },
+            {
+              "artists": [
+                "Earl Grant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732023c4e618b2ce15be936795",
+              "name": "Silver Bells"
+            },
+            {
+              "artists": [
+                "Peggy Lee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738dd0872b8d493fd9a60e3ce9",
+              "name": "Happy Holiday"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23537759/Grown-Folks-Music",
+          "station": "KPOO",
+          "track_count": 48,
+          "url": "https://open.spotify.com/playlist/6aUKVaLs3JLXUqO0okAOel"
         }
       },
       "needs_reconciliation": false
