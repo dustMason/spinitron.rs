@@ -110307,7 +110307,7 @@
           "start_time": "2026-12-22T16:00:01-08:00",
           "end_time": "2026-12-22T19:00:45-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2iIC3CyQLVuZmjnKWJ8Qha",
         "desired_uris": [
@@ -110356,8 +110356,102 @@
           "spotify:track:31TR8MbaYZ2COZxcYKym9b"
         ],
         "listing": {
+          "broadcast_end": "2026-12-22T19:00:45-08:00",
+          "broadcast_start": "2026-12-22T16:00:01-08:00",
+          "imported_at": "2026-12-23T13:26:00.309835844+00:00",
+          "last_updated": "2026-12-23 13:26 UTC",
           "name": "KEXP - Drive Time - 2026-12-22",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Ginger Root",
+                "Gabriel Gundacker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733695c42434ecd8e8e91eca71",
+              "name": "What Christmas Means to Me"
+            },
+            {
+              "artists": [
+                "The Sha La Das"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff8a3a7c710a30f4ccf2add3",
+              "name": "Sha La Da La La (Christmas Time)"
+            },
+            {
+              "artists": [
+                "Rotary Connection"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8c9f7e3f40afdf0f4e82520",
+              "name": "Christmas Child"
+            },
+            {
+              "artists": [
+                "Primitive Ring"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359de87faeb72e96e3e718709",
+              "name": "Fire And Brimstone"
+            },
+            {
+              "artists": [
+                "Fat Dog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e611c4e324d24ab832801826",
+              "name": "Call It What You Want"
+            },
+            {
+              "artists": [
+                "Earth Tongue"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273809b8d2cf07277e32d822607",
+              "name": "Dimly Lit Cadaver"
+            },
+            {
+              "artists": [
+                "Bob Rivers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c6bdede917a4f5ece57e5e0",
+              "name": "I Am Santa Claus"
+            },
+            {
+              "artists": [
+                "The 5.6.7.8's"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273570a624c6b40fd3cb07b9807",
+              "name": "Rock and Roll Santa"
+            },
+            {
+              "artists": [
+                "The Linda Lindas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733720599bc18bb1be09325a7c",
+              "name": "Groovy Xmas"
+            },
+            {
+              "artists": [
+                "Ringo Starr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf6abb2cc189101e21ae0a9f",
+              "name": "Come On Christmas, Christmas Come On"
+            },
+            {
+              "artists": [
+                "Elephant Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e666a8096e3ce5d3e97c37cd",
+              "name": "Christmas Time (Is Here Again)"
+            },
+            {
+              "artists": [
+                "The Smoking Trees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b43f9eedc86de0ee5fbf446",
+              "name": "The Psychedelic Lights of Christmas"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68655/",
+          "station": "KEXP",
+          "track_count": 43,
+          "url": "https://open.spotify.com/playlist/2iIC3CyQLVuZmjnKWJ8Qha"
         }
       },
       "needs_reconciliation": false
