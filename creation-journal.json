@@ -81742,6 +81742,41 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23541451": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23541451,
+          "title": "OVERNIGHTS",
+          "url": "https://spinitron.com/KALX/pl/23541451/OVERNIGHTS",
+          "start_time": "2026-12-23T02:00:00-0800",
+          "end_time": "2026-12-23T03:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5BUr1vB0lzrXVXO96KiAME",
+          "spotify:track:3uCCxanqRtBbbSjtCCcgT4",
+          "spotify:track:3dmIfZcWLKoiU5kwGi7nJL",
+          "spotify:track:41H2Ei75paJJIXKaZdVtPk",
+          "spotify:track:5WBBsSKiNWcAjA4IIG7kwq",
+          "spotify:track:1miVoUcmU73rr2csdnU7Er"
+        ],
+        "source_isrcs": {
+          "1": "FRU199900010",
+          "2": "QZNL72600106",
+          "3": "QMV8L1418603",
+          "4": "CACK42681002",
+          "5": "US2W62679905",
+          "6": "QZBXN1901406"
+        },
+        "listing": {
+          "name": "KALX - OVERNIGHTS - 2026-12-23",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
