@@ -169820,7 +169820,7 @@
           "start_time": "2026-12-22T06:00:00-0800",
           "end_time": "2026-12-22T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "29WKerfPPoJJ3MRx1THPR9",
         "desired_uris": [
@@ -169848,8 +169848,87 @@
           "10": "USUR10200487"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T07:00:00-0800",
+          "broadcast_start": "2026-12-22T06:00:00-0800",
+          "imported_at": "2026-12-23T13:28:49.125479433+00:00",
+          "last_updated": "2026-12-23 13:28 UTC",
           "name": "KPOO - More Overnight - 2026-12-22",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Lou Rawls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273314d9ea89e189b5875ef6f1a",
+              "name": "For You My Love"
+            },
+            {
+              "artists": [
+                "Nina Simone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273892abb1ade35b4863b29e051",
+              "name": "Blues On Purpose"
+            },
+            {
+              "artists": [
+                "Graham Central Station"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c53d57ff153e802dd2e6cade",
+              "name": "Ghetto"
+            },
+            {
+              "artists": [
+                "Donny Hathaway"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315b4801ea97bec74170e35b0",
+              "name": "A Song for You"
+            },
+            {
+              "artists": [
+                "Billy Paul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bd9451eda4fc1697c328675",
+              "name": "The Windmills Of Your Mind"
+            },
+            {
+              "artists": [
+                "Willis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369a12d65e03dff86b7583368",
+              "name": "Word Up"
+            },
+            {
+              "artists": [
+                "King Curtis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273853d1b34020b9517e4751e46",
+              "name": "Summer Dream"
+            },
+            {
+              "artists": [
+                "Bobby \"Blue\" Bland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a237df6182d7dade2234f76",
+              "name": "Double Trouble"
+            },
+            {
+              "artists": [
+                "Nora Jean Bruso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d147f93afd326557b11eaeda",
+              "name": "I've Got Two Men"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273818c45ca29446e7352ba187f",
+              "name": "Hot (I Need To Be Loved Loved Loved Loved)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23537248/More-Overnight",
+          "station": "KPOO",
+          "track_count": 10,
+          "url": "https://open.spotify.com/playlist/29WKerfPPoJJ3MRx1THPR9"
         }
       },
       "needs_reconciliation": false
