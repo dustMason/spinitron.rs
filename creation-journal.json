@@ -170582,7 +170582,7 @@
           "start_time": "2026-12-22T18:00:00-0800",
           "end_time": "2026-12-22T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5gHK0Ndq9EHy37XfZKPz6q",
         "desired_uris": [
@@ -170658,8 +170658,101 @@
           "34": "USX9P1418393"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T20:00:00-0800",
+          "broadcast_start": "2026-12-22T18:00:00-0800",
+          "imported_at": "2026-12-23T13:32:20.110175957+00:00",
+          "last_updated": "2026-12-23 13:32 UTC",
           "name": "KPOO - On The Spot - 2026-12-22",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Urban Voices Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2b616863a10a5ef4ce6423a",
+              "name": "\"Merry Christmas Baby\""
+            },
+            {
+              "artists": [
+                "B.B. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfc3a158aa3bf34ccc6d4f70",
+              "name": "Christmas Celebration"
+            },
+            {
+              "artists": [
+                "Clarence Carter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ced0a341b632f85415c10d8",
+              "name": "Back Door Santa"
+            },
+            {
+              "artists": [
+                "Chuck Berry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339807cff601735a3dec9e24c",
+              "name": "Run Rudolph Run"
+            },
+            {
+              "artists": [
+                "Smokey Robinson & The Miracles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273306812cf94416003946cf055",
+              "name": "Deck The Halls / Bring A Torch, Jeannette, Isabella - Medley"
+            },
+            {
+              "artists": [
+                "Solomon Burke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359897481f183a7f1c776f11b",
+              "name": "Presents for Christmas"
+            },
+            {
+              "artists": [
+                "Bobby Timmons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f24fc333683603447debd23",
+              "name": "My Funny Valentine"
+            },
+            {
+              "artists": [
+                "Booker T. & the M.G.'s"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf01d35b8bb761fdc8e5bf23",
+              "name": "Jingle Bells"
+            },
+            {
+              "artists": [
+                "Lou Rawls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738cd095c123ecc9bcd342f797",
+              "name": "The Little Drummer Boy"
+            },
+            {
+              "artists": [
+                "Otis Redding"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359897481f183a7f1c776f11b",
+              "name": "Merry Christmas Baby"
+            },
+            {
+              "artists": [
+                "Nat King Cole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bdea8c9ba424e4799044fe99",
+              "name": "O Come All Ye Faithful (Adeste Fideles)/The First Noel"
+            },
+            {
+              "artists": [
+                "Jerry Butler"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fce7645322454719c1f83288",
+              "name": "Oh Holy Night"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23539967/On-The-Spot",
+          "station": "KPOO",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/5gHK0Ndq9EHy37XfZKPz6q"
         }
       },
       "needs_reconciliation": false
