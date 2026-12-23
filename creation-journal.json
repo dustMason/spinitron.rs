@@ -21319,7 +21319,7 @@
           "start_time": "2026-12-22T17:00:00-0800",
           "end_time": "2026-12-22T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3VhzR3RlWIY569MUWin2dc",
         "desired_uris": [
@@ -21349,8 +21349,96 @@
           "11": "GBAAN7000048"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T18:00:00-0800",
+          "broadcast_start": "2026-12-22T17:00:00-0800",
+          "imported_at": "2026-12-23T13:17:49.558486873+00:00",
+          "last_updated": "2026-12-23 13:17 UTC",
           "name": "KALX - Crossroads & Common Ground - 2026-12-22",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Fairport Convention"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273891c6dbba25bdba18d545757",
+              "name": "Reynardine"
+            },
+            {
+              "artists": [
+                "Shirley Collins & Albion Country Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734025fecdd74e081931cc54e8",
+              "name": "Van Dieman's Land"
+            },
+            {
+              "artists": [
+                "Strawbs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735fca4233fed9e3d48dbc2efd",
+              "name": "Witchwood"
+            },
+            {
+              "artists": [
+                "Lal Waterson",
+                "Mike Waterson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273681f253add0a6843e02abf09",
+              "name": "Shady Lady"
+            },
+            {
+              "artists": [
+                "Sandy Denny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e4ddc93b84cca0bd58cf2698",
+              "name": "Wretched Wilbur"
+            },
+            {
+              "artists": [
+                "Martin Carthy",
+                "Dave Swarbrick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399bde92eb0f696eadcbf8cf1",
+              "name": "Palaces of Gold"
+            },
+            {
+              "artists": [
+                "Fairport Convention"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359dae3662f05fb06c4e76638",
+              "name": "Flowers Of The Forest"
+            },
+            {
+              "artists": [
+                "Al Stewart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323f30491cd6b3f43aab21d06",
+              "name": "Life and Life Only"
+            },
+            {
+              "artists": [
+                "Steve Ashley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335e393d4f491e749d4a2deb3",
+              "name": "Lazy Lament"
+            },
+            {
+              "artists": [
+                "Vashti Bunyan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa75bc2cbc0003e7ef6add7a",
+              "name": "Come Wind Come Rain"
+            },
+            {
+              "artists": [
+                "Fotheringay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273574951e21d0877e6cc63f790",
+              "name": "Banks Of The Nile"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23347596/Crossroads-Common-Ground",
+          "station": "KALX",
+          "track_count": 11,
+          "url": "https://open.spotify.com/playlist/3VhzR3RlWIY569MUWin2dc"
         }
       },
       "needs_reconciliation": false
