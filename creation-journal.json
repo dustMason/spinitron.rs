@@ -80002,7 +80002,7 @@
           "start_time": "2026-12-22T01:00:00-0800",
           "end_time": "2026-12-22T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5zz9J3052lzt0dfXZ5PSBJ",
         "desired_uris": [
@@ -80152,8 +80152,102 @@
           "71": "QT7DR2600032"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T07:00:00-0800",
+          "broadcast_start": "2026-12-22T01:00:00-0800",
+          "imported_at": "2026-12-23T13:14:20.239144078+00:00",
+          "last_updated": "2026-12-23 13:14 UTC",
           "name": "KALX - FREEFORM - 2026-12-22",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Isaac Sherman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363ad02bb811096fa473d31f3",
+              "name": "Sweet Potato"
+            },
+            {
+              "artists": [
+                "Jeff Sova"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a77f05e0491769cb1b29da57",
+              "name": "Del Vista"
+            },
+            {
+              "artists": [
+                "Joy Guerrilla"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f54a1b4be445cf12e42ce06",
+              "name": "Hume Lake (Golden Hour)"
+            },
+            {
+              "artists": [
+                "THAO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731fe69c3cdc754450cb3d3817",
+              "name": "How I Needed You"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273838c7a905f502efb1fc4e80c",
+              "name": "Creación del Universo"
+            },
+            {
+              "artists": [
+                "Marina Herlop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c83d8f230414d764b19ac92",
+              "name": "Los dos lobos"
+            },
+            {
+              "artists": [
+                "CHLOE (Thévenin)",
+                "Olivia Merilahti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bba359b08e3f119f10b7f1f",
+              "name": "TWYR"
+            },
+            {
+              "artists": [
+                "Ana Lua Caiano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4bdc2ecc70a9ddc3d5e6834",
+              "name": "Um Mais Um"
+            },
+            {
+              "artists": [
+                "untitled (halo)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339d5068007ea20b6c3c1da7e",
+              "name": "easy rider"
+            },
+            {
+              "artists": [
+                "Some Velvet Sidewalk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d81ab10310b03aa1c7a075f",
+              "name": "This Minute"
+            },
+            {
+              "artists": [
+                "Chat Pile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab1229a45362b56b4d06a405",
+              "name": "Intruder"
+            },
+            {
+              "artists": [
+                "Chat Pile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b676dd81a4ef55af5e0c19c8",
+              "name": "Deep Blue"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23536346/FREEFORM",
+          "station": "KALX",
+          "track_count": 71,
+          "url": "https://open.spotify.com/playlist/5zz9J3052lzt0dfXZ5PSBJ"
         }
       },
       "needs_reconciliation": false
