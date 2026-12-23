@@ -81752,7 +81752,7 @@
           "start_time": "2026-12-23T02:00:00-0800",
           "end_time": "2026-12-23T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1PEQ4EfEz4C0pzI7Inl2Rg",
         "desired_uris": [
@@ -81772,8 +81772,60 @@
           "6": "QZBXN1901406"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T03:00:00-0800",
+          "broadcast_start": "2026-12-23T02:00:00-0800",
+          "imported_at": "2026-12-23T13:21:21.861630568+00:00",
+          "last_updated": "2026-12-23 13:21 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-23",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Tony Allen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8f903ac08c196291c57921d",
+              "name": "The Same Blood"
+            },
+            {
+              "artists": [
+                "Gift Horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363c8a1d16d50cd78d7993974",
+              "name": "Rebar Redux"
+            },
+            {
+              "artists": [
+                "Weyes Blood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5ea025a6a0a85265b1e8ed8",
+              "name": "Some Winters"
+            },
+            {
+              "artists": [
+                "Ardeshir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273157d9485b441f64230658009",
+              "name": "East of the Village"
+            },
+            {
+              "artists": [
+                "Helen Sung Big Band",
+                "Helen Sung"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e5fdbaf0fdf8a4890b76c7b",
+              "name": "Wayne's World"
+            },
+            {
+              "artists": [
+                "Bodywash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eca8ac62789cac3ad8fe0184",
+              "name": "Eye to Eye"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23541451/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 6,
+          "url": "https://open.spotify.com/playlist/1PEQ4EfEz4C0pzI7Inl2Rg"
         }
       },
       "needs_reconciliation": false
