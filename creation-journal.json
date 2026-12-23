@@ -110466,7 +110466,7 @@
           "start_time": "2026-12-22T19:00:45-08:00",
           "end_time": "2026-12-22T22:01:02-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7qnITIkYtSwEjoG5u3bncF",
         "desired_uris": [
@@ -110508,8 +110508,105 @@
           "spotify:track:2m8ktFsorHvPZIHrlKxnGj"
         ],
         "listing": {
+          "broadcast_end": "2026-12-22T22:01:02-08:00",
+          "broadcast_start": "2026-12-22T19:00:45-08:00",
+          "imported_at": "2026-12-23T13:26:42.547552162+00:00",
+          "last_updated": "2026-12-23 13:26 UTC",
           "name": "KEXP - Wo' Pop - 2026-12-22",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Eek-A-Mouse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df442f0d5c01d1833848b0e1",
+              "name": "The Night Before Christmas"
+            },
+            {
+              "artists": [
+                "Maxi Priest"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326644db0a9129c581ed5c13a",
+              "name": "Merry Christmas"
+            },
+            {
+              "artists": [
+                "Barrington Levy",
+                "Trinity"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370f5cc764e734545c164008b",
+              "name": "Flash Your Dread"
+            },
+            {
+              "artists": [
+                "Toots & The Maytals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333434cf2565e205a0e7b7a81",
+              "name": "Christmas Feeling Ska"
+            },
+            {
+              "artists": [
+                "Los Lobos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c37dab0f0d70d8590edc487f",
+              "name": "Arbolito de Navidad"
+            },
+            {
+              "artists": [
+                "La Sonora Matancera",
+                "Celia Cruz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b456cf2812f709571107b338",
+              "name": "Jingle Bells"
+            },
+            {
+              "artists": [
+                "El Gran Combo De Puerto Rico"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273414968e8aa739b023ef30521",
+              "name": "Asalto Navideño"
+            },
+            {
+              "artists": [
+                "Joyce Moreno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273273e9d51e78c1a56900ff057",
+              "name": "O Velhinho"
+            },
+            {
+              "artists": [
+                "Sonny Chillingworth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a52d6d5bb8b54852d64d5d74",
+              "name": "Bossa Nova, Hawaiian Style"
+            },
+            {
+              "artists": [
+                "Genoa Keawe",
+                "Sung in Hawaiian"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337542a58e660c0ff4e635184",
+              "name": "Silent Night"
+            },
+            {
+              "artists": [
+                "Haruomi Hosono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390772173176b79bcf9bc71c3",
+              "name": "Honey Moon"
+            },
+            {
+              "artists": [
+                "Stan Getz",
+                "Laurindo Almeida"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342170c23154882ac02972a1b",
+              "name": "Winter Moon (feat. Laurindo Almeida)"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68656/",
+          "station": "KEXP",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/7qnITIkYtSwEjoG5u3bncF"
         }
       },
       "needs_reconciliation": false
