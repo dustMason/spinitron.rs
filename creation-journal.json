@@ -169943,7 +169943,7 @@
           "start_time": "2026-12-22T07:00:00-0800",
           "end_time": "2026-12-22T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "40HFLmXqqD2CSKkFaeJIkb",
         "desired_uris": [
@@ -169997,8 +169997,102 @@
           "23": "USBN20500014"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T09:00:00-0800",
+          "broadcast_start": "2026-12-22T07:00:00-0800",
+          "imported_at": "2026-12-23T13:29:31.314927950+00:00",
+          "last_updated": "2026-12-23 13:29 UTC",
           "name": "KPOO - 70's and 60's Soul for Breakfast - 2026-12-22",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Slim Gaillard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee7523e797095f9fdb329355",
+              "name": "Medley: Opera In Vout (Groove Juice Symphony)"
+            },
+            {
+              "artists": [
+                "Duke Ellington",
+                "Ella Fitzgerald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7921fe09430e26b6f0711c6",
+              "name": "Satin Doll - Live"
+            },
+            {
+              "artists": [
+                "Charles Mingus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394c40056445bf020b2a0e117",
+              "name": "Pussy Cat Dues"
+            },
+            {
+              "artists": [
+                "The Cannonball Adderley Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db47ff449d1e260a96a4e329",
+              "name": "Big \"P\" - Live"
+            },
+            {
+              "artists": [
+                "Charlie Parker Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aeb39f276dde87a22496665f",
+              "name": "Cosmic Rays"
+            },
+            {
+              "artists": [
+                "Oscar Brown, Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273032eedea04d49fe70f18e32b",
+              "name": "Dat Dere"
+            },
+            {
+              "artists": [
+                "Etta Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3a70d78efb04a33d0ed2785",
+              "name": "Cool Cool Daddy"
+            },
+            {
+              "artists": [
+                "Babs Gonzales"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1e32e1bd0c0e08caa35bd47",
+              "name": "Dem Jive New Yorkers"
+            },
+            {
+              "artists": [
+                "Charles Mingus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed205df0a37cfd8d127c299d",
+              "name": "Pithecanthropus Erectus"
+            },
+            {
+              "artists": [
+                "Dodo Marmarosa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d39d4c919638b7605597ed9",
+              "name": "Dodo's Bounce"
+            },
+            {
+              "artists": [
+                "Sarah Vaughan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391c1319e90e418ab57a6ca0b",
+              "name": "What is This Thing Called Love"
+            },
+            {
+              "artists": [
+                "Nina Simone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ede17e863bfd18cbb150207f",
+              "name": "Stompin' at the Savoy"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23537405/70-s-and-60-s-Soul-for-Breakfast",
+          "station": "KPOO",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/40HFLmXqqD2CSKkFaeJIkb"
         }
       },
       "needs_reconciliation": false
