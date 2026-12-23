@@ -110156,6 +110156,53 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68654": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68654,
+          "title": "The Afternoon Show",
+          "url": "https://api.kexp.org/v2/shows/68654/",
+          "start_time": "2026-12-22T13:00:14-08:00",
+          "end_time": "2026-12-22T16:00:01-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:4dGdaHr7vZ4xK7c0gDqa9m",
+          "spotify:track:57hLEOkrVDFwnJPkqVOcSa",
+          "spotify:track:60Lw7vJQ3kA2qkXuBHjgXk",
+          "spotify:track:6EVNFCxkws1tpyxtUGTgnf",
+          "spotify:track:4yYJ3yJFf3LyMX2EcYy9Dt",
+          "spotify:track:6z26LTXBJFIPdpgYIl3JDM",
+          "spotify:track:6cZ6eogHkeYN3sUpSYF3QO",
+          "spotify:track:3zYpRGnnoegSpt3SguSo3W",
+          "spotify:track:5QP2vqXxsoKBuoUJM4Qkio",
+          "spotify:track:3nhzTOc939C4v4ecTEZTPl",
+          "spotify:track:0qwEcvMqkPP8J1PEg5631W",
+          "spotify:track:2GL62aUFo7GtpjjG2xKRU6",
+          "spotify:track:2GHwwB3mRuKEjsAz5Xk1Is",
+          "spotify:track:0Zaeqdbt0OoPC3EWMpZEdT",
+          "spotify:track:5WJU527RQNyMLuKecjsL8V",
+          "spotify:track:4nyM044WtF6uaHc9HxAta4",
+          "spotify:track:2LVdjfvHQiyD8QYZeGtZKp",
+          "spotify:track:5YNX5bCy1CeinCkJyFkO5j",
+          "spotify:track:0tLwgdZhliTSuiKDGFKxTD",
+          "spotify:track:7DLAovdb7u5lZRDrEnlSYv",
+          "spotify:track:4lhycHVyUrTXyoafJvKjD1",
+          "spotify:track:4tHfVJ00zcRAQZQgo52D9h",
+          "spotify:track:4yumMRCiPOmwB9sfwJkTcB",
+          "spotify:track:22ygELV3FR4632tJA4IrIO",
+          "spotify:track:3VJbMpJ7K5WwDbObRx9gGo",
+          "spotify:track:7wRCGiDKBqcQpW5fjUQuoN"
+        ],
+        "listing": {
+          "name": "KEXP - The Afternoon Show - 2026-12-22",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
