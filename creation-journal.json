@@ -81260,7 +81260,7 @@
           "start_time": "2026-12-22T20:00:00-0800",
           "end_time": "2026-12-22T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1pVQcWgXUMphZIf5sELC3d",
         "desired_uris": [
@@ -81309,8 +81309,101 @@
           "21": "USC4R1201097"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T22:00:00-0800",
+          "broadcast_start": "2026-12-22T20:00:00-0800",
+          "imported_at": "2026-12-23T13:19:14.285633926+00:00",
+          "last_updated": "2026-12-23 13:19 UTC",
           "name": "KALX - FREEFORM - 2026-12-22 8:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Chastity Belt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315ef9af39a5e268e989b7c78",
+              "name": "Pavement"
+            },
+            {
+              "artists": [
+                "Chastity Belt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ffba5d626da9bd6528e22f7",
+              "name": "Different Now"
+            },
+            {
+              "artists": [
+                "Chastity Belt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a938b0b741e77ca45fd03fc9",
+              "name": "Time to Go Home"
+            },
+            {
+              "artists": [
+                "Chastity Belt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308046179412e6e836de6e3de",
+              "name": "Talk About"
+            },
+            {
+              "artists": [
+                "Julia Shapiro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739422e0318814d7e7f5a79d4e",
+              "name": "Natural"
+            },
+            {
+              "artists": [
+                "Julia Shapiro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323d529cf9aab232a8cbbf0cc",
+              "name": "Hall of Mirrors"
+            },
+            {
+              "artists": [
+                "Vicious Vicious"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e4887d54378274ce94c52b7",
+              "name": "Lofi"
+            },
+            {
+              "artists": [
+                "Sylvan Esso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb86fe729e5625a8462922e9",
+              "name": "Back Again"
+            },
+            {
+              "artists": [
+                "Mike D"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfa6701656d2c9669f6e5f14",
+              "name": "I Don't Care"
+            },
+            {
+              "artists": [
+                "The Womack Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273359d25b180ae95c95cde86b8",
+              "name": "Didn’t Mean Much To Me"
+            },
+            {
+              "artists": [
+                "Velocity Girl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376ab88e3874371740ac22dd6",
+              "name": "I Don't Care If You Go - Acoustic"
+            },
+            {
+              "artists": [
+                "THAO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2936f7a8d49d127a62b430d",
+              "name": "Fossils"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23540244/FREEFORM",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/1pVQcWgXUMphZIf5sELC3d"
         }
       },
       "needs_reconciliation": false
