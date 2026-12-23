@@ -80262,7 +80262,7 @@
           "start_time": "2026-12-22T07:00:00-0800",
           "end_time": "2026-12-22T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3eWWDtku9XlYVWOb7qlg9U",
         "desired_uris": [
@@ -80321,8 +80321,110 @@
           "26": "JPPO02601165"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T09:00:00-0800",
+          "broadcast_start": "2026-12-22T07:00:00-0800",
+          "imported_at": "2026-12-23T13:15:02.103514092+00:00",
+          "last_updated": "2026-12-23 13:15 UTC",
           "name": "KALX - Sonic Travelog - 2026-12-22",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Roy Ayers Ubiquity"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df636d19d4b1759a55490d43",
+              "name": "Everybody Loves The Sunshine"
+            },
+            {
+              "artists": [
+                "Mulatu Astatke",
+                "Hoodna Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734edd35447455c413a0d469d2",
+              "name": "Tension"
+            },
+            {
+              "artists": [
+                "Stan Getz",
+                "João Gilberto",
+                "Antônio Carlos Jobim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bbf35173afc8f6ae9041b6c3",
+              "name": "Para Machuchar Meu Coracao"
+            },
+            {
+              "artists": [
+                "Alt Jazz Ark Corpus X Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328fead4163ad60050ce07897",
+              "name": "Forgotten Aspect"
+            },
+            {
+              "artists": [
+                "Tony Allen",
+                "Hugh Masekela"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731fd74417f27e2aff3471babc",
+              "name": "Never (Lagos Never Gonna Be the Same)"
+            },
+            {
+              "artists": [
+                "Kokoroko",
+                "LULU."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395ee9ba6913b82d4724ec1f7",
+              "name": "Idea 5 (Call My Name) [feat. LULU.]"
+            },
+            {
+              "artists": [
+                "Dolly Parton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6b59b662ca7c409822302e9",
+              "name": "Light of a Clear Blue Morning"
+            },
+            {
+              "artists": [
+                "Natalie Merchant",
+                "Chicago Symphony Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb8d2d4086838a8445067a74",
+              "name": "Cabinet of Wonder (theme song)"
+            },
+            {
+              "artists": [
+                "Tracy Chapman",
+                "Luciano Pavarotti",
+                "Orchestra Sinfonica Italiana",
+                "José Molina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738307c4f95c34e8acc0f38ed0",
+              "name": "Baby Can I Hold You"
+            },
+            {
+              "artists": [
+                "Ana Lua Caiano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd0e158809eaeace3d33b886",
+              "name": "Come, Come, Cresce"
+            },
+            {
+              "artists": [
+                "Altin Gün"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a53ea6f00eba1ade5cc11bc7",
+              "name": "Goca Dünya"
+            },
+            {
+              "artists": [
+                "Laufey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d3863cf5bb4f89cfbe83289",
+              "name": "Silver Lining"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23537375/Sonic-Travelog",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/3eWWDtku9XlYVWOb7qlg9U"
         }
       },
       "needs_reconciliation": false
