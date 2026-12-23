@@ -81093,7 +81093,7 @@
           "start_time": "2026-12-22T18:00:00-0800",
           "end_time": "2026-12-22T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "72WY68xKdnYDEK5AL2k41d",
         "desired_uris": [
@@ -81147,8 +81147,105 @@
           "23": "JPWP02670611"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T20:00:00-0800",
+          "broadcast_start": "2026-12-22T18:00:00-0800",
+          "imported_at": "2026-12-23T13:18:32.073014079+00:00",
+          "last_updated": "2026-12-23 13:18 UTC",
           "name": "KALX - Fresh to Death - 2026-12-22",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Groove Armada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9e56cd32b9ece2b72c4c01f",
+              "name": "Remember"
+            },
+            {
+              "artists": [
+                "Dave Pike"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d17b23f2c65cfe3b52ca80d",
+              "name": "Jet Set"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273838c7a905f502efb1fc4e80c",
+              "name": "Creación del Universo"
+            },
+            {
+              "artists": [
+                "SAULT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9155e45066848a613bd631f",
+              "name": "Courage"
+            },
+            {
+              "artists": [
+                "Joy Guerrilla"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303795e9955dc0b8455854f61",
+              "name": "Big Sur Overlook (Afternoon)"
+            },
+            {
+              "artists": [
+                "Jimmy McGriff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27371e683dfb8db941ba511649c",
+              "name": "Groove Grease"
+            },
+            {
+              "artists": [
+                "Prince Buster"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739dc62af4db4272fd76f19b32",
+              "name": "007 (Shanty Town) [Live]"
+            },
+            {
+              "artists": [
+                "Jacob Miller",
+                "Inner Circle",
+                "Ray I"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6a038a898a7b6a598e7dea7",
+              "name": "Silver Bells (feat. Ray I, Inner Circle)"
+            },
+            {
+              "artists": [
+                "Thee Sinseers",
+                "Joey Quiñones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cea5e810a36bf0e912d4bcab",
+              "name": "Let's Fall In Love (Again)"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "King Of The Lower East Side"
+            },
+            {
+              "artists": [
+                "Paul Revere & The Raiders",
+                "Mark Lindsay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8fd1371d7982b96b0b2d619",
+              "name": "Rain, Sleet, Snow"
+            },
+            {
+              "artists": [
+                "T. Rex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d8f945e0be09ae13d0a46ef",
+              "name": "Sensation Boulevard"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23539794/Fresh-to-Death",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/72WY68xKdnYDEK5AL2k41d"
         }
       },
       "needs_reconciliation": false
