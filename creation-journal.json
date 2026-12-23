@@ -170321,7 +170321,7 @@
           "start_time": "2026-12-22T12:00:00-0800",
           "end_time": "2026-12-22T16:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1PUYHb224qE4qIo0GbCKjt",
         "desired_uris": [
@@ -170370,8 +170370,107 @@
           "21": "USAT20002141"
         },
         "listing": {
+          "broadcast_end": "2026-12-22T16:00:00-0800",
+          "broadcast_start": "2026-12-22T12:00:00-0800",
+          "imported_at": "2026-12-23T13:30:56.416796731+00:00",
+          "last_updated": "2026-12-23 13:30 UTC",
           "name": "KPOO - Uplift Show - 2026-12-22",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c43e81166cfa4c9be997efd3",
+              "name": "A Love Supreme, Pt. I – Acknowledgement"
+            },
+            {
+              "artists": [
+                "John Coltrane Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c62cffc3dd35358689c28af8",
+              "name": "Greensleeves"
+            },
+            {
+              "artists": [
+                "Billie Holiday"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336f90caea647366a9d2613e2",
+              "name": "I've Got My Love to Keep Me Warm"
+            },
+            {
+              "artists": [
+                "Ella Fitzgerald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27356849c42c652a7e4025fd6eb",
+              "name": "Sleigh Ride"
+            },
+            {
+              "artists": [
+                "Paul Chambers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273414f6f90c6785b23d8d73629",
+              "name": "You'd Be So Nice to Come Home To - Remastered 2003"
+            },
+            {
+              "artists": [
+                "Duke Ellington",
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732def9ef3f6a82c8d6fd8c143",
+              "name": "In A Sentimental Mood"
+            },
+            {
+              "artists": [
+                "Nina Simone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730cf2e3d1e85c5bd6d7bedee0",
+              "name": "I Wish I Knew How It Would Feel to Be Free"
+            },
+            {
+              "artists": [
+                "Roy Hargrove Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0b22fccd0551cd62d3dd544",
+              "name": "Caryisms"
+            },
+            {
+              "artists": [
+                "Kenny Burrell",
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d602a895591dd2018bf2442",
+              "name": "I Never Knew"
+            },
+            {
+              "artists": [
+                "Pharoah Sanders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735acae2233c89fb8387c6033b",
+              "name": "Love Is Everywhere"
+            },
+            {
+              "artists": [
+                "Miles Davis",
+                "John Coltrane",
+                "Cannonball Adderley",
+                "Bill Evans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348713eebe44a437d9cb7a452",
+              "name": "On Green Dolphin Street (feat. John Coltrane, Cannonball Adderley & Bill Evans)"
+            },
+            {
+              "artists": [
+                "Red Garland Quintet",
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736274bc0a3acd72f2dae80b21",
+              "name": "Lazy Mae - Instrumental"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23538603/Uplift-Show",
+          "station": "KPOO",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/1PUYHb224qE4qIo0GbCKjt"
         }
       },
       "needs_reconciliation": false
