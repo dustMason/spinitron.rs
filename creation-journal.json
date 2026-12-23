@@ -110008,7 +110008,7 @@
           "start_time": "2026-12-22T10:00:20-08:00",
           "end_time": "2026-12-22T13:00:14-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7I2m59rxurTOlutC7h3e3c",
         "desired_uris": [
@@ -110057,8 +110057,101 @@
           "spotify:track:0JuXNcbA4jqJgDzIO90f1D"
         ],
         "listing": {
+          "broadcast_end": "2026-12-22T13:00:14-08:00",
+          "broadcast_start": "2026-12-22T10:00:20-08:00",
+          "imported_at": "2026-12-23T13:24:35.763932438+00:00",
+          "last_updated": "2026-12-23 13:24 UTC",
           "name": "KEXP - The Midday Show - 2026-12-22",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Star's Revenge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c2d36f46be16dcd3dc22d52",
+              "name": "Clean"
+            },
+            {
+              "artists": [
+                "Lucius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398e9a5d4ee277d12778dc166",
+              "name": "Two of Us On the Run"
+            },
+            {
+              "artists": [
+                "The Who"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4bce589ca107c9ca77cd3d6",
+              "name": "The Kids Are Alright"
+            },
+            {
+              "artists": [
+                "Hot Snakes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273005b5fe9195eb733ce6d5b2d",
+              "name": "Plenty for All"
+            },
+            {
+              "artists": [
+                "Dehd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730fd4b359cf4f5dd96b7130fd",
+              "name": "Loner"
+            },
+            {
+              "artists": [
+                "Naked Eyes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c2ae96c8d4927fd621af795",
+              "name": "Always Something There to Remind Me"
+            },
+            {
+              "artists": [
+                "Mazzy Star"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389a392107ebd79818022b3ea",
+              "name": "Unreflected"
+            },
+            {
+              "artists": [
+                "Mandrake Handshake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731686acf22eaf13c6074269cc",
+              "name": "Degrees Of Freedom"
+            },
+            {
+              "artists": [
+                "Fugazi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fd55b3dfb2faa44fb03174a",
+              "name": "Full Disclosure"
+            },
+            {
+              "artists": [
+                "Black Belt Eagle Scout"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e75ebeb3fcec59fc97d7f083",
+              "name": "Fantasy"
+            },
+            {
+              "artists": [
+                "Brainstory"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e9e9883a5e3d5331d7bb7e8b",
+              "name": "Blend"
+            },
+            {
+              "artists": [
+                "Love"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ba2664ea69605fb8f3bfa64",
+              "name": "Alone Again Or"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68653/",
+          "station": "KEXP",
+          "track_count": 43,
+          "url": "https://open.spotify.com/playlist/7I2m59rxurTOlutC7h3e3c"
         }
       },
       "needs_reconciliation": false
