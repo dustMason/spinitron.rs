@@ -109694,6 +109694,56 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68651": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68651,
+          "title": "Early",
+          "url": "https://api.kexp.org/v2/shows/68651/",
+          "start_time": "2026-12-22T05:00:21-08:00",
+          "end_time": "2026-12-22T07:00:28-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6TlrfZmUtXOloEzVRU6TBa",
+          "spotify:track:3zQvG2eI6Ct1OFIodP35cc",
+          "spotify:track:5iA9pHdBc2r7mrtR1rQe8G",
+          "spotify:track:2XG8HF9Od86JIAzpczNQjX",
+          "spotify:track:685KAKiC15L0NRgEbP1nBC",
+          "spotify:track:71vnTUFoXjqP9W8sCVcMQG",
+          "spotify:track:0b3qIl1IEduH0FSAZy5GXd",
+          "spotify:track:6OAXoeQMzPzFE25tukazXY",
+          "spotify:track:3rJKyc4VZJtIVXHoNnZA4d",
+          "spotify:track:5yCb4luL1khzEZ8cu69g5z",
+          "spotify:track:1CxQcw6AI6zjV01dN4NSfp",
+          "spotify:track:3GOOBbC0uedCdUQZfSrwOp",
+          "spotify:track:0yfNXxlyXdmP0ue1iJijx1",
+          "spotify:track:2UKkLqST2xWpK8n1b0Xr5Z",
+          "spotify:track:20GZ8MYbT4zJjpZA55sROO",
+          "spotify:track:1GnsJnHaiRaezP5EqDsc3G",
+          "spotify:track:6QewNVIDKdSl8Y3ycuHIei",
+          "spotify:track:6fhNTP2BZzR3wri0qh1iKx",
+          "spotify:track:3H4hhFhMhXIn8gBeS0Jxfs",
+          "spotify:track:7yTySETp84E5pUtcymX4JS",
+          "spotify:track:6Hv5QRaBG0W9JRLHYtyIRL",
+          "spotify:track:6jTyJuJJgES5FnjE5hxWwD",
+          "spotify:track:7x09jX8yA9jz0pLIkdKEuh",
+          "spotify:track:6lXTDKygGsaPoJsVFx1QkQ",
+          "spotify:track:2ta5309xLecl6NVxT0uxZ7",
+          "spotify:track:55LqsLfv1S01SoVPbR8naN",
+          "spotify:track:25Bjna4UX5hKV0RDz62ftP",
+          "spotify:track:6xO3TvEACMynV9hOXgDn2j",
+          "spotify:track:0oxYB9GoOIDrdzniNdKC44"
+        ],
+        "listing": {
+          "name": "KEXP - Early - 2026-12-22",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
