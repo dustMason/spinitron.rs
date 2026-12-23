@@ -81585,7 +81585,7 @@
           "start_time": "2026-12-23T00:00:00-0800",
           "end_time": "2026-12-23T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "67ZdpdSM1V77eX5pJgZqZT",
         "desired_uris": [
@@ -81638,8 +81638,106 @@
           "23": "QM7282558737"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T02:00:00-0800",
+          "broadcast_start": "2026-12-23T00:00:00-0800",
+          "imported_at": "2026-12-23T13:20:39.248166811+00:00",
+          "last_updated": "2026-12-23 13:20 UTC",
           "name": "KALX - Waiting For The Bus - 2026-12-23",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Leroi Conroy",
+                "SARASON"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f92c683f444832acd8e679c",
+              "name": "Snowcat"
+            },
+            {
+              "artists": [
+                "Eric B. & Rakim",
+                "Marley Marl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9a71c225d94b8cb6638bb91",
+              "name": "Paid In Full"
+            },
+            {
+              "artists": [
+                "Say She She",
+                "Piya Malik"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d713deb37ce50b5198cca80",
+              "name": "Forget Me Not"
+            },
+            {
+              "artists": [
+                "Maggie Bjorklund"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349835daddd8b54dd60e73e4b",
+              "name": "Missing At Sea"
+            },
+            {
+              "artists": [
+                "Richard & Linda Thompson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da3702af5991136abca122ef",
+              "name": "The Calvary Cross"
+            },
+            {
+              "artists": [
+                "Eje Eje"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273968eb67cd409bfd62f37042a",
+              "name": "Phantom Love"
+            },
+            {
+              "artists": [
+                "billy woods",
+                "Lauren Kelly Benson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b101863dc395a80554588797",
+              "name": "Blood Thinner"
+            },
+            {
+              "artists": [
+                "Sairie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ce458fc01e74ca856016c52",
+              "name": "The Breeze On The Meadow"
+            },
+            {
+              "artists": [
+                "Baby Huey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba3786f61b86c99010f4f195",
+              "name": "California Dreamin'"
+            },
+            {
+              "artists": [
+                "Ouzo Bazooka",
+                "Yurika Hanashima"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8ad45cf32657d0eac0e7884",
+              "name": "I Dream Of Naomi"
+            },
+            {
+              "artists": [
+                "Tandy Love"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a555f722303fbc089cf0d7a",
+              "name": "Miste Me ?"
+            },
+            {
+              "artists": [
+                "The Pharcyde"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738248914bbbcdcba2d154c8de",
+              "name": "Drop"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23541064/Waiting-For-The-Bus",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/67ZdpdSM1V77eX5pJgZqZT"
         }
       },
       "needs_reconciliation": false
