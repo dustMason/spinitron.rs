@@ -83489,7 +83489,7 @@
           "start_time": "2026-12-24T00:00:00-0800",
           "end_time": "2026-12-24T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7mut27InVIUehbDippuLkH",
         "desired_uris": [
@@ -83535,8 +83535,102 @@
           "19": "USSM18000402"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T02:00:00-0800",
+          "broadcast_start": "2026-12-24T00:00:00-0800",
+          "imported_at": "2026-12-24T13:42:06.252976714+00:00",
+          "last_updated": "2026-12-24 13:42 UTC",
           "name": "KALX - Santa's Sludge - 2026-12-24",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Chat Pile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8f4828563a657fe3fbab989",
+              "name": "PEN I S MALL"
+            },
+            {
+              "artists": [
+                "Ashra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359ba2abda88d27b1913c6055",
+              "name": "Ice Train"
+            },
+            {
+              "artists": [
+                "American Motors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a77661c19c3954b16dd27073",
+              "name": "no horses"
+            },
+            {
+              "artists": [
+                "Wolves In The Throne Room"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c1f17a4a5fbbe6f6755476c",
+              "name": "Mountain Magick"
+            },
+            {
+              "artists": [
+                "Roger Doyle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ddf278343ce47c70e473bb7",
+              "name": "Skin Care"
+            },
+            {
+              "artists": [
+                "Oozing Wound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2dc9b72158cbf33bd8705cb",
+              "name": "Birth of a Flat Earther"
+            },
+            {
+              "artists": [
+                "Squarepusher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7789e5d85a251e23b0c62c4",
+              "name": "4001"
+            },
+            {
+              "artists": [
+                "Boris",
+                "Merzbow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f091e8a5372bc29fe54e4d9",
+              "name": "death valley"
+            },
+            {
+              "artists": [
+                "Joseph Kamaru"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d46b513de5d3cf9c5c20805",
+              "name": "Twathiaga Tukenete"
+            },
+            {
+              "artists": [
+                "Repulsion"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273505deb74491880b010891985",
+              "name": "Black Breath"
+            },
+            {
+              "artists": [
+                "Space Ghost"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c531dd30d5267737664b5a08",
+              "name": "VGM"
+            },
+            {
+              "artists": [
+                "Cough"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731123c08f79a0435e186bc1aa",
+              "name": "A Year In Suffering"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23546123/Santa-s-Sludge",
+          "station": "KALX",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/7mut27InVIUehbDippuLkH"
         }
       },
       "needs_reconciliation": false
