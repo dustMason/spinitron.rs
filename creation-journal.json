@@ -81840,7 +81840,7 @@
           "start_time": "2026-12-23T03:00:00-0800",
           "end_time": "2026-12-23T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5XiHfYGnZ67NyhBIXwGCY2",
         "desired_uris": [
@@ -81942,8 +81942,101 @@
           "47": "GBCFB2600210"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T07:00:00-0800",
+          "broadcast_start": "2026-12-23T03:00:00-0800",
+          "imported_at": "2026-12-24T13:35:10.687803496+00:00",
+          "last_updated": "2026-12-24 13:35 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-23 3:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Joni Mitchell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340a59e27df19f31576774900",
+              "name": "Coyote"
+            },
+            {
+              "artists": [
+                "Otis Redding"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27380b3ea64b9f7dc7a6b457638",
+              "name": "Day Tripper - Alternate Take"
+            },
+            {
+              "artists": [
+                "The Youngbloods"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f951a0fe43fad44d3f3fc0d8",
+              "name": "On Sir Francis Drake"
+            },
+            {
+              "artists": [
+                "Karate Boogaloo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0e0e9e7d8eabdc14eccd6f7",
+              "name": "Head First"
+            },
+            {
+              "artists": [
+                "Jana Irmert"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399a29c5645179e26449019a3",
+              "name": "A Fear Of Wasps"
+            },
+            {
+              "artists": [
+                "Orange Juice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336da1e63dda45a43d43da6ef",
+              "name": "Falling and Laughing"
+            },
+            {
+              "artists": [
+                "Alex Yu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f89f193e6452f7832d8f341e",
+              "name": "House"
+            },
+            {
+              "artists": [
+                "The Drin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e11cd65ed998d277f4a4d45",
+              "name": "The Sky Has Lost the Smile"
+            },
+            {
+              "artists": [
+                "Felt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27321dbfd05c08227bf21e81d55",
+              "name": "The Day The Rain Came Down"
+            },
+            {
+              "artists": [
+                "Shoes For Industry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739944ccc4342f3c70b6809ee6",
+              "name": "Fear Of Wages"
+            },
+            {
+              "artists": [
+                "Blur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334cbf7013afccc7df67fa43f",
+              "name": "End of a Century"
+            },
+            {
+              "artists": [
+                "Soup Activists"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357f7409cfe71fd8170a40d6d",
+              "name": "Chateau Kids"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23541716/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 47,
+          "url": "https://open.spotify.com/playlist/5XiHfYGnZ67NyhBIXwGCY2"
         }
       },
       "needs_reconciliation": false
