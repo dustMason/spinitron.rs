@@ -111836,7 +111836,7 @@
           "start_time": "2026-12-23T22:00:11-08:00",
           "end_time": "2026-12-24T01:00:10-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1z3noVHRlBmpftHiVkMJcW",
         "desired_uris": [
@@ -111886,8 +111886,102 @@
           "spotify:track:3sXl6SoKsHjCLKyrXu9HlD"
         ],
         "listing": {
+          "broadcast_end": "2026-12-24T01:00:10-08:00",
+          "broadcast_start": "2026-12-23T22:00:11-08:00",
+          "imported_at": "2026-12-24T13:34:23.547651795+00:00",
+          "last_updated": "2026-12-24 13:34 UTC",
           "name": "KEXP - Variety Mix - 2026-12-23 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Blue Nile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273486583ee23723d10b9dce673",
+              "name": "Christmas"
+            },
+            {
+              "artists": [
+                "Sven Wunder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309b2d1d56a56adf2a1d2c234",
+              "name": "Snowdrops"
+            },
+            {
+              "artists": [
+                "The Orb"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccc8774874c85b1b418afe6f",
+              "name": "The Land of Green Ginger"
+            },
+            {
+              "artists": [
+                "The Free Design"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301f039c75f5068610d4cc650",
+              "name": "The Proper Ornaments"
+            },
+            {
+              "artists": [
+                "Amaro Freitas",
+                "Brandee Younger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389decc4648ffe8516251986b",
+              "name": "Gloriosa"
+            },
+            {
+              "artists": [
+                "August Darnell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db7491ce7a4e7f51783ea1d7",
+              "name": "Christmas On Riverside Drive"
+            },
+            {
+              "artists": [
+                "CAN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d653399b11a72ca4afd90c0b",
+              "name": "Little Star Of Bethlehem"
+            },
+            {
+              "artists": [
+                "Genesis Owusu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370202a53753de37a79b85d4a",
+              "name": "BLESSED ARE THE MEEK"
+            },
+            {
+              "artists": [
+                "Snapped Ankles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd9adbf49cd9fe67915c4e34",
+              "name": "Smart World"
+            },
+            {
+              "artists": [
+                "Vanishing Twin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fa3ef53f951fad62f6d731ac",
+              "name": "The Organism"
+            },
+            {
+              "artists": [
+                "Parliament"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273044fbdcb779b28e9ff94ee58",
+              "name": "All Your Goodies Are Gone"
+            },
+            {
+              "artists": [
+                "Logic1000"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d55aff1d9660931056bc9288",
+              "name": "48 Fairmount"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68665/",
+          "station": "KEXP",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/1z3noVHRlBmpftHiVkMJcW"
         }
       },
       "needs_reconciliation": false
