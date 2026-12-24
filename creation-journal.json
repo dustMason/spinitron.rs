@@ -171150,7 +171150,7 @@
           "start_time": "2026-12-23T06:00:00-0800",
           "end_time": "2026-12-23T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5LX3Qodtesr3WjxVetHtPf",
         "desired_uris": [
@@ -171242,8 +171242,109 @@
           "42": "USIR28000016"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T09:00:00-0800",
+          "broadcast_start": "2026-12-23T06:00:00-0800",
+          "imported_at": "2026-12-24T13:23:48.497049519+00:00",
+          "last_updated": "2026-12-24 13:23 UTC",
           "name": "KPOO - Way back Wednesday w/D.J Marcus 6:00 AM PST 8:00AM PST. west Coast Christmas Wed - 2026-12-23",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Atlantic Starr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273401aae595879c8abde4252a6",
+              "name": "Silver Shadow"
+            },
+            {
+              "artists": [
+                "Commodores"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab5f70c7976db40f921f5746",
+              "name": "Lady (You Bring Me Up)"
+            },
+            {
+              "artists": [
+                "Toni Braxton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273126720399a6b06e1c6bd46c6",
+              "name": "He Wasn't Man Enough"
+            },
+            {
+              "artists": [
+                "Carl Carlton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273117677a6ce6415dc5b70608c",
+              "name": "She's A Bad Mama Jama (She's Built, She's Stacked)"
+            },
+            {
+              "artists": [
+                "Cameo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736241e116e65cf4ada40b93e8",
+              "name": "Word Up! - Single Version"
+            },
+            {
+              "artists": [
+                "SWV",
+                "Teddy Riley",
+                "Franklyn Grant",
+                "Allen Gordon, Jr. aka \"ALLSTAR\""
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e89a5a64dde4e95130e79de4",
+              "name": "Right Here (Human Nature Duet) - Extended Human Nature Mix"
+            },
+            {
+              "artists": [
+                "Quincy Jones",
+                "Barry White",
+                "Al B. Sure!",
+                "James Ingram",
+                "El DeBarge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e54df897195b6dd5745adaf",
+              "name": "The Secret Garden (Sweet Seduction Suite)"
+            },
+            {
+              "artists": [
+                "Con Funk Shun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b1b2f855fb1a7d429463a6c",
+              "name": "Too Tight"
+            },
+            {
+              "artists": [
+                "Dru Hill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf296ddc4884423db4c9b8d7",
+              "name": "Tell Me"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b750cb187c58078e7ce8d24",
+              "name": "Silent Night"
+            },
+            {
+              "artists": [
+                "Anita Baker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f9595913b31c6e8c89f119f",
+              "name": "Angel"
+            },
+            {
+              "artists": [
+                "Mary J. Blige",
+                "Nas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396fce33ce14c90aee61017a0",
+              "name": "Love Is All We Need"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23542236/Way-back-Wednesday-w-D-J-Marcus-6-00-AM-PST-8-00AM-PST-west-Coast-Christmas-Wednesday",
+          "station": "KPOO",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/5LX3Qodtesr3WjxVetHtPf"
         }
       },
       "needs_reconciliation": false
