@@ -111685,7 +111685,7 @@
           "start_time": "2026-12-23T19:00:27-08:00",
           "end_time": "2026-12-23T22:00:11-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3N6ggVCfxCd3K2FP6FPGvB",
         "desired_uris": [
@@ -111726,8 +111726,102 @@
           "spotify:track:4iUuZ1ly7xV2q3p6oj3uxW"
         ],
         "listing": {
+          "broadcast_end": "2026-12-23T22:00:11-08:00",
+          "broadcast_start": "2026-12-23T19:00:27-08:00",
+          "imported_at": "2026-12-24T13:33:40.989532714+00:00",
+          "last_updated": "2026-12-24 13:33 UTC",
           "name": "KEXP - Astral Plane - 2026-12-23",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Monkees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ee1803947d77343b2dfbc45",
+              "name": "House of Broken Gingerbread"
+            },
+            {
+              "artists": [
+                "Paul Revere & The Raiders",
+                "Mark Lindsay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8fd1371d7982b96b0b2d619",
+              "name": "Rain, Sleet, Snow"
+            },
+            {
+              "artists": [
+                "Nolan Potter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734feac84f2ef7b459277aa65d",
+              "name": "My Favorite Things"
+            },
+            {
+              "artists": [
+                "Rotary Connection"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8c9f7e3f40afdf0f4e82520",
+              "name": "Peace At Last"
+            },
+            {
+              "artists": [
+                "Kelly Finnigan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273649b915660355456b557938f",
+              "name": "No Time To Be Sad"
+            },
+            {
+              "artists": [
+                "The Dip"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aabdc9a6d24390e4fa43d68d",
+              "name": "Santa's Got a Sweet Tooth"
+            },
+            {
+              "artists": [
+                "The Cleaners From Venus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a28e847b4f15a346edbf497a",
+              "name": "Glammy Little Christmas"
+            },
+            {
+              "artists": [
+                "Emerson, Lake & Palmer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b339a57c5b7a55052a5a4640",
+              "name": "I Believe in Father Christmas"
+            },
+            {
+              "artists": [
+                "Bob Morrison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e970a791f6bb83649dcf766",
+              "name": "It's Christmas"
+            },
+            {
+              "artists": [
+                "The Raveonettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730288c044e8eb80392f439803",
+              "name": "Come On Santa"
+            },
+            {
+              "artists": [
+                "The Jigsaw Seen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae95ee50f308fb72c6a9ca05",
+              "name": "What About Christmas?"
+            },
+            {
+              "artists": [
+                "Low"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0be988f5626c732e89107ce",
+              "name": "Taking Down the Tree"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68664/",
+          "station": "KEXP",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/3N6ggVCfxCd3K2FP6FPGvB"
         }
       },
       "needs_reconciliation": false
