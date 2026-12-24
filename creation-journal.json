@@ -171729,7 +171729,7 @@
           "start_time": "2026-12-23T15:00:00-0800",
           "end_time": "2026-12-23T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5ZdJBDVnyxmMqirTcHNDEx",
         "desired_uris": [
@@ -171779,8 +171779,105 @@
           "21": "GBHWT0500072"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T17:30:00-0800",
+          "broadcast_start": "2026-12-23T15:00:00-0800",
+          "imported_at": "2026-12-24T13:25:52.797458195+00:00",
+          "last_updated": "2026-12-24 13:25 UTC",
           "name": "KPOO - Wake The Town - 2026-12-23",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Lynn Taitt",
+                "The Jets"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c8588a6eca93dc92f1d64f9",
+              "name": "Why Did You Leave Me"
+            },
+            {
+              "artists": [
+                "Roy Shirley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273212ea301ad95fadc6f594cb8",
+              "name": "Got to Be a Winner"
+            },
+            {
+              "artists": [
+                "Barry Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735684de89987b46d659938725",
+              "name": "Can't Live Like This"
+            },
+            {
+              "artists": [
+                "Tommy McCook"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c52239adb6e2b2b3598b3abe",
+              "name": "Caltone Special"
+            },
+            {
+              "artists": [
+                "Roy Shirley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273212ea301ad95fadc6f594cb8",
+              "name": "Music Field"
+            },
+            {
+              "artists": [
+                "Desmond Dekker",
+                "Desmond Dekker & The Aces"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c15072013128759b0f1578d4",
+              "name": "You've Got Your Troubles"
+            },
+            {
+              "artists": [
+                "Delroy Wilson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f0b1b025ec3f9e2188a75fc",
+              "name": "Can't Stand It"
+            },
+            {
+              "artists": [
+                "Marcia Griffiths"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379867faaed74d49d6b7a9e38",
+              "name": "Toil (My Ambition), Pt. 1"
+            },
+            {
+              "artists": [
+                "MFSB",
+                "The Three Degrees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd82a45b652fb7ea2e9e6e21",
+              "name": "Love Is the Message (feat. The Three Degrees)"
+            },
+            {
+              "artists": [
+                "Rachid Taha"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273671f4fb522764279f84987d4",
+              "name": "Ya Rayah"
+            },
+            {
+              "artists": [
+                "Baba Brooks & His Recording Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ea1c64ddf5194b4bcc33ee0",
+              "name": "1st Session - aka First Session"
+            },
+            {
+              "artists": [
+                "The Zodiacs",
+                "The Baba Brooks Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bce8f957a45b80d47c8bbd22",
+              "name": "Wake Me, Shake Me (Take 2)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23544173/Wake-The-Town",
+          "station": "KPOO",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/5ZdJBDVnyxmMqirTcHNDEx"
         }
       },
       "needs_reconciliation": false
