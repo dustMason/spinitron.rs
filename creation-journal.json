@@ -110927,7 +110927,7 @@
           "start_time": "2026-12-23T05:00:27-08:00",
           "end_time": "2026-12-23T07:01:15-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5urlsj2BHHj0fYwlNq1P7R",
         "desired_uris": [
@@ -110957,8 +110957,102 @@
           "spotify:track:13a6JphWDoq5Ap4c6jyDFT"
         ],
         "listing": {
+          "broadcast_end": "2026-12-23T07:01:15-08:00",
+          "broadcast_start": "2026-12-23T05:00:27-08:00",
+          "imported_at": "2026-12-24T13:30:04.751537314+00:00",
+          "last_updated": "2026-12-24 13:30 UTC",
           "name": "KEXP - Early - 2026-12-23",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Clio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273571d9c830807ebb5154de85d",
+              "name": "T'as vu"
+            },
+            {
+              "artists": [
+                "The Flints",
+                "Night Tapes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738677d6958c79e78fcd8708d6",
+              "name": "Supernatural Feelings - Remix"
+            },
+            {
+              "artists": [
+                "Thievery Corporation"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273976bc2ace1672ba9400a0662",
+              "name": "Lebanese Blonde"
+            },
+            {
+              "artists": [
+                "Jazzy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733417fc70ee4b8d7c370cbb73",
+              "name": "Fantasy"
+            },
+            {
+              "artists": [
+                "Esther Phillips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736922a58e6d6f5b2182b35ccd",
+              "name": "Try Me"
+            },
+            {
+              "artists": [
+                "Amy Winehouse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc65d5638a3de4a0bdf3c05f",
+              "name": "Back To Black"
+            },
+            {
+              "artists": [
+                "Fat Dog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e611c4e324d24ab832801826",
+              "name": "Snakes"
+            },
+            {
+              "artists": [
+                "Being Dead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381c060eeedf7779f9de8a98a",
+              "name": "Aquarium"
+            },
+            {
+              "artists": [
+                "Eddie Vedder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ed52339ae78ac1b695e8d80",
+              "name": "Hard Sun"
+            },
+            {
+              "artists": [
+                "Imperial Teen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d68cbe23d112171c8937dc63",
+              "name": "Overdrive"
+            },
+            {
+              "artists": [
+                "Orchestral Manoeuvres In The Dark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346c913077ad733cf423eab13",
+              "name": "Enola Gay"
+            },
+            {
+              "artists": [
+                "Caroline Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392dac5b7002b6da9ba53159c",
+              "name": "Cement Head"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68659/",
+          "station": "KEXP",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/5urlsj2BHHj0fYwlNq1P7R"
         }
       },
       "needs_reconciliation": false
