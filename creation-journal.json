@@ -170964,7 +170964,7 @@
           "start_time": "2026-12-23T00:00:00-0800",
           "end_time": "2026-12-23T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "39PRV7dy8jFJWSz5TbuyhA",
         "desired_uris": [
@@ -171034,8 +171034,108 @@
           "31": "FRUM71600286"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T06:00:00-0800",
+          "broadcast_start": "2026-12-23T00:00:00-0800",
+          "imported_at": "2026-12-24T13:23:06.454886950+00:00",
+          "last_updated": "2026-12-24 13:23 UTC",
           "name": "KPOO - Over Nite Sounds - 2026-12-23",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Kylie Minogue"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332f9edb368bb57d39397a01e",
+              "name": "Falling"
+            },
+            {
+              "artists": [
+                "Vickie Ryan",
+                "Corey Holmes",
+                "Jonny Montana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b99948c480cb7406f54bc8f1",
+              "name": "Believe In Yourself - Classic House Vox Remix"
+            },
+            {
+              "artists": [
+                "KAYTRANADA",
+                "Little Dragon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2f893f4215f2930e7320355",
+              "name": "BULLETS"
+            },
+            {
+              "artists": [
+                "George Frideric Handel",
+                "Jeanine De Bique",
+                "Concerto Köln",
+                "Luca Quintavalle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e7ceabee92ada3c926e7771",
+              "name": "Deidamia (Act 3): M'hai resa infelice"
+            },
+            {
+              "artists": [
+                "Nat King Cole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731534a2ecd7327f65f9d18304",
+              "name": "A Nightingale Sang In Berkeley Square"
+            },
+            {
+              "artists": [
+                "Lachuné"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb411380f2b9fbe3eafb1ec6",
+              "name": "Dreams"
+            },
+            {
+              "artists": [
+                "Teddy Pendergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365cfa1e7a63acbc7a5ddbe86",
+              "name": "Come Go with Me"
+            },
+            {
+              "artists": [
+                "Jill Scott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cfb838245b5b5bc9337c6d84",
+              "name": "Beautiful People"
+            },
+            {
+              "artists": [
+                "The Anita Lofton Project"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ee827a37b1d6d902671c9b1",
+              "name": "I Wanna Live Forever"
+            },
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273299b96319db49df29b17ba19",
+              "name": "Burning of the Midnight Lamp"
+            },
+            {
+              "artists": [
+                "Lianne La Havas",
+                "Willy Mason"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273031126e327368d213942b96b",
+              "name": "No Room for Doubt (feat. Willy Mason)"
+            },
+            {
+              "artists": [
+                "Roze"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27302a07e52cc8e24e9179e10a5",
+              "name": "A Change Is Gonna Come"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23541308/Over-Nite-Sounds",
+          "station": "KPOO",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/39PRV7dy8jFJWSz5TbuyhA"
         }
       },
       "needs_reconciliation": false
