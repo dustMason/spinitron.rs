@@ -82051,7 +82051,7 @@
           "start_time": "2026-12-23T07:00:00-0800",
           "end_time": "2026-12-23T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1vp0uchgdoz1EHKlnWlSIN",
         "desired_uris": [
@@ -82103,8 +82103,102 @@
           "22": "US6PQ2600017"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T09:00:00-0800",
+          "broadcast_start": "2026-12-23T07:00:00-0800",
+          "imported_at": "2026-12-24T13:35:51.273712267+00:00",
+          "last_updated": "2026-12-24 13:35 UTC",
           "name": "KALX - For Listeners Coming back Home This Eve, Eve Christmas Morning. - 2026-12-23",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Bon Iver"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314c6132922068f7cd217862d",
+              "name": "Babys - AIR Studios – 4AD/Jagjaguwar Session"
+            },
+            {
+              "artists": [
+                "Phoebe Bridgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325a647ace83ba32770ab5d0f",
+              "name": "Haunted"
+            },
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e9ac108c19e6adc13d4fd9a",
+              "name": "Mystery Of Love - Demo"
+            },
+            {
+              "artists": [
+                "Barbara Forstner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cedda838493d3b0d40b88b5b",
+              "name": "One Day"
+            },
+            {
+              "artists": [
+                "This Is Lorelei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c456875e0df6d8195f4b5545",
+              "name": "Hey Sarah Is It Gonna Rain Forever"
+            },
+            {
+              "artists": [
+                "Bill Callahan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736172648d29acadc71f725e35",
+              "name": "Lonely City"
+            },
+            {
+              "artists": [
+                "Wilco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f1e69b2dd97e72671c99cdd",
+              "name": "Ashes of American Flags"
+            },
+            {
+              "artists": [
+                "Songs: Ohia",
+                "Jason Molina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389b54a2385458cbe68bc35c6",
+              "name": "Farewell Transmission"
+            },
+            {
+              "artists": [
+                "Townes Van Zandt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c883be3287c02f857e91c06",
+              "name": "Fare Thee Well, Miss Carousel"
+            },
+            {
+              "artists": [
+                "Billy Joel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d287ed0734d4fcf11f9a0000",
+              "name": "New York State of Mind"
+            },
+            {
+              "artists": [
+                "Tom Waits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c853aae7a8aa1db84a52dd8",
+              "name": "Ol' 55"
+            },
+            {
+              "artists": [
+                "Cameron Winter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f7045289e0dc19f1d45aa5d",
+              "name": "Vines - Live at Carnegie Hall"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23542345/For-Listeners-Coming-back-Home-This-Eve-Eve-Christmas-Morning",
+          "station": "KALX",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/1vp0uchgdoz1EHKlnWlSIN"
         }
       },
       "needs_reconciliation": false
