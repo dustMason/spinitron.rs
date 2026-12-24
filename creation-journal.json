@@ -171359,7 +171359,7 @@
           "start_time": "2026-12-23T09:00:00-0800",
           "end_time": "2026-12-23T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0vTjifWIoLoJVdM6cf618K",
         "desired_uris": [
@@ -171445,8 +171445,103 @@
           "39": "USMC15209547"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T12:00:00-0800",
+          "broadcast_start": "2026-12-23T09:00:00-0800",
+          "imported_at": "2026-12-24T13:24:30.037407276+00:00",
+          "last_updated": "2026-12-24 13:24 UTC",
           "name": "KPOO - Tia Carroll's Awesome Radio Show - 2026-12-23",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Elton John"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733009007708ab5134936a58b3",
+              "name": "Rocket Man (I Think It's Going To Be A Long, Long Time)"
+            },
+            {
+              "artists": [
+                "The Brand New Heavies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb7929e341831d0f78311c4c",
+              "name": "Brother Sister"
+            },
+            {
+              "artists": [
+                "The Stylistics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3a052d51a0d8322b7d982bb",
+              "name": "Betcha By Golly, Wow"
+            },
+            {
+              "artists": [
+                "Elton John"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310a2dbd14d14e7495e7bf7e5",
+              "name": "Bennie And The Jets"
+            },
+            {
+              "artists": [
+                "Eric Gales"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e214af72644bdc3cb4ee569",
+              "name": "Change In Me (The Rebirth)"
+            },
+            {
+              "artists": [
+                "Alan Menken",
+                "Howard Ashman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f902e0f4337a55aa20519e6",
+              "name": "Friend Like Me - Instrumental"
+            },
+            {
+              "artists": [
+                "Fantastic Negrito"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ceef446b1f7b63adb07ee3d5",
+              "name": "An Honest Man"
+            },
+            {
+              "artists": [
+                "Igor Prado",
+                "Justgroove"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cca7375feb83367e2436fd5b",
+              "name": "Tell Me What's on Your Mind"
+            },
+            {
+              "artists": [
+                "The Whispers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739cc4d4e0e49c18225232ea86",
+              "name": "And the Beat Goes On"
+            },
+            {
+              "artists": [
+                "Luther Vandross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273102bebc4807fc0952a754d0f",
+              "name": "Never Too Much"
+            },
+            {
+              "artists": [
+                "Luther Vandross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c9ab9e27f91188035a8be6a",
+              "name": "At Christmas Time (Remastered 2023)"
+            },
+            {
+              "artists": [
+                "Booker T. & the M.G.'s"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346007ceff2f1c33c9b9ec19c",
+              "name": "Green Onions"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23542922/Tia-Carroll-s-Awesome-Radio-Show",
+          "station": "KPOO",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/0vTjifWIoLoJVdM6cf618K"
         }
       },
       "needs_reconciliation": false
