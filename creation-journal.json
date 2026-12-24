@@ -82213,7 +82213,7 @@
           "start_time": "2026-12-23T09:00:00-0800",
           "end_time": "2026-12-23T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3qFSaZjmAKzkZOMNeRO3Od",
         "desired_uris": [
@@ -82311,8 +82311,106 @@
           "45": "USPR36209016"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T12:00:00-0800",
+          "broadcast_start": "2026-12-23T09:00:00-0800",
+          "imported_at": "2026-12-24T13:36:35.747293523+00:00",
+          "last_updated": "2026-12-24 13:36 UTC",
           "name": "KALX - FREEFORM - 2026-12-23",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Traditional",
+                "Anonymous 4",
+                "Andrew Lawrence-King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfd85b12daa6a3810fbeae11",
+              "name": "The seven rejoices of Mary: The seven rejoices of Mary"
+            },
+            {
+              "artists": [
+                "Sting"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba6f7fae63971e4515441f81",
+              "name": "There Is No Rose Of Such Virtue"
+            },
+            {
+              "artists": [
+                "The Monkees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f341926c979c6bef11343954",
+              "name": "Riu Chiu - TV Version"
+            },
+            {
+              "artists": [
+                "Alan Mills"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273885586bd492cbb4f24921ff5",
+              "name": "The Huron Carol"
+            },
+            {
+              "artists": [
+                "June Tabor",
+                "Andy Cutting",
+                "Mark Emerson",
+                "Tim Harries"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b27277de10abab4f15aa839",
+              "name": "Send Us a Quiet Night"
+            },
+            {
+              "artists": [
+                "Com Truise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385a033f9d9b8f329c27f60f7",
+              "name": "Worldline"
+            },
+            {
+              "artists": [
+                "Kate Rusby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd03718ffb76d3ba48564fcf",
+              "name": "Santa Never Brings Me a Banjo"
+            },
+            {
+              "artists": [
+                "Mary Gauthier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323f125ee9e0d184a309fc844",
+              "name": "Christmas In Paradise"
+            },
+            {
+              "artists": [
+                "Chris Isaak"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb97244ad4f37d83913629ce",
+              "name": "Washington Square"
+            },
+            {
+              "artists": [
+                "Rosie Thomas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee7c3d4082acd030313079dc",
+              "name": "Alone at Christmastime"
+            },
+            {
+              "artists": [
+                "Paul Simon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f3e6a17721a06228d458c70",
+              "name": "Getting Ready for Christmas Day"
+            },
+            {
+              "artists": [
+                "The Vaxxines"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736560b5d6d8412fda7d9572ad",
+              "name": "Rocknrolll Catastrophe"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23542854/FREEFORM",
+          "station": "KALX",
+          "track_count": 45,
+          "url": "https://open.spotify.com/playlist/3qFSaZjmAKzkZOMNeRO3Od"
         }
       },
       "needs_reconciliation": false
