@@ -111535,7 +111535,7 @@
           "start_time": "2026-12-23T16:00:36-08:00",
           "end_time": "2026-12-23T19:00:27-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0raHjY7l7YCGxlQweOtq9P",
         "desired_uris": [
@@ -111574,8 +111574,103 @@
           "spotify:track:369MFeIwetr874Qkw4OaUm"
         ],
         "listing": {
+          "broadcast_end": "2026-12-23T19:00:27-08:00",
+          "broadcast_start": "2026-12-23T16:00:36-08:00",
+          "imported_at": "2026-12-24T13:32:59.680177080+00:00",
+          "last_updated": "2026-12-24 13:32 UTC",
           "name": "KEXP - Drive Time - 2026-12-23",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Thundercat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d6505356d39c9ec421d489b",
+              "name": "Walking on the Moon"
+            },
+            {
+              "artists": [
+                "Sade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad27e16c5f844ea1ad6797cd",
+              "name": "Your Love Is King"
+            },
+            {
+              "artists": [
+                "Shuggie Otis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390497cd6cc6338bbe57fc953",
+              "name": "Strawberry Letter 23"
+            },
+            {
+              "artists": [
+                "DRAM",
+                "BigBabyMom"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735cefdb8aefc72f1d958ab26d",
+              "name": "Silver Bells (feat. BigBabyMom)"
+            },
+            {
+              "artists": [
+                "Kadhja Bonet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394a370496d78caba0d51a94c",
+              "name": "California Holiday"
+            },
+            {
+              "artists": [
+                "Durand Jones & The Indications",
+                "Aaron Frazer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27387f2de2e1146cb764c32a69a",
+              "name": "Flower Moon"
+            },
+            {
+              "artists": [
+                "Mazzy Star"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340f8e560e743f9b5d382c0af",
+              "name": "Flowers In December"
+            },
+            {
+              "artists": [
+                "Widowspeak"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27366c1a88f207aba5656e67c86",
+              "name": "Harvest Moon"
+            },
+            {
+              "artists": [
+                "Françoise Hardy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731113b3ff89897eb0ec4e0a39",
+              "name": "Fleur de lune"
+            },
+            {
+              "artists": [
+                "Margo Guryan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0ae1a49f8ac61b75246e4cf",
+              "name": "Moon Ride"
+            },
+            {
+              "artists": [
+                "Japanese Breakfast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4bc7e73c7144849aeab3f0c",
+              "name": "Winter in LA"
+            },
+            {
+              "artists": [
+                "Still Corners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ab738782d09f980bba877a5",
+              "name": "The White Season"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68663/",
+          "station": "KEXP",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/0raHjY7l7YCGxlQweOtq9P"
         }
       },
       "needs_reconciliation": false
