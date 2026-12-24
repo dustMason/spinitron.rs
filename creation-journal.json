@@ -110917,6 +110917,51 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68659": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68659,
+          "title": "Early",
+          "url": "https://api.kexp.org/v2/shows/68659/",
+          "start_time": "2026-12-23T05:00:27-08:00",
+          "end_time": "2026-12-23T07:01:15-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:0sm0ngdfdXuNNsrQNjfbaf",
+          "spotify:track:05JotEfBnpBXdpnqjCIXYU",
+          "spotify:track:0KVNBXWdsyZs5dicoOTUyq",
+          "spotify:track:0oehQ2YpDyRZA2x332jGrx",
+          "spotify:track:5D2vAwyJeuzZGyeCpYW4G6",
+          "spotify:track:30FURVTCpbKyykjSEQzGkH",
+          "spotify:track:1ARmltDJK43M1LCU0h7I00",
+          "spotify:track:5GmgeEqXJHpxE5QwHHLqCl",
+          "spotify:track:0fzCtVM9D5UEwiLqcY8Ouq",
+          "spotify:track:2BiYjoasotZPOrLIcgzvWP",
+          "spotify:track:7bJSbd2Upa4iYVHlbRKEJm",
+          "spotify:track:2eCxwjceppridjRNsUS7to",
+          "spotify:track:6wL2n8WgLwjGCXfb1pUJns",
+          "spotify:track:61iZz53T6kyQpqWE3BWCjA",
+          "spotify:track:7fOEPeMxykMXoMuFxgRSMG",
+          "spotify:track:70UPnchx8VWjz80N2zhVpq",
+          "spotify:track:3hRJmeg1d5bXdmUylhZbiO",
+          "spotify:track:12uRcGk486DW3ogTd0efyV",
+          "spotify:track:6rdXwR0XMuffZZUHiBzP1i",
+          "spotify:track:2vCZk7sOPyhSVBjALHFPc2",
+          "spotify:track:3US6iSyLP2uS07gjjU2ZkG",
+          "spotify:track:0odIT9B9BvOCnXfS0e4lB5",
+          "spotify:track:0DLlHs0ZezgvmrlDWM08NC",
+          "spotify:track:13a6JphWDoq5Ap4c6jyDFT"
+        ],
+        "listing": {
+          "name": "KEXP - Early - 2026-12-23",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
