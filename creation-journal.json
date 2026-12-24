@@ -172009,7 +172009,7 @@
           "start_time": "2026-12-23T18:00:00-0800",
           "end_time": "2026-12-23T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0uzh0Ojxmj5OdbJQi6WcfB",
         "desired_uris": [
@@ -172051,8 +172051,103 @@
           "17": "US74R0594205"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T20:00:00-0800",
+          "broadcast_start": "2026-12-23T18:00:00-0800",
+          "imported_at": "2026-12-24T13:27:15.958650316+00:00",
+          "last_updated": "2026-12-24 13:27 UTC",
           "name": "KPOO - Voices of the Native Nations - 2026-12-23",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Girls of Angeli"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273298835c2873a874915d7bae0",
+              "name": "Meachi jienat - The Sounds Of The Forest"
+            },
+            {
+              "artists": [
+                "Joy Harjo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a19d1b0463a6afbd8a110585",
+              "name": "We Emerged from Night in Clothes of Sunrise"
+            },
+            {
+              "artists": [
+                "Redbone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738be3306724801aa328dccb13",
+              "name": "Wovoka"
+            },
+            {
+              "artists": [
+                "Aaron White",
+                "Anthony Wakeman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eff351a1ca030681c311d331",
+              "name": "Spirit Dance"
+            },
+            {
+              "artists": [
+                "Redbone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273516c2535e25c85875dbd4b28",
+              "name": "Alcatraz"
+            },
+            {
+              "artists": [
+                "Raye Zaragoza"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736cef49f297e2f370fd43231c",
+              "name": "Chase the Child"
+            },
+            {
+              "artists": [
+                "Cherokee National Youth Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ff03fe171bef7e22ad00a89",
+              "name": "We Wish You A Merry Christmas"
+            },
+            {
+              "artists": [
+                "Verdell Primeaux",
+                "Johnny Mike"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d1f2b1c0925e0998cf348a1",
+              "name": "Four Harmonized Peyote Songs"
+            },
+            {
+              "artists": [
+                "Sharon Burch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd68bb93780fa257fb1a4b95",
+              "name": "New Born Blessing"
+            },
+            {
+              "artists": [
+                "Louie Gonnie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1eed8262d0855a809686dc5",
+              "name": "Ethereal Accolades"
+            },
+            {
+              "artists": [
+                "Visions of Atlantis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e099626f385f4849dd8bad1",
+              "name": "Maria Magdalena"
+            },
+            {
+              "artists": [
+                "Meskwaki Nation"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738bea2c3e116eaa6048e8bad2",
+              "name": "Sheezus"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23545028/Voices-of-the-Native-Nations",
+          "station": "KPOO",
+          "track_count": 17,
+          "url": "https://open.spotify.com/playlist/0uzh0Ojxmj5OdbJQi6WcfB"
         }
       },
       "needs_reconciliation": false
