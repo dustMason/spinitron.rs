@@ -82476,7 +82476,7 @@
           "start_time": "2026-12-23T12:00:00-0800",
           "end_time": "2026-12-23T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1rhFh6Fyzyf28WrsaRaQy1",
         "desired_uris": [
@@ -82564,8 +82564,102 @@
           "40": "CHA830003004"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T15:00:00-0800",
+          "broadcast_start": "2026-12-23T12:00:00-0800",
+          "imported_at": "2026-12-24T13:37:58.498747005+00:00",
+          "last_updated": "2026-12-24 13:37 UTC",
           "name": "KALX - All Bangers - 2026-12-23 12:00pm -0800 [KALX:23543619]",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Aggrolites"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320dedbb60b3e54124a0bc99b",
+              "name": "3I Atlas"
+            },
+            {
+              "artists": [
+                "The Aggrolites"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320dedbb60b3e54124a0bc99b",
+              "name": "Back Lock Tight"
+            },
+            {
+              "artists": [
+                "Winston Wright",
+                "The Upsetters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfad6446578f109610029a42",
+              "name": "Jam #1"
+            },
+            {
+              "artists": [
+                "The Waitresses"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362e450fd0c64b8edef9b747f",
+              "name": "Christmas Wrapping"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328c4788c966d036bea4d5a6b",
+              "name": "Don't Believe in Christmas"
+            },
+            {
+              "artists": [
+                "Keith Richards"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273715f432d3d601d6113e20db6",
+              "name": "Run Rudolph Run"
+            },
+            {
+              "artists": [
+                "Boy Harsher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a30ac42529d47e0abeebfc94",
+              "name": "Break Me"
+            },
+            {
+              "artists": [
+                "Sextile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369920ea45c4829ef58bdaa6a",
+              "name": "Freak Eyes"
+            },
+            {
+              "artists": [
+                "La Femme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7e9d36037713a91d47f6515",
+              "name": "Si un jour"
+            },
+            {
+              "artists": [
+                "Babe Rainbow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317f839370b6035d0e7ed858c",
+              "name": "Polymuscalsaccharide"
+            },
+            {
+              "artists": [
+                "Allah-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fe822f5868d8a310d28d4e0",
+              "name": "Snakes of Hydra"
+            },
+            {
+              "artists": [
+                "The Animeros"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320691f284c83eb2510348784",
+              "name": "Qué Bárbaro"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23543619/All-Bangers",
+          "station": "KALX",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/1rhFh6Fyzyf28WrsaRaQy1"
         }
       },
       "needs_reconciliation": false
