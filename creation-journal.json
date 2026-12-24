@@ -171556,7 +171556,7 @@
           "start_time": "2026-12-23T12:00:00-0800",
           "end_time": "2026-12-23T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2jGfgX8TJrrI4XfmuixpWB",
         "desired_uris": [
@@ -171618,8 +171618,103 @@
           "27": "USHM20436473"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T15:00:00-0800",
+          "broadcast_start": "2026-12-23T12:00:00-0800",
+          "imported_at": "2026-12-24T13:25:11.544378978+00:00",
+          "last_updated": "2026-12-24 13:25 UTC",
           "name": "KPOO - THE MUSIC FILL SHOW - 2026-12-23",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Samuel James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b209fec599df1c8a6e198c1",
+              "name": "Wooooooo Rosa"
+            },
+            {
+              "artists": [
+                "Ike & Tina Turner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b71fd49eb20d0275387779f",
+              "name": "Whole Lotta Love"
+            },
+            {
+              "artists": [
+                "King Curtis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e81dd56576d0f435ad6e557",
+              "name": "Little Brother Soul"
+            },
+            {
+              "artists": [
+                "Frank Motley",
+                "Jackie Shane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399e0d107750ae5adf380f78c",
+              "name": "Have You Ever Had The Blues"
+            },
+            {
+              "artists": [
+                "Outkast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a6e47b30d9af72db1dba2da",
+              "name": "Idlewild Blue (Don'tchu Worry 'Bout Me)"
+            },
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319dcd95d28b63d10164327f2",
+              "name": "If 6 Was 9"
+            },
+            {
+              "artists": [
+                "Ruth Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2c791f7b1f008e489979352",
+              "name": "If I Can't Sell It, I'll Keep Sittin' On It"
+            },
+            {
+              "artists": [
+                "King Curtis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e81dd56576d0f435ad6e557",
+              "name": "Little Brother Soul"
+            },
+            {
+              "artists": [
+                "Joaquin \"Joe\" Claussell",
+                "Trip Do"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2f8fc851243b9a16552e9fd",
+              "name": "Agora e Seu Tempo"
+            },
+            {
+              "artists": [
+                "Rest"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dcee714ebe2b074b4eac7752",
+              "name": "Vona"
+            },
+            {
+              "artists": [
+                "Psych Ward Druggies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f234fea3da80e063f8ec6c4b",
+              "name": "Giving Up"
+            },
+            {
+              "artists": [
+                "Insane Poetry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27330193d7633871fd64a898797",
+              "name": "Ffg Intro"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23543641/THE-MUSIC-FILL-SHOW",
+          "station": "KPOO",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/2jGfgX8TJrrI4XfmuixpWB"
         }
       },
       "needs_reconciliation": false
