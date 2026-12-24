@@ -171892,7 +171892,7 @@
           "start_time": "2026-12-23T17:30:00-0800",
           "end_time": "2026-12-23T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1oyiH1u5xruG6aY2yiOOro",
         "desired_uris": [
@@ -171918,8 +171918,83 @@
           "9": "USCGH1738006"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T18:00:00-0800",
+          "broadcast_start": "2026-12-23T17:30:00-0800",
+          "imported_at": "2026-12-24T13:26:34.216407865+00:00",
+          "last_updated": "2026-12-24 13:26 UTC",
           "name": "KPOO - KPOO Community News - 2026-12-23",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Mariah Carey",
+                "The Clark Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738923b2fb0074a7a01ce01571",
+              "name": "Jesus I Do (feat. The Clark Sisters)"
+            },
+            {
+              "artists": [
+                "The Vision",
+                "Nikki-O",
+                "Andreya Triana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389ee55a15a9e1e7e4fe8cf91",
+              "name": "Remember"
+            },
+            {
+              "artists": [
+                "Ricky Dillard & New G"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf1b22e15863583f4131b71e",
+              "name": "One More Chance - Live"
+            },
+            {
+              "artists": [
+                "Adia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327d2237e0bf305cc1c58e6ff",
+              "name": "On The Way"
+            },
+            {
+              "artists": [
+                "Stanley Turrentine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f27dc359770c63c0abfb3247",
+              "name": "Pieces Of Dreams"
+            },
+            {
+              "artists": [
+                "R. Kelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f06ed757791f7aa92ffa254b",
+              "name": "Feelin' Single"
+            },
+            {
+              "artists": [
+                "Luther Vandross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c9ab9e27f91188035a8be6a",
+              "name": "At Christmas Time (Remastered 2023)"
+            },
+            {
+              "artists": [
+                "Clarence Carter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ced0a341b632f85415c10d8",
+              "name": "Back Door Santa"
+            },
+            {
+              "artists": [
+                "Rufus Wonder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ffc0facb839f7ee73344ba15",
+              "name": "Merry Christmas Baby"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23544838/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 9,
+          "url": "https://open.spotify.com/playlist/1oyiH1u5xruG6aY2yiOOro"
         }
       },
       "needs_reconciliation": false
