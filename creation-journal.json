@@ -172354,7 +172354,7 @@
           "start_time": "2026-12-23T23:00:00-0800",
           "end_time": "2026-12-24T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6A7GSuyf9fp6qSJ1DsbfgU",
         "desired_uris": [
@@ -172406,8 +172406,104 @@
           "22": "USFI87400134"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T02:00:00-0800",
+          "broadcast_start": "2026-12-23T23:00:00-0800",
+          "imported_at": "2026-12-24T13:28:38.921488907+00:00",
+          "last_updated": "2026-12-24 13:28 UTC",
           "name": "KPOO - Lover's Lounge - 2026-12-23",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Harold Melvin & The Blue Notes",
+                "Teddy Pendergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332140dac935b95f7e4628a7b",
+              "name": "Wake Up Everybody (feat. Teddy Pendergrass)"
+            },
+            {
+              "artists": [
+                "Rufus",
+                "Chaka Khan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa3363d587232b8f388da0e5",
+              "name": "Sweet Thing"
+            },
+            {
+              "artists": [
+                "The Brothers Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273537ebc1940f248ab6f1b42f3",
+              "name": "I'll Be Good To You"
+            },
+            {
+              "artists": [
+                "Ohio Players"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8f3e1eb33992b778f94bcf8",
+              "name": "Who'd She Coo?"
+            },
+            {
+              "artists": [
+                "Norman Connors",
+                "Michael Henderson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377cb0886ecbc98a14929e013",
+              "name": "You Are My Starship (feat. Michael Henderson)"
+            },
+            {
+              "artists": [
+                "Brick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2d1d716aa27f5f06c15fd2f",
+              "name": "Dazz - Dazz Disco Mix"
+            },
+            {
+              "artists": [
+                "William Bell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b739b946a48461a36cd4651c",
+              "name": "Tryin' To Love Two"
+            },
+            {
+              "artists": [
+                "Rose Royce"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e40943c3f4ce9c25ec7b098",
+              "name": "I Wanna Get Next To You"
+            },
+            {
+              "artists": [
+                "The Emotions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd0994b3fe1beb8cb91dac8b",
+              "name": "Best of My Love"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1c89cf9c284f9caf15a4454",
+              "name": "Sex Machine Part I"
+            },
+            {
+              "artists": [
+                "100 Proof Aged In Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273790822e5a1e9733a5e7ce39e",
+              "name": "Everything Good Is Bad"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c5fab7e361544acaf60c414",
+              "name": "Take A Stroll Thru Your Mind"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23546228/Lover-s-Lounge",
+          "station": "KPOO",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/6A7GSuyf9fp6qSJ1DsbfgU"
         }
       },
       "needs_reconciliation": false
