@@ -110771,7 +110771,7 @@
           "start_time": "2026-12-23T01:00:38-08:00",
           "end_time": "2026-12-23T05:00:27-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6udveFqbMA1rAvYkDcGRdo",
         "desired_uris": [
@@ -110818,8 +110818,101 @@
           "spotify:track:1IsGA5ceSC4a5nxgAEYnQd"
         ],
         "listing": {
+          "broadcast_end": "2026-12-23T05:00:27-08:00",
+          "broadcast_start": "2026-12-23T01:00:38-08:00",
+          "imported_at": "2026-12-24T13:29:22.786058659+00:00",
+          "last_updated": "2026-12-24 13:29 UTC",
           "name": "KEXP - Variety Mix - 2026-12-23",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Mass Text"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f067a94ad3508eb4e6dc405b",
+              "name": "I Look For Your Face"
+            },
+            {
+              "artists": [
+                "Black Belt Eagle Scout"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e75ebeb3fcec59fc97d7f083",
+              "name": "Fantasy"
+            },
+            {
+              "artists": [
+                "True Widow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7f531faf0a3be32758565e5",
+              "name": "Skull Eyes"
+            },
+            {
+              "artists": [
+                "GIFT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6145b8b6d2255fbf33a04fc",
+              "name": "The Fly"
+            },
+            {
+              "artists": [
+                "Boy Harsher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e392aa1a60a7e0263aa38847",
+              "name": "Fate"
+            },
+            {
+              "artists": [
+                "TR/ST"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e152665fcc8df1679842b03f",
+              "name": "Soon"
+            },
+            {
+              "artists": [
+                "Drab Majesty"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273332bd2fc90d69a5c86834ce0",
+              "name": "Dot in the Sky"
+            },
+            {
+              "artists": [
+                "Automatic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273350b37bb84f9ebc224b3e41f",
+              "name": "Shadowplay"
+            },
+            {
+              "artists": [
+                "Hikaru Utada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d998a6de7354d31ce48941b",
+              "name": "One Last Kiss"
+            },
+            {
+              "artists": [
+                "Low Roar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae859022b02dfe42b2c7a04d",
+              "name": "I'll Keep Coming"
+            },
+            {
+              "artists": [
+                "Cinder Well"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369950d99f1df32a3808bd2f7",
+              "name": "While the Womb Screams Silently"
+            },
+            {
+              "artists": [
+                "Chelsea Wolfe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339ce86d5b00ee28529d9ef94",
+              "name": "Death Is Not The End"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68658/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/6udveFqbMA1rAvYkDcGRdo"
         }
       },
       "needs_reconciliation": false
