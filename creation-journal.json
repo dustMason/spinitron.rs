@@ -83645,7 +83645,7 @@
           "start_time": "2026-12-24T02:00:00-0800",
           "end_time": "2026-12-24T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3gpjqstaZ3PA68wUXd1K3Q",
         "desired_uris": [
@@ -83695,8 +83695,101 @@
           "21": "USCA29900807"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T03:00:00-0800",
+          "broadcast_start": "2026-12-24T02:00:00-0800",
+          "imported_at": "2026-12-24T13:42:47.462309132+00:00",
+          "last_updated": "2026-12-24 13:42 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-24",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Laurie Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273963e398b489cd99b022e4ea0",
+              "name": "Happy-Go-Lively"
+            },
+            {
+              "artists": [
+                "The Clovers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3c40c6e8154ae2cfa345ef9",
+              "name": "Devil or Angel"
+            },
+            {
+              "artists": [
+                "The Platters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e3b143a43c2a65158a59a94",
+              "name": "My Prayer"
+            },
+            {
+              "artists": [
+                "The Shirelles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27371d1a5dd0e70dc6fcff0a757",
+              "name": "The Dance Is Over"
+            },
+            {
+              "artists": [
+                "The Teen Queens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734cfefe4283695b02a1a1ce52",
+              "name": "Eddie My Love"
+            },
+            {
+              "artists": [
+                "The Five Satins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739892bd09cd056f1814c4bf2f",
+              "name": "In the Still of the Night"
+            },
+            {
+              "artists": [
+                "The Fleetwoods"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273675c1a7b86ae0bad7284ce72",
+              "name": "Come Softly To Me"
+            },
+            {
+              "artists": [
+                "David Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732fc91210ef83472c0cb65e99",
+              "name": "Gay Spirits - Remastered"
+            },
+            {
+              "artists": [
+                "Elvis Presley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e93d2246d92c8dd3e3edef7f",
+              "name": "Blue Suede Shoes"
+            },
+            {
+              "artists": [
+                "Frankie Lymon & The Teenagers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a2efd8f45b8b72a2f02b62ea",
+              "name": "The ABC's of Love"
+            },
+            {
+              "artists": [
+                "Dinah Washington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edb3ba8cca2a9c45ca61126b",
+              "name": "What a Difference a Day Makes"
+            },
+            {
+              "artists": [
+                "Andres Espinosa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318a97eee1ee5e947a9d7a8c6",
+              "name": "Can't Stop the Feeling - Remix Justin Timberlake Tribute"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23546510/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/3gpjqstaZ3PA68wUXd1K3Q"
         }
       },
       "needs_reconciliation": false
