@@ -171998,6 +171998,63 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23545028": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23545028,
+          "title": "Voices of the Native Nations",
+          "url": "https://spinitron.com/KPOO/pl/23545028/Voices-of-the-Native-Nations",
+          "start_time": "2026-12-23T18:00:00-0800",
+          "end_time": "2026-12-23T20:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1h2Q49eCd19Xsj80BGEP0s",
+          "spotify:track:0xB4Wt4RroCbEwzzsFgRgk",
+          "spotify:track:668bBAlbIWfsVKoFDXQGQB",
+          "spotify:track:0xIYPfZZakrQXzOVeJQyzQ",
+          "spotify:track:5fqvP5cwtBUzgswFXODaqj",
+          "spotify:track:7mrP6cCotKQZMyMD9AYDGy",
+          "spotify:track:4t9y70aaKiY98AlTlsLkEl",
+          "spotify:track:2RvhpHngDTu5W0E5RFTeCx",
+          "spotify:track:2URcYduycjKhpl5oshOtyk",
+          "spotify:track:4CgWhxduERIwm246W0ajDL",
+          "spotify:track:17c8mtozbjyyuYMdphIGvy",
+          "spotify:track:3EBh6ycIUeYajWPWPpwsDb",
+          "spotify:track:0PnSyqD0Hk3eOOxexW4RPM",
+          "spotify:track:30vnthjfqE5GVRCpqFFNm2",
+          "spotify:track:2904sbRVHW5ksz1Rg3WzHA",
+          "spotify:track:1ueou0g1e0TBGlhiQuW1fy",
+          "spotify:track:02UTnjhPgTKGrTYH8TKCUt"
+        ],
+        "source_isrcs": {
+          "1": "FIMAY9300401",
+          "2": "QM4TW2102152",
+          "3": "USSM19913625",
+          "4": "US8641078301",
+          "5": "USSM11407444",
+          "6": "TCADC1718383",
+          "7": "USX9P0603434",
+          "8": "US8640531704",
+          "9": "US8640553402",
+          "10": "US8641451704",
+          "11": "ATN261139001",
+          "12": "USHM91152363",
+          "13": "US8640514613",
+          "14": "US8640508420",
+          "15": "US8640741502",
+          "16": "QMDA62281360",
+          "17": "US74R0594205"
+        },
+        "listing": {
+          "name": "KPOO - Voices of the Native Nations - 2026-12-23",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
