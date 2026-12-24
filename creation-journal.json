@@ -82674,7 +82674,7 @@
           "start_time": "2026-12-23T15:00:00-0800",
           "end_time": "2026-12-23T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2yxvfRrS228Kca8yW8fjvJ",
         "desired_uris": [
@@ -82734,8 +82734,101 @@
           "27": "GBBTF1900183"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T17:00:00-0800",
+          "broadcast_start": "2026-12-23T15:00:00-0800",
+          "imported_at": "2026-12-24T13:38:39.893371003+00:00",
+          "last_updated": "2026-12-24 13:38 UTC",
           "name": "KALX - FREEFORM - 2026-12-23 3:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Gulshan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273351a0b37d310e27beb044725",
+              "name": "Hey, Sanam!"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b056fd27d069a32838b243a3",
+              "name": "Christmas Time Is Here"
+            },
+            {
+              "artists": [
+                "Fear"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eb59e5cbf4bf01e1f2bd8ba",
+              "name": "Fuck Christmas"
+            },
+            {
+              "artists": [
+                "The Fall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d55c39b74f62ba3bcc6de77",
+              "name": "Jingle Bell Rock - Live, John Peel Session #18, 17/12/94"
+            },
+            {
+              "artists": [
+                "James White And The Blacks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf344d3df6b132f85e245e9c",
+              "name": "Christmas with Satan"
+            },
+            {
+              "artists": [
+                "The Hyperdrive Kittens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc4cfbab8d7b67acd231a3e5",
+              "name": "All I Want"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4b08738262b0076508e8e46",
+              "name": "O Tannenbaum"
+            },
+            {
+              "artists": [
+                "Spinal Tap"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7420d1d86087d791a75f55f",
+              "name": "Christmas With The Devil"
+            },
+            {
+              "artists": [
+                "Adrian Belew"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dff4e7cec4539cafc71f46f7",
+              "name": "Big Electric Cat"
+            },
+            {
+              "artists": [
+                "Station Model Violence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ace693a995327d51ec32494e",
+              "name": "Leisure"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de789966220a67bc24a8393b",
+              "name": "Linus & Lucy"
+            },
+            {
+              "artists": [
+                "Black Sabbath"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273012d727b175d4a91c792fb4c",
+              "name": "Rat Salad"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23544148/FREEFORM",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/2yxvfRrS228Kca8yW8fjvJ"
         }
       },
       "needs_reconciliation": false
