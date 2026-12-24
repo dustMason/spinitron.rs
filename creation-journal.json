@@ -111387,7 +111387,7 @@
           "start_time": "2026-12-23T13:00:00-08:00",
           "end_time": "2026-12-23T16:00:36-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6GUrWUsmQyFW8cp2r7IBB1",
         "desired_uris": [
@@ -111425,8 +111425,102 @@
           "spotify:track:0tHRJGyVYXgZpeNlon6Zkl"
         ],
         "listing": {
+          "broadcast_end": "2026-12-23T16:00:36-08:00",
+          "broadcast_start": "2026-12-23T13:00:00-08:00",
+          "imported_at": "2026-12-24T13:32:12.767301660+00:00",
+          "last_updated": "2026-12-24 13:32 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-23",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Eddie Hazel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732537cc7bf694147250deaf19",
+              "name": "California Dreamin'"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "A Vision Of Crimson"
+            },
+            {
+              "artists": [
+                "Shabazz Palaces"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eeeeb22c9e71adc45bc6bd9",
+              "name": "Ahh World (I Won The Alpha Bet)"
+            },
+            {
+              "artists": [
+                "Jim Legxacy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737494797b5555c45d84f8eda6",
+              "name": "idk idk"
+            },
+            {
+              "artists": [
+                "Against All Logic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b3dacdc4b1e83b8e390f6ec",
+              "name": "I Never Dream"
+            },
+            {
+              "artists": [
+                "Chanpan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ac58b27b7a0aae59e65fff8",
+              "name": "speculations"
+            },
+            {
+              "artists": [
+                "Sweet Female Attitude",
+                "Sunship"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317532d96b907c72ccff012dc",
+              "name": "Flowers (Sunship Edit)"
+            },
+            {
+              "artists": [
+                "Main Phase"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a6e4b72b1fadcec17ee8f16",
+              "name": "Sunpetal"
+            },
+            {
+              "artists": [
+                "untitled (halo)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a00988b30de44831ff54d637",
+              "name": "aimee lou wood freestyle"
+            },
+            {
+              "artists": [
+                "Howard Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b138a8400855c80eb291c0c6",
+              "name": "Like To Get To Know You Well"
+            },
+            {
+              "artists": [
+                "Bob Marley & The Wailers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273413a6c2c7b296d98171e5e21",
+              "name": "Easy Skanking"
+            },
+            {
+              "artists": [
+                "The Clash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273628103d0e62602f00408345d",
+              "name": "Rudie Can't Fail - Remastered"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68662/",
+          "station": "KEXP",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/6GUrWUsmQyFW8cp2r7IBB1"
         }
       },
       "needs_reconciliation": false
