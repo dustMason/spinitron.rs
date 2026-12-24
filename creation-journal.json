@@ -82415,6 +82415,33 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23543551": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23543551,
+          "title": "All Bangers",
+          "url": "https://spinitron.com/KALX/pl/23543551/All-Bangers",
+          "start_time": "2026-12-23T12:00:00-0800",
+          "end_time": "2026-12-23T15:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6Va5mF6nk5Gwpnuj985WL0",
+          "spotify:track:17rHJHulFqJujzjtkzFVXK"
+        ],
+        "source_isrcs": {
+          "1": "USYB32644704",
+          "2": "USYB32644705"
+        },
+        "listing": {
+          "name": "KALX - All Bangers - 2026-12-23",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
