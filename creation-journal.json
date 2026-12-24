@@ -82993,7 +82993,7 @@
           "start_time": "2026-12-23T18:00:00-0800",
           "end_time": "2026-12-23T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4CwwySOyTMr7QdkaTEMxXx",
         "desired_uris": [
@@ -83052,8 +83052,101 @@
           "26": "QT7UR2600104"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T20:00:00-0800",
+          "broadcast_start": "2026-12-23T18:00:00-0800",
+          "imported_at": "2026-12-24T13:40:02.293736705+00:00",
+          "last_updated": "2026-12-24 13:40 UTC",
           "name": "KALX - Holiday Rush - 2026-12-23",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Shygirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273386f243bc8f40a2669ba7aa6",
+              "name": "Eternal"
+            },
+            {
+              "artists": [
+                "Sunday Mourners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6cbfaa9bd2e6f34dd53d7bc",
+              "name": "When Dreams Come True"
+            },
+            {
+              "artists": [
+                "Sylvan Esso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb86fe729e5625a8462922e9",
+              "name": "Flood Season"
+            },
+            {
+              "artists": [
+                "Girl Saint"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314f7c8c9821579fd4d638c67",
+              "name": "Love Hymn"
+            },
+            {
+              "artists": [
+                "AC/DC"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+              "name": "Rock and Roll Ain't Noise Pollution"
+            },
+            {
+              "artists": [
+                "Howlin' Wolf"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e09bd46f14cede369650b15",
+              "name": "Smokestack Lightnin'"
+            },
+            {
+              "artists": [
+                "Koko Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f13b2fa854ddab1d304b68fd",
+              "name": "Voodoo Woman"
+            },
+            {
+              "artists": [
+                "Depeche Mode"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b01f868ecc62e809af0dd63b",
+              "name": "Somebody - Remix"
+            },
+            {
+              "artists": [
+                "Erasure"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273caf34f9c1866dca8aebbed70",
+              "name": "Breath of Life - Single Remix"
+            },
+            {
+              "artists": [
+                "YAZ"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e6b80418dd5012a2c726a86",
+              "name": "Only You"
+            },
+            {
+              "artists": [
+                "The Psychedelic Furs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325c0d8ea645dcfec05c3b425",
+              "name": "Alice's House"
+            },
+            {
+              "artists": [
+                "Orchestral Manoeuvres In The Dark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346c913077ad733cf423eab13",
+              "name": "Electricity"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23544852/Holiday-Rush",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/4CwwySOyTMr7QdkaTEMxXx"
         }
       },
       "needs_reconciliation": false
