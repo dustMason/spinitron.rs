@@ -83161,7 +83161,7 @@
           "start_time": "2026-12-23T20:00:00-0800",
           "end_time": "2026-12-23T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3HvqOK6L4JBy1Phf4tLSQJ",
         "desired_uris": [
@@ -83213,8 +83213,103 @@
           "22": "QZAKB2577667"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T22:00:00-0800",
+          "broadcast_start": "2026-12-23T20:00:00-0800",
+          "imported_at": "2026-12-24T13:40:43.282494097+00:00",
+          "last_updated": "2026-12-24 13:40 UTC",
           "name": "KALX - Vanishing Point - 2026-12-23",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Scorpions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377a93113ccd8ab06308bc326",
+              "name": "In Trance"
+            },
+            {
+              "artists": [
+                "Helen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273706ed40347d60a9876111635",
+              "name": "Starline"
+            },
+            {
+              "artists": [
+                "Chat Pile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab1229a45362b56b4d06a405",
+              "name": "Same Rules"
+            },
+            {
+              "artists": [
+                "Queensrÿche"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dcd00578b5f2c8f12ad62b84",
+              "name": "Eyes Of A Stranger - Remastered 2003"
+            },
+            {
+              "artists": [
+                "Chris Spheeris",
+                "Paul Voudouris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac600a08ca2a1b408b7fff12",
+              "name": "Prism"
+            },
+            {
+              "artists": [
+                "Allison De Groot",
+                "Rich Ruth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eb0c9068659226f8e9e0fec",
+              "name": "Nervion"
+            },
+            {
+              "artists": [
+                "Sylvain Chauveau"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a200886eefd38956023943d",
+              "name": "The Guitar Piece I Wrote for Masumi"
+            },
+            {
+              "artists": [
+                "Big Star"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c48e4c24a0f5c10ade07ed3",
+              "name": "Jesus Christ"
+            },
+            {
+              "artists": [
+                "Allen Toussaint"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369b0e5bc481a718788a3649a",
+              "name": "You Will Not Lose"
+            },
+            {
+              "artists": [
+                "Steely Dan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d72ce442e7717e75315dd7a1",
+              "name": "Bad Sneakers"
+            },
+            {
+              "artists": [
+                "Herbie Hancock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f1a9e6fa71959b5dbb6d8b4",
+              "name": "The Twilight Clone"
+            },
+            {
+              "artists": [
+                "King Crimson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379307974cc73f51fb5b6a173",
+              "name": "Man With An Open Heart"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23545304/Vanishing-Point",
+          "station": "KALX",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/3HvqOK6L4JBy1Phf4tLSQJ"
         }
       },
       "needs_reconciliation": false
