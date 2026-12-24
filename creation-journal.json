@@ -83324,7 +83324,7 @@
           "start_time": "2026-12-23T22:00:00-0800",
           "end_time": "2026-12-24T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6aHKJ7nPhXasnAA1EBwfhQ",
         "desired_uris": [
@@ -83380,8 +83380,101 @@
           "24": "QZ8SH2505913"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T00:00:00-0800",
+          "broadcast_start": "2026-12-23T22:00:00-0800",
+          "imported_at": "2026-12-24T13:41:24.418129436+00:00",
+          "last_updated": "2026-12-24 13:41 UTC",
           "name": "KALX - FREEFORM - 2026-12-23 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sairie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ce458fc01e74ca856016c52",
+              "name": "You Can't Go Back"
+            },
+            {
+              "artists": [
+                "feeble little horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b89878a9b4cf4b7b71625711",
+              "name": "Guts"
+            },
+            {
+              "artists": [
+                "Slowdive"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b6a88b20e8c4dbbc013b25a",
+              "name": "kisses"
+            },
+            {
+              "artists": [
+                "driveway ceiling"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb9c506309f6940a77913127",
+              "name": "mr walden"
+            },
+            {
+              "artists": [
+                "Tomorrow Tomorrow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733902611958ece183945e08d0",
+              "name": "Wreck Less, Venture Some"
+            },
+            {
+              "artists": [
+                "glass beach"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f86c6c5378fd5806aea8733a",
+              "name": "dallas"
+            },
+            {
+              "artists": [
+                "More Eaze"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27321a5614f4b7c8e5c7cd2221d",
+              "name": "crunch the numbers"
+            },
+            {
+              "artists": [
+                "Plasticsoul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27394d42a91d82ca2629a736a69",
+              "name": "You're So Money"
+            },
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90986196d15b366f05a844",
+              "name": "The Spinning Continuous"
+            },
+            {
+              "artists": [
+                "SOFTJAW"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e008ab49e2c34332ffaf75a",
+              "name": "Sleepy Eyes"
+            },
+            {
+              "artists": [
+                "Ethel Cain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccd1887cc78b0bd55f54bbe1",
+              "name": "American Teenager"
+            },
+            {
+              "artists": [
+                "Tommy James & The Shondells"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349c1f775bb7c1dd093b14eeb",
+              "name": "Mony Mony"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23545741/FREEFORM",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/6aHKJ7nPhXasnAA1EBwfhQ"
         }
       },
       "needs_reconciliation": false
