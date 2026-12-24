@@ -82425,7 +82425,7 @@
           "start_time": "2026-12-23T12:00:00-0800",
           "end_time": "2026-12-23T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6RDzbK8hEj59MDeLIyd7Fx",
         "desired_uris": [
@@ -82437,8 +82437,31 @@
           "2": "USYB32644705"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T15:00:00-0800",
+          "broadcast_start": "2026-12-23T12:00:00-0800",
+          "imported_at": "2026-12-24T13:37:17.059031434+00:00",
+          "last_updated": "2026-12-24 13:37 UTC",
           "name": "KALX - All Bangers - 2026-12-23",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Aggrolites"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320dedbb60b3e54124a0bc99b",
+              "name": "3I Atlas"
+            },
+            {
+              "artists": [
+                "The Aggrolites"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320dedbb60b3e54124a0bc99b",
+              "name": "Back Lock Tight"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23543551/All-Bangers",
+          "station": "KALX",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/6RDzbK8hEj59MDeLIyd7Fx"
         }
       },
       "needs_reconciliation": false
