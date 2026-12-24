@@ -82843,7 +82843,7 @@
           "start_time": "2026-12-23T17:00:00-0800",
           "end_time": "2026-12-23T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3vhftggOxMcnx0MZ53fccz",
         "desired_uris": [
@@ -82883,8 +82883,102 @@
           "16": "CH1399795604"
         },
         "listing": {
+          "broadcast_end": "2026-12-23T18:00:00-0800",
+          "broadcast_start": "2026-12-23T17:00:00-0800",
+          "imported_at": "2026-12-24T13:39:20.762092257+00:00",
+          "last_updated": "2026-12-24 13:39 UTC",
           "name": "KALX - Radio Dunya - 2026-12-23",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Irish Rovers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732578eec635bed276e6b17249",
+              "name": "Bells over Belfast"
+            },
+            {
+              "artists": [
+                "Los Niños Cantores De Prado"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337988b73054d43ec9c5c454c",
+              "name": "Los Peces en el Río"
+            },
+            {
+              "artists": [
+                "Bayanihan Philippine Dance Company"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f93587b5d8be2c02eb18b04",
+              "name": "Ang Pasko Ay Sumapit"
+            },
+            {
+              "artists": [
+                "Yann-Fañch Kemener",
+                "Aldo Ripoche"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735667d1b43db5f6ea3a2cb734",
+              "name": "Kantik spirituel war ar c'hinivelezh eus a Jezuz salver a bed"
+            },
+            {
+              "artists": [
+                "Cesária Evora"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0b465a72d97e25780056553",
+              "name": "Natal"
+            },
+            {
+              "artists": [
+                "Pawentaore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313eb0fa0df26644c7493adf2",
+              "name": "Un Noel Au Luxembourg"
+            },
+            {
+              "artists": [
+                "Efi Sarri"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccfa494f60fb8ef900eb27d0",
+              "name": "Hristougenna Protohronia"
+            },
+            {
+              "artists": [
+                "Dennis Marsh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f6ccb91d28c89f3652bb3ef",
+              "name": "Christmas in New Zealand"
+            },
+            {
+              "artists": [
+                "Ladysmith Black Mambazo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bd8a14a750d7ceceb92c9fa",
+              "name": "Inkanyezi Nezazi (The Star and the Wiseman)"
+            },
+            {
+              "artists": [
+                "Mary McLaughlin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736e045b6a2a1105a1c8b34fde",
+              "name": "Do'n O​í​che Úd I mBeithil (To that Night Long Ago in Bethlehem)"
+            },
+            {
+              "artists": [
+                "Gipsy Kings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0f856c958cfa8ccbc53cbdc",
+              "name": "Navidad"
+            },
+            {
+              "artists": [
+                "Septeto TrajeNuevo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b643c34a0df133b64f1e48bf",
+              "name": "Campana Sobre Campana"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23544715/Radio-Dunya",
+          "station": "KALX",
+          "track_count": 16,
+          "url": "https://open.spotify.com/playlist/3vhftggOxMcnx0MZ53fccz"
         }
       },
       "needs_reconciliation": false
