@@ -111228,7 +111228,7 @@
           "start_time": "2026-12-23T10:00:33-08:00",
           "end_time": "2026-12-23T13:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4fcDwpYpVX7bUHMlkuNZjS",
         "desired_uris": [
@@ -111278,8 +111278,101 @@
           "spotify:track:3TA50wiSbA5PZuLLtAXueE"
         ],
         "listing": {
+          "broadcast_end": "2026-12-23T13:00:00-08:00",
+          "broadcast_start": "2026-12-23T10:00:33-08:00",
+          "imported_at": "2026-12-24T13:31:31.148178950+00:00",
+          "last_updated": "2026-12-24 13:31 UTC",
           "name": "KEXP - The Midday Show - 2026-12-23",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Carissa's Wierd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e24c4e08f50b2a84a53849d",
+              "name": "Necklaces Exploding"
+            },
+            {
+              "artists": [
+                "Laura Marling"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e8abe954ea67855ec0378e9",
+              "name": "Blues Run The Game"
+            },
+            {
+              "artists": [
+                "Patti Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b9cf42f267a8c162b9594b1",
+              "name": "Redondo Beach"
+            },
+            {
+              "artists": [
+                "Johnny Nash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273702689066bc17ee67203c2bc",
+              "name": "There Are More Questions Than Answers"
+            },
+            {
+              "artists": [
+                "Lael Neale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b559de099ad5c718df236f0",
+              "name": "We Can Go Far Out"
+            },
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8f0a26e4100c490bc384003",
+              "name": "Distant Lover"
+            },
+            {
+              "artists": [
+                "Julia Jacklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27311cac66f5d62c8eced7a021b",
+              "name": "The Hardest Thing"
+            },
+            {
+              "artists": [
+                "Crate"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317d8233ef7f280a450bd5768",
+              "name": "Over Before The Start"
+            },
+            {
+              "artists": [
+                "Geese"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27345e82ae0372a50834825c018",
+              "name": "Taxes"
+            },
+            {
+              "artists": [
+                "Richard Hawley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309da316f2d7099c30bceda81",
+              "name": "Darlin' Wait for Me"
+            },
+            {
+              "artists": [
+                "Greg Freeman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a900283332c7e44e8959ece3",
+              "name": "Indu"
+            },
+            {
+              "artists": [
+                "Pilot"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273899723466c43d2fe91244f52",
+              "name": "Magic"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68661/",
+          "station": "KEXP",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/4fcDwpYpVX7bUHMlkuNZjS"
         }
       },
       "needs_reconciliation": false
