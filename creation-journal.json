@@ -171881,6 +171881,47 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23544838": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23544838,
+          "title": "KPOO  Community News",
+          "url": "https://spinitron.com/KPOO/pl/23544838/KPOO-Community-News",
+          "start_time": "2026-12-23T17:30:00-0800",
+          "end_time": "2026-12-23T18:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:0fLwKttkpqaQDqDy8JH8Ul",
+          "spotify:track:3AnAWNiN1dSu2BQUJv7tIS",
+          "spotify:track:6U0Z0QmBuo2Du2zoEeYzUv",
+          "spotify:track:0LKoE5cIyNMv8QZbpmQRN7",
+          "spotify:track:0HfW7zmRUpsrwg3nVWn7GC",
+          "spotify:track:3h9uGxM4NhujCqfhmZYQBH",
+          "spotify:track:2QImNwqIfdLA3J9VQaWcTt",
+          "spotify:track:2WWD2ohy5DX3u3gtnMdVLl",
+          "spotify:track:1prjtJkdJonQOrUMBCVrAi"
+        ],
+        "source_isrcs": {
+          "1": "QZQAY2528179",
+          "2": "GBCPZ1817792",
+          "3": "USKJ80767604",
+          "4": "QT2662400007",
+          "5": "USFI87400590",
+          "6": "USRC11200465",
+          "7": "USAT20403358",
+          "8": "USAT20106236",
+          "9": "USCGH1738006"
+        },
+        "listing": {
+          "name": "KPOO - KPOO Community News - 2026-12-23",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
