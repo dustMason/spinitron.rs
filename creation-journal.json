@@ -111067,7 +111067,7 @@
           "start_time": "2026-12-23T07:01:15-08:00",
           "end_time": "2026-12-23T10:00:33-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5k6aFgCBhCN8rHTIJMKge9",
         "desired_uris": [
@@ -111119,8 +111119,101 @@
           "spotify:track:3dzUpTeVjiSmBRpoz8jxDK"
         ],
         "listing": {
+          "broadcast_end": "2026-12-23T10:00:33-08:00",
+          "broadcast_start": "2026-12-23T07:01:15-08:00",
+          "imported_at": "2026-12-24T13:30:47.439881979+00:00",
+          "last_updated": "2026-12-24 13:30 UTC",
           "name": "KEXP - The Morning Show - 2026-12-23",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "A Flock Of Seagulls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d6da1ee1b8d8fe70e1c43fe",
+              "name": "Space Age Love Song"
+            },
+            {
+              "artists": [
+                "Little Dragon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328e09280f58ca88eb9a5bbb1",
+              "name": "Ritual Union"
+            },
+            {
+              "artists": [
+                "Awning"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378abe7079ddfff2ad63640e8",
+              "name": "Little Green Book"
+            },
+            {
+              "artists": [
+                "Shuttle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9c7784fce27492f05a9a4cd",
+              "name": "Dopamine"
+            },
+            {
+              "artists": [
+                "fanclubwallet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd3be43dc2dbbef2d510ac18",
+              "name": "Cotton Mouth"
+            },
+            {
+              "artists": [
+                "The Preatures"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ca633ca3df5f8442ef17577",
+              "name": "Is This How You Feel?"
+            },
+            {
+              "artists": [
+                "After Louise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d89e0f3b87edfd32035712ce",
+              "name": "Big Ideas"
+            },
+            {
+              "artists": [
+                "Dev Lemons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734af1e8f6cbbbd4ebb513132d",
+              "name": "in the middle of the night"
+            },
+            {
+              "artists": [
+                "Caribou"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273398cefe48632b31096415067",
+              "name": "Home"
+            },
+            {
+              "artists": [
+                "The Jam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304e7372b26d27803779696f4",
+              "name": "That's Entertainment"
+            },
+            {
+              "artists": [
+                "The Feelies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a6ccbdbaa0db0fa70052704",
+              "name": "It's Only Life"
+            },
+            {
+              "artists": [
+                "The Long Winters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e1544dea056825ae17fdb8e",
+              "name": "Stupid"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68660/",
+          "station": "KEXP",
+          "track_count": 46,
+          "url": "https://open.spotify.com/playlist/5k6aFgCBhCN8rHTIJMKge9"
         }
       },
       "needs_reconciliation": false
