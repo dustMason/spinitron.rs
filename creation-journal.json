@@ -115997,7 +115997,7 @@
           "start_time": "2026-12-24T10:00:13-08:00",
           "end_time": "2026-12-24T13:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0qa3RHINZnOdyDZs9zZ7O5",
         "desired_uris": [
@@ -116044,8 +116044,103 @@
           "spotify:track:3ADkTF1MJl4tISNomraiHW"
         ],
         "listing": {
+          "broadcast_end": "2026-12-24T13:00:00-08:00",
+          "broadcast_start": "2026-12-24T10:00:13-08:00",
+          "imported_at": "2026-12-25T13:24:13.360237474+00:00",
+          "last_updated": "2026-12-25 13:24 UTC",
           "name": "KEXP - The Midday Show - 2026-12-24",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Blossom Dearie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed6f376f51a87d8f62af730c",
+              "name": "Now At Last"
+            },
+            {
+              "artists": [
+                "John Prine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddd8138940c2294615ed9f20",
+              "name": "Christmas in Prison"
+            },
+            {
+              "artists": [
+                "Harry Belafonte"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d0c43820a1d56289f6c047b",
+              "name": "Try to Remember"
+            },
+            {
+              "artists": [
+                "The Rolling Stones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273466a8a23232bcece0ac3d3f2",
+              "name": "Winter"
+            },
+            {
+              "artists": [
+                "Neil Young",
+                "Crazy Horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6fec9d0d66f1959bc393d8b",
+              "name": "Winterlong"
+            },
+            {
+              "artists": [
+                "John Denver",
+                "The Muppets"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a4c7ee524dd54961f451e6d",
+              "name": "Have Yourself A Merry Little Christmas"
+            },
+            {
+              "artists": [
+                "Solomon Burke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359897481f183a7f1c776f11b",
+              "name": "Presents for Christmas"
+            },
+            {
+              "artists": [
+                "Frankie Valli & The Four Seasons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357f4856df30749bd2e13a532",
+              "name": "Santa Claus Is Coming to Town"
+            },
+            {
+              "artists": [
+                "The Raveonettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a239514b5cfd4c2a4907fe47",
+              "name": "The Christmas Song"
+            },
+            {
+              "artists": [
+                "Walter Martin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d46ceeb828776dfda2a530d8",
+              "name": "Hunters in the Snow"
+            },
+            {
+              "artists": [
+                "Fiona Apple"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efbceaca91c66bd0de59576a",
+              "name": "Frosty the Snowman"
+            },
+            {
+              "artists": [
+                "Camera Obscura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273524b7ffa9a39ec48519d1088",
+              "name": "The Blizzard"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68669/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/0qa3RHINZnOdyDZs9zZ7O5"
         }
       },
       "needs_reconciliation": false
