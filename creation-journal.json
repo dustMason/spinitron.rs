@@ -84886,7 +84886,7 @@
           "start_time": "2026-12-24T18:00:00-0800",
           "end_time": "2026-12-24T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1PKFc8bNkHzlPGvJAXsBAY",
         "desired_uris": [
@@ -84934,8 +84934,101 @@
           "20": "USA2Z1511032"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T22:00:00-0800",
+          "broadcast_start": "2026-12-24T18:00:00-0800",
+          "imported_at": "2026-12-25T13:19:50.276623786+00:00",
+          "last_updated": "2026-12-25 13:19 UTC",
           "name": "KALX - FREEFORM - 2026-12-24 6:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Laura Nyro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b2c263fe0c13227ca8474f4",
+              "name": "Christmas In My Soul"
+            },
+            {
+              "artists": [
+                "Departmentstore Santas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273907d5115f5ce802a44d6b6a6",
+              "name": "W"
+            },
+            {
+              "artists": [
+                "The Residents"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fbcce53be6c4fe2217e6d98",
+              "name": "Day 1"
+            },
+            {
+              "artists": [
+                "Y Pants"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d9e9dd86a1ace57904ce033",
+              "name": "Magnetic Attraction"
+            },
+            {
+              "artists": [
+                "The Residents"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bb79f6d479d7e362bdc2747",
+              "name": "Seasoned Greetings"
+            },
+            {
+              "artists": [
+                "Low"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0be988f5626c732e89107ce",
+              "name": "Long Way Around the Sea"
+            },
+            {
+              "artists": [
+                "Joni Mitchell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e79dc1438d650f426b5e99a7",
+              "name": "River"
+            },
+            {
+              "artists": [
+                "Simon & Garfunkel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273829468fa0ea3f4d41af8ad35",
+              "name": "7 O'clock News / Silent Night"
+            },
+            {
+              "artists": [
+                "Gordon Lightfoot"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316659de824475701b97f6ae9",
+              "name": "Circle of Steel"
+            },
+            {
+              "artists": [
+                "Lake Street Dive"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec4d3adfcb30635a14d9d241",
+              "name": "I Want A Hippopotamus For Christmas"
+            },
+            {
+              "artists": [
+                "R.E.M."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730cb5b54b613f0afcff212d85",
+              "name": "Toys In The Attic"
+            },
+            {
+              "artists": [
+                "Benjamin Fulwood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e18d9799252fd7fd79bd6279",
+              "name": "Over Shinkamejima Bridge I"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23549870/FREEFORM",
+          "station": "KALX",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/1PKFc8bNkHzlPGvJAXsBAY"
         }
       },
       "needs_reconciliation": false
