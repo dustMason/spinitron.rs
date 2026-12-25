@@ -175958,7 +175958,7 @@
           "start_time": "2026-12-24T15:00:00-0800",
           "end_time": "2026-12-24T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7B8g6gH5r1FqiBpEqqmT2v",
         "desired_uris": [
@@ -176034,8 +176034,102 @@
           "34": "USSM17400664"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T17:30:00-0800",
+          "broadcast_start": "2026-12-24T15:00:00-0800",
+          "imported_at": "2026-12-25T13:12:45.120725976+00:00",
+          "last_updated": "2026-12-25 13:12 UTC",
           "name": "KPOO - Blues and Oldies - 2026-12-24",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Sonny Boy Williamson II"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739bc3eb88ce53555258b0e8ed",
+              "name": "Sonny Boy's Christmas Blues"
+            },
+            {
+              "artists": [
+                "The Avalons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273322bd8965a023d32c55c9942",
+              "name": "Heart's Desire"
+            },
+            {
+              "artists": [
+                "Betty Everett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735150153235f494dab6aa76f7",
+              "name": "Getting Mighty Crowded"
+            },
+            {
+              "artists": [
+                "Steve Alaimo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a1598fdd10a154eee108344",
+              "name": "Every Day I Have To Cry"
+            },
+            {
+              "artists": [
+                "Chuck Berry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f0028276a55283a4305a6ce0",
+              "name": "School Day (Ring Ring Goes The Bell)"
+            },
+            {
+              "artists": [
+                "The Cadillacs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27360ad3e4220b57feada2de9a0",
+              "name": "Rudolph the Red Nosed Reindeer - 45 Version"
+            },
+            {
+              "artists": [
+                "Honey and the Bees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4a2b7e28d4956554f6b4099",
+              "name": "Jing Jing A Ling"
+            },
+            {
+              "artists": [
+                "Fats Waller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f6fe178a24ea04dbaf2de4d",
+              "name": "Swingin' Them Jingle Bells"
+            },
+            {
+              "artists": [
+                "Charles Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8bf642acb81e67160cd66fb",
+              "name": "Merry Christmas, Baby"
+            },
+            {
+              "artists": [
+                "Nat King Cole Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730eadfa4f17061eabf8e0260d",
+              "name": "The Christmas Song (Merry Christmas To You) - 1993 Remaster / 1946 Version"
+            },
+            {
+              "artists": [
+                "Frankie Valli & The Four Seasons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357f4856df30749bd2e13a532",
+              "name": "Santa Claus Is Coming to Town"
+            },
+            {
+              "artists": [
+                "Otis Redding",
+                "Carla Thomas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273675a93ffec37d9cc8aaeb03c",
+              "name": "Tramp"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23549272/Blues-and-Oldies",
+          "station": "KPOO",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/7B8g6gH5r1FqiBpEqqmT2v"
         }
       },
       "needs_reconciliation": false
