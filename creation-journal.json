@@ -84357,7 +84357,7 @@
           "start_time": "2026-12-24T12:00:00-0800",
           "end_time": "2026-12-24T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4GkNvvsYhTTn8i5eq3wXep",
         "desired_uris": [
@@ -84440,8 +84440,103 @@
           "38": "USSM18100037"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T15:00:00-0800",
+          "broadcast_start": "2026-12-24T12:00:00-0800",
+          "imported_at": "2026-12-25T13:17:44.378948429+00:00",
+          "last_updated": "2026-12-25 13:17 UTC",
           "name": "KALX - FREEFORM - 2026-12-24",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "PianoPrinceOfAnime"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273766df519806412d4c8379268",
+              "name": "Godzilla Theme (From \"Godzilla Minus One\")"
+            },
+            {
+              "artists": [
+                "The Benefit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dbbd99bac1fb7422ea5db27c",
+              "name": "Godzilla Saves Christmas"
+            },
+            {
+              "artists": [
+                "The Towels"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734afe410ec4556c28d308658a",
+              "name": "Godzilla Christmas"
+            },
+            {
+              "artists": [
+                "Primus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732416da30701c087d1905fef2",
+              "name": "To Defy the Laws of Tradition"
+            },
+            {
+              "artists": [
+                "Primus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732654ec558216e40acc80f20a",
+              "name": "Del Davis Tree Farm"
+            },
+            {
+              "artists": [
+                "The Killers",
+                "Ryan Pardey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddb58f5dca69d1097ae19b6d",
+              "name": "Don't Shoot Me Santa"
+            },
+            {
+              "artists": [
+                "\"Weird Al\" Yankovic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318fc60cc2d612d6f0ea8ab3c",
+              "name": "Christmas at Ground Zero"
+            },
+            {
+              "artists": [
+                "Clarence Carter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e3a3905212e41e889b746f3",
+              "name": "Back Door Santa"
+            },
+            {
+              "artists": [
+                "Fishbone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734fa5cf98e82a8e0737aa78c6",
+              "name": "Slick Nick, You Devil You"
+            },
+            {
+              "artists": [
+                "Fishbone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734fa5cf98e82a8e0737aa78c6",
+              "name": "Just Call Me Scrooge"
+            },
+            {
+              "artists": [
+                "Miles Davis",
+                "Gil Evans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f99fc516540540a9c2d0d830",
+              "name": "Blue Xmas (To Whom It May Concern)"
+            },
+            {
+              "artists": [
+                "James White And The Blacks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf344d3df6b132f85e245e9c",
+              "name": "Christmas with Satan"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23548505/FREEFORM",
+          "station": "KALX",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/4GkNvvsYhTTn8i5eq3wXep"
         }
       },
       "needs_reconciliation": false
