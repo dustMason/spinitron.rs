@@ -175707,7 +175707,7 @@
           "start_time": "2026-12-24T09:00:00-0800",
           "end_time": "2026-12-24T11:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5HnDKnqlSN6wjjV1gtrROC",
         "desired_uris": [
@@ -175753,8 +175753,101 @@
           "19": "QZNMU2504904"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T11:00:00-0800",
+          "broadcast_start": "2026-12-24T09:00:00-0800",
+          "imported_at": "2026-12-25T13:11:19.933184227+00:00",
+          "last_updated": "2026-12-25 13:11 UTC",
           "name": "KPOO - JIVIN' AROUND - 2026-12-24",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Drifters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346472dd335d2ad282e434205",
+              "name": "Please Stay - Single Version"
+            },
+            {
+              "artists": [
+                "Elmore James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739edadae1fa36bbcfe53430fb",
+              "name": "The Sky Is Crying"
+            },
+            {
+              "artists": [
+                "Jackie Ross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f2f8ec0856626dcd139375b",
+              "name": "Selfish One"
+            },
+            {
+              "artists": [
+                "The Tymes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a305daef08a854a0829b959",
+              "name": "So Much In Love"
+            },
+            {
+              "artists": [
+                "Triumphs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b2e6941a908d5ec150247b4",
+              "name": "Burnt Biscuits"
+            },
+            {
+              "artists": [
+                "Solomon Burke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731235218702f10fb99949662a",
+              "name": "Got to Get You off My Mind - Edit"
+            },
+            {
+              "artists": [
+                "Big John Patton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273881ff04c01be7468eee124d7",
+              "name": "The Yodel"
+            },
+            {
+              "artists": [
+                "Billy Stewart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a785a7d76de3da98e2d0699f",
+              "name": "Secret Love - Single Version"
+            },
+            {
+              "artists": [
+                "Joe Simon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fb2c0cbc6944fbab03fe8e1",
+              "name": "The Whoo Pee"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739835bdfdec4671ca853aae32",
+              "name": "Say It Loud - I'm Black And I'm Proud - Pt. 1"
+            },
+            {
+              "artists": [
+                "The Viscaynes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392fbc51812824d51db665b8d",
+              "name": "Yellow Moon"
+            },
+            {
+              "artists": [
+                "The Dells"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735eb34a6967c1dee028e76a4d",
+              "name": "There Is"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23547977/JIVIN-AROUND",
+          "station": "KPOO",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/5HnDKnqlSN6wjjV1gtrROC"
         }
       },
       "needs_reconciliation": false
