@@ -85043,7 +85043,7 @@
           "start_time": "2026-12-24T22:00:00-0800",
           "end_time": "2026-12-25T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1oyDvMm9OE6rubJKkk2zn6",
         "desired_uris": [
@@ -85100,8 +85100,104 @@
           "25": "GBARL0800449"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T00:00:00-0800",
+          "broadcast_start": "2026-12-24T22:00:00-0800",
+          "imported_at": "2026-12-25T13:20:32.948073478+00:00",
+          "last_updated": "2026-12-25 13:20 UTC",
           "name": "KALX - FREEFORM - 2026-12-24 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sunday Mourners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273667333f3eabedf725b19985b",
+              "name": "Darling"
+            },
+            {
+              "artists": [
+                "Death Cab for Cutie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273112e9569016043f023fe7726",
+              "name": "This Charming Man"
+            },
+            {
+              "artists": [
+                "Cornelius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b7ba65d73f083ce260f0f49",
+              "name": "Mirrors"
+            },
+            {
+              "artists": [
+                "Joan Jett & the Blackhearts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d931a490797521a395708e8",
+              "name": "Little Drummer Boy"
+            },
+            {
+              "artists": [
+                "John Cale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736203ecb2863d44223da36613",
+              "name": "Child's Christmas in Wales - Remastered 2024"
+            },
+            {
+              "artists": [
+                "The Pogues",
+                "Kirsty MacColl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d78a4f4946cd9081bd6b57b5",
+              "name": "Fairytale of New York (feat. Kirsty MacColl)"
+            },
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c798254ac294f96f42c16c85",
+              "name": "Joy To The World"
+            },
+            {
+              "artists": [
+                "Better Oblivion Community Center",
+                "Conor Oberst",
+                "Phoebe Bridgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b61f93a4bcd2d0a0f3d360d",
+              "name": "Didn't Know What I Was In For"
+            },
+            {
+              "artists": [
+                "Sylvan Esso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb86fe729e5625a8462922e9",
+              "name": "Back Again"
+            },
+            {
+              "artists": [
+                "Chastity Belt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315ef9af39a5e268e989b7c78",
+              "name": "Pavement"
+            },
+            {
+              "artists": [
+                "Pixies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5f6ec57c8bce466636f0280",
+              "name": "Winterlong"
+            },
+            {
+              "artists": [
+                "Phoebe Bridgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c26e4a2e4df94a55591c48f",
+              "name": "Scott Street"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23550700/FREEFORM",
+          "station": "KALX",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/1oyDvMm9OE6rubJKkk2zn6"
         }
       },
       "needs_reconciliation": false
