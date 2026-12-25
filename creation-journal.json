@@ -176369,7 +176369,7 @@
           "start_time": "2026-12-24T20:00:00-0800",
           "end_time": "2026-12-24T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6v2REh7POfUs8zqheB8t3K",
         "desired_uris": [
@@ -176443,8 +176443,111 @@
           "33": "TCACC1411938"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T22:00:00-0800",
+          "broadcast_start": "2026-12-24T20:00:00-0800",
+          "imported_at": "2026-12-25T13:14:50.498831299+00:00",
+          "last_updated": "2026-12-25 13:14 UTC",
           "name": "KPOO - Da Madd Houze - 2026-12-24",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "HunnyTinted"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de65fbb7cb2401982901c00f",
+              "name": "BNB"
+            },
+            {
+              "artists": [
+                "Infinite Density"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389cb7b397e0ef3b47786edb5",
+              "name": "With You Desires"
+            },
+            {
+              "artists": [
+                "Monk HTS",
+                "Michael Marshall",
+                "Equipto",
+                "Don John Davinci"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373f006c811ef2b65ac367c9a",
+              "name": "City Lights"
+            },
+            {
+              "artists": [
+                "Trinidad James",
+                "Mystikal",
+                "Lil Dicky"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f079525292b20ac2db69eb9",
+              "name": "Just A Lil' Thick (She Juicy) (feat. Mystikal & Lil Dicky)"
+            },
+            {
+              "artists": [
+                "Saweetie",
+                "Dillon Francis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d357eb17ef5fb7447cd51196",
+              "name": "My Type - Dillon Francis Dance Remix"
+            },
+            {
+              "artists": [
+                "Louie B Tha Name",
+                "Hector Andres"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27347605c166a634f0885d0a694",
+              "name": "VEN CON MIGO (Radio Edit)"
+            },
+            {
+              "artists": [
+                "Yung N.A.Z",
+                "Lenny Williams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7d3cf980fba6787a51b4a4e",
+              "name": "Vibes (feat. Lenny Williams)"
+            },
+            {
+              "artists": [
+                "Bungalow Collect"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27393c5e63dd5287ae56fe89cea",
+              "name": "Dynamo"
+            },
+            {
+              "artists": [
+                "RAYE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340a7f6b6f7cf30cbc2bee80c",
+              "name": "Love Of Your Life"
+            },
+            {
+              "artists": [
+                "Busta Rhymes",
+                "Jim Carrey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732cc11a5fd0c6442611627956",
+              "name": "Grinch 2000 - From \"Dr. Seuss' How The Grinch Stole Christmas\" Soundtrack"
+            },
+            {
+              "artists": [
+                "DJ Quik"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c3187c49ae13b80283a8040",
+              "name": "Tonite"
+            },
+            {
+              "artists": [
+                "E-40",
+                "Turf Talk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a21e9b1a4005e18a08339aeb",
+              "name": "The Bay (feat. Turf Talk)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23550414/Da-Madd-Houze",
+          "station": "KPOO",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/6v2REh7POfUs8zqheB8t3K"
         }
       },
       "needs_reconciliation": false
