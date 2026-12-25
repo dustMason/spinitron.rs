@@ -115535,7 +115535,7 @@
           "start_time": "2026-12-24T01:00:10-08:00",
           "end_time": "2026-12-24T04:59:46-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4WmNIC19WFB2M8eu62W7It",
         "desired_uris": [
@@ -115582,8 +115582,103 @@
           "spotify:track:2NpfcSjhWlF50lKY24aOp0"
         ],
         "listing": {
+          "broadcast_end": "2026-12-24T04:59:46-08:00",
+          "broadcast_start": "2026-12-24T01:00:10-08:00",
+          "imported_at": "2026-12-25T13:22:04.910503009+00:00",
+          "last_updated": "2026-12-25 13:22 UTC",
           "name": "KEXP - Variety Mix - 2026-12-24",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Stevie Wonder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734849db11f51c065c138e20e8",
+              "name": "Ave Maria"
+            },
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bdb3d2221a413cc232c65115",
+              "name": "Purple Snowflakes"
+            },
+            {
+              "artists": [
+                "Rickey Kelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370e0ac4e98072c30e3d7ea37",
+              "name": "The Ark"
+            },
+            {
+              "artists": [
+                "LS Plus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d0211196f1ee3191ba4954e6",
+              "name": "If You Call My Name"
+            },
+            {
+              "artists": [
+                "TEAL"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338080bec08f5c138973cfef4",
+              "name": "Kissing in a Dream"
+            },
+            {
+              "artists": [
+                "Erika de Casier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a1e4cc6621a9b1a11e6310d",
+              "name": "Whispers"
+            },
+            {
+              "artists": [
+                "ddwy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bf793067bf075e29d7dc41f",
+              "name": "Drink The Real Flowers"
+            },
+            {
+              "artists": [
+                "Axel Boman",
+                "pbeatgirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cfe430d05ac2e7fc0b4fba99",
+              "name": "Night Blooming"
+            },
+            {
+              "artists": [
+                "Melati ESP",
+                "Kaazi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273927c0198cc93846bb979b30e",
+              "name": "Memori - Emotion Mix"
+            },
+            {
+              "artists": [
+                "Kaazi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd913285acfc513634f0a768",
+              "name": "Blue - Early Morning Dream Dub"
+            },
+            {
+              "artists": [
+                "Asa Tone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273994c605cfefe4edf4f2a8919",
+              "name": "Soft Fascination"
+            },
+            {
+              "artists": [
+                "Talking Drums"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333c1c9f3dfe9b6b5f1a725e6",
+              "name": "Flutti di Mare"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68666/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/4WmNIC19WFB2M8eu62W7It"
         }
       },
       "needs_reconciliation": false
