@@ -84165,7 +84165,7 @@
           "start_time": "2026-12-24T09:00:00-0800",
           "end_time": "2026-12-24T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "64YF8HmbDaWuzDQBJEFMs9",
         "desired_uris": [
@@ -84246,8 +84246,103 @@
           "37": "USA2Z2201513"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T12:00:00-0800",
+          "broadcast_start": "2026-12-24T09:00:00-0800",
+          "imported_at": "2026-12-25T13:17:02.425353893+00:00",
+          "last_updated": "2026-12-25 13:17 UTC",
           "name": "KALX - Sonic Sounds - 2026-12-24",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sonic Assassins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c125a387ec323c46777ba3d0",
+              "name": "Death Trap - (Live, Queensway Hall, Barnstaple, 23 December 1977) [2023 Mix]"
+            },
+            {
+              "artists": [
+                "The Clog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db34562fa365670f7c7fe57d",
+              "name": "Fog Devil"
+            },
+            {
+              "artists": [
+                "Goat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd35af0f81cc80387261dcfb",
+              "name": "Soon You Die"
+            },
+            {
+              "artists": [
+                "Sounds Synonomous"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d678224bb310bd4754f7d8e",
+              "name": "Babylon"
+            },
+            {
+              "artists": [
+                "atlantis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358ddaf2344a6fc238e4f2cac",
+              "name": "Rock 'n' Roll Preacher"
+            },
+            {
+              "artists": [
+                "Frankie Valli & The Four Seasons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315a37acc6dbee66fe30c2043",
+              "name": "December, 1963 (Oh, What a Night) - Live"
+            },
+            {
+              "artists": [
+                "Don McLean"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e605895ae33f7b7df82f59f",
+              "name": "Dreidel"
+            },
+            {
+              "artists": [
+                "Jethro Tull"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733af8c61026e278d673f982ff",
+              "name": "Ring Out, Solstice Bells - 2003 Remaster"
+            },
+            {
+              "artists": [
+                "Allison Russell",
+                "Kashus Culpepper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273484006dc742a9b43b1cab3d1",
+              "name": "Searchlight (ft. Kashus Culpepper)"
+            },
+            {
+              "artists": [
+                "The Chutes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d3ae2c0201831173c25e332",
+              "name": "Everything Loses Its Color in the Dark"
+            },
+            {
+              "artists": [
+                "David Sylvian"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e099e05de930f20ddffadad7",
+              "name": "Late Night Shopping"
+            },
+            {
+              "artists": [
+                "Robyn Hitchcock",
+                "Emma Swift"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a52ba043d1d08428fcb016f6",
+              "name": "Follow Your Money"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23547936/Sonic-Sounds",
+          "station": "KALX",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/64YF8HmbDaWuzDQBJEFMs9"
         }
       },
       "needs_reconciliation": false
