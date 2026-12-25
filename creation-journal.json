@@ -116464,7 +116464,7 @@
           "start_time": "2026-12-24T19:00:16-08:00",
           "end_time": "2026-12-24T22:00:21-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "311WNHyaVDW5aAxipaDFgw",
         "desired_uris": [
@@ -116496,8 +116496,112 @@
           "spotify:track:2tmcTrRzgnqBqr6m65q62y"
         ],
         "listing": {
+          "broadcast_end": "2026-12-24T22:00:21-08:00",
+          "broadcast_start": "2026-12-24T19:00:16-08:00",
+          "imported_at": "2026-12-25T13:26:29.848136536+00:00",
+          "last_updated": "2026-12-25 13:26 UTC",
           "name": "KEXP - Eastern Echoes - 2026-12-24",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Hiroshima"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739426feb32e90dc610e4da7b7",
+              "name": "Hawaiian Electric"
+            },
+            {
+              "artists": [
+                "Greenwood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27387a56b5d520ef6cfa6b1d8b5",
+              "name": "Sparkle"
+            },
+            {
+              "artists": [
+                "Mike Lundy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739663b69334e015a9783c27d0",
+              "name": "Tropic Lightning"
+            },
+            {
+              "artists": [
+                "Nohelani Cypriano",
+                "Peter Moon",
+                "Jerry Byrd",
+                "Kapono Beamer",
+                "Roscoe Wright",
+                "Master Henry Gibson",
+                "John Raposa",
+                "Kata Maduli",
+                "Wayne Hobbs",
+                "Henry Kapono",
+                "Winner Female Vocalist of the Year Hoku",
+                "Winner Contemporary Hawaiian Album of the Year Hoku"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2690b2e7d20355ba6a6fd1e",
+              "name": "Lihue"
+            },
+            {
+              "artists": [
+                "Mackey Feary"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2c54ccd12a8bb2d4f9b99a2",
+              "name": "Paradise is Twice as Nice"
+            },
+            {
+              "artists": [
+                "Cecilio & Kapono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b06418612655b21f0c384c92",
+              "name": "Gotta Get Away"
+            },
+            {
+              "artists": [
+                "Tender Leaf"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d3286f713fabe61839312b3",
+              "name": "Beautiful Hawaii Kai"
+            },
+            {
+              "artists": [
+                "Phase 7"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f2aaeb33163221b162bcb1d",
+              "name": "So Good To Be In Love"
+            },
+            {
+              "artists": [
+                "Kapena"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b9b852749056fb95b8a6526",
+              "name": "Danny's Song"
+            },
+            {
+              "artists": [
+                "Jake Shimabukuro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ea3c27b3f5f4f4d046a9fac",
+              "name": "Bizarre Love Triangle"
+            },
+            {
+              "artists": [
+                "Brownman Revival"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367eaffaefebdad46eccf9cd6",
+              "name": "Ikembot Mo"
+            },
+            {
+              "artists": [
+                "Kapu System"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad73a6ef7a37a2ef574c3921",
+              "name": "Donʻt Be so Quick"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68672/",
+          "station": "KEXP",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/311WNHyaVDW5aAxipaDFgw"
         }
       },
       "needs_reconciliation": false
