@@ -84016,7 +84016,7 @@
           "start_time": "2026-12-24T07:00:00-0800",
           "end_time": "2026-12-24T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5uYxiY5of9aBKvrD1J1sOC",
         "desired_uris": [
@@ -84053,8 +84053,104 @@
           "15": "USHM90981634"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T09:00:00-0800",
+          "broadcast_start": "2026-12-24T07:00:00-0800",
+          "imported_at": "2026-12-25T13:16:20.761170870+00:00",
+          "last_updated": "2026-12-25 13:16 UTC",
           "name": "KALX - ** technical difficulties ** - 2026-12-24",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Son Rompe Pera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e8ecc157e39ead65c7ec292",
+              "name": "Arboledas"
+            },
+            {
+              "artists": [
+                "Hammock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734511c3903f69c802e9ad446d",
+              "name": "We Close Our Eyes So We Can See"
+            },
+            {
+              "artists": [
+                "John Hammond"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734118ac8518cf24afd42127ed",
+              "name": "Big Boss Man"
+            },
+            {
+              "artists": [
+                "Tom Leonard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734305ac04f921a82b4d7fb4f6",
+              "name": "to be or not to be"
+            },
+            {
+              "artists": [
+                "Jean-Philippe Rameau",
+                "London Baroque"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2bc2d756ae9242ac67c5b94",
+              "name": "I. La Forqueray (Fugue)"
+            },
+            {
+              "artists": [
+                "Ed Motta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b45f09f361be967accae025f",
+              "name": "Casa de Frente Pro Mar"
+            },
+            {
+              "artists": [
+                "Les Palmiers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736168f7220fb97c26837b13d5",
+              "name": "Tout' Gen Fo Ou Mo"
+            },
+            {
+              "artists": [
+                "Open Mike Eagle",
+                "Kenny Segal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ecd7e8489a4a549caa0e2be0",
+              "name": "Out to Lunch"
+            },
+            {
+              "artists": [
+                "Pocket Full of Crumbs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5d49f4610314df63d6ab39b",
+              "name": "Heaven Take Me"
+            },
+            {
+              "artists": [
+                "ANCIENT FARMERS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f814e8e4970e02d6eedc1bc",
+              "name": "Rockers Delight"
+            },
+            {
+              "artists": [
+                "The Holy Kiss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f1cbde964aa63f6ddfcec48",
+              "name": "Come Over To My House"
+            },
+            {
+              "artists": [
+                "Aaron Wyanski",
+                "Kyle Grimm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273023f74b09ae55d49a068c557",
+              "name": "Twist, Then Pull"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23547420/technical-difficulties",
+          "station": "KALX",
+          "track_count": 15,
+          "url": "https://open.spotify.com/playlist/5uYxiY5of9aBKvrD1J1sOC"
         }
       },
       "needs_reconciliation": false
