@@ -84551,7 +84551,7 @@
           "start_time": "2026-12-24T15:00:00-0800",
           "end_time": "2026-12-24T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6ndh7tSFGy0rpcY2lOeRQL",
         "desired_uris": [
@@ -84630,8 +84630,104 @@
           "37": "USC4R1201100"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T17:00:00-0800",
+          "broadcast_start": "2026-12-24T15:00:00-0800",
+          "imported_at": "2026-12-25T13:18:26.329428359+00:00",
+          "last_updated": "2026-12-25 13:18 UTC",
           "name": "KALX - Lucky Lucky You - 2026-12-24",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Isaac Sherman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363ad02bb811096fa473d31f3",
+              "name": "Streams"
+            },
+            {
+              "artists": [
+                "Danny Elfman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cea0b277d478f10c3be6ea36",
+              "name": "Ice Dance"
+            },
+            {
+              "artists": [
+                "The Roches"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273967938c942c2b62bea720667",
+              "name": "Christmas Passing Through"
+            },
+            {
+              "artists": [
+                "Paul McCartney"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731126aa4c92e1958fd31a61be",
+              "name": "Wonderful Christmastime"
+            },
+            {
+              "artists": [
+                "John Lennon",
+                "Yoko Ono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361a389971d7842d02b0623ab",
+              "name": "Happy Xmas (War Is Over) - Remastered 2010"
+            },
+            {
+              "artists": [
+                "Pyotr Ilyich Tchaikovsky",
+                "Philharmonia Orchestra",
+                "John Lanchbery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317d707be5715a1e182fbce86",
+              "name": "Tchaikovsky: The Nutcracker, Op. 71, Act II: No. 12b, Divertissement. Coffee, Arabian Dance"
+            },
+            {
+              "artists": [
+                "Elton John"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d005d6881d80313c1127580",
+              "name": "Step Into Christmas - Remastered 1995"
+            },
+            {
+              "artists": [
+                "Big Star"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c48e4c24a0f5c10ade07ed3",
+              "name": "Jesus Christ"
+            },
+            {
+              "artists": [
+                "Cole Berliner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c99a5511809043c10e58239c",
+              "name": "Poppies"
+            },
+            {
+              "artists": [
+                "Janet Orenstein"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edcc2355b480d00f8aad8422",
+              "name": "There's Always Tomorrow - From \"Rudolph The Red-Nosed Reindeer\" Soundtrack"
+            },
+            {
+              "artists": [
+                "Paul Williams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273614eedc81b9bfa4cd5f86183",
+              "name": "When the River Meets the Sea"
+            },
+            {
+              "artists": [
+                "Heather Ward"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b14a41e5659ad4f5701f4ee1",
+              "name": "My World is Beginning Today"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23549182/Lucky-Lucky-You",
+          "station": "KALX",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/6ndh7tSFGy0rpcY2lOeRQL"
         }
       },
       "needs_reconciliation": false
