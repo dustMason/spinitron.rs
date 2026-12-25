@@ -115841,7 +115841,7 @@
           "start_time": "2026-12-24T07:00:27-08:00",
           "end_time": "2026-12-24T10:00:13-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "03SBuOXDroalurdVz2yW6c",
         "desired_uris": [
@@ -115888,8 +115888,101 @@
           "spotify:track:7EGQaR9y8XyKeDW7jiDndI"
         ],
         "listing": {
+          "broadcast_end": "2026-12-24T10:00:13-08:00",
+          "broadcast_start": "2026-12-24T07:00:27-08:00",
+          "imported_at": "2026-12-25T13:23:29.327228835+00:00",
+          "last_updated": "2026-12-25 13:23 UTC",
           "name": "KEXP - The Morning Show - 2026-12-24",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Jesus and Mary Chain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273756f4c523014a3068937e83a",
+              "name": "Sometimes Always"
+            },
+            {
+              "artists": [
+                "The Crystals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27330db911d1ffa2db2e982e3a4",
+              "name": "Then He Kissed Me"
+            },
+            {
+              "artists": [
+                "The Raveonettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730288c044e8eb80392f439803",
+              "name": "Come On Santa"
+            },
+            {
+              "artists": [
+                "The Byrds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346c83ddb1dc2ba2378bb30b1",
+              "name": "Mr. Tambourine Man"
+            },
+            {
+              "artists": [
+                "Pixies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1b208a8d3229b61263899d1",
+              "name": "Here Comes Your Man"
+            },
+            {
+              "artists": [
+                "Hot Hot Heat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732f6d48aee6e393d694c836ec",
+              "name": "Jingle Jangle"
+            },
+            {
+              "artists": [
+                "Wilco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327f0b3e25bfd979d8ae1d54b",
+              "name": "Pot Kettle Black"
+            },
+            {
+              "artists": [
+                "Deep Sea Diver"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273059ff39a8d4ae2ac585b2e0f",
+              "name": "It's Christmas Time (And I Am Still Alive)"
+            },
+            {
+              "artists": [
+                "Pretenders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733bfd0d4e205f83b591600e43",
+              "name": "Stop Your Sobbing - 2006 Remaster"
+            },
+            {
+              "artists": [
+                "James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b67dbb84e0c1f82be886c8ea",
+              "name": "Laid"
+            },
+            {
+              "artists": [
+                "Dressy Bessy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1d248e9a41092b1b0d1b062",
+              "name": "All the Right Reasons"
+            },
+            {
+              "artists": [
+                "Harvey Danger"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f91aad335588290b009f106d",
+              "name": "Sometimes You Have to Work on Christmas (Sometimes)"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68668/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/03SBuOXDroalurdVz2yW6c"
         }
       },
       "needs_reconciliation": false
