@@ -175862,7 +175862,7 @@
           "start_time": "2026-12-24T11:00:00-0800",
           "end_time": "2026-12-24T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7N3htPnTPbIYG64cffEcAx",
         "desired_uris": [
@@ -175884,8 +175884,66 @@
           "7": "USRH10175203"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T15:00:00-0800",
+          "broadcast_start": "2026-12-24T11:00:00-0800",
+          "imported_at": "2026-12-25T13:12:02.257323355+00:00",
+          "last_updated": "2026-12-25 13:12 UTC",
           "name": "KPOO - KPOO Public Affairs Programming - 2026-12-24",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Tom Morello: the Nightwatchman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273623368f45d47277c6e04f307",
+              "name": "Union Town"
+            },
+            {
+              "artists": [
+                "Raye Zaragoza"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735957504f657c90b3e84a682e",
+              "name": "In the River: A Protest Song"
+            },
+            {
+              "artists": [
+                "Tom Morello: the Nightwatchman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273623368f45d47277c6e04f307",
+              "name": "Union Town"
+            },
+            {
+              "artists": [
+                "Bensound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea21cd53b7cf22433dd722c1",
+              "name": "Adventure"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399bee65d3d06a061b2b872de",
+              "name": "Bridge Over Troubled Water"
+            },
+            {
+              "artists": [
+                "Tom Morello: the Nightwatchman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273623368f45d47277c6e04f307",
+              "name": "Union Town"
+            },
+            {
+              "artists": [
+                "Frankie Valli & The Four Seasons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b96c21e15c091eb98a6c88a4",
+              "name": "Dawn (Go Away)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23548486/KPOO-Public-Affairs-Programming",
+          "station": "KPOO",
+          "track_count": 7,
+          "url": "https://open.spotify.com/playlist/7N3htPnTPbIYG64cffEcAx"
         }
       },
       "needs_reconciliation": false
