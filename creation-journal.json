@@ -115693,7 +115693,7 @@
           "start_time": "2026-12-24T04:59:46-08:00",
           "end_time": "2026-12-24T07:00:27-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7lYp4C4Rxawn9du5UMFnjl",
         "desired_uris": [
@@ -115730,8 +115730,103 @@
           "spotify:track:5jZBn6jnhdZUGnpooAMnwF"
         ],
         "listing": {
+          "broadcast_end": "2026-12-24T07:00:27-08:00",
+          "broadcast_start": "2026-12-24T04:59:46-08:00",
+          "imported_at": "2026-12-25T13:22:47.055113198+00:00",
+          "last_updated": "2026-12-25 13:22 UTC",
           "name": "KEXP - Early - 2026-12-24",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Bug Teeth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27302b9db804b6b369805a20cb6",
+              "name": "Crunch Went the Snow"
+            },
+            {
+              "artists": [
+                "Daughter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b56cfba0331dc607f4add360",
+              "name": "Winter"
+            },
+            {
+              "artists": [
+                "Wolf Alice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732182e88bd9a7fead5bbeb738",
+              "name": "In the Bleak Midwinter"
+            },
+            {
+              "artists": [
+                "trentemøller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27312467d7cca4ad137bbf16b43",
+              "name": "While The Cold Winter Waiting"
+            },
+            {
+              "artists": [
+                "Saint Etienne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c831566ea4f033ba1c6b1225",
+              "name": "Through the Winter"
+            },
+            {
+              "artists": [
+                "Broadcast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368824c32a03189f40a97f499",
+              "name": "Winter Now"
+            },
+            {
+              "artists": [
+                "Silvetti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab6ddb66c823ae640b60badc",
+              "name": "Winter Rain"
+            },
+            {
+              "artists": [
+                "Françoise Hardy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273192a8f6d97fdbb2aeb2955e8",
+              "name": "Song of Winter"
+            },
+            {
+              "artists": [
+                "Andy Shauf",
+                "Madi Diaz",
+                "Oh. What. Fun."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273060c43aa0b1546bc538ab385",
+              "name": "Christmas Eve Can Kill You (from \"Oh. What. Fun.\")"
+            },
+            {
+              "artists": [
+                "Clairo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273193c2fafdce8f116b5ca0a78",
+              "name": "Glory of the Snow"
+            },
+            {
+              "artists": [
+                "The Murmaids"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273214ff839020924f8774a7cf3",
+              "name": "Popsicles And Icicles"
+            },
+            {
+              "artists": [
+                "Say She She"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273303f9cdd338a4418492ab999",
+              "name": "This Wintertime"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68667/",
+          "station": "KEXP",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/7lYp4C4Rxawn9du5UMFnjl"
         }
       },
       "needs_reconciliation": false
