@@ -116616,7 +116616,7 @@
           "start_time": "2026-12-24T22:00:21-08:00",
           "end_time": "2026-12-25T01:01:24-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "085mRqI3ZCbrzhYyhqrhHL",
         "desired_uris": [
@@ -116658,8 +116658,107 @@
           "spotify:track:1PgTS6hksh5zdWXEtUrYkm"
         ],
         "listing": {
+          "broadcast_end": "2026-12-25T01:01:24-08:00",
+          "broadcast_start": "2026-12-24T22:00:21-08:00",
+          "imported_at": "2026-12-25T13:27:17.801644359+00:00",
+          "last_updated": "2026-12-25 13:27 UTC",
           "name": "KEXP - Variety Mix - 2026-12-24 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "DRAM"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735cefdb8aefc72f1d958ab26d",
+              "name": "#1HappyHoliday"
+            },
+            {
+              "artists": [
+                "Lil Duval"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ca0995a1e0ab1d0a29b0b97",
+              "name": "Christmas Trees"
+            },
+            {
+              "artists": [
+                "TLC"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1dd4714fca42824de9d7fc3",
+              "name": "Sleigh Ride"
+            },
+            {
+              "artists": [
+                "BigXthaPlug"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273931d2518210a63146c1c1a6e",
+              "name": "BigXmas"
+            },
+            {
+              "artists": [
+                "Smino",
+                "monte booker",
+                "Masego"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac23778bf794000ae9f833aa",
+              "name": "Sleigh"
+            },
+            {
+              "artists": [
+                "Kacey Musgraves",
+                "Leon Bridges"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e144496da9fe8e658c85216b",
+              "name": "Present Without A Bow"
+            },
+            {
+              "artists": [
+                "DeJ Loaf",
+                "Kodak Black"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e5e8912eda077cf73abe096",
+              "name": "All I Want For Christmas"
+            },
+            {
+              "artists": [
+                "Lucius",
+                "Fug Yep Soundation"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273981521a0c6612bb3aaf2a06c",
+              "name": "Christmas Time Is Here"
+            },
+            {
+              "artists": [
+                "Chico Hamilton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd80c1ccd28c75e728f43977",
+              "name": "The Morning Side Of Love"
+            },
+            {
+              "artists": [
+                "Manfred Mann"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da540dfc6679c72ab8eed21c",
+              "name": "God Rest Ye Merry Gentlemenn"
+            },
+            {
+              "artists": [
+                "Placebo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273094bf9b8dcdc4e58ba3db26b",
+              "name": "Bolkwush"
+            },
+            {
+              "artists": [
+                "Quincy Jones",
+                "Valerie Simpson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352bceb97b928c8933356aee7",
+              "name": "What's Going On?"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68673/",
+          "station": "KEXP",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/085mRqI3ZCbrzhYyhqrhHL"
         }
       },
       "needs_reconciliation": false
