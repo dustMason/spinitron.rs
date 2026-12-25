@@ -116312,7 +116312,7 @@
           "start_time": "2026-12-24T16:00:26-08:00",
           "end_time": "2026-12-24T19:00:16-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2RZmadYaTyD71dsAoI1SGH",
         "desired_uris": [
@@ -116353,8 +116353,103 @@
           "spotify:track:3Ro8jrbsWu0VSk1odLLYuo"
         ],
         "listing": {
+          "broadcast_end": "2026-12-24T19:00:16-08:00",
+          "broadcast_start": "2026-12-24T16:00:26-08:00",
+          "imported_at": "2026-12-25T13:25:46.618850020+00:00",
+          "last_updated": "2026-12-25 13:25 UTC",
           "name": "KEXP - Drive Time - 2026-12-24",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddf38f3f4a3e8b1971a821d0",
+              "name": "Christmas In The City"
+            },
+            {
+              "artists": [
+                "Ms. Lauryn Hill",
+                "Rosie O'Donnell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313d1a02d1a06765d548af905",
+              "name": "Little Drummer Boy"
+            },
+            {
+              "artists": [
+                "Khruangbin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1d39af8be908a652c364eef",
+              "name": "Christmas Time Is Here"
+            },
+            {
+              "artists": [
+                "Martha Ulaeto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734800000bec43343f087233a5",
+              "name": "Keresimesi Odun De (Christmas Has Come)"
+            },
+            {
+              "artists": [
+                "Janelle Monáe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273120a1366324c2ae1728e17e5",
+              "name": "Wondaland"
+            },
+            {
+              "artists": [
+                "Tkay Maidza"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7fd365fe38a02a4f0892ff6",
+              "name": "Nights In December"
+            },
+            {
+              "artists": [
+                "Sharon Jones & The Dap-Kings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fb7f7e288ebdac9df42df91",
+              "name": "Just Another Christmas Song (This Time I'll Sing Along)"
+            },
+            {
+              "artists": [
+                "Siouxsie and the Banshees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273458c73ba00371a3d3fd456be",
+              "name": "Il Est Ne Le Divin Enfant"
+            },
+            {
+              "artists": [
+                "Throwing Muses"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2d9bac07b29295ce8225acb",
+              "name": "Santa Claus"
+            },
+            {
+              "artists": [
+                "Crocodiles",
+                "Dum Dum Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736773b6c9b9bc073b0ea08883",
+              "name": "Merry Christmas, Baby (Please Don't Die)"
+            },
+            {
+              "artists": [
+                "Pixies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344f65312a8f96f87c2b05e23",
+              "name": "The Holiday Song"
+            },
+            {
+              "artists": [
+                "trentemøller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397f90334c50bded888a878c6",
+              "name": "Silent Night"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68671/",
+          "station": "KEXP",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/2RZmadYaTyD71dsAoI1SGH"
         }
       },
       "needs_reconciliation": false
