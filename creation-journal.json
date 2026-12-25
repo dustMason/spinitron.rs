@@ -116454,6 +116454,53 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68672": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68672,
+          "title": "Eastern Echoes",
+          "url": "https://api.kexp.org/v2/shows/68672/",
+          "start_time": "2026-12-24T19:00:16-08:00",
+          "end_time": "2026-12-24T22:00:21-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5RBaZMJzaxUf0k6p37f26S",
+          "spotify:track:1FPM1oZpLg9SqxzhbC8b0e",
+          "spotify:track:2MKRiysGDscISWN5mbna1T",
+          "spotify:track:7notpYpZl7wQAXkH1UUhsv",
+          "spotify:track:0rKTopFZxzHLpmwAzBuNTm",
+          "spotify:track:4DwAqb0XDNqPHB4kgSVT71",
+          "spotify:track:6h9SFi5vHCa7Ecm09MqAqY",
+          "spotify:track:7iOMkqEuZHzAEVwNn76n0f",
+          "spotify:track:3fHgB01k4OSZfKN2zkmWhd",
+          "spotify:track:2ej7EeI6tZ8rsj45X3i2Vp",
+          "spotify:track:2Dv5Fi89KYPq8yfYf21sai",
+          "spotify:track:7uTs53yMmajK8pqxlqVycS",
+          "spotify:track:3wNms1JOTWggqFyypFD4Ip",
+          "spotify:track:2jWfsaYxzBgqTntRpoZ0kb",
+          "spotify:track:3zehWKnbGpPbWoGhJWkWjc",
+          "spotify:track:4DIrFbLFtW3R8tya01qthi",
+          "spotify:track:0RluX0auLYdKAZxWQZpLiG",
+          "spotify:track:2GpKIU4njRoMFndGdVPwfd",
+          "spotify:track:6D2WSOFmDq2BDZ1Uccc3Ci",
+          "spotify:track:47YsuUajzphnkBpGg937m7",
+          "spotify:track:4MX8FjS1dVujZwChZtHM6m",
+          "spotify:track:0byYfauhJHQ8Fv6Fou3Co6",
+          "spotify:track:6FWaVKsuWWFdHm2ZovIbd2",
+          "spotify:track:45BrSYaZpYQpyrspj7OA8c",
+          "spotify:track:5g6t6VnYdS9DRo6dN9Yy1w",
+          "spotify:track:2tmcTrRzgnqBqr6m65q62y"
+        ],
+        "listing": {
+          "name": "KEXP - Eastern Echoes - 2026-12-24",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
