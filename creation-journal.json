@@ -116155,7 +116155,7 @@
           "start_time": "2026-12-24T13:00:00-08:00",
           "end_time": "2026-12-24T16:00:26-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2NllR5OPoOZlJ7A0hLkZy9",
         "desired_uris": [
@@ -116202,8 +116202,102 @@
           "spotify:track:59hKzj0h6ElhQv8rBqvpUz"
         ],
         "listing": {
+          "broadcast_end": "2026-12-24T16:00:26-08:00",
+          "broadcast_start": "2026-12-24T13:00:00-08:00",
+          "imported_at": "2026-12-25T13:24:59.073401543+00:00",
+          "last_updated": "2026-12-25 13:24 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-24",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Gwen McCrae"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e4801bb9402e834553ddc60f",
+              "name": "The Melody of Life"
+            },
+            {
+              "artists": [
+                "Kool & The Gang"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c28e75d1bdc8fd6b520ab9ae",
+              "name": "Winter Sadness"
+            },
+            {
+              "artists": [
+                "JWords"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a24e6f8c20ab73204b99dad",
+              "name": "LUSH"
+            },
+            {
+              "artists": [
+                "Duke Ellington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7699c619e0bf11de6f0a639",
+              "name": "Sugar Rum Cherry (Dance of the Sugar-Plum Fairy)"
+            },
+            {
+              "artists": [
+                "Masayoshi Takanaka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e45429960f838f817227516a",
+              "name": "AN INSATIABLE HIGH"
+            },
+            {
+              "artists": [
+                "Shabazz Palaces"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eeeeb22c9e71adc45bc6bd9",
+              "name": "Tongue In Chic"
+            },
+            {
+              "artists": [
+                "Devon Russell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0f28b1344bb4b847676e65b",
+              "name": "Move on Up"
+            },
+            {
+              "artists": [
+                "Omar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ccd8247677f35fdd30e403c",
+              "name": "There's Nothing Like This"
+            },
+            {
+              "artists": [
+                "Jethro Tull"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb193efd606c566877f8c310",
+              "name": "Living in the Past"
+            },
+            {
+              "artists": [
+                "Boyz II Men",
+                "Brian McKnight"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e568e7992d77c07a0807f37e",
+              "name": "Let It Snow"
+            },
+            {
+              "artists": [
+                "Wee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317fd2ca1bb83a9f95070d9d8",
+              "name": "Teach Me How"
+            },
+            {
+              "artists": [
+                "The Sylvers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4513f52eb6e5fefbcd37faf",
+              "name": "Only One Can Win"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68670/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/2NllR5OPoOZlJ7A0hLkZy9"
         }
       },
       "needs_reconciliation": false
