@@ -175851,6 +175851,43 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23548486": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23548486,
+          "title": "KPOO Public Affairs Programming",
+          "url": "https://spinitron.com/KPOO/pl/23548486/KPOO-Public-Affairs-Programming",
+          "start_time": "2026-12-24T11:00:00-0800",
+          "end_time": "2026-12-24T15:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6gyKgaPHaciNbXJJZRYzH6",
+          "spotify:track:1sbZOVzBIUHkBt2BzviwiU",
+          "spotify:track:6gyKgaPHaciNbXJJZRYzH6",
+          "spotify:track:37IXywlInusno9ef2kYjPc",
+          "spotify:track:5Y6m0icZS8kEJprdM9BpBE",
+          "spotify:track:6gyKgaPHaciNbXJJZRYzH6",
+          "spotify:track:7tAwfqQWDA1dLKiLvn8EgH"
+        ],
+        "source_isrcs": {
+          "1": "US27Q1162081",
+          "2": "TCACS1677077",
+          "3": "US27Q1162081",
+          "4": "QZCE61878754",
+          "5": "USCK30600328",
+          "6": "US27Q1162081",
+          "7": "USRH10175203"
+        },
+        "listing": {
+          "name": "KPOO - KPOO Public Affairs Programming - 2026-12-24",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
