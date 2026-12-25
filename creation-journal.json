@@ -85212,7 +85212,7 @@
           "start_time": "2026-12-25T00:00:00-0800",
           "end_time": "2026-12-25T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7nB08DtcQ9q8kl9vXkIrJh",
         "desired_uris": [
@@ -85268,8 +85268,103 @@
           "24": "USEDM1110010"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T03:00:00-0800",
+          "broadcast_start": "2026-12-25T00:00:00-0800",
+          "imported_at": "2026-12-25T13:21:14.154312169+00:00",
+          "last_updated": "2026-12-25 13:21 UTC",
           "name": "KALX - Dwindling Party - 2026-12-25",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Chris de Burgh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27393b3819c81b5d1e3191de73f",
+              "name": "A Spaceman Came Travelling"
+            },
+            {
+              "artists": [
+                "Gelsey Bell",
+                "Joseph White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8aa58f68b4a6fa6f0b1e859",
+              "name": "Deck the Halls"
+            },
+            {
+              "artists": [
+                "Burd Ellen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c6aba392b8bf15280666726",
+              "name": "Hela'r Dryw Bach"
+            },
+            {
+              "artists": [
+                "Lankum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a7e195738bad9c262b96c4b",
+              "name": "Hunting the Wren"
+            },
+            {
+              "artists": [
+                "Negativland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27387ba014d34548f5a773eaec5",
+              "name": "Melt the North Pole"
+            },
+            {
+              "artists": [
+                "Emperor Penguin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ce100f0a24ed7c7875155b7",
+              "name": "Erotic Christmas (Home for the Holograms)"
+            },
+            {
+              "artists": [
+                "Qualities"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27356b24d1456844712c6faecf0",
+              "name": "It's Christmas Time"
+            },
+            {
+              "artists": [
+                "Worst Worry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381fee84d1b13564d2812cdec",
+              "name": "The Last Noel"
+            },
+            {
+              "artists": [
+                "Killdozer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738892bb1f5b34b4844c514a0f",
+              "name": "A X Mas Song"
+            },
+            {
+              "artists": [
+                "Nine Dog Dick"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6a2e5ffeb81c0c6c41252ab",
+              "name": "Bought a Suicide for the Holidays"
+            },
+            {
+              "artists": [
+                "David DeBoy",
+                "da Hons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2e55a730f00c1d3f9a00393",
+              "name": "Crabs for Christmas (1981)"
+            },
+            {
+              "artists": [
+                "Various Artists"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e112a0b9580d0ca01fff2d43",
+              "name": "Flexible Flyer / Brian Dewan"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23551113/Dwindling-Party",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/7nB08DtcQ9q8kl9vXkIrJh"
         }
       },
       "needs_reconciliation": false
