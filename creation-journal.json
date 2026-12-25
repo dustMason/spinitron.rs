@@ -176144,7 +176144,7 @@
           "start_time": "2026-12-24T17:30:00-0800",
           "end_time": "2026-12-24T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5lO7nMquAO68QgE8nNLdCg",
         "desired_uris": [
@@ -176154,8 +176154,24 @@
           "1": "GBBKS1100049"
         },
         "listing": {
+          "broadcast_end": "2026-12-24T18:00:00-0800",
+          "broadcast_start": "2026-12-24T17:30:00-0800",
+          "imported_at": "2026-12-25T13:13:26.728848951+00:00",
+          "last_updated": "2026-12-25 13:13 UTC",
           "name": "KPOO - KPOO Community News - 2026-12-24",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "SBTRKT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732db7e04e3e5e89a0cfcf6226",
+              "name": "Heatwave"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23549834/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/5lO7nMquAO68QgE8nNLdCg"
         }
       },
       "needs_reconciliation": false
