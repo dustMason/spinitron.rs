@@ -85945,7 +85945,7 @@
           "start_time": "2026-12-25T12:00:00-0800",
           "end_time": "2026-12-25T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2taK7XHfvuQ7TI4qi1ASDu",
         "desired_uris": [
@@ -86013,8 +86013,106 @@
           "30": "DEU332500784"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T15:00:00-0800",
+          "broadcast_start": "2026-12-25T12:00:00-0800",
+          "imported_at": "2026-12-26T12:46:54.873407067+00:00",
+          "last_updated": "2026-12-26 12:46 UTC",
           "name": "KALX - Last Of The Independents - 2026-12-25",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Miles Davis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ab9209f25897ba66820ca31",
+              "name": "Blue Xmas (To Whom It May Concern)"
+            },
+            {
+              "artists": [
+                "John Prine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b6dfd4043fa67e33d1c12e4",
+              "name": "Everything Is Cool"
+            },
+            {
+              "artists": [
+                "Robert Earl Keen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273171df4401df7d89796bb897d",
+              "name": "Merry Christmas From The Family"
+            },
+            {
+              "artists": [
+                "Styrofoam Winos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ca4b6271c017b6cf1e3e3c9",
+              "name": "Just For You"
+            },
+            {
+              "artists": [
+                "Souled American"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f01c46ce71da6e0894e411f",
+              "name": "We"
+            },
+            {
+              "artists": [
+                "The Crooked Jades"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ec1c384da4afb0fe827c4c9",
+              "name": "Beautiful World"
+            },
+            {
+              "artists": [
+                "Edna Vazquez",
+                "Pink Martini"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab5122c352ef0ea551dda582",
+              "name": "Bésame mucho"
+            },
+            {
+              "artists": [
+                "Jackson Browne",
+                "Bonnie Raitt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e201ddeaf15ab04b76eb3776",
+              "name": "Kisses Sweeter than Wine"
+            },
+            {
+              "artists": [
+                "Resjemheia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eeb829e2cbc6a711bec804f6",
+              "name": "Uhuru"
+            },
+            {
+              "artists": [
+                "Will Bernard",
+                "Freelance Subversives",
+                "Robert Walter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300a596feae238b844bd8198c",
+              "name": "Chapter and Verse"
+            },
+            {
+              "artists": [
+                "The Beach Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301fddd583cbfb63684ca2a6a",
+              "name": "Merry Christmas, Baby - Stereo Version"
+            },
+            {
+              "artists": [
+                "Charles Brown",
+                "Johnny Moore's 3 Blazers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273afab21aad77919868cfd9b72",
+              "name": "Merry Christmas Baby"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23553375/Last-Of-The-Independents",
+          "station": "KALX",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/2taK7XHfvuQ7TI4qi1ASDu"
         }
       },
       "needs_reconciliation": false
