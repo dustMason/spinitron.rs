@@ -86761,7 +86761,7 @@
           "start_time": "2026-12-25T20:00:00-0800",
           "end_time": "2026-12-25T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5zAYKmt3RXGyGYapsKmC8Y",
         "desired_uris": [
@@ -86819,8 +86819,104 @@
           "25": "QZTBA2476734"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T22:00:00-0800",
+          "broadcast_start": "2026-12-25T20:00:00-0800",
+          "imported_at": "2026-12-26T12:50:23.058304191+00:00",
+          "last_updated": "2026-12-26 12:50 UTC",
           "name": "KALX - Losing My Edge - 2026-12-25",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "In The Ranks Of Death Pt 1"
+            },
+            {
+              "artists": [
+                "Alabama Shakes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e368a97fe273439eb737039",
+              "name": "Hang Loose"
+            },
+            {
+              "artists": [
+                "Gino Soccio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344d5bc40d1d556e53da8df45",
+              "name": "Try It Out - Mixed Version"
+            },
+            {
+              "artists": [
+                "Chloé Caillet",
+                "Myd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273803b15a805f41210bae8d90e",
+              "name": "Lemme Dance"
+            },
+            {
+              "artists": [
+                "The KLF"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27304008b27e7b6f5227ef013ce",
+              "name": "Justified & Ancient - Black Steel joins The JAMs"
+            },
+            {
+              "artists": [
+                "Quad City DJ's"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f01cd016c3c1bc834778fa7",
+              "name": "Work Baby Work (The Prep)"
+            },
+            {
+              "artists": [
+                "Baha Boduroğlu",
+                "İstanbul Şarkıcıları İstanbul Çalgıcıları"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6ff4e2a5ee57af43877bee4",
+              "name": "Odasına Girdim Fincan Elinde"
+            },
+            {
+              "artists": [
+                "Girl Saint"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314f7c8c9821579fd4d638c67",
+              "name": "Only Man"
+            },
+            {
+              "artists": [
+                "Booka Shade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738aedf1e4d0eae9d88d8275b6",
+              "name": "Regenerate - 2024 Remaster"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Carly Simon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d100df0be7285a2f1176c7a",
+              "name": "One More Fantasy (feat. Carly Simon)"
+            },
+            {
+              "artists": [
+                "Don Cherry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d0e97890eb0f9c82cbd3b29e",
+              "name": "I Walk"
+            },
+            {
+              "artists": [
+                "Bobby Womack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eec1d106ed07b21ea9382475",
+              "name": "Wind It Up"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23555042/Losing-My-Edge",
+          "station": "KALX",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/5zAYKmt3RXGyGYapsKmC8Y"
         }
       },
       "needs_reconciliation": false
