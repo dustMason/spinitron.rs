@@ -85757,7 +85757,7 @@
           "start_time": "2026-12-25T09:00:00-0800",
           "end_time": "2026-12-25T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "154r7AjQNcR9aKHB114Mog",
         "desired_uris": [
@@ -85834,8 +85834,103 @@
           "35": "US4QP0665004"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T12:00:00-0800",
+          "broadcast_start": "2026-12-25T09:00:00-0800",
+          "imported_at": "2026-12-26T12:46:13.312569357+00:00",
+          "last_updated": "2026-12-26 12:46 UTC",
           "name": "KALX - All Cats Are Beautiful - 2026-12-25",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Roger Doyle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e549cd2cc33b160b1ad47fc",
+              "name": "Nighthood's Unseen Violet"
+            },
+            {
+              "artists": [
+                "People Like Us",
+                "Wobbly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738759df3276c217797fd5d14e",
+              "name": "Woman"
+            },
+            {
+              "artists": [
+                "Mark Vernon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9d703e0f334f7c555f6ca7b",
+              "name": "Phacoemulsifier – Suction and Ultrasound During Cataract Surgery (Two Perspectives)"
+            },
+            {
+              "artists": [
+                "207"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323c02220c208a7dad556d26e",
+              "name": "Koto"
+            },
+            {
+              "artists": [
+                "Burial"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f45e714532d3a0ff48508c8c",
+              "name": "Nite Train"
+            },
+            {
+              "artists": [
+                "Hiroshi Yoshimura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9d0d885187cf705bdf6ebe9",
+              "name": "Quiet Forest"
+            },
+            {
+              "artists": [
+                "Pat Metheny",
+                "Ornette Coleman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333f5181ebbbac73d90a03447",
+              "name": "Endangered Species"
+            },
+            {
+              "artists": [
+                "Chevreuil"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e60018bbad3b502f2dfc5792",
+              "name": "Theorus Macrocosmus"
+            },
+            {
+              "artists": [
+                "7FO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365f9642fcbc51256e2c036e9",
+              "name": "Rice Field of the Diorama"
+            },
+            {
+              "artists": [
+                "Benjamin Fulwood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e18d9799252fd7fd79bd6279",
+              "name": "The Meadow, Softly Bloomed with Celery & Violets I"
+            },
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90986196d15b366f05a844",
+              "name": "The Spinning Continuous"
+            },
+            {
+              "artists": [
+                "Blacks' Myths"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7c89253a861a96e1db950a4",
+              "name": "Black Flight"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23552733/All-Cats-Are-Beautiful",
+          "station": "KALX",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/154r7AjQNcR9aKHB114Mog"
         }
       },
       "needs_reconciliation": false
