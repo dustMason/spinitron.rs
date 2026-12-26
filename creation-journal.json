@@ -179867,7 +179867,7 @@
           "start_time": "2026-12-25T12:00:00-0800",
           "end_time": "2026-12-25T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2VeoheJLCCS6M7txz1mk0S",
         "desired_uris": [
@@ -179931,8 +179931,102 @@
           "28": "USCK30600328"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T15:00:00-0800",
+          "broadcast_start": "2026-12-25T12:00:00-0800",
+          "imported_at": "2026-12-26T12:35:40.274484478+00:00",
+          "last_updated": "2026-12-26 12:35 UTC",
           "name": "KPOO - La Verdad Musical (The Musical Truth) - 2026-12-25",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Herbie Hancock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e28676c1f28d20e23ed42376",
+              "name": "Eye of the Hurricane"
+            },
+            {
+              "artists": [
+                "Miles Davis Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2fcc575b19853f95741bbcf",
+              "name": "The Theme"
+            },
+            {
+              "artists": [
+                "Joice Walton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cff99b75834fb118e05fbf48",
+              "name": "Be Anything but Darling Be Mine"
+            },
+            {
+              "artists": [
+                "SFJAZZ Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732839f2c376ce073362ae21c1",
+              "name": "A Felicidade - Live"
+            },
+            {
+              "artists": [
+                "Palmetto All Stars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b9ac2bad09cbe594e3df9ec",
+              "name": "Fleurette Africaine"
+            },
+            {
+              "artists": [
+                "Sonny Rollins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372a963ce783498ce5862bbe0",
+              "name": "I’m An Old Cowhand"
+            },
+            {
+              "artists": [
+                "Orice Jenkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273750240945ff675d88aaa9c59",
+              "name": "Let There Be Love"
+            },
+            {
+              "artists": [
+                "Orice Jenkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273750240945ff675d88aaa9c59",
+              "name": "The Very Thought of You"
+            },
+            {
+              "artists": [
+                "John Coltrane",
+                "Johnny Hartman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b933190768f4cdfa4f487aaa",
+              "name": "You Are Too Beautiful"
+            },
+            {
+              "artists": [
+                "Grupo Afrocuba de Matanzas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4acbf814cedb23ee46df9ae",
+              "name": "África"
+            },
+            {
+              "artists": [
+                "Gyedu-Blay Ambolley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad2a59cbc550fa62fc3bd7e9",
+              "name": "All Blues"
+            },
+            {
+              "artists": [
+                "Carmen Lundy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377e302500fafc6ca1f673e01",
+              "name": "A Time for Peace"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23553417/La-Verdad-Musical-The-Musical-Truth",
+          "station": "KPOO",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/2VeoheJLCCS6M7txz1mk0S"
         }
       },
       "needs_reconciliation": false
