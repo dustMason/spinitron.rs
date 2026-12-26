@@ -117096,7 +117096,7 @@
           "start_time": "2026-12-25T07:05:15-08:00",
           "end_time": "2026-12-25T10:01:33-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "25RHIObXujw1WOLslWZyKP",
         "desired_uris": [
@@ -117144,8 +117144,101 @@
           "spotify:track:3Ry9TpEIG1umzuxdZmXnhP"
         ],
         "listing": {
+          "broadcast_end": "2026-12-25T10:01:33-08:00",
+          "broadcast_start": "2026-12-25T07:05:15-08:00",
+          "imported_at": "2026-12-26T12:40:40.090005187+00:00",
+          "last_updated": "2026-12-26 12:40 UTC",
           "name": "KEXP - The Morning Show - 2026-12-25",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "All About Eve"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca676732a62afd8f00455ba4",
+              "name": "December"
+            },
+            {
+              "artists": [
+                "Tender Trap"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee0a99d18f415ab0d6e6666c",
+              "name": "Leaving Christmas Day"
+            },
+            {
+              "artists": [
+                "Lights"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac5a6d7ce7a306555390e827",
+              "name": "Deck The Halls"
+            },
+            {
+              "artists": [
+                "Middle Kids"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb3775d8447bdc05410d9285",
+              "name": "Driving Home for Christmas"
+            },
+            {
+              "artists": [
+                "Tegan and Sara"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb44b0b0de1297ae89130735",
+              "name": "A December to Remember"
+            },
+            {
+              "artists": [
+                "Jenevieve"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d85c97a72e0109e6dcf73bd",
+              "name": "Christmas Special"
+            },
+            {
+              "artists": [
+                "Tiger La Flor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a0a45671b64ea1a38998025",
+              "name": "Made It To Christmas"
+            },
+            {
+              "artists": [
+                "Edine Avec Lisle Mitnik Et Son Orchestre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d2f059a638fef5b507cd388",
+              "name": "X-mas Song"
+            },
+            {
+              "artists": [
+                "The Raveonettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a239514b5cfd4c2a4907fe47",
+              "name": "The Christmas Song"
+            },
+            {
+              "artists": [
+                "Nation of Language"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8481d463a1d778b4a4b7abe",
+              "name": "Christmas (Baby Please Come Home)"
+            },
+            {
+              "artists": [
+                "Steady Holiday"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf9ac2795c91632544f40038",
+              "name": "Always Christmas"
+            },
+            {
+              "artists": [
+                "Tracey Thorn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f91b737a31b574a3e9c6018",
+              "name": "Maybe This Christmas"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68676/",
+          "station": "KEXP",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/25RHIObXujw1WOLslWZyKP"
         }
       },
       "needs_reconciliation": false
