@@ -85379,7 +85379,7 @@
           "start_time": "2026-12-25T03:00:00-0800",
           "end_time": "2026-12-25T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2hBeXT3vCzH50sqEySqFtm",
         "desired_uris": [
@@ -85467,8 +85467,103 @@
           "40": "USA2P2637734"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T07:00:00-0800",
+          "broadcast_start": "2026-12-25T03:00:00-0800",
+          "imported_at": "2026-12-26T12:44:49.612961486+00:00",
+          "last_updated": "2026-12-26 12:44 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-25",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Haruomi Hosono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733af48613b19da7eb6758d587",
+              "name": "Happy Holiday"
+            },
+            {
+              "artists": [
+                "Metro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c8daea0dccbc9df9126d301",
+              "name": "Brownstone Express"
+            },
+            {
+              "artists": [
+                "Hiroshi Yoshimura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9d0d885187cf705bdf6ebe9",
+              "name": "Sunrise"
+            },
+            {
+              "artists": [
+                "Kelela",
+                "PinkPantheress"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315c00fa655da7d2b186a470c",
+              "name": "the bridge"
+            },
+            {
+              "artists": [
+                "Juweeriya Janno",
+                "Sven Kacirek"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735700bd06b6c267dbf34a37d7",
+              "name": "Rogaal"
+            },
+            {
+              "artists": [
+                "Kali Malone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736153a93ea0494f7ef19650ab",
+              "name": "Sounding A Void"
+            },
+            {
+              "artists": [
+                "Roger Doyle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e549cd2cc33b160b1ad47fc",
+              "name": "Since When"
+            },
+            {
+              "artists": [
+                "Roger Doyle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e549cd2cc33b160b1ad47fc",
+              "name": "Further Ado"
+            },
+            {
+              "artists": [
+                "Deafector"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273418334e87e2ec2dac2eccbcd",
+              "name": "Audacity"
+            },
+            {
+              "artists": [
+                "Fontaines D.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbecc7ddcbffd09181ce01ba",
+              "name": "Happy For You"
+            },
+            {
+              "artists": [
+                "Jah Wobble's Invaders Of The Heart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273210c16c24006de97c5d189ce",
+              "name": "Visions of You - Radio Edit"
+            },
+            {
+              "artists": [
+                "KZA (Force Of Nature)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342bdf83e19aaaf9812d9c069",
+              "name": "Electronic Unversity"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23551602/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/2hBeXT3vCzH50sqEySqFtm"
         }
       },
       "needs_reconciliation": false
