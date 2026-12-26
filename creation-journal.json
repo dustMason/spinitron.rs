@@ -74695,7 +74695,7 @@
           "start_time": "2026-12-25T22:00:00-0800",
           "end_time": "2026-12-26T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1hadCcjtnw1T5GrUJrcMx2",
         "desired_uris": [
@@ -74740,8 +74740,103 @@
           "19": "GBAAA0100815"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T00:00:00-0800",
+          "broadcast_start": "2026-12-25T22:00:00-0800",
+          "imported_at": "2026-12-26T12:48:18.270129723+00:00",
+          "last_updated": "2026-12-26 12:48 UTC",
           "name": "KALX - The Queasy Listening Christmas Special - 2026-12-25",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Dream Crease"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed8b842580673cae1cbdbe64",
+              "name": "Blue Hour in the Living Room"
+            },
+            {
+              "artists": [
+                "Weezer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d0509c9c28d257cff3a3191",
+              "name": "Say It Ain't So"
+            },
+            {
+              "artists": [
+                "Root Boy Slim & The Sex Change Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e717841d9b1d579b71664efa",
+              "name": "Xmas at K-Mart"
+            },
+            {
+              "artists": [
+                "Atom And His Package"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efe641f1ece22336e5dd1630",
+              "name": "What We Do On Christmas"
+            },
+            {
+              "artists": [
+                "Zoh Amba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ffc837d884b1bb360254aff",
+              "name": "Thousand Years"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "Full Spectrum Dominance"
+            },
+            {
+              "artists": [
+                "Ween"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273500cad0cb8eab562600c1fac",
+              "name": "Spaghetti"
+            },
+            {
+              "artists": [
+                "Janet Orenstein"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edcc2355b480d00f8aad8422",
+              "name": "There's Always Tomorrow - From \"Rudolph The Red-Nosed Reindeer\" Soundtrack"
+            },
+            {
+              "artists": [
+                "Dropkick Murphys",
+                "Al Barr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf45a772c3bebf7b3c4fd375",
+              "name": "The Vultures Circle High"
+            },
+            {
+              "artists": [
+                "Luxury Skin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5599fa419804116e1561a9b",
+              "name": "Little Birdie"
+            },
+            {
+              "artists": [
+                "Natalie Merchant",
+                "Chicago Symphony Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb8d2d4086838a8445067a74",
+              "name": "The Cuckoo"
+            },
+            {
+              "artists": [
+                "Christy Essien Igbokwe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0e191a2518ec59c93ce5920",
+              "name": "You Can't Change a Man"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23519551/The-Queasy-Listening-Christmas-Special",
+          "station": "KALX",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/1hadCcjtnw1T5GrUJrcMx2"
         }
       },
       "needs_reconciliation": false
