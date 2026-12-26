@@ -180041,7 +180041,7 @@
           "start_time": "2026-12-25T15:00:00-0800",
           "end_time": "2026-12-25T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "30856pfKHaluwz67y1VFVk",
         "desired_uris": [
@@ -180097,8 +180097,101 @@
           "24": "GBBLG7200026"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T17:30:00-0800",
+          "broadcast_start": "2026-12-25T15:00:00-0800",
+          "imported_at": "2026-12-26T12:36:21.412641530+00:00",
+          "last_updated": "2026-12-26 12:36 UTC",
           "name": "KPOO - Living For the Weekend - 2026-12-25",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Whispers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273978b0ace2dff9f328c3c391e",
+              "name": "Seems Like I Gotta Do Wrong"
+            },
+            {
+              "artists": [
+                "Diana Ross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf133ccbeb44c7af729056e4",
+              "name": "Touch Me In The Morning"
+            },
+            {
+              "artists": [
+                "The Natural Four"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6dfdb2184938b9bc5e1eb97",
+              "name": "Can This Be Real?"
+            },
+            {
+              "artists": [
+                "Earth, Wind & Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e716266190c38e929f209cf",
+              "name": "Reasons"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f179dbefb5442f76e58e9a8",
+              "name": "Memories"
+            },
+            {
+              "artists": [
+                "Enchantment"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b794bd77cb3cbdb28d262370",
+              "name": "It's You That I Need"
+            },
+            {
+              "artists": [
+                "Natalie Cole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a33d4d1d5b2baf77d06fc76",
+              "name": "Our Love"
+            },
+            {
+              "artists": [
+                "The O'Jays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f47ddc9a784c4502e446f36",
+              "name": "Stairway to Heaven"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba7e1a0f706985f9747904fa",
+              "name": "The Payback"
+            },
+            {
+              "artists": [
+                "B.T. Express"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba26eb049d2d04f971ec0104",
+              "name": "Express"
+            },
+            {
+              "artists": [
+                "Bootsy Collins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737eb310880bbdde90c0411632",
+              "name": "Ahh...The Name Is Bootsy, Baby"
+            },
+            {
+              "artists": [
+                "Parliament"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273777c5fdae315d921a3784f21",
+              "name": "Give Up The Funk (Tear The Roof Off The Sucker)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23554094/Living-For-the-Weekend",
+          "station": "KPOO",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/30856pfKHaluwz67y1VFVk"
         }
       },
       "needs_reconciliation": false
