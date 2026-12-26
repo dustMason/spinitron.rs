@@ -117243,6 +117243,57 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68677": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68677,
+          "title": "The Midday Show",
+          "url": "https://api.kexp.org/v2/shows/68677/",
+          "start_time": "2026-12-25T10:01:33-08:00",
+          "end_time": "2026-12-25T13:00:15-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:714UHxcTx5DeqmyrR2BbEg",
+          "spotify:track:38L0zP41y7R9KcfnL5ngas",
+          "spotify:track:5KYuhbS0XGoNNhmuCmLkaI",
+          "spotify:track:6p3ALSuvSRnUyNSplcRdAc",
+          "spotify:track:7IPuNEm3yWhhOxmJfoIO17",
+          "spotify:track:1pHaVBwArHtRbLxaArqvLS",
+          "spotify:track:4rut6xy6EZhI8cim4wnwuh",
+          "spotify:track:1RaofkX5kijXTLSPGmWKRB",
+          "spotify:track:2H7oIcqpq8BW8m7TVv0jZN",
+          "spotify:track:5ojo15m0qvdYpF3DhHPwqL",
+          "spotify:track:0MqFCX4tAUK8rH5abvkF7d",
+          "spotify:track:0mvzwUafwm3RBDqz04FHdA",
+          "spotify:track:5do0h1Hl6hEFbLWPAyU9QS",
+          "spotify:track:7DsdX05nPIdeUKK3xMnjFS",
+          "spotify:track:6vBpICX91EnZc5SSZhKMNQ",
+          "spotify:track:3gmEExFIKTDi3VmdoARQmj",
+          "spotify:track:1WfGsQ85CKU1yOVHLpk3ab",
+          "spotify:track:47XK2pz3LTQ5fE6YP9Vhjn",
+          "spotify:track:5YJF1GJwYNlAOLfokd0Zpc",
+          "spotify:track:0gPkylhXePToqV7pMJqnAC",
+          "spotify:track:3GUvUTTow9Io8nZzQqhQ3T",
+          "spotify:track:2KI2DGiPW9oc6GgNBVTPBE",
+          "spotify:track:0zxLUyjkhMNMxpOMihJjNU",
+          "spotify:track:2dTEA6kFr1UM2Qia3lzIFB",
+          "spotify:track:4yAQkzgKE1tdeSXVSnei39",
+          "spotify:track:2tJLBH9YQFJwW89Y2BFox0",
+          "spotify:track:5vYhmzOv4GAkvpTtyvxlQD",
+          "spotify:track:7jntmEsiFqKD032uOPf1JM",
+          "spotify:track:0Zaeqdbt0OoPC3EWMpZEdT",
+          "spotify:track:4HBMfjpMNlvucresRVFvhP"
+        ],
+        "listing": {
+          "name": "KEXP - The Midday Show - 2026-12-25",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
