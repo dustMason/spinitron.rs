@@ -180482,7 +180482,7 @@
           "start_time": "2026-12-25T22:00:00-0800",
           "end_time": "2026-12-26T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "17Oi1bkToAdVcqThCByuoN",
         "desired_uris": [
@@ -180602,8 +180602,113 @@
           "56": "USMO10111005"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T02:00:00-0800",
+          "broadcast_start": "2026-12-25T22:00:00-0800",
+          "imported_at": "2026-12-26T12:38:31.734717844+00:00",
+          "last_updated": "2026-12-26 12:38 UTC",
           "name": "KPOO - GHETTO GUMBO - 2026-12-25",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Jermaine Dupri",
+                "Da Brat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344e9b6763701fd30aa85ad2e",
+              "name": "Alessandro Michele"
+            },
+            {
+              "artists": [
+                "Mike WiLL Made-It",
+                "JUVENILE",
+                "Lil Wayne",
+                "Birdman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273138e729244896c0712ef47b4",
+              "name": "Picture Perfect"
+            },
+            {
+              "artists": [
+                "Big Sean",
+                "Nicki Minaj",
+                "Juicy J"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d126daad8e8479dbad94610e",
+              "name": "MILF"
+            },
+            {
+              "artists": [
+                "Mr Morek",
+                "Dubfound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0fbe3a1fa1156803da1a0aa",
+              "name": "Haunted House - Dubfound Remix"
+            },
+            {
+              "artists": [
+                "Rick Ross",
+                "Future"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27380f0b316b61f44200a1d75bf",
+              "name": "No Games"
+            },
+            {
+              "artists": [
+                "Jeezy",
+                "Janelle Monáe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27354fb36b03fc2262787ae0251",
+              "name": "Sweet Life"
+            },
+            {
+              "artists": [
+                "Snoop Dogg",
+                "Wiz Khalifa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b470656ae000a71a55476d6c",
+              "name": "Kush Ups"
+            },
+            {
+              "artists": [
+                "Pusha T",
+                "Chris Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273861ecd2783b33bde98760364",
+              "name": "Sweet Serenade"
+            },
+            {
+              "artists": [
+                "Dorrough Music"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273328c0009bec59a671e31edcd",
+              "name": "I Want (Hood Christmas Anthem)"
+            },
+            {
+              "artists": [
+                "General X"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388d3ddcd9e6ae3e6692f6ff6",
+              "name": "Christmas N Da Bay"
+            },
+            {
+              "artists": [
+                "Noe, Jim Jones, Tom Gist"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363e47a6ac98d270f7238ed02",
+              "name": "Christmas Eve"
+            },
+            {
+              "artists": [
+                "DeJ Loaf",
+                "Kodak Black"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e5e8912eda077cf73abe096",
+              "name": "All I Want For Christmas"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23555531/GHETTO-GUMBO",
+          "station": "KPOO",
+          "track_count": 56,
+          "url": "https://open.spotify.com/playlist/17Oi1bkToAdVcqThCByuoN"
         }
       },
       "needs_reconciliation": false
