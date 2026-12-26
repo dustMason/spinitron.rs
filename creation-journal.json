@@ -117712,6 +117712,46 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68680": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68680,
+          "title": "The Continent",
+          "url": "https://api.kexp.org/v2/shows/68680/",
+          "start_time": "2026-12-25T19:01:47-08:00",
+          "end_time": "2026-12-25T22:00:00-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6hvELKURZjAaXrQbkUu223",
+          "spotify:track:1AaQJzooHgT47uzeZCX4VW",
+          "spotify:track:1kUHYY59MuSw5brKiqSybe",
+          "spotify:track:4Bt7UrMJwsUT108OTeSWtg",
+          "spotify:track:6mwLrv6q2TsLfl3x80rHdT",
+          "spotify:track:4OiN37qE1wHFRBobO5eveW",
+          "spotify:track:1Ld1up9Xdt9NMzYjVr7f9b",
+          "spotify:track:5cP4uEDKHdYV7mfOjOgzvV",
+          "spotify:track:5u6CR7jg0W7nvCIcW1rQj1",
+          "spotify:track:35bHxe0X4H1QSpjkcHODSt",
+          "spotify:track:7uVEtGj9oC1Kd4GRosauMc",
+          "spotify:track:6zTGDontaf4TWzm3R592uQ",
+          "spotify:track:4tJZgi8LqABlIFNgzPYgqt",
+          "spotify:track:4JxUuQvXNpSWOZloyLpqVU",
+          "spotify:track:5TZ6bztRNIowDeEkU6s13w",
+          "spotify:track:7N1Z5IAGMEWXZcxfpFt87k",
+          "spotify:track:4EbxtWBGqyOQAEty5YewMP",
+          "spotify:track:3uvSqvHdy6Z7crvK6aCsIE",
+          "spotify:track:3muzOJcL9gdfhbJZSM1Lnx"
+        ],
+        "listing": {
+          "name": "KEXP - The Continent - 2026-12-25",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
