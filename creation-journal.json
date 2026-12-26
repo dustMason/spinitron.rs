@@ -117858,7 +117858,7 @@
           "start_time": "2026-12-25T22:00:00-08:00",
           "end_time": "2026-12-26T01:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0yHWG33msPGlFnJ18P22Dc",
         "desired_uris": [
@@ -117907,8 +117907,109 @@
           "spotify:track:2JIDQilIIxsxwZaS5xz8Av"
         ],
         "listing": {
+          "broadcast_end": "2026-12-26T01:00:00-08:00",
+          "broadcast_start": "2026-12-25T22:00:00-08:00",
+          "imported_at": "2026-12-26T12:44:06.959119315+00:00",
+          "last_updated": "2026-12-26 12:44 UTC",
           "name": "KEXP - Street Sounds - 2026-12-25",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Chance the Rapper",
+                "Jeremih"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e0b4f2d1ea1ac3236e1246d9",
+              "name": "Snowed In"
+            },
+            {
+              "artists": [
+                "Smino",
+                "monte booker",
+                "Masego"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac23778bf794000ae9f833aa",
+              "name": "Sleigh"
+            },
+            {
+              "artists": [
+                "Saweetie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359db94b2480828a26422da0c",
+              "name": "I Want You This Christmas"
+            },
+            {
+              "artists": [
+                "Gucci Mane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c75413c7f38b3f512a75b35",
+              "name": "St. Brick Intro"
+            },
+            {
+              "artists": [
+                "Love Renaissance (LVRN)",
+                "6LACK",
+                "Summer Walker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273add372f9fba7ab965e0610ee",
+              "name": "Ghetto Christmas (with 6LACK & Summer Walker)"
+            },
+            {
+              "artists": [
+                "DeJ Loaf",
+                "Kodak Black"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e5e8912eda077cf73abe096",
+              "name": "All I Want For Christmas"
+            },
+            {
+              "artists": [
+                "Rachel Wong"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273108a99dc1a10bc0b3deb7481",
+              "name": "Lit 4 The Holidays"
+            },
+            {
+              "artists": [
+                "Kanye West",
+                "CyHi",
+                "Teyana Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf4cd47f8c1584b79bc0b4f5",
+              "name": "Christmas In Harlem"
+            },
+            {
+              "artists": [
+                "Devin Morrison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c5effa7b409839da004b0f10",
+              "name": "MC2U"
+            },
+            {
+              "artists": [
+                "USHER"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a1dd4714fca42824de9d7fc3",
+              "name": "This Christmas"
+            },
+            {
+              "artists": [
+                "Chlöe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389b1e0dd0d66eb3726afb4aa",
+              "name": "MONEY 4 CHRISTMAS"
+            },
+            {
+              "artists": [
+                "De La Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee3e86f9a12e311701f5fcda",
+              "name": "Millie Pulled a Pistol on Santa"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68681/",
+          "station": "KEXP",
+          "track_count": 43,
+          "url": "https://open.spotify.com/playlist/0yHWG33msPGlFnJ18P22Dc"
         }
       },
       "needs_reconciliation": false
