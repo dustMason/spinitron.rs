@@ -86127,7 +86127,7 @@
           "start_time": "2026-12-25T15:00:00-0800",
           "end_time": "2026-12-25T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3Ghd4Wx7FhMDLCvI7rL2u5",
         "desired_uris": [
@@ -86187,8 +86187,104 @@
           "26": "USL4Q2609894"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T17:00:00-0800",
+          "broadcast_start": "2026-12-25T15:00:00-0800",
+          "imported_at": "2026-12-26T12:47:36.344414972+00:00",
+          "last_updated": "2026-12-26 12:47 UTC",
           "name": "KALX - WꓤOℲƎƎꓤℲ - 2026-12-25",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Pedro Laza Y Sus Pelayeros",
+                "Tito Cortes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b87a6f0bf35c66e019d7a09",
+              "name": "Navidad Negra"
+            },
+            {
+              "artists": [
+                "Ella Fitzgerald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e13db87a258bcbb38540b6e",
+              "name": "April In Paris"
+            },
+            {
+              "artists": [
+                "Larrison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273558b9b38aafd9e4c33acd82f",
+              "name": "Ripples"
+            },
+            {
+              "artists": [
+                "Arthur Lyman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ed669043b2cdc2e765fc8cf",
+              "name": "Mele Kalikimaka / Jingle Bells"
+            },
+            {
+              "artists": [
+                "June Christy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b57d9a63f9a77d7ed573546a",
+              "name": "Give A Little Whistle"
+            },
+            {
+              "artists": [
+                "Kenyon Hopkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae70b4d77c18a0fd0ed22f59",
+              "name": "The Loft"
+            },
+            {
+              "artists": [
+                "Alvin & The Chipmunks",
+                "David Seville"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca8b7f288724ff5bdf37c9e7",
+              "name": "The Night Before Christmas"
+            },
+            {
+              "artists": [
+                "La Calandria"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395e9fa334214c3d4f8d132db",
+              "name": "Brisas Navideñas"
+            },
+            {
+              "artists": [
+                "Cab Calloway"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d50c0d0a18e05ab356beaa8",
+              "name": "Kickin' The Gong Around"
+            },
+            {
+              "artists": [
+                "Rev J.M Gates & His Congregation"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d9a40b74862a31a470196ae",
+              "name": "Death Might Be Your Santa Claus"
+            },
+            {
+              "artists": [
+                "Floating Points",
+                "Miriam Adefris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d29699a86f26f0e1df161d16",
+              "name": "Movement 10 - Her Gift"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398c2e647e6355b887b1ee47c",
+              "name": "Black Sheep Boy"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23554086/W%EA%93%A4O%E2%84%B2%C6%8E%C6%8E%EA%93%A4%E2%84%B2",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/3Ghd4Wx7FhMDLCvI7rL2u5"
         }
       },
       "needs_reconciliation": false
