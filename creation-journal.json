@@ -117253,7 +117253,7 @@
           "start_time": "2026-12-25T10:01:33-08:00",
           "end_time": "2026-12-25T13:00:15-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5W2BIfwdOzBoTc78UrhK5E",
         "desired_uris": [
@@ -117289,8 +117289,104 @@
           "spotify:track:4HBMfjpMNlvucresRVFvhP"
         ],
         "listing": {
+          "broadcast_end": "2026-12-25T13:00:15-08:00",
+          "broadcast_start": "2026-12-25T10:01:33-08:00",
+          "imported_at": "2026-12-26T12:41:21.142697321+00:00",
+          "last_updated": "2026-12-26 12:41 UTC",
           "name": "KEXP - The Midday Show - 2026-12-25",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Tabitha Meeks",
+                "Ryan Corn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e05607ebcd415b0811df3e04",
+              "name": "Ready For Christmas"
+            },
+            {
+              "artists": [
+                "Professor Break Speed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731445fc8b9a5ab1bca2ffbf12",
+              "name": "Toy Jackpot"
+            },
+            {
+              "artists": [
+                "Golden Rules"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326958e46dd7a33f6af498403",
+              "name": "Nightshifts at Christmas"
+            },
+            {
+              "artists": [
+                "Aimee Mann"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273215e6919993a7905f943885c",
+              "name": "Calling On Mary"
+            },
+            {
+              "artists": [
+                "Freedom Fry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735382deeb442f13b0a59266ac",
+              "name": "Oh Santa (Bad World)"
+            },
+            {
+              "artists": [
+                "Monster And The Family",
+                "Funky Tinsel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5e646850b6d952d33de2412",
+              "name": "Ho Ho Hangover"
+            },
+            {
+              "artists": [
+                "Atom And His Package"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273efe641f1ece22336e5dd1630",
+              "name": "What We Do On Christmas"
+            },
+            {
+              "artists": [
+                "Mary Strand"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8fd0d735e8377d7cc2ea948",
+              "name": "Happy Holidays"
+            },
+            {
+              "artists": [
+                "Ted Lyons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8c3ee6e8c865dfa510b8d3e",
+              "name": "The Only Law That Santa Claus Understood"
+            },
+            {
+              "artists": [
+                "Lisa Miller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7df13f9538d400829c3f600",
+              "name": "The Loneliest Christmas Tree"
+            },
+            {
+              "artists": [
+                "Red Sky July",
+                "Graham Gouldman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a96c955d144c17af16d3412e",
+              "name": "Him and Christmas"
+            },
+            {
+              "artists": [
+                "Koko Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ce206dc14f7b8cc9dacc794",
+              "name": "Merry, Merry Christmas"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68677/",
+          "station": "KEXP",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/5W2BIfwdOzBoTc78UrhK5E"
         }
       },
       "needs_reconciliation": false
