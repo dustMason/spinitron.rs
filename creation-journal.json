@@ -117722,7 +117722,7 @@
           "start_time": "2026-12-25T19:01:47-08:00",
           "end_time": "2026-12-25T22:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1ttq05xQSLagDpbeptWd1h",
         "desired_uris": [
@@ -117747,8 +117747,103 @@
           "spotify:track:3muzOJcL9gdfhbJZSM1Lnx"
         ],
         "listing": {
+          "broadcast_end": "2026-12-25T22:00:00-08:00",
+          "broadcast_start": "2026-12-25T19:01:47-08:00",
+          "imported_at": "2026-12-26T12:43:25.282928545+00:00",
+          "last_updated": "2026-12-26 12:43 UTC",
           "name": "KEXP - The Continent - 2026-12-25",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "M'Bamina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397f88c8b57dce67a0c34ab28",
+              "name": "N'zoumba"
+            },
+            {
+              "artists": [
+                "T. P. Orchestre Poly-Rythmo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738595b9784f1fb11debd2a5dc",
+              "name": "Aiha Ni Kpe We"
+            },
+            {
+              "artists": [
+                "Geraldo Pino"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739cbc12928afb1a7e77ad22d3",
+              "name": "Heavy Heavy Heavy"
+            },
+            {
+              "artists": [
+                "Nico Gomez",
+                "Nico Gomez And His Afro Percussion Inc."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ec6e0d92151e8fd7597d4d6",
+              "name": "Ritual"
+            },
+            {
+              "artists": [
+                "The Mandrakes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a25f54e79f44ba91bc861b41",
+              "name": "Jingo"
+            },
+            {
+              "artists": [
+                "N'draman Blintch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c73ed47629ddcb9b50cbbad",
+              "name": "Cosmic Sounds"
+            },
+            {
+              "artists": [
+                "Beryl Cunningham"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd3a31ff375be97fcc778865",
+              "name": "Why O"
+            },
+            {
+              "artists": [
+                "Them Mushrooms"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352dff8923b04403313851251",
+              "name": "Mombasa"
+            },
+            {
+              "artists": [
+                "N'draman Blintch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c73ed47629ddcb9b50cbbad",
+              "name": "Essika-Ti"
+            },
+            {
+              "artists": [
+                "Dan Boadi",
+                "The African Internationals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba8757359d5d2f0bcf5750b6",
+              "name": "Money Is The Root Of Evil"
+            },
+            {
+              "artists": [
+                "WITCH"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab1dfbbaad332d9ccdbceb6b",
+              "name": "I'm Coming Back"
+            },
+            {
+              "artists": [
+                "Kofi Ayivor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcf803a758c09983d7ac71d4",
+              "name": "Adzagli (Jungle Funk)"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68680/",
+          "station": "KEXP",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/1ttq05xQSLagDpbeptWd1h"
         }
       },
       "needs_reconciliation": false
