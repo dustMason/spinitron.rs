@@ -86602,7 +86602,7 @@
           "start_time": "2026-12-25T18:00:00-0800",
           "end_time": "2026-12-25T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5sHS0zvPoQLlaDsCscl5vZ",
         "desired_uris": [
@@ -86648,8 +86648,105 @@
           "20": "USSUB2675510"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T20:00:00-0800",
+          "broadcast_start": "2026-12-25T18:00:00-0800",
+          "imported_at": "2026-12-26T12:49:41.541853222+00:00",
+          "last_updated": "2026-12-26 12:49 UTC",
           "name": "KALX - Hellaciousness - 2026-12-25",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Baked Beans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27311933cb7a48af52044d3b5ef",
+              "name": "Introduction"
+            },
+            {
+              "artists": [
+                "Sharon Jones & The Dap-Kings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6c3678cb50f03b338bd4ff6",
+              "name": "Just Another Christmas Song (This Time I'll Sing Along)"
+            },
+            {
+              "artists": [
+                "King Ayisoba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384b42a846ca1b7f3f8f7b9de",
+              "name": "Property"
+            },
+            {
+              "artists": [
+                "Nackt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e980dfd98201cb6bef9426b",
+              "name": "Let's Go Shopping"
+            },
+            {
+              "artists": [
+                "Tricky",
+                "Mitch Sanders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273963e8273330c46ac33dc40ce",
+              "name": "Because I Don’t Know"
+            },
+            {
+              "artists": [
+                "upsammy",
+                "Valentina Magaletti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338159d4e18e0242c157241a0",
+              "name": "Mementoes"
+            },
+            {
+              "artists": [
+                "Adrian Younge",
+                "Ali Shaheed Muhammad"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273358a0d746d5bf193b2ad6386",
+              "name": "Water’s Edge"
+            },
+            {
+              "artists": [
+                "The Isley Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273031782401c7ba3a612b41329",
+              "name": "Feels Like the World"
+            },
+            {
+              "artists": [
+                "Manu Dibango"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f066e3ab3caf297aea3e124",
+              "name": "Ceddo End Title"
+            },
+            {
+              "artists": [
+                "Spinal Tap"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7420d1d86087d791a75f55f",
+              "name": "Christmas With The Devil"
+            },
+            {
+              "artists": [
+                "Jazz Sabbath"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735dcf7701f4e5f233b588aa00",
+              "name": "Hand of Doom (Mono version)"
+            },
+            {
+              "artists": [
+                "Minyo Crusaders",
+                "Frente Cumbiero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738964f1cac00a4c6bcf5b514f",
+              "name": "Kokiriko Bushi"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23554615/Hellaciousness",
+          "station": "KALX",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/5sHS0zvPoQLlaDsCscl5vZ"
         }
       },
       "needs_reconciliation": false
