@@ -176966,7 +176966,7 @@
           "start_time": "2026-12-25T09:00:00-0800",
           "end_time": "2026-12-25T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7BMln3XjNLUnT0ZtToAgev",
         "desired_uris": [
@@ -177032,8 +177032,109 @@
           "33": "ES66E2400158"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T12:00:00-0800",
+          "broadcast_start": "2026-12-25T09:00:00-0800",
+          "imported_at": "2026-12-26T12:34:04.444448162+00:00",
+          "last_updated": "2026-12-26 12:34 UTC",
           "name": "KPOO - Cuba Canta - 2026-12-25",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Bobby Capo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f980b9060afe743060b9fbad",
+              "name": "Deuda"
+            },
+            {
+              "artists": [
+                "Augusto Coen y Sus Boricuas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a313eefdbe5de7f3c0a9653e",
+              "name": "Cambia la Aguja"
+            },
+            {
+              "artists": [
+                "Augusto Coen y Sus Boricuas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a313eefdbe5de7f3c0a9653e",
+              "name": "Cambia la Aguja"
+            },
+            {
+              "artists": [
+                "Tito Puente"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308af7ab6ca7e13bed5795445",
+              "name": "Tito On Timbales"
+            },
+            {
+              "artists": [
+                "Bobby Cruz",
+                "Ricardo \"Richie\" Ray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273684a82098d153136f999a0f9",
+              "name": "Bomba en Navidad"
+            },
+            {
+              "artists": [
+                "Bobby Cruz",
+                "Ricardo \"Richie\" Ray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273684a82098d153136f999a0f9",
+              "name": "Bomba en Navidad"
+            },
+            {
+              "artists": [
+                "Sonora Ponceña"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd806400ed7247384db02e45",
+              "name": "Tan Bueno Que Era"
+            },
+            {
+              "artists": [
+                "Sonora Ponceña"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd806400ed7247384db02e45",
+              "name": "Tan Bueno Que Era"
+            },
+            {
+              "artists": [
+                "Héctor Lavoe",
+                "Yomo Toro",
+                "Daniel Santos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344254b07f026567efc812a23",
+              "name": "En La Navidad"
+            },
+            {
+              "artists": [
+                "Héctor Lavoe",
+                "Yomo Toro",
+                "Daniel Santos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367e20bd0e53c6c0287f7d99e",
+              "name": "El Lechón De Cachete"
+            },
+            {
+              "artists": [
+                "Héctor Lavoe",
+                "Willie Colón",
+                "Yomo Toro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd32181141de9127ef2a781d",
+              "name": "Cantemos"
+            },
+            {
+              "artists": [
+                "The Musical Art Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6b2bc0ce206d843c41d13e3",
+              "name": "Algo Nuevo"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23540656/Cuba-Canta",
+          "station": "KPOO",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/7BMln3XjNLUnT0ZtToAgev"
         }
       },
       "needs_reconciliation": false
