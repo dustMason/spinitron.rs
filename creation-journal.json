@@ -85578,7 +85578,7 @@
           "start_time": "2026-12-25T07:00:00-0800",
           "end_time": "2026-12-25T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4zfERX3QKEDOQvmDXz9s9u",
         "desired_uris": [
@@ -85646,8 +85646,103 @@
           "30": "USEE19694710"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T09:00:00-0800",
+          "broadcast_start": "2026-12-25T07:00:00-0800",
+          "imported_at": "2026-12-26T12:45:31.414232402+00:00",
+          "last_updated": "2026-12-26 12:45 UTC",
           "name": "KALX - Supermarket of Sound - 2026-12-25",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273644aec058f5a108fac6ec0fb",
+              "name": "Linus And Lucy - Remastered 2012"
+            },
+            {
+              "artists": [
+                "Marina Herlop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c83d8f230414d764b19ac92",
+              "name": "Heladas"
+            },
+            {
+              "artists": [
+                "Don McLean"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385c63ec27014c2e229b7edf3",
+              "name": "Babylon"
+            },
+            {
+              "artists": [
+                "Rising Appalachia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8a9078855240b62b5b132d7",
+              "name": "What Will We Do When We Have No Money"
+            },
+            {
+              "artists": [
+                "The Heists"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8a02fac48747f7853bd5da6",
+              "name": "Roving on a Winter's Night"
+            },
+            {
+              "artists": [
+                "Mekons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734fe813b7317701f71cf031bd",
+              "name": "Prince of Darkness"
+            },
+            {
+              "artists": [
+                "Bolbec"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273106112a64ade199c28ffd8fe",
+              "name": "À L'instar Du Flair"
+            },
+            {
+              "artists": [
+                "Choose Your Own Adventure",
+                "Gina Sobel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec539da48c76dfda62fe9670",
+              "name": "Qzak"
+            },
+            {
+              "artists": [
+                "Lyres"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5f9bb341154117cf2f46cad",
+              "name": "I Want To Help You Ann"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273493af4d76e3fdbf61f58c307",
+              "name": "Cinderella"
+            },
+            {
+              "artists": [
+                "Gabby Pahinui"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8db8655e60976e2d5df907c",
+              "name": "Nanea Ko Maka I Ka Le'a Le'a"
+            },
+            {
+              "artists": [
+                "Habib Koité",
+                "Bamada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e162314e65ae05df9bed28fe",
+              "name": "Woulaba"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23552287/Supermarket-of-Sound",
+          "station": "KALX",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/4zfERX3QKEDOQvmDXz9s9u"
         }
       },
       "needs_reconciliation": false
