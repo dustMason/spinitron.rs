@@ -116944,7 +116944,7 @@
           "start_time": "2026-12-25T05:00:34-08:00",
           "end_time": "2026-12-25T07:05:15-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "40nWCpRTRmjJKZlTKlwvTx",
         "desired_uris": [
@@ -116987,8 +116987,101 @@
           "spotify:track:6BoXWZvMsuIjybskBHXosb"
         ],
         "listing": {
+          "broadcast_end": "2026-12-25T07:05:15-08:00",
+          "broadcast_start": "2026-12-25T05:00:34-08:00",
+          "imported_at": "2026-12-26T12:39:58.078682093+00:00",
+          "last_updated": "2026-12-26 12:39 UTC",
           "name": "KEXP - Early - 2026-12-25",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Peggy Lee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e645d8f2875a730fd31180c",
+              "name": "It's Christmas Time Again"
+            },
+            {
+              "artists": [
+                "Julie London"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378b39bc0732b900279714554",
+              "name": "I'd Like You For Christmas"
+            },
+            {
+              "artists": [
+                "Janet Orenstein"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edcc2355b480d00f8aad8422",
+              "name": "There's Always Tomorrow - From \"Rudolph The Red-Nosed Reindeer\" Soundtrack"
+            },
+            {
+              "artists": [
+                "Sarah Vaughan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a6e5ce98f191ae74fa7536a",
+              "name": "Snowbound"
+            },
+            {
+              "artists": [
+                "Perry Como"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5f598be32d3027b9578ecd6",
+              "name": "Christmas Bells"
+            },
+            {
+              "artists": [
+                "The Eligibles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8dd715a8fbcecdec3621f05",
+              "name": "My First Christmas With You"
+            },
+            {
+              "artists": [
+                "Brenda Lee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737845f74d6db14b400fa61cd3",
+              "name": "This Time Of The Year"
+            },
+            {
+              "artists": [
+                "The Drifters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c37a838c16d43f7e780e471",
+              "name": "I Remember Christmas"
+            },
+            {
+              "artists": [
+                "Carla Thomas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f4d0c556160a5c1582351b4",
+              "name": "All I Want For Christmas Is You"
+            },
+            {
+              "artists": [
+                "Jo Stafford"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736e275eefb0065f846177e418",
+              "name": "Christmas Is The Season"
+            },
+            {
+              "artists": [
+                "Lena Horne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b61ee29f94636718f356081d",
+              "name": "Jingle All The Way"
+            },
+            {
+              "artists": [
+                "The Crystals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730899a5627109fbfd913f1727",
+              "name": "Santa Claus Is Coming to Town"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68675/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/40nWCpRTRmjJKZlTKlwvTx"
         }
       },
       "needs_reconciliation": false
