@@ -86455,7 +86455,7 @@
           "start_time": "2026-12-25T17:00:00-0800",
           "end_time": "2026-12-25T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5sfWh2wmJ1kyNo1qK57WcM",
         "desired_uris": [
@@ -86491,8 +86491,103 @@
           "14": "USA2Z1310951"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T18:00:00-0800",
+          "broadcast_start": "2026-12-25T17:00:00-0800",
+          "imported_at": "2026-12-26T12:49:00.010615657+00:00",
+          "last_updated": "2026-12-26 12:49 UTC",
           "name": "KALX - Shortrave - Music Reviewed by Cherushii for KALX - 2026-12-25",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333fb5db961f7e9e4a6bb919d",
+              "name": "I Dreamed I Saw You by the Lake"
+            },
+            {
+              "artists": [
+                "808 State"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d57c4e0b9a2c77926f7b58c",
+              "name": "Donkey Doctor"
+            },
+            {
+              "artists": [
+                "Akasha System"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734aa20644d21e97e6ca79c04f",
+              "name": "Vague Response"
+            },
+            {
+              "artists": [
+                "Palmbomen II"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ca176a435e1f48a4141c6f9",
+              "name": "Carina Sayles"
+            },
+            {
+              "artists": [
+                "Maxmillion Dunbar",
+                "Max D"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327304b76b7952c5d61d6227a",
+              "name": "World Taste Sweet (Stuck in the Middle)"
+            },
+            {
+              "artists": [
+                "Maria Minerva"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c3f64e62a5867c181ec31c8",
+              "name": "Wolves & Lambs"
+            },
+            {
+              "artists": [
+                "David Last",
+                "Praveen & Benoit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397c899c7576ddc20602dd510",
+              "name": "Embers"
+            },
+            {
+              "artists": [
+                "Russell E.L. Butler"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d19d3bfb384a17dbd0764893",
+              "name": "Blowing Trees"
+            },
+            {
+              "artists": [
+                "Golden Donna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d35fa631e274a832402cf01",
+              "name": "Auscultation"
+            },
+            {
+              "artists": [
+                "Octo Octa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325ddfdc196b078d44aed8052",
+              "name": "Who I Will Become"
+            },
+            {
+              "artists": [
+                "Nackt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9683484c45c4fba1cc6a693",
+              "name": "Black Widow"
+            },
+            {
+              "artists": [
+                "Pleasure Model"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352d8a6822c791e9899d4a272",
+              "name": "Mounnrocc"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23554404/Shortrave-Music-Reviewed-by-Cherushii-for-KALX",
+          "station": "KALX",
+          "track_count": 14,
+          "url": "https://open.spotify.com/playlist/5sfWh2wmJ1kyNo1qK57WcM"
         }
       },
       "needs_reconciliation": false
