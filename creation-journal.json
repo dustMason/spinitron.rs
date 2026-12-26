@@ -116773,7 +116773,7 @@
           "start_time": "2026-12-25T01:01:24-08:00",
           "end_time": "2026-12-25T05:00:34-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6qTTgFpyLOfj24Jrrzk0SM",
         "desired_uris": [
@@ -116822,8 +116822,114 @@
           "spotify:track:49zUdbESCRSGaknOJWqnTH"
         ],
         "listing": {
+          "broadcast_end": "2026-12-25T05:00:34-08:00",
+          "broadcast_start": "2026-12-25T01:01:24-08:00",
+          "imported_at": "2026-12-26T12:39:16.334099384+00:00",
+          "last_updated": "2026-12-26 12:39 UTC",
           "name": "KEXP - Variety Mix - 2026-12-25",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff27f5c5546ba55c06dccd91",
+              "name": "Little Drummer Boy/Silent Night/Auld Lang Syne"
+            },
+            {
+              "artists": [
+                "CAN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d653399b11a72ca4afd90c0b",
+              "name": "Little Star Of Bethlehem"
+            },
+            {
+              "artists": [
+                "Bill Withers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367c1113f55ab816ef61d3993",
+              "name": "Wintertime"
+            },
+            {
+              "artists": [
+                "Say She She"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273303f9cdd338a4418492ab999",
+              "name": "Purple Snowflakes"
+            },
+            {
+              "artists": [
+                "Stevie Wonder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734849db11f51c065c138e20e8",
+              "name": "One Little Christmas Tree"
+            },
+            {
+              "artists": [
+                "Noelani and The Leo NaheNahe Singers",
+                "Lynette Kaopuiki Paglinawan",
+                "Mona Noelani Teves",
+                "Ethelynne Kaleimokihana Teves",
+                "Harold Hakuole",
+                "Francis Hookano",
+                "Albert Kaailau",
+                "Clarence Hohu",
+                "Leland Isaacs",
+                "Noelani Kanoho Mahoe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b56eea085108a27945f11602",
+              "name": "Mele Kalikimaka Ia `Oe"
+            },
+            {
+              "artists": [
+                "Gregory Isaacs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273323fe2317034b446ea548ed3",
+              "name": "Christmas Behind the Bars"
+            },
+            {
+              "artists": [
+                "The O'Jays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a16940757631d7ef81ec75e",
+              "name": "Carol Of The Bells"
+            },
+            {
+              "artists": [
+                "Nas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a3c341b9296b12514440ee4",
+              "name": "Shoot 'em Up"
+            },
+            {
+              "artists": [
+                "Handsome Boy Modeling School",
+                "Dan The Automator",
+                "Prince Paul",
+                "De La Soul",
+                "Starchild Excalibur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738be0e8b665545de3830664d3",
+              "name": "If It Wasn't for You"
+            },
+            {
+              "artists": [
+                "Norah Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2118e4b4298d25086cf55b2",
+              "name": "Wintertime"
+            },
+            {
+              "artists": [
+                "Ramsey Lewis Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2c9b242ae4fdc27c128fe60",
+              "name": "Egg Nog"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68674/",
+          "station": "KEXP",
+          "track_count": 43,
+          "url": "https://open.spotify.com/playlist/6qTTgFpyLOfj24Jrrzk0SM"
         }
       },
       "needs_reconciliation": false
