@@ -86931,7 +86931,7 @@
           "start_time": "2026-12-26T00:00:00-0800",
           "end_time": "2026-12-26T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6Pcsb4pnNopkjW820Ybi3B",
         "desired_uris": [
@@ -87006,8 +87006,101 @@
           "36": "GBJGV2600401"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T03:00:00-0800",
+          "broadcast_start": "2026-12-26T00:00:00-0800",
+          "imported_at": "2026-12-26T12:51:04.746616217+00:00",
+          "last_updated": "2026-12-26 12:51 UTC",
           "name": "KALX - Nom de plume - 2026-12-26",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Alvvays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391390d24abb65f6fae0323f0",
+              "name": "In Undertow"
+            },
+            {
+              "artists": [
+                "The Hang-Ups"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aacb824a6a934e93089eed29",
+              "name": "Top of Morning"
+            },
+            {
+              "artists": [
+                "Billie Davis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e51c68ca7dc68a2765192d8b",
+              "name": "I Want You To Be My Baby"
+            },
+            {
+              "artists": [
+                "Paper Jam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0f3eb6d8b4005c138d8f764",
+              "name": "Roaming Eyes"
+            },
+            {
+              "artists": [
+                "The Cords"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273360cc782e8f1423d78bce3c4",
+              "name": "Fabulist"
+            },
+            {
+              "artists": [
+                "Orange Juice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336da1e63dda45a43d43da6ef",
+              "name": "Wan Light"
+            },
+            {
+              "artists": [
+                "Horrible/Adorable"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731684c016eaf0e76b5411b5d8",
+              "name": "Merry Christmas, Baby"
+            },
+            {
+              "artists": [
+                "Horrible/Adorable"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731684c016eaf0e76b5411b5d8",
+              "name": "Merry Christmas, Baby"
+            },
+            {
+              "artists": [
+                "Vince Guaraldi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357a3f25ad56f9f88cd76a80e",
+              "name": "Skating"
+            },
+            {
+              "artists": [
+                "Violaine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d01837ee8399f35581fe1003",
+              "name": "J'ai des problèmes décidement"
+            },
+            {
+              "artists": [
+                "The Barbarians"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341a09551cd3a77b6bc5a7088",
+              "name": "Linguica"
+            },
+            {
+              "artists": [
+                "Esquivel!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc7ebea4277851ef2ee654da",
+              "name": "Jingle Bells (Greetings from Esquivel!)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23555853/Nom-de-plume",
+          "station": "KALX",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/6Pcsb4pnNopkjW820Ybi3B"
         }
       },
       "needs_reconciliation": false
