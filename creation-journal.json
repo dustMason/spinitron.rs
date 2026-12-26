@@ -180206,7 +180206,7 @@
           "start_time": "2026-12-25T17:30:00-0800",
           "end_time": "2026-12-25T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "59MqAVwVPFXt2QQ2B5TCsS",
         "desired_uris": [
@@ -180222,8 +180222,45 @@
           "4": "USMO10300399"
         },
         "listing": {
+          "broadcast_end": "2026-12-25T18:00:00-0800",
+          "broadcast_start": "2026-12-25T17:30:00-0800",
+          "imported_at": "2026-12-26T12:37:02.916973722+00:00",
+          "last_updated": "2026-12-26 12:37 UTC",
           "name": "KPOO - KPOO Community News - 2026-12-25",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273400cef779a4cd24ebe742e9c",
+              "name": "Love and Happiness"
+            },
+            {
+              "artists": [
+                "Earth, Wind & Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f01bece420afd9d24468d620",
+              "name": "Keep Your Head to the Sky"
+            },
+            {
+              "artists": [
+                "George Benson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a3c381f6910a4fe51c2640b",
+              "name": "This Masquerade"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733be56fc968ce12e07f4caae6",
+              "name": "Smiling Faces Sometimes"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23554599/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 4,
+          "url": "https://open.spotify.com/playlist/59MqAVwVPFXt2QQ2B5TCsS"
         }
       },
       "needs_reconciliation": false
