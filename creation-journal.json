@@ -88576,7 +88576,7 @@
           "start_time": "2026-12-27T00:00:00-0800",
           "end_time": "2026-12-27T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4DZ4X5FfU5YF2BgIqoTYis",
         "desired_uris": [
@@ -88629,8 +88629,101 @@
           "23": "GBCFB2600273"
         },
         "listing": {
+          "broadcast_end": "2026-12-27T02:00:00-0800",
+          "broadcast_start": "2026-12-27T00:00:00-0800",
+          "imported_at": "2026-12-27T13:00:09.548664479+00:00",
+          "last_updated": "2026-12-27 13:00 UTC",
           "name": "KALX - FREEFORM - 2026-12-27",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Conformists"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333a5126c4487fcd18f6afe3c",
+              "name": "Wrong Off"
+            },
+            {
+              "artists": [
+                "The Hunches"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a6f2bb5ad4f0933241f7d7b",
+              "name": "Lisa Told Me"
+            },
+            {
+              "artists": [
+                "The Catburgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b99e40139426ee2449c8b46b",
+              "name": "I've Got a Friend"
+            },
+            {
+              "artists": [
+                "cootie catcher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1ad7219e469a49a4ccbcd82",
+              "name": "Loiter for the love of it"
+            },
+            {
+              "artists": [
+                "driveway ceiling"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb9c506309f6940a77913127",
+              "name": "sleepy river dawn"
+            },
+            {
+              "artists": [
+                "Communiqué"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7b8982b423c7f42504c0378",
+              "name": "Ugly Moon"
+            },
+            {
+              "artists": [
+                "Ice Cream Cathedral"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398688eab9158eedb41333b55",
+              "name": "Constantine"
+            },
+            {
+              "artists": [
+                "Conflict at Serenity Pools"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27311ad952435947befcb71a2f1",
+              "name": "rosey dream i"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fb364ad4a87d4fe43bfb5b6",
+              "name": "Full Spectrum Dominance"
+            },
+            {
+              "artists": [
+                "Death Valley Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5657edda8c045744c3fc446",
+              "name": "Plant Magic"
+            },
+            {
+              "artists": [
+                "Condo Fucks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273809a90547e8151be29bdef9e",
+              "name": "Accident"
+            },
+            {
+              "artists": [
+                "The Humpers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324b1540e3d78472851829e4a",
+              "name": "Up Yer Heart"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23559868/FREEFORM",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/4DZ4X5FfU5YF2BgIqoTYis"
         }
       },
       "needs_reconciliation": false
