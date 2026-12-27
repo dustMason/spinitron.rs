@@ -187555,7 +187555,7 @@
           "start_time": "2026-12-26T15:00:00-0800",
           "end_time": "2026-12-26T16:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7KxIsgsmQ2YehRekCVTVOH",
         "desired_uris": [
@@ -187585,8 +187585,100 @@
           "11": "FRPGB2112570"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T16:00:00-0800",
+          "broadcast_start": "2026-12-26T15:00:00-0800",
+          "imported_at": "2026-12-27T13:04:40.732122794+00:00",
+          "last_updated": "2026-12-27 13:04 UTC",
           "name": "KPOO - Andanzas - 2026-12-26",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Robert Armas y su Tumbao cubano",
+                "Aggayú"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fdaacde3e532687089fde3d8",
+              "name": "Mami,tú eres la candela"
+            },
+            {
+              "artists": [
+                "QUEEN DAY"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f7d284eb16c890e973beca4",
+              "name": "La Clave"
+            },
+            {
+              "artists": [
+                "Carlos Calunga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc11d84167d3b278bab607ae",
+              "name": "Bruca Manigua"
+            },
+            {
+              "artists": [
+                "Eddie Palmieri",
+                "Gilberto Santa Rosa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375a3fa6d0721b61220293968",
+              "name": "Sun Sun Babaé"
+            },
+            {
+              "artists": [
+                "Don Perignon & La Puertorriqueña",
+                "Andy Montañez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7a0c28dd6019a4c0107a692",
+              "name": "La Bikina"
+            },
+            {
+              "artists": [
+                "Spanish Harlem Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c96c02203c36a5d4f974af73",
+              "name": "Sacala Bailar"
+            },
+            {
+              "artists": [
+                "Don Perignon & La Puertorriqueña"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fef5498415cda32a9dc4bc45",
+              "name": "ELLA SIGUE BAILANDO"
+            },
+            {
+              "artists": [
+                "César Monges",
+                "Rodrigo Mendoza"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b66b7169a7208ce971f771e8",
+              "name": "Ritmo Bembe"
+            },
+            {
+              "artists": [
+                "Ronkalunga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dce38cfb1c2df3bbf8dacb8d",
+              "name": "Aguacero"
+            },
+            {
+              "artists": [
+                "Calle Vapor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c5494e5c9f9d1b18b955146",
+              "name": "Balafon"
+            },
+            {
+              "artists": [
+                "Mista Savona",
+                "Dayán Carrera Fernández",
+                "Havana Meets Kingston"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332c656667b83b1acc51d1de0",
+              "name": "Guarachará"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23558992/Andanzas",
+          "station": "KPOO",
+          "track_count": 11,
+          "url": "https://open.spotify.com/playlist/7KxIsgsmQ2YehRekCVTVOH"
         }
       },
       "needs_reconciliation": false
