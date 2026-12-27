@@ -119760,7 +119760,7 @@
           "start_time": "2026-12-26T01:00:00-08:00",
           "end_time": "2026-12-26T02:55:49-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1atNGLukTq2TrdxyOyvorw",
         "desired_uris": [
@@ -119789,8 +119789,101 @@
           "spotify:track:7hdhG0RCwlkS95AHTSi5hG"
         ],
         "listing": {
+          "broadcast_end": "2026-12-26T02:55:49-08:00",
+          "broadcast_start": "2026-12-26T01:00:00-08:00",
+          "imported_at": "2026-12-27T12:47:24.318244980+00:00",
+          "last_updated": "2026-12-27 12:47 UTC",
           "name": "KEXP - Mechanical Breakdown - 2026-12-26",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Bone Pixie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b51f3aae773cf4f27015dbfa",
+              "name": "Ersatz Self"
+            },
+            {
+              "artists": [
+                "Kira Avalon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfafc531a4e95985a1c826e6",
+              "name": "Ruins"
+            },
+            {
+              "artists": [
+                "BRAMY"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e695e541657f231b7f9a327c",
+              "name": "Cyrkumambulacja"
+            },
+            {
+              "artists": [
+                "R. Missing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dbab401948f04007a36d940f",
+              "name": "Unbenighted"
+            },
+            {
+              "artists": [
+                "B.B d00M"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb9035cd80a60fe6b265efec",
+              "name": "Source of Pain"
+            },
+            {
+              "artists": [
+                "De Kool & Lerij"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff8cd65555f9442b39655112",
+              "name": "Etalagepop"
+            },
+            {
+              "artists": [
+                "Saigon Blue Rain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314b272dc450cf6071315939d",
+              "name": "Pills"
+            },
+            {
+              "artists": [
+                "Clinique Lacuna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cad5bcc14afa37027e87184d",
+              "name": "Love Is On The Right Way"
+            },
+            {
+              "artists": [
+                "CHALK TEETH"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346f68721554214dbf2e7599e",
+              "name": "Floor It"
+            },
+            {
+              "artists": [
+                "Ductape"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c27e1a862f07148f3d9adf40",
+              "name": "Burn"
+            },
+            {
+              "artists": [
+                "Mode In Gliany"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1ec97bab095cf0d7b39bb41",
+              "name": "Besoin d'Éire"
+            },
+            {
+              "artists": [
+                "Obsidian Graves"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a74dea8e7cdace1e626b539",
+              "name": "Snnrs"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68682/",
+          "station": "KEXP",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/1atNGLukTq2TrdxyOyvorw"
         }
       },
       "needs_reconciliation": false
