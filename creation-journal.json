@@ -87285,7 +87285,7 @@
           "start_time": "2026-12-26T03:00:00-0800",
           "end_time": "2026-12-26T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4UAAXMLVi5bK36vaXcuoxj",
         "desired_uris": [
@@ -87361,8 +87361,106 @@
           "34": "USA561445695"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T06:00:00-0800",
+          "broadcast_start": "2026-12-26T03:00:00-0800",
+          "imported_at": "2026-12-27T12:54:28.571375919+00:00",
+          "last_updated": "2026-12-27 12:54 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-26",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "BASIC",
+                "Chris Forsyth",
+                "Douglas McCombs",
+                "Mikel Patrick Avery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b33e9e87192352f1cffab60",
+              "name": "Index of Memories"
+            },
+            {
+              "artists": [
+                "The Almighty Easter Bunny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a00167c0ef1de77b8f96f6fb",
+              "name": "Only Embers Left In The Land Scorched By Greed"
+            },
+            {
+              "artists": [
+                "Mac Dre",
+                "Coolio",
+                "The Mac"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739499dbca52260d603a2f82f8",
+              "name": "California Livin'"
+            },
+            {
+              "artists": [
+                "The Lovemakers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f72012d2b5c8ef8cbd021592",
+              "name": "Internet Girlfriend"
+            },
+            {
+              "artists": [
+                "The Almighty Easter Bunny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a00167c0ef1de77b8f96f6fb",
+              "name": "Only Embers Left In The Land Scorched By Greed"
+            },
+            {
+              "artists": [
+                "Longstocking"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b5aae96ef7665b6cc229b8ef",
+              "name": "Never Nowhere"
+            },
+            {
+              "artists": [
+                "Ella Fitzgerald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731209c27327cbaa7e5b08c467",
+              "name": "Have Yourself A Merry Little Christmas"
+            },
+            {
+              "artists": [
+                "Secret Chiefs 3"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d783a40ad4fb63ad1cfd15f",
+              "name": "The 4 (Great Ishraqi Sun)"
+            },
+            {
+              "artists": [
+                "Daft Punk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344d9e117d2a21880f06f57b7",
+              "name": "Around the World"
+            },
+            {
+              "artists": [
+                "Fontaines D.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbecc7ddcbffd09181ce01ba",
+              "name": "Six Shot Morning"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328c4788c966d036bea4d5a6b",
+              "name": "Santa Claus"
+            },
+            {
+              "artists": [
+                "The Catburgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d381bc7e70b4db753b197f5",
+              "name": "The Frightened Girl"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23556524/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/4UAAXMLVi5bK36vaXcuoxj"
         }
       },
       "needs_reconciliation": false
