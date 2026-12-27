@@ -87643,7 +87643,7 @@
           "start_time": "2026-12-26T08:00:00-0800",
           "end_time": "2026-12-26T10:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3kHd6JDTbATcHU9JtVEAg2",
         "desired_uris": [
@@ -87691,8 +87691,109 @@
           "20": "UKYZS2600314"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T10:00:00-0800",
+          "broadcast_start": "2026-12-26T08:00:00-0800",
+          "imported_at": "2026-12-27T12:55:54.405075162+00:00",
+          "last_updated": "2026-12-27 12:55 UTC",
           "name": "KALX - Show 4 - 2026-12-26",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90986196d15b366f05a844",
+              "name": "Path of the Parallels II - It’s Obvious"
+            },
+            {
+              "artists": [
+                "Roger Doyle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e549cd2cc33b160b1ad47fc",
+              "name": "Hard To Describe It"
+            },
+            {
+              "artists": [
+                "Godley & Creme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b6d4b48f6695990140c0cef",
+              "name": "Brazilia (Wish You Were Here)"
+            },
+            {
+              "artists": [
+                "Moondog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a047e683fe428a129104b1ac",
+              "name": "Wine, Women And Song - 2000 Remaster"
+            },
+            {
+              "artists": [
+                "Miguel Atwood-Ferguson",
+                "Immanuel Wilkins",
+                "Morgan Guerin",
+                "Brandee Younger",
+                "David Virelles",
+                "Ryoma Takenaga",
+                "Marcus Gilmore",
+                "Andres Renteria"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d8d546ecd0987364cb15bfc",
+              "name": "Central Park West (feat. Immanuel Wilkins, Morgan Guerin, Brandee Younger, David Virelles, Ryoma Takenaga, Marcus Gilmore, Andres Renteria)"
+            },
+            {
+              "artists": [
+                "The Gentle People"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273afceb9e7c7c2c26f3af71d24",
+              "name": "World of Love"
+            },
+            {
+              "artists": [
+                "Blonde On Blonde"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e50c6f8172d0d44606ed9e1",
+              "name": "Castles In The Sky"
+            },
+            {
+              "artists": [
+                "Tokyo Children's Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e3df7bc3135181e94e3edda",
+              "name": "Kokiriko"
+            },
+            {
+              "artists": [
+                "Paul McCartney",
+                "Linda McCartney"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7bc928b46a64878a803fe6c",
+              "name": "Monkberry Moon Delight"
+            },
+            {
+              "artists": [
+                "Jack Starr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273816aaf4d6aae798cdb664743",
+              "name": "You Only Live Once"
+            },
+            {
+              "artists": [
+                "The Association"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398cf8cb04cca8bf0e932a4fb",
+              "name": "Toymaker"
+            },
+            {
+              "artists": [
+                "Lael Neale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f0c137c26cb699c5c2b785d1",
+              "name": "Picasso’s Wife"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23557324/Show-4",
+          "station": "KALX",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/3kHd6JDTbATcHU9JtVEAg2"
         }
       },
       "needs_reconciliation": false
