@@ -188262,7 +188262,7 @@
           "start_time": "2026-12-27T00:00:00-0800",
           "end_time": "2026-12-27T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2Sy8Zs53ZhrgxmnX0t01A3",
         "desired_uris": [
@@ -188329,8 +188329,103 @@
           "30": "USCMG9700059"
         },
         "listing": {
+          "broadcast_end": "2026-12-27T02:00:00-0800",
+          "broadcast_start": "2026-12-27T00:00:00-0800",
+          "imported_at": "2026-12-27T13:07:29.433769933+00:00",
+          "last_updated": "2026-12-27 13:07 UTC",
           "name": "KPOO - JJ's Vintage Soul Sounds The 60's - 2026-12-27",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Jackie Wilson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d30048d6a424e91630f3f009",
+              "name": "Doggin' Around"
+            },
+            {
+              "artists": [
+                "Rufus Thomas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc061f1fe4b875258a84bde3",
+              "name": "Walking the Dog"
+            },
+            {
+              "artists": [
+                "Mable John"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9dd742cdda00c002ed168d6",
+              "name": "Wait You Dog"
+            },
+            {
+              "artists": [
+                "Screamin' Jay Hawkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319b585ff0c009487e0a07340",
+              "name": "Alligator Wine - Alternate Take"
+            },
+            {
+              "artists": [
+                "Myrick \"Freeze\" Guillory"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352cce53ac5bd7e8bbb7a861a",
+              "name": "Gator Man"
+            },
+            {
+              "artists": [
+                "Odetta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc7f692ef7638224af091336",
+              "name": "Muleskinner Blues"
+            },
+            {
+              "artists": [
+                "Memphis Minnie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c6093db487640d7c95464ae",
+              "name": "Sylvester And His Mule Blues"
+            },
+            {
+              "artists": [
+                "Big Bill Broonzy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27364c91b2ad80033d52d2d7826",
+              "name": "Mule-Ridin' Blues"
+            },
+            {
+              "artists": [
+                "Big Maybelle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7a0d2c4d8f09aeff66b48e",
+              "name": "Jinny Mule"
+            },
+            {
+              "artists": [
+                "Blind Boy Fuller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f56516a0dbf474924923e9e1",
+              "name": "What's That Smells Like Fish"
+            },
+            {
+              "artists": [
+                "Fernest Arceneaux",
+                "Zydeco All-Stars",
+                "Rockin' Dopsie, Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731fea72f57a5938407fb2bdc2",
+              "name": "The Fish Song"
+            },
+            {
+              "artists": [
+                "John Littlejohn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a349e3cc544b2f4933a53d8f",
+              "name": "Catfish Blues"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23560761/JJ-s-Vintage-Soul-Sounds-The-60-s",
+          "station": "KPOO",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/2Sy8Zs53ZhrgxmnX0t01A3"
         }
       },
       "needs_reconciliation": false
