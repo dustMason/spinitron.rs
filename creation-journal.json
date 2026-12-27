@@ -187183,7 +187183,7 @@
           "start_time": "2026-12-26T12:00:00-0800",
           "end_time": "2026-12-26T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3EhfHUA0m0xyNM8vjTHfDv",
         "desired_uris": [
@@ -187213,8 +187213,104 @@
           "11": "USCP70303806"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T15:00:00-0800",
+          "broadcast_start": "2026-12-26T12:00:00-0800",
+          "imported_at": "2026-12-27T13:02:33.963690700+00:00",
+          "last_updated": "2026-12-27 13:02 UTC",
           "name": "KPOO - En Clave - 2026-12-26",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Stanley Turrentine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f27dc359770c63c0abfb3247",
+              "name": "Pieces Of Dreams"
+            },
+            {
+              "artists": [
+                "MFSB",
+                "The Three Degrees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd82a45b652fb7ea2e9e6e21",
+              "name": "Love Is the Message (feat. The Three Degrees)"
+            },
+            {
+              "artists": [
+                "R. Kelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f06ed757791f7aa92ffa254b",
+              "name": "Feelin' Single"
+            },
+            {
+              "artists": [
+                "Lee Morgan",
+                "Clifford Jordan",
+                "Barry Harris",
+                "Bob Cranshaw",
+                "Louis Hayes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fefe75316fb921e8ba0dd2d9",
+              "name": "Lee-Sure Time"
+            },
+            {
+              "artists": [
+                "Ismael Miranda"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273419a2eee67156f25c00e863f",
+              "name": "Asi Se Compone un Son"
+            },
+            {
+              "artists": [
+                "Tommy Olivencia y Su Orquesta",
+                "Chamaco Ramírez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739cb15bec9adf592166f0dbf6",
+              "name": "Planté Bandera"
+            },
+            {
+              "artists": [
+                "Velvet Salsa All Stars",
+                "Andy Montañez",
+                "Maritza Blanco De Puchi",
+                "PABLO ÁLVAREZ"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365799ee888f00b9ca9e5541f",
+              "name": "Sandra Mora"
+            },
+            {
+              "artists": [
+                "Patato Y Totico"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730eb687fae36f3f2f64fbdb57",
+              "name": "Agua que va a caer - Remastered"
+            },
+            {
+              "artists": [
+                "Carlos Calunga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc11d84167d3b278bab607ae",
+              "name": "Cualquiera Resbala y Cae"
+            },
+            {
+              "artists": [
+                "Son 14",
+                "Adalberto Alvarez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e61db62f44799b18157f2519",
+              "name": "Agua Que Cae del Cielo"
+            },
+            {
+              "artists": [
+                "Francisco Aguabella"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736cc64ccbd98ec518273457cc",
+              "name": "Agua Limpia Todo"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23558263/En-Clave",
+          "station": "KPOO",
+          "track_count": 11,
+          "url": "https://open.spotify.com/playlist/3EhfHUA0m0xyNM8vjTHfDv"
         }
       },
       "needs_reconciliation": false
