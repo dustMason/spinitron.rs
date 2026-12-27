@@ -88262,7 +88262,7 @@
           "start_time": "2026-12-26T17:30:00-0800",
           "end_time": "2026-12-26T19:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0F5XmBrYh2pbUmh2zA4FB3",
         "desired_uris": [
@@ -88306,8 +88306,104 @@
           "18": "QZQAY2677211"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T19:00:00-0800",
+          "broadcast_start": "2026-12-26T17:30:00-0800",
+          "imported_at": "2026-12-27T12:58:41.628146840+00:00",
+          "last_updated": "2026-12-27 12:58 UTC",
           "name": "KALX - Shenanigans and Diablerie - 2026-12-26",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "La Sécurité"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736fbdf7d61ac8325aa44b086a",
+              "name": "Detour"
+            },
+            {
+              "artists": [
+                "mary in the junkyard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737642addd573054269cb9a577",
+              "name": "New Muscles"
+            },
+            {
+              "artists": [
+                "Genre is death"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea54e333cd2b6e307fa18055",
+              "name": "Attractive People"
+            },
+            {
+              "artists": [
+                "Tross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccc0d22674cdbf74fea0239a",
+              "name": "1514"
+            },
+            {
+              "artists": [
+                "Gift Horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739189b8fd9d0ef8187f65178a",
+              "name": "Bell Jar (On Display)"
+            },
+            {
+              "artists": [
+                "Mike Cooper",
+                "Pierre Bastien",
+                "Mark Cunningham"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fe3d442a0d7a83d30821077",
+              "name": "ARCHAEOPTERYX"
+            },
+            {
+              "artists": [
+                "Jeremiah Chiu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337baadc9ae36e14b953e09b3",
+              "name": "In Visibility"
+            },
+            {
+              "artists": [
+                "Sairie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ce458fc01e74ca856016c52",
+              "name": "Harder Than It Seemed"
+            },
+            {
+              "artists": [
+                "Carolina Eyck",
+                "American Contemporary Music Ensemble"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732dbd0ab612934b2580b91f85",
+              "name": "Oakunar Lynntuja (Strange Birds)"
+            },
+            {
+              "artists": [
+                "The Slits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322a1eb8622c6ff680d615353",
+              "name": "Earthbeat (7\" Version)"
+            },
+            {
+              "artists": [
+                "The Meters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738630969630e7f44dc35546c1",
+              "name": "Yeah You're Right"
+            },
+            {
+              "artists": [
+                "B.T. Express"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736406e86cb48b308eea58d3bb",
+              "name": "Give up the Funk (Let's Dance)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23559463/Shenanigans-and-Diablerie",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/0F5XmBrYh2pbUmh2zA4FB3"
         }
       },
       "needs_reconciliation": false
