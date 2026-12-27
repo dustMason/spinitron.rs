@@ -120930,7 +120930,7 @@
           "start_time": "2026-12-26T21:00:26-08:00",
           "end_time": "2026-12-27T00:01:11-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0ZFcrTmVWh4gZxDT4hsgLr",
         "desired_uris": [
@@ -120994,8 +120994,102 @@
           "spotify:track:1yEZjJgUQxUXwxIVIVBb06"
         ],
         "listing": {
+          "broadcast_end": "2026-12-27T00:01:11-08:00",
+          "broadcast_start": "2026-12-26T21:00:26-08:00",
+          "imported_at": "2026-12-27T12:53:04.641044324+00:00",
+          "last_updated": "2026-12-27 12:53 UTC",
           "name": "KEXP - Sonic Reducer - 2026-12-26",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "The Cramps"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273291f9f8c43043e5f0fd402cd",
+              "name": "Problem Child - 1977 Version"
+            },
+            {
+              "artists": [
+                "Wild Billy Childish",
+                "CTMF"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e533194b0aec62df96c58b22",
+              "name": "Beneath Your Touch"
+            },
+            {
+              "artists": [
+                "The Pandoras"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273731dff26e0bb600b869bd511",
+              "name": "Bad Seed - Demo"
+            },
+            {
+              "artists": [
+                "code blue"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273119e77d2e16c6cfe0a21cefd",
+              "name": "Whisper Touch - 2026 Remastered"
+            },
+            {
+              "artists": [
+                "Xray Xeroxx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ee5264a51c692e002f8de30",
+              "name": "Everything Is Terrible"
+            },
+            {
+              "artists": [
+                "Dead Streets"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733df887ebb50e343b28f32830",
+              "name": "Development Now"
+            },
+            {
+              "artists": [
+                "Dead Pioneers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2d72abab3dbe954d0798655",
+              "name": "Seeing Red"
+            },
+            {
+              "artists": [
+                "Death Cassette"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d6132abb57c84755ae59ffb",
+              "name": "Cheaper to Die"
+            },
+            {
+              "artists": [
+                "ty"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c20fc071ee35e72966fdacc",
+              "name": "GET KNOCKED DOWN"
+            },
+            {
+              "artists": [
+                "The Chugs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736dd3ada1a3c8af7f1852e821",
+              "name": "Everyone You Were With is Gone Now"
+            },
+            {
+              "artists": [
+                "Cel Ray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c7db80d67524d2457d18615",
+              "name": "Price Of Gas"
+            },
+            {
+              "artists": [
+                "Sunnyboys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325ed375d60da183f5eab2337",
+              "name": "The Seeker"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68691/",
+          "station": "KEXP",
+          "track_count": 58,
+          "url": "https://open.spotify.com/playlist/0ZFcrTmVWh4gZxDT4hsgLr"
         }
       },
       "needs_reconciliation": false
