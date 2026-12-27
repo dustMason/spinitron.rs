@@ -187367,7 +187367,7 @@
           "start_time": "2026-12-26T12:00:00-0800",
           "end_time": "2026-12-26T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2uYsXChJHuWPozAnD8z2SW",
         "desired_uris": [
@@ -187441,8 +187441,106 @@
           "33": "QMB622504907"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T15:00:00-0800",
+          "broadcast_start": "2026-12-26T12:00:00-0800",
+          "imported_at": "2026-12-27T13:03:58.658229064+00:00",
+          "last_updated": "2026-12-27 13:03 UTC",
           "name": "KPOO - En Clave - 2026-12-26 12:00pm -0800 [KPOO:23558404]",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Patato Y Totico"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730eb687fae36f3f2f64fbdb57",
+              "name": "Agua que va a caer - Remastered"
+            },
+            {
+              "artists": [
+                "Carlos Calunga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc11d84167d3b278bab607ae",
+              "name": "Cualquiera Resbala y Cae"
+            },
+            {
+              "artists": [
+                "Son 14",
+                "Adalberto Alvarez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e61db62f44799b18157f2519",
+              "name": "Agua Que Cae del Cielo"
+            },
+            {
+              "artists": [
+                "Francisco Aguabella"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736cc64ccbd98ec518273457cc",
+              "name": "Agua Limpia Todo"
+            },
+            {
+              "artists": [
+                "Elito Revé y su Charangón"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f1c28d6b0ca8c0be9dd1f93",
+              "name": "Agua Pa'yemayá"
+            },
+            {
+              "artists": [
+                "Mon Rivera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273955b96065a4cf24947183071",
+              "name": "Lluvia con Nieve"
+            },
+            {
+              "artists": [
+                "Quinto Mayor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273970bc349cbb6c3193034cd48",
+              "name": "Agua de Clavelito"
+            },
+            {
+              "artists": [
+                "Chaparro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df496c294417d3d384b8fb11",
+              "name": "El Aguacero"
+            },
+            {
+              "artists": [
+                "Alfredo Rodriguez",
+                "Pedrito Martinez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273735c894947a1a1e90928079f",
+              "name": "Entre Dos Aguas"
+            },
+            {
+              "artists": [
+                "Iván Melon Lewis",
+                "The Cuban Swing Express",
+                "Alain Pérez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737758db7556c38317e351900e",
+              "name": "El Swing"
+            },
+            {
+              "artists": [
+                "Carlos Calunga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc11d84167d3b278bab607ae",
+              "name": "Descarga Roberto"
+            },
+            {
+              "artists": [
+                "Don Perignon & La Puertorriqueña",
+                "Marcial Istúriz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fef5498415cda32a9dc4bc45",
+              "name": "YO SOY GUARACHA"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23558404/En-Clave",
+          "station": "KPOO",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/2uYsXChJHuWPozAnD8z2SW"
         }
       },
       "needs_reconciliation": false
