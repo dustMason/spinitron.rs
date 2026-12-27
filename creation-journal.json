@@ -120182,7 +120182,7 @@
           "start_time": "2026-12-26T07:00:20-08:00",
           "end_time": "2026-12-26T09:00:37-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6OZGcfVaTLRkJDFCWLgcZd",
         "desired_uris": [
@@ -120212,8 +120212,106 @@
           "spotify:track:03Sn3xQCnlZ3ou9qMAB9Sv"
         ],
         "listing": {
+          "broadcast_end": "2026-12-26T09:00:37-08:00",
+          "broadcast_start": "2026-12-26T07:00:20-08:00",
+          "imported_at": "2026-12-27T12:49:31.238987895+00:00",
+          "last_updated": "2026-12-27 12:49 UTC",
           "name": "KEXP - Sounds of Survivance - 2026-12-26",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "WAARI"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e80538bc433cb9a059c1806",
+              "name": "The Light"
+            },
+            {
+              "artists": [
+                "Squash Blossoms"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e2a11abe0ed6e1693f94798",
+              "name": "You Got A Way"
+            },
+            {
+              "artists": [
+                "Isabeau Waia'u Walker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ac0ff91f49a1a4b9019fe16",
+              "name": "Memory"
+            },
+            {
+              "artists": [
+                "School Fair"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273440c357dc8449a1386949c4f",
+              "name": "Angelika"
+            },
+            {
+              "artists": [
+                "Zoon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b9bd91d7d5f70c02af8887e",
+              "name": "I Was Younger"
+            },
+            {
+              "artists": [
+                "Takiaya Reed",
+                "Divide And Dissolve"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273239b366514ef77fb1b92cf11",
+              "name": "BEAUTY"
+            },
+            {
+              "artists": [
+                "Mali Obomsawin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363584094ba1ac9b4204ad15d",
+              "name": "Nawa"
+            },
+            {
+              "artists": [
+                "pink marlena"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb56cb0e7f5d53855c159386",
+              "name": "KWE"
+            },
+            {
+              "artists": [
+                "Amisut",
+                "Tûtu",
+                "SIGU",
+                "Miké"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273034f84779357bee9c8612b42",
+              "name": "Tiini"
+            },
+            {
+              "artists": [
+                "The Halluci Nation",
+                "Rei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369afde1da27407f07144e96c",
+              "name": "Rūaumoko"
+            },
+            {
+              "artists": [
+                "Orquestra Pacifico Tropical"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325fbc51800ada247350cfeda",
+              "name": "Fantasma"
+            },
+            {
+              "artists": [
+                ":heiva:"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734256f692e85a83956573e3e7",
+              "name": "Niibiliiket"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68685/",
+          "station": "KEXP",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/6OZGcfVaTLRkJDFCWLgcZd"
         }
       },
       "needs_reconciliation": false
