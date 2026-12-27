@@ -120774,7 +120774,7 @@
           "start_time": "2026-12-26T18:00:05-08:00",
           "end_time": "2026-12-26T21:00:26-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5EGd27CcJRu1V6lFWwbl68",
         "desired_uris": [
@@ -120821,8 +120821,101 @@
           "spotify:track:4rW3XAOPxf5l0lX1UAjteu"
         ],
         "listing": {
+          "broadcast_end": "2026-12-26T21:00:26-08:00",
+          "broadcast_start": "2026-12-26T18:00:05-08:00",
+          "imported_at": "2026-12-27T12:52:19.488859489+00:00",
+          "last_updated": "2026-12-27 12:52 UTC",
           "name": "KEXP - Audioasis - 2026-12-26",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Russian Blue"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf7023674dc52c59ff606fbd",
+              "name": "Already Dead"
+            },
+            {
+              "artists": [
+                "Mock Media"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f3b41d54cac8bd556e1845d",
+              "name": "Mock City Rock"
+            },
+            {
+              "artists": [
+                "Telehealth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b01a25318ec4c52b9d909421",
+              "name": "Things I've Killed"
+            },
+            {
+              "artists": [
+                "The Rat Utopia Experiment"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4d7b626aa0aa70184c973fa",
+              "name": "Blast!"
+            },
+            {
+              "artists": [
+                "Stetson Heat Seeker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a02d2d1e346d30552209038",
+              "name": "Cultbreaker"
+            },
+            {
+              "artists": [
+                "TV Star"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c5aa1ab06680aa5c38c6a85",
+              "name": "Out Of My Bag"
+            },
+            {
+              "artists": [
+                "Found Space"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e4948412c1e325b8d436afc",
+              "name": "nostalgia"
+            },
+            {
+              "artists": [
+                "44go"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8524ee05e0e72ac181e6e83",
+              "name": "mockstarr"
+            },
+            {
+              "artists": [
+                "Odor Eater"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340cb79fa5e4ee1d8cc4ecae7",
+              "name": "Nightcaller"
+            },
+            {
+              "artists": [
+                "Dark Chisme"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd6ff3671fde313930c0216f",
+              "name": "Dominance of Truth"
+            },
+            {
+              "artists": [
+                "ACTORS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273884d8f2329949236d8607453",
+              "name": "CTRL"
+            },
+            {
+              "artists": [
+                "Lucha Luna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273470dc2bb2cd746c03f4468f6",
+              "name": "Manzana Prohibida"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68689/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/5EGd27CcJRu1V6lFWwbl68"
         }
       },
       "needs_reconciliation": false
