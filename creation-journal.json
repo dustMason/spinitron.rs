@@ -87959,6 +87959,49 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23558208": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23558208,
+          "title": "WHUHS",
+          "url": "https://spinitron.com/KALX/pl/23558208/WHUHS",
+          "start_time": "2026-12-26T12:00:00-0800",
+          "end_time": "2026-12-26T13:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:4VCWve10Tc56Yn12bnoZa3",
+          "spotify:track:7eNvoG7lzVhBZbHdsCT8BQ",
+          "spotify:track:7D4B8LP96PfRYdtaBHJsc0",
+          "spotify:track:2cMWLXuEm6ggAaUKT2oJmD",
+          "spotify:track:2wggmgcV4OKpYNtnEoSUwL",
+          "spotify:track:4E6TTAQGkgX4pRx3jgSuTw",
+          "spotify:track:3AWpaHpSGN5rr5eXxnOAw8",
+          "spotify:track:2O7wHNJty74i0v4WHV37U9",
+          "spotify:track:1EILWklLMAI8zPA8oheN8x",
+          "spotify:track:6eoIuFQSEXcwQqr0RnFdW8"
+        ],
+        "source_isrcs": {
+          "1": "QM6N22600028",
+          "2": "US2W62679901",
+          "3": "GBCFB2600288",
+          "4": "GBKZV2500151",
+          "5": "SEVVQ2600003",
+          "6": "GBJGV2600406",
+          "7": "GBDCA2404554",
+          "8": "FR9W12625422",
+          "9": "USRE12600227",
+          "10": "USJ5G2645002"
+        },
+        "listing": {
+          "name": "KALX - WHUHS - 2026-12-26",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
