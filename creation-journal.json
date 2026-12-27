@@ -86761,7 +86761,7 @@
           "start_time": "2026-12-26T13:00:00-0800",
           "end_time": "2026-12-26T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0m59FYuEhjbhsllIqAUe7E",
         "desired_uris": [
@@ -86821,8 +86821,102 @@
           "27": "USWB10102633"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T15:00:00-0800",
+          "broadcast_start": "2026-12-26T13:00:00-0800",
+          "imported_at": "2026-12-27T12:53:46.434705137+00:00",
+          "last_updated": "2026-12-27 12:53 UTC",
           "name": "KALX - Sounds Like Rock and/or Roll - 2026-12-26",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Tremeloes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730aee99c5c09816463cd0c8a5",
+              "name": "Suddenly Winter - Stereo Version"
+            },
+            {
+              "artists": [
+                "The Stooges"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27353a9b98d1b90b502a3d90155",
+              "name": "I Wanna Be Your Dog - 2019 Remaster"
+            },
+            {
+              "artists": [
+                "Non Plus Temps"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731231dfe75a101bbc0125649c",
+              "name": "The Limit"
+            },
+            {
+              "artists": [
+                "Crying Laughing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e2b1d75f557e45a125c1709",
+              "name": "When They Come to Town You Must Exile"
+            },
+            {
+              "artists": [
+                "Michel Magne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8e3909e1617445683217368",
+              "name": "Yang-Tse-Kiang"
+            },
+            {
+              "artists": [
+                "Armando Trovajoli"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2431ca41b0e5fff91d643ca",
+              "name": "Vedo Nudo (Il Guardone)"
+            },
+            {
+              "artists": [
+                "Cymbals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c7d3e44173f7bcf1a96081b",
+              "name": "Bonjour Bonsoir"
+            },
+            {
+              "artists": [
+                "Hilly Michaels"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a024675cca0515a53462d6f",
+              "name": "Calling All Girls"
+            },
+            {
+              "artists": [
+                "Paper Jam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0f3eb6d8b4005c138d8f764",
+              "name": "Ojos de Luneta"
+            },
+            {
+              "artists": [
+                "Milk 'N' Cookies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b1c61c06f1e2bc81e7e4dc59",
+              "name": "Little, Lost and Innocent"
+            },
+            {
+              "artists": [
+                "Silverhead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a38c0c4cd9b08c6dd7e86ca2",
+              "name": "Hello New York"
+            },
+            {
+              "artists": [
+                "Aesop Rock",
+                "Blockhead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de89ff547b57cf8f2c4387ae",
+              "name": "Mom One"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23554837/Sounds-Like-Rock-and-or-Roll",
+          "station": "KALX",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/0m59FYuEhjbhsllIqAUe7E"
         }
       },
       "needs_reconciliation": false
