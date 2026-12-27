@@ -87969,7 +87969,7 @@
           "start_time": "2026-12-26T12:00:00-0800",
           "end_time": "2026-12-26T13:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5KbP85aAqedwthgauVq9Qb",
         "desired_uris": [
@@ -87997,8 +87997,90 @@
           "10": "USJ5G2645002"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T13:00:00-0800",
+          "broadcast_start": "2026-12-26T12:00:00-0800",
+          "imported_at": "2026-12-27T12:57:17.627505080+00:00",
+          "last_updated": "2026-12-27 12:57 UTC",
           "name": "KALX - WHUHS - 2026-12-26",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Kelly Green",
+                "Steve Wilson",
+                "Wallace Roney Jr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273740c86590d936378053c0905",
+              "name": "Tongue Twister"
+            },
+            {
+              "artists": [
+                "Helen Sung Big Band",
+                "Helen Sung"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a9a78f4b822d9bd4e2801b0",
+              "name": "Convergence"
+            },
+            {
+              "artists": [
+                "Chloé Caillet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273803b15a805f41210bae8d90e",
+              "name": "Bad Bara - Midnight Mix"
+            },
+            {
+              "artists": [
+                "Arlo Parks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732484ff82a37d8d94d21a0f4b",
+              "name": "Blue Disco"
+            },
+            {
+              "artists": [
+                "Ane Brun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7382796b4ab3a7991d0c0dc",
+              "name": "Hand in the Fire"
+            },
+            {
+              "artists": [
+                "abracadabra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd22ee8e5d1f0ca90bba6ee7",
+              "name": "go fix yourself"
+            },
+            {
+              "artists": [
+                "Ava Rasti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d6e8ee6cb9ae42a3f124bda",
+              "name": "This Strange Life"
+            },
+            {
+              "artists": [
+                "Kali Malone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736153a93ea0494f7ef19650ab",
+              "name": "Heavy With Fruit"
+            },
+            {
+              "artists": [
+                "The Linda Lindas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310fb1010838a88051010df10",
+              "name": "See You Next Time"
+            },
+            {
+              "artists": [
+                "Phoebe Bridgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325a647ace83ba32770ab5d0f",
+              "name": "Lost Boys"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23558208/WHUHS",
+          "station": "KALX",
+          "track_count": 10,
+          "url": "https://open.spotify.com/playlist/5KbP85aAqedwthgauVq9Qb"
         }
       },
       "needs_reconciliation": false
