@@ -186967,7 +186967,7 @@
           "start_time": "2026-12-26T08:00:00-0800",
           "end_time": "2026-12-26T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6nhS9pWnnDSro8eEzNXpn1",
         "desired_uris": [
@@ -187071,8 +187071,104 @@
           "48": "USMC16251920"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T12:00:00-0800",
+          "broadcast_start": "2026-12-26T08:00:00-0800",
+          "imported_at": "2026-12-27T13:01:51.865290352+00:00",
+          "last_updated": "2026-12-27 13:01 UTC",
           "name": "KPOO - Saturday Morning in Real Time - 2026-12-26",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Nelson Riddle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e51ad4ca897916b57bc0ffd",
+              "name": "The Theme From Route 66 - Remastered"
+            },
+            {
+              "artists": [
+                "Sellassie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd94a2dd7939b63871aff534",
+              "name": "Message from Mumia"
+            },
+            {
+              "artists": [
+                "Kem",
+                "Robert Glasper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273759b462464818b3027e9b054",
+              "name": "Love Calls - The ALKEMY Session"
+            },
+            {
+              "artists": [
+                "Alex Isley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374f537ffd102d35aa166a30a",
+              "name": "Sweetest Lullabye"
+            },
+            {
+              "artists": [
+                "Zyah Belle",
+                "MyGuyMars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae966209174d87d03fd632ac",
+              "name": "What Lovers Do"
+            },
+            {
+              "artists": [
+                "Ari Elle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ca67acf00d9d51b8cec8e8d",
+              "name": "skylight"
+            },
+            {
+              "artists": [
+                "Ambré"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273470f6db489f40ccfdb0c2246",
+              "name": "She"
+            },
+            {
+              "artists": [
+                "Brenneaux"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cfbaf84c2bc39b4706dea817",
+              "name": "Yahweh"
+            },
+            {
+              "artists": [
+                "L'Indécis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f57ac8cf5685f65c479170a",
+              "name": "Soulful"
+            },
+            {
+              "artists": [
+                "Cody Joshua"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2e99842ecedb6564f90343e",
+              "name": "Earth Warrior"
+            },
+            {
+              "artists": [
+                "Donell Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392e68c269be48e7fce5054ea",
+              "name": "Where I Wanna Be"
+            },
+            {
+              "artists": [
+                "Mariah Carey",
+                "YG"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305d2ff917e88ddec714ddca2",
+              "name": "I Don't (feat. YG)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23557520/Saturday-Morning-in-Real-Time",
+          "station": "KPOO",
+          "track_count": 48,
+          "url": "https://open.spotify.com/playlist/6nhS9pWnnDSro8eEzNXpn1"
         }
       },
       "needs_reconciliation": false
