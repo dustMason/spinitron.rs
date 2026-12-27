@@ -120620,7 +120620,7 @@
           "start_time": "2026-12-26T15:00:11-08:00",
           "end_time": "2026-12-26T18:00:05-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6YfF7U67RfbW1KKXLBBaXN",
         "desired_uris": [
@@ -120663,8 +120663,103 @@
           "spotify:track:4a00O9Fx6Wvp2LJGvCLxSm"
         ],
         "listing": {
+          "broadcast_end": "2026-12-26T18:00:05-08:00",
+          "broadcast_start": "2026-12-26T15:00:11-08:00",
+          "imported_at": "2026-12-27T12:51:37.137164258+00:00",
+          "last_updated": "2026-12-27 12:51 UTC",
           "name": "KEXP - Variety Mix - 2026-12-26 3:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "U2"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba171000f58dd9dde2692122",
+              "name": "Where The Streets Have No Name"
+            },
+            {
+              "artists": [
+                "The Killers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccdddd46119a4ff53eaf1f5d",
+              "name": "All These Things That I've Done"
+            },
+            {
+              "artists": [
+                "Wolf Parade"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733674bf46d2590883b6adf1f8",
+              "name": "I'll Believe in Anything"
+            },
+            {
+              "artists": [
+                "TV On The Radio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccaf2fe506be7b508ac1f8e2",
+              "name": "Trouble"
+            },
+            {
+              "artists": [
+                "Sampa the Great",
+                "Mwanje"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319c8cdb7769bbfd66587f26f",
+              "name": "Can’t Hold Us [Feat. Mwanjé]"
+            },
+            {
+              "artists": [
+                "Diana Ross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273abc5193decc1a2984a93f31e",
+              "name": "Upside Down"
+            },
+            {
+              "artists": [
+                "Christine and the Queens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273213563c7e5fe58e101ef996c",
+              "name": "Rendez-vous avec toi"
+            },
+            {
+              "artists": [
+                "Anna Karina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273135e55e7c18e58151b6ae75c",
+              "name": "Roller Girl"
+            },
+            {
+              "artists": [
+                "Sinkane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372071265f810985218fd19b2",
+              "name": "Let Me Know"
+            },
+            {
+              "artists": [
+                "Dengue Fever"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a906080b7366d886e021f01",
+              "name": "Integratron"
+            },
+            {
+              "artists": [
+                "Omar Apollo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733765e063414d9cc901ac7a53",
+              "name": "NO ME BUSQUES"
+            },
+            {
+              "artists": [
+                "Seun Kuti",
+                "Egypt 80"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273764a765baf68726818949102",
+              "name": "Adara - Radio Edit"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68688/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/6YfF7U67RfbW1KKXLBBaXN"
         }
       },
       "needs_reconciliation": false
