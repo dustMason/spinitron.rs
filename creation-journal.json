@@ -187693,7 +187693,7 @@
           "start_time": "2026-12-26T16:00:00-0800",
           "end_time": "2026-12-26T19:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1tCit3vKGgd9FTWqKFGSVT",
         "desired_uris": [
@@ -187777,8 +187777,106 @@
           "38": "FR59R2013059"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T19:00:00-0800",
+          "broadcast_start": "2026-12-26T16:00:00-0800",
+          "imported_at": "2026-12-27T13:05:23.402081103+00:00",
+          "last_updated": "2026-12-27 13:05 UTC",
           "name": "KPOO - #SaturdayAfternoonReggaeShow - 2026-12-26",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Inna De Yard",
+                "Kush McAnuff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a52a34a25836c5f89c775e1",
+              "name": "Black to I Roots (feat. Kush McAnuff)"
+            },
+            {
+              "artists": [
+                "MIlton Henry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f31d5375aaa56a3d25d1de9c",
+              "name": "Gypsy Woman"
+            },
+            {
+              "artists": [
+                "The Wailers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b9de97e1824ade5efcd6531",
+              "name": "It's Alright, It's Alright"
+            },
+            {
+              "artists": [
+                "Bob Marley & The Wailers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f35aab5d16bc3e6c926c47b",
+              "name": "Love and Affection"
+            },
+            {
+              "artists": [
+                "Don Carlos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cebb1515f0bf1d894312b1c4",
+              "name": "Mr. Sun"
+            },
+            {
+              "artists": [
+                "Wayne Wonder",
+                "Buju Banton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341bde2a48fb581d8454a457b",
+              "name": "Bonafide Love (feat. Buju Banton)"
+            },
+            {
+              "artists": [
+                "YG Marley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da07cd1e30718161419208af",
+              "name": "FIYAH"
+            },
+            {
+              "artists": [
+                "Queen Omega",
+                "Tamal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301b48de863e6ea0a2ee4c14d",
+              "name": "Bite The Dust"
+            },
+            {
+              "artists": [
+                "Masicka",
+                "Damian Marley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273288d7c2a57134f2eaf4c049c",
+              "name": "1 Psalm (feat. Damian \"Jr. Gong\" Marley)"
+            },
+            {
+              "artists": [
+                "Alborosie",
+                "Ky-Mani Marley"
+              ],
+              "image_url": "https://i.scdn.co/image/2f6db9fd9319c6d8e30ed034fd7a8f19fc41c65f",
+              "name": "Natural Mystic (feat. Ky-Mani Marley)"
+            },
+            {
+              "artists": [
+                "The Ethiopians"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ce071728d4c94c6296ce104",
+              "name": "Train to Skaville"
+            },
+            {
+              "artists": [
+                "Capleton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe09b2fcf103d85c24862bbb",
+              "name": "Jah Man A Pray To"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23559117/SaturdayAfternoonReggaeShow",
+          "station": "KPOO",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/1tCit3vKGgd9FTWqKFGSVT"
         }
       },
       "needs_reconciliation": false
