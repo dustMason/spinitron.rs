@@ -120764,6 +120764,68 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68689": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68689,
+          "title": "Audioasis",
+          "url": "https://api.kexp.org/v2/shows/68689/",
+          "start_time": "2026-12-26T18:00:05-08:00",
+          "end_time": "2026-12-26T21:00:26-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3Qwpkf8Z52VwM0GbAhg8SL",
+          "spotify:track:0laBXTjqAOcrD1wnIGIx7r",
+          "spotify:track:1CDfEoc4DM5dJN50rajC3W",
+          "spotify:track:1BM5a9b0jKkqZZSXbelHXP",
+          "spotify:track:2wBVulPUPl8e09hZVskDC0",
+          "spotify:track:6ZcWZNmU5RVlVOxKydb8a1",
+          "spotify:track:1Hkv8qHgZxppm919lfGE2p",
+          "spotify:track:6fqJHeE90YHxNlhfOscaNB",
+          "spotify:track:2jhmr986UGWYWGUSLdIAlQ",
+          "spotify:track:0DEAiZgyJjH5jEIw1oW3qw",
+          "spotify:track:4B3ojX9YPMAtWRcuIepnX4",
+          "spotify:track:4JFkuGAnURDRz8pdY6QIYQ",
+          "spotify:track:1ftBfNudi8raCtO9hemcDA",
+          "spotify:track:6y9hn85IvTiMd1qXhumpF8",
+          "spotify:track:0msrtNnhvJ0JGznG3yalXd",
+          "spotify:track:4d8cGGSzXyGSp8MF2jHa2B",
+          "spotify:track:62SOFgolhdqnZroyECGWjc",
+          "spotify:track:1uFFzjbkD01dffpPpBeFmO",
+          "spotify:track:35REM6sJtsz3ngy0evYIE6",
+          "spotify:track:6ss46kWONaJZZwDzmGuERO",
+          "spotify:track:3vjrcYTHrcoUvfg7QNceF5",
+          "spotify:track:6lOkKps0whraM4M4mxEnOd",
+          "spotify:track:0UvSgbGi9tRLDgt0cHgdO9",
+          "spotify:track:2zp0qvUOnD10cQYMUrvGUh",
+          "spotify:track:5vW8xNSgDowyHqUfxvj7QL",
+          "spotify:track:7LZ5zsXrKw6bRGuz98m1s2",
+          "spotify:track:3nbsvFy0j12MY6JGqvKFNL",
+          "spotify:track:2Z8O5At03Uzslrx91XK2nL",
+          "spotify:track:66fTyXgVjvDRX30WRPIKtK",
+          "spotify:track:785chV1gsktP3OfxBX7jhH",
+          "spotify:track:0nTid78DM3RhFpe0BIG76z",
+          "spotify:track:5mX7vVnqzl4KhqN5RqqMY0",
+          "spotify:track:63MdvkC1ccvZCFuMLz0NtX",
+          "spotify:track:6LulG1bdLvZaxIqBFy85AG",
+          "spotify:track:2sPOzLmbll9d6pTgQOdBbq",
+          "spotify:track:6z19Rhupwh8Lyr1l13oQA3",
+          "spotify:track:6hHTh14uXR2O2iq64XBoWJ",
+          "spotify:track:5CxsdoodsOKf5Qu1N7j9XO",
+          "spotify:track:4P7jD9FdHrFauwGD14yrGP",
+          "spotify:track:6TT6zcdV63mDGTFuUKGlOB",
+          "spotify:track:4rW3XAOPxf5l0lX1UAjteu"
+        ],
+        "listing": {
+          "name": "KEXP - Audioasis - 2026-12-26",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
