@@ -88418,7 +88418,7 @@
           "start_time": "2026-12-26T17:30:00-0800",
           "end_time": "2026-12-26T19:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6Zlnd4WYh47Au31xTd5uX0",
         "desired_uris": [
@@ -88464,8 +88464,104 @@
           "19": "QZQAY2677211"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T19:00:00-0800",
+          "broadcast_start": "2026-12-26T17:30:00-0800",
+          "imported_at": "2026-12-27T12:59:23.624203614+00:00",
+          "last_updated": "2026-12-27 12:59 UTC",
           "name": "KALX - Shenanigans and Diablerie - 2026-12-26 5:30pm -0800 [KALX:23559467]",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "La Sécurité"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc0b8258cea307dea3d16aa9",
+              "name": "Detour"
+            },
+            {
+              "artists": [
+                "mary in the junkyard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc2936fe857ea46b519fad18",
+              "name": "New Muscles"
+            },
+            {
+              "artists": [
+                "Genre is death"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273291646c5787fb340f90a5083",
+              "name": "Attractive People"
+            },
+            {
+              "artists": [
+                "Tross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ccc0d22674cdbf74fea0239a",
+              "name": "1514"
+            },
+            {
+              "artists": [
+                "The Vaxxines"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736560b5d6d8412fda7d9572ad",
+              "name": "Rocknrolll Catastrophe"
+            },
+            {
+              "artists": [
+                "Csókolom"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273440fc38bd8dd2c01e538d95a",
+              "name": "Virágzik a Cseresznyfa"
+            },
+            {
+              "artists": [
+                "Mike Cooper",
+                "Pierre Bastien",
+                "Mark Cunningham"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fe3d442a0d7a83d30821077",
+              "name": "ARCHAEOPTERYX"
+            },
+            {
+              "artists": [
+                "Jeremiah Chiu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1b35ec985179d9e9877b379",
+              "name": "In Visibility"
+            },
+            {
+              "artists": [
+                "Ibelisse Guardia Ferragutti",
+                "Frank Rosaly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e3e922cc724e3d1374b6623",
+              "name": "X"
+            },
+            {
+              "artists": [
+                "Sairie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8f247442df391a7708949b2",
+              "name": "Harder Than It Seemed"
+            },
+            {
+              "artists": [
+                "Jake Blount"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad59739b51811aba0c800290",
+              "name": "Single-Footing Horse"
+            },
+            {
+              "artists": [
+                "The Slits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322a1eb8622c6ff680d615353",
+              "name": "Earthbeat (7\" Version)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23559467/Shenanigans-and-Diablerie",
+          "station": "KALX",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/6Zlnd4WYh47Au31xTd5uX0"
         }
       },
       "needs_reconciliation": false
