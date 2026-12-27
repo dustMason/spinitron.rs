@@ -120326,7 +120326,7 @@
           "start_time": "2026-12-26T09:00:37-08:00",
           "end_time": "2026-12-26T11:59:54-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3AFuwPrF1AbGXD8d8AVeyZ",
         "desired_uris": [
@@ -120353,8 +120353,102 @@
           "spotify:track:6ZfUMvHzj19UCfuHEma7oF"
         ],
         "listing": {
+          "broadcast_end": "2026-12-26T11:59:54-08:00",
+          "broadcast_start": "2026-12-26T09:00:37-08:00",
+          "imported_at": "2026-12-27T12:50:13.328413745+00:00",
+          "last_updated": "2026-12-27 12:50 UTC",
           "name": "KEXP - Positive Vibrations - 2026-12-26",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Jack Ruby",
+                "Black Disciples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd706ce7d9f029d1a834be20",
+              "name": "Free Rhodesia"
+            },
+            {
+              "artists": [
+                "The Chantells"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a021fd2c6171626b5ca5001e",
+              "name": "Natty Supper"
+            },
+            {
+              "artists": [
+                "Freddie McGregor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273498cad027fbedd4e66da2612",
+              "name": "Natural Collie"
+            },
+            {
+              "artists": [
+                "Gregory Isaacs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736356e8936896c360661ba498",
+              "name": "Ba Da"
+            },
+            {
+              "artists": [
+                "Freddie McGregor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9d3b08019faf49171ee0ff6",
+              "name": "Jah a We Father"
+            },
+            {
+              "artists": [
+                "Paul Blackman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a2099f56d70f6d80aca8b827",
+              "name": "Earth Wind And Fire"
+            },
+            {
+              "artists": [
+                "The Uniques"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f50cbec5dd882a700fa234f2",
+              "name": "Queen Majesty"
+            },
+            {
+              "artists": [
+                "Dennis Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de9272a744d404427a01e286",
+              "name": "Milk And Honey"
+            },
+            {
+              "artists": [
+                "The Chantells"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a021fd2c6171626b5ca5001e",
+              "name": "Desperate Time"
+            },
+            {
+              "artists": [
+                "Judy Mowatt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c0c70d6b536b0cd4dfb851d",
+              "name": "Concrete Jungle"
+            },
+            {
+              "artists": [
+                "Bob Marley & The Wailers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273387799441ba867649dfbb702",
+              "name": "Crisis"
+            },
+            {
+              "artists": [
+                "YG Marley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e64dfe3a0308d716878ce464",
+              "name": "Praise Jah In The Moonlight"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68686/",
+          "station": "KEXP",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/3AFuwPrF1AbGXD8d8AVeyZ"
         }
       },
       "needs_reconciliation": false
