@@ -120316,6 +120316,48 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68686": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68686,
+          "title": "Positive Vibrations",
+          "url": "https://api.kexp.org/v2/shows/68686/",
+          "start_time": "2026-12-26T09:00:37-08:00",
+          "end_time": "2026-12-26T11:59:54-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3cOpaHB8JEpjkuNxyrwefo",
+          "spotify:track:7vf0tLJwjjYHx4ZZeSFbz3",
+          "spotify:track:5O6BS2oWeanrTlVIRVaRJD",
+          "spotify:track:0g3pXXB7uUS0jsBNNlx4ic",
+          "spotify:track:6yUX3eS7N4DNKY1gLNoEWA",
+          "spotify:track:30gAlXX07SCTYNxMM32S3P",
+          "spotify:track:3hUeTEFgpkABGzOQDtQgco",
+          "spotify:track:07L2prWq7DdgfhI9VzbwhU",
+          "spotify:track:7yIvIlkLYeHsKZqLrekrbc",
+          "spotify:track:7vlDHKGPxuJ26WiPdMKmUG",
+          "spotify:track:42qweWuaXhr0JDSXduI1xD",
+          "spotify:track:3h5TiWTqGxjSjFrbruPFH9",
+          "spotify:track:64h0h82DMkn5D9a3vYcrGX",
+          "spotify:track:7J0UVSKkFI3BII37MnD5U4",
+          "spotify:track:7KT3ifpCKrYwdGRwKfYVAW",
+          "spotify:track:7kDhUvg8tfQLQCfZUHw9hD",
+          "spotify:track:4PzGbsH4P2LyRnLAbNTcLE",
+          "spotify:track:6dol1ThXt4uzZUlPjsuYa0",
+          "spotify:track:2bIA8Ogo7bx4XrpezuyZx5",
+          "spotify:track:6yIyPUxAmYuESIoC9bV7tF",
+          "spotify:track:6ZfUMvHzj19UCfuHEma7oF"
+        ],
+        "listing": {
+          "name": "KEXP - Positive Vibrations - 2026-12-26",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
