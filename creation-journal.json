@@ -88095,7 +88095,7 @@
           "start_time": "2026-12-26T15:00:00-0800",
           "end_time": "2026-12-26T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3mw3R8VUpvjI2XRVlL4576",
         "desired_uris": [
@@ -88148,8 +88148,106 @@
           "23": "DEN961601440"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T17:30:00-0800",
+          "broadcast_start": "2026-12-26T15:00:00-0800",
+          "imported_at": "2026-12-27T12:57:59.939111698+00:00",
+          "last_updated": "2026-12-27 12:57 UTC",
           "name": "KALX - SHRIMP YOUR ORBIT ON CINEMA 2026 AKA MERRY SHORBITMAS - 2026-12-26",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Angelo Badalamenti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6212adb4de364a1c633582a",
+              "name": "Frank Returns"
+            },
+            {
+              "artists": [
+                "Lou Reed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa2fb952909df46a2c13fa74",
+              "name": "This Magic Moment"
+            },
+            {
+              "artists": [
+                "Field of Fear"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734db50839ef9dc1eadfc38695",
+              "name": "Hell on Wheels"
+            },
+            {
+              "artists": [
+                "Chat Pile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab1229a45362b56b4d06a405",
+              "name": "Intruder"
+            },
+            {
+              "artists": [
+                "BLARF"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273308b6e0f29848474bf8a3d1a",
+              "name": "Dead Ballerina"
+            },
+            {
+              "artists": [
+                "John Carpenter",
+                "Alan Howarth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359f203238695f02da65f1f5c",
+              "name": "Hello Grandma"
+            },
+            {
+              "artists": [
+                "John Carpenter",
+                "Cody Carpenter",
+                "Daniel Davies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d58bdf11691032f433f3c0a",
+              "name": "Inside Out"
+            },
+            {
+              "artists": [
+                "Ross C. Parker",
+                "Hugh Charles",
+                "Vera Lynn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388180de6a6b96ff8d09622b0",
+              "name": "We'll Meet Again"
+            },
+            {
+              "artists": [
+                "Ari Balouzian"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf2f69ce37ed4fc3fe1d56b2",
+              "name": "Why A Bandaid"
+            },
+            {
+              "artists": [
+                "Abbott & Costello"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bc5fe8b8640e4b79359bb5c",
+              "name": "Who’s On First"
+            },
+            {
+              "artists": [
+                "Ari Balouzian"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f90ef8fe553332ab0092f8e1",
+              "name": "SAG Card"
+            },
+            {
+              "artists": [
+                "Phoebe Bridgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325a647ace83ba32770ab5d0f",
+              "name": "Kill Me"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23558832/SHRIMP-YOUR-ORBIT-ON-CINEMA-2026-AKA-MERRY-SHORBITMAS",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/3mw3R8VUpvjI2XRVlL4576"
         }
       },
       "needs_reconciliation": false
