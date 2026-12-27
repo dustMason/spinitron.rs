@@ -119898,7 +119898,7 @@
           "start_time": "2026-12-26T02:55:49-08:00",
           "end_time": "2026-12-26T06:00:34-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2u7Wj8uRlVzS7mzegCI4yj",
         "desired_uris": [
@@ -119939,8 +119939,103 @@
           "spotify:track:25oUxUuL9lLVaHHI7MQp9x"
         ],
         "listing": {
+          "broadcast_end": "2026-12-26T06:00:34-08:00",
+          "broadcast_start": "2026-12-26T02:55:49-08:00",
+          "imported_at": "2026-12-27T12:48:06.627035453+00:00",
+          "last_updated": "2026-12-27 12:48 UTC",
           "name": "KEXP - Variety Mix - 2026-12-26",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Air"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273764423a72afacae3f49e6186",
+              "name": "Playground Love - Vibraphone Version"
+            },
+            {
+              "artists": [
+                "The Velvet Underground",
+                "Nico"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398260c528e6eec9dd431c1d7",
+              "name": "I'll Be Your Mirror"
+            },
+            {
+              "artists": [
+                "Laurie Anderson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d98de7cdeed7c13e203d97e3",
+              "name": "Bright Red"
+            },
+            {
+              "artists": [
+                "St. Vincent",
+                "Jules Buckley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273569f5f6dabe33734ed0e7fbb",
+              "name": "Live In The Dream - Live"
+            },
+            {
+              "artists": [
+                "Pink Floyd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b694e89ba937dd2631ff584c",
+              "name": "Comfortably Numb"
+            },
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9adfbd773852e286faed040",
+              "name": "Purple Haze"
+            },
+            {
+              "artists": [
+                "Jefferson Starship"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c04c03190951f6cc9b8bb60",
+              "name": "Light the Sky on Fire"
+            },
+            {
+              "artists": [
+                "Spanish Horses"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5972f8b26818d9c17a86d56",
+              "name": "Hey Man (Hey Man!)"
+            },
+            {
+              "artists": [
+                "feeble little horse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b89878a9b4cf4b7b71625711",
+              "name": "Cradle"
+            },
+            {
+              "artists": [
+                "Bonobo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd6e0f2e911f3d04f576aba9",
+              "name": "Drift"
+            },
+            {
+              "artists": [
+                "Boards of Canada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f497660a1c41cb83c94a9066",
+              "name": "Music Is Math"
+            },
+            {
+              "artists": [
+                "H. C. Fell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c58a948d6516c4e18391a25",
+              "name": "Cruel Hand / Strange God"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68683/",
+          "station": "KEXP",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/2u7Wj8uRlVzS7mzegCI4yj"
         }
       },
       "needs_reconciliation": false
