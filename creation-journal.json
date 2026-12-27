@@ -87808,7 +87808,7 @@
           "start_time": "2026-12-26T10:00:00-0800",
           "end_time": "2026-12-26T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6hqfr0NhKY0kDt0EluVXxP",
         "desired_uris": [
@@ -87857,8 +87857,104 @@
           "21": "USHM90911601"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T12:00:00-0800",
+          "broadcast_start": "2026-12-26T10:00:00-0800",
+          "imported_at": "2026-12-27T12:56:36.000114177+00:00",
+          "last_updated": "2026-12-27 12:56 UTC",
           "name": "KALX - Swirls of Whimsy - 2026-12-26",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Genesis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739068a893a0b7310fd7ef765b",
+              "name": "Dancing with the Moonlit Knight"
+            },
+            {
+              "artists": [
+                "Genesis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739068a893a0b7310fd7ef765b",
+              "name": "Firth of Fifth"
+            },
+            {
+              "artists": [
+                "Nduduzo Makhathini",
+                "Shabaka Hutchings"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733615cd9f10af64503fd9614c",
+              "name": "Liyoze Line Nangakithi"
+            },
+            {
+              "artists": [
+                "Tone Hulbækmo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be01ccaf4e68318245ecaaaf",
+              "name": "The Wood Nymph's Call"
+            },
+            {
+              "artists": [
+                "Jethro Tull"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733af8c61026e278d673f982ff",
+              "name": "Velvet Green - 2003 Remaster"
+            },
+            {
+              "artists": [
+                "The World Sinks Except Japan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273047757a7ad6662896790268d",
+              "name": "Abyss Tamer"
+            },
+            {
+              "artists": [
+                "Rising Appalachia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8a9078855240b62b5b132d7",
+              "name": "Moon"
+            },
+            {
+              "artists": [
+                "Iron & Wine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e7d759058e274e23a307905",
+              "name": "Faded from the Winter"
+            },
+            {
+              "artists": [
+                "Punch Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1e67da36811042498f6d2bb",
+              "name": "Song of the Water Kelpie (unsung)"
+            },
+            {
+              "artists": [
+                "George Shearing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342ea9b4949c2d8241b942915",
+              "name": "It Never Entered My Mind"
+            },
+            {
+              "artists": [
+                "Erik Satie",
+                "Bill Quist"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735182d42a908d17fe58a0c789",
+              "name": "Avant-dernières pensées"
+            },
+            {
+              "artists": [
+                "John Coltrane",
+                "Johnny Hartman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b933190768f4cdfa4f487aaa",
+              "name": "My One And Only Love"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23557765/Swirls-of-Whimsy",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/6hqfr0NhKY0kDt0EluVXxP"
         }
       },
       "needs_reconciliation": false
