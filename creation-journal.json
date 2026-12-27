@@ -186677,7 +186677,7 @@
           "start_time": "2026-12-26T02:00:00-0800",
           "end_time": "2026-12-26T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7I9F3AW1ahyYVfLLzLc9mw",
         "desired_uris": [
@@ -186850,8 +186850,109 @@
           "83": "USPR36400091"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T08:00:00-0800",
+          "broadcast_start": "2026-12-26T02:00:00-0800",
+          "imported_at": "2026-12-27T13:01:07.398352659+00:00",
+          "last_updated": "2026-12-27 13:01 UTC",
           "name": "KPOO - All Night After Hours Show - 2026-12-26",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Jackson 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a80e17c84ea1570f32ba5d9",
+              "name": "I Saw Mommy Kissing Santa Claus"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b750cb187c58078e7ce8d24",
+              "name": "This Christmas"
+            },
+            {
+              "artists": [
+                "Alicia Keys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378c70f701924ca6adc140051",
+              "name": "December Back 2 June"
+            },
+            {
+              "artists": [
+                "Ametria"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273405e25d6bd6f3a59919d915e",
+              "name": "O Come All Ye Faithful"
+            },
+            {
+              "artists": [
+                "B2K"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734158ad71ab677030b3cce815",
+              "name": "Jingle Bells"
+            },
+            {
+              "artists": [
+                "Brian McKnight"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc27295ec89f60555a206713",
+              "name": "Because of His Love"
+            },
+            {
+              "artists": [
+                "CeeLo Green",
+                "Bill Baretta",
+                "Dave Goelz",
+                "Disney's the Muppets",
+                "Eric Jacobson",
+                "Frank Oz",
+                "Peter Linz",
+                "Steve Whitmire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27355c94728f59d5c5c164789db",
+              "name": "All I Need Is Love (feat. Disney's the Muppets)"
+            },
+            {
+              "artists": [
+                "Chaka Khan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc27295ec89f60555a206713",
+              "name": "Christmas Only Once a Year"
+            },
+            {
+              "artists": [
+                "Charles Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8bf642acb81e67160cd66fb",
+              "name": "Merry Christmas, Baby"
+            },
+            {
+              "artists": [
+                "Charlie Wilson",
+                "Phebe Paran"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b50aba7bc0caaea2aa9ff992",
+              "name": "Christmas Is You"
+            },
+            {
+              "artists": [
+                "Chris Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273567f92dd09a2f492e45b516f",
+              "name": "It's Giving Christmas"
+            },
+            {
+              "artists": [
+                "Coco Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273469a5b37aa26c927f8a9e90c",
+              "name": "It’s the Most Wonderful Time of the Year"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23556221/All-Night-After-Hours-Show",
+          "station": "KPOO",
+          "track_count": 83,
+          "url": "https://open.spotify.com/playlist/7I9F3AW1ahyYVfLLzLc9mw"
         }
       },
       "needs_reconciliation": false
