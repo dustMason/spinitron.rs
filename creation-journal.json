@@ -187325,7 +187325,7 @@
           "start_time": "2026-12-26T12:00:00-0800",
           "end_time": "2026-12-26T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2aybVP5EjJqHChM9RqoGSa",
         "desired_uris": [
@@ -187335,8 +187335,24 @@
           "1": "ITF251000034"
         },
         "listing": {
+          "broadcast_end": "2026-12-26T15:00:00-0800",
+          "broadcast_start": "2026-12-26T12:00:00-0800",
+          "imported_at": "2026-12-27T13:03:16.398709538+00:00",
+          "last_updated": "2026-12-27 13:03 UTC",
           "name": "KPOO - En Clave - 2026-12-26 12:00pm -0800 [KPOO:23558403]",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Elito Revé y su Charangón"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f1c28d6b0ca8c0be9dd1f93",
+              "name": "Agua Pa'yemayá"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23558403/En-Clave",
+          "station": "KPOO",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/2aybVP5EjJqHChM9RqoGSa"
         }
       },
       "needs_reconciliation": false
