@@ -120050,7 +120050,7 @@
           "start_time": "2026-12-26T06:00:34-08:00",
           "end_time": "2026-12-26T07:00:20-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1YUpavEsbaGP8bZ4iUO8KZ",
         "desired_uris": [
@@ -120068,8 +120068,106 @@
           "spotify:track:52ojopYMUzeNcudsoz7O9D"
         ],
         "listing": {
+          "broadcast_end": "2026-12-26T07:00:20-08:00",
+          "broadcast_start": "2026-12-26T06:00:34-08:00",
+          "imported_at": "2026-12-27T12:48:49.273907401+00:00",
+          "last_updated": "2026-12-27 12:48 UTC",
           "name": "KEXP - 90.TEEN - 2026-12-26",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Leon Bridges"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb0c51f02a25bef0a34f3dd1",
+              "name": "Talk It Over"
+            },
+            {
+              "artists": [
+                "Jungle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377619f14cb03e11baf5761d1",
+              "name": "Back On 74"
+            },
+            {
+              "artists": [
+                "Brent Faiyaz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8acadd7be5455ea09c06cf9",
+              "name": "other side."
+            },
+            {
+              "artists": [
+                "Rihanna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b688587a6754481c53f6bb7",
+              "name": "Yeah, I Said It"
+            },
+            {
+              "artists": [
+                "Kiefer",
+                "Rae Khalil"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310b1746a530e044b1dcd7bae",
+              "name": "Nowhere Fast (feat. Rae Khalil)"
+            },
+            {
+              "artists": [
+                "AZ Chike",
+                "JMSN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273655518521be1f634a1772de2",
+              "name": "Need Your Love (feat. JMSN)"
+            },
+            {
+              "artists": [
+                "Kendrick Lamar",
+                "Jay Rock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d28d2ebdedb220e479743797",
+              "name": "Money Trees"
+            },
+            {
+              "artists": [
+                "The Avalanches"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d100df0be7285a2f1176c7a",
+              "name": "No Bad Memories"
+            },
+            {
+              "artists": [
+                "Erykah Badu",
+                "The Alchemist",
+                "Steve Lacy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309f94e5a4dce3beb3c27c4f1",
+              "name": "To The Moon (Plan C) - feat. Steve Lacy"
+            },
+            {
+              "artists": [
+                "Steve Lacy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273656a361bf8db7765f72d1321",
+              "name": "N Side"
+            },
+            {
+              "artists": [
+                "The Internet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d70cf89509b2621114edf144",
+              "name": "Hold On"
+            },
+            {
+              "artists": [
+                "Tame Impala"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e1cfc756886ac782e363d79",
+              "name": "New Person, Same Old Mistakes"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68684/",
+          "station": "KEXP",
+          "track_count": 12,
+          "url": "https://open.spotify.com/playlist/1YUpavEsbaGP8bZ4iUO8KZ"
         }
       },
       "needs_reconciliation": false
