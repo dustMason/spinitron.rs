@@ -119750,6 +119750,50 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68682": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68682,
+          "title": "Mechanical Breakdown",
+          "url": "https://api.kexp.org/v2/shows/68682/",
+          "start_time": "2026-12-26T01:00:00-08:00",
+          "end_time": "2026-12-26T02:55:49-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:1pd0ctoSLlUDU46bYTLthS",
+          "spotify:track:4JOi7ThbNLizeb6odYmMZO",
+          "spotify:track:227MUApNlTq7GcdP2QWtZk",
+          "spotify:track:2uE7EluzwPIJNnbRG3oQJh",
+          "spotify:track:4SALz7uAaDjFmlxQ4wEA4k",
+          "spotify:track:6hvdszwW37uAhXP9VpOAat",
+          "spotify:track:6JXFRQ8vW89BqLRgFXx0eC",
+          "spotify:track:2nrdrmWi7a38vpzdvbfOpd",
+          "spotify:track:3Fo8aCBxZxb6dNCGwog3ci",
+          "spotify:track:6HDdXeQgK1EfvFFbVIMLJx",
+          "spotify:track:1PIyccKJte2SoRg8E5kYG6",
+          "spotify:track:287zm7AznAvGDJBQBkFPih",
+          "spotify:track:0nXEpxl6pNVgwlps4ixS8t",
+          "spotify:track:7xC64TRXeZzxitaRJlmv4p",
+          "spotify:track:4zaC3k4Wnjyqh4Mu1L6oYH",
+          "spotify:track:7JcvxOWh0ZF4VX4fmKA31k",
+          "spotify:track:196l6tH39soJqcfTem4IXM",
+          "spotify:track:0kKXHc6REuPt45zeN9z6ug",
+          "spotify:track:7c8yUPFKCM9aaDFceRRCps",
+          "spotify:track:1KEv1cIniZxaYokh6q2qUu",
+          "spotify:track:6lJ86uJLdpMskpFZ5rFWbG",
+          "spotify:track:1nugIeJGA1sNTGiYktPoxb",
+          "spotify:track:7hdhG0RCwlkS95AHTSi5hG"
+        ],
+        "listing": {
+          "name": "KEXP - Mechanical Breakdown - 2026-12-26",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
