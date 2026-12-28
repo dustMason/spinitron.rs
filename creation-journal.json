@@ -89289,7 +89289,7 @@
           "start_time": "2026-12-27T10:00:00-0800",
           "end_time": "2026-12-27T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4iGpH4CRYDEFNHiuR6ohMu",
         "desired_uris": [
@@ -89345,8 +89345,101 @@
           "24": "US2S72633012"
         },
         "listing": {
+          "broadcast_end": "2026-12-27T12:00:00-0800",
+          "broadcast_start": "2026-12-27T10:00:00-0800",
+          "imported_at": "2026-12-28T15:57:39.255357699+00:00",
+          "last_updated": "2026-12-28 15:57 UTC",
           "name": "KALX - FREEFORM - 2026-12-27 10:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Steve Winwood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a67a1f833af7a3963047209",
+              "name": "While You See A Chance"
+            },
+            {
+              "artists": [
+                "Squirrel Flower"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389fe56851f5d68e971126056",
+              "name": "Say a Prayer to the Gods of Getting Going"
+            },
+            {
+              "artists": [
+                "The Zombies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349dd73c949e7cad2db294d48",
+              "name": "This Will Be Our Year - Mono Version"
+            },
+            {
+              "artists": [
+                "Fleet Foxes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733818b4c636e2a7fdea3bf965",
+              "name": "Blue Ridge Mountains"
+            },
+            {
+              "artists": [
+                "Hüsker Dü"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737925c6091830aa47d39a2c65",
+              "name": "New Day Rising"
+            },
+            {
+              "artists": [
+                "Paramore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b15519db4f551e544fde9e9e",
+              "name": "This Circle"
+            },
+            {
+              "artists": [
+                "Ziggy Marley & The Melody Makers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f947ef831a27ca57957d7a73",
+              "name": "Tomorrow People - Reggae This Mix"
+            },
+            {
+              "artists": [
+                "Steve Winwood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a67a1f833af7a3963047209",
+              "name": "Slowdown Sundown"
+            },
+            {
+              "artists": [
+                "Nick Drake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732062d15bea2602a8a2cfe8b7",
+              "name": "Northern Sky"
+            },
+            {
+              "artists": [
+                "N8NOFACE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f59fea60314c0cebbad847a",
+              "name": "Is What It Is"
+            },
+            {
+              "artists": [
+                "Styx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735375070081edf3a7b188f0c7",
+              "name": "Lights"
+            },
+            {
+              "artists": [
+                "Tori Amos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f40a2f97eade74c79f616c5f",
+              "name": "Winter"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23562864/FREEFORM",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/4iGpH4CRYDEFNHiuR6ohMu"
         }
       },
       "needs_reconciliation": false
