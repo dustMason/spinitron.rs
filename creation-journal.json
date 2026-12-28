@@ -90279,7 +90279,7 @@
           "start_time": "2026-12-28T01:00:00-0800",
           "end_time": "2026-12-28T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7ydSoPvf3RfWq3muq2qWtK",
         "desired_uris": [
@@ -90442,8 +90442,102 @@
           "78": "GBAYE0400744"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T07:00:00-0800",
+          "broadcast_start": "2026-12-28T01:00:00-0800",
+          "imported_at": "2026-12-28T16:02:08.409222543+00:00",
+          "last_updated": "2026-12-28 16:02 UTC",
           "name": "KALX - FREEFORM - 2026-12-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Little Dragon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a7364e167386b545baf17eac",
+              "name": "Ritual Union"
+            },
+            {
+              "artists": [
+                "Lazy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27355975bc3bc0b8cf7b9f41831",
+              "name": "Crush"
+            },
+            {
+              "artists": [
+                "Velocity Girl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d998b5a4bb3f3591ca8482d5",
+              "name": "I Don't Care If You Go"
+            },
+            {
+              "artists": [
+                "@"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c5a4e456d268a2f5abd1de6",
+              "name": "Autosmile"
+            },
+            {
+              "artists": [
+                "The Midnight",
+                "Bonnie McKee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf66476abbcdfb4adee28104",
+              "name": "Runaways (feat. Bonnie McKee) - Instrumental"
+            },
+            {
+              "artists": [
+                "The Innocence Mission"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343adb472436415c9805e4687",
+              "name": "Rain (Setting Out in the Leaf Boat)"
+            },
+            {
+              "artists": [
+                "Olivia Chaney"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273728418d1976020e1bda732e2",
+              "name": "Art of Losing"
+            },
+            {
+              "artists": [
+                "Nothing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319848dd29dea227271dcd16b",
+              "name": "cannibal world"
+            },
+            {
+              "artists": [
+                "Kindrid"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6b9bcce3cfe9e20e10cf587",
+              "name": "Demise"
+            },
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27351f3de22159ef8a196ebb4ac",
+              "name": "Continuation"
+            },
+            {
+              "artists": [
+                "The Who"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273692c12f604e384578a70272f",
+              "name": "Magic Bus - Live"
+            },
+            {
+              "artists": [
+                "Westside Cowboy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c97b7bc0d808573c1813b4f",
+              "name": "Kick Stones (The Boys)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23565995/FREEFORM",
+          "station": "KALX",
+          "track_count": 78,
+          "url": "https://open.spotify.com/playlist/7ydSoPvf3RfWq3muq2qWtK"
         }
       },
       "needs_reconciliation": false
