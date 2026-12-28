@@ -189649,7 +189649,7 @@
           "start_time": "2026-12-27T02:00:00-0800",
           "end_time": "2026-12-27T05:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0dQ26DDdOTB8a0JKGasTrD",
         "desired_uris": [
@@ -189715,8 +189715,110 @@
           "29": "GBQRF1009642"
         },
         "listing": {
+          "broadcast_end": "2026-12-27T05:00:00-0800",
+          "broadcast_start": "2026-12-27T02:00:00-0800",
+          "imported_at": "2026-12-28T15:50:41.871488066+00:00",
+          "last_updated": "2026-12-28 15:50 UTC",
           "name": "KPOO - BLUES TIL SUNRISE - 2026-12-27",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Marvin Sapp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362ca87a2d585d80acb1511d8",
+              "name": "Standing On The Rock"
+            },
+            {
+              "artists": [
+                "Nu Restoration",
+                "Terrence Mackey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363fd46defaf56c9c868c915d",
+              "name": "You Can Make It"
+            },
+            {
+              "artists": [
+                "Victory In Praise Music And Arts Seminar Mass Choir",
+                "John P. Kee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362e6f1f54143be71c10ec8ac",
+              "name": "Even Me (Showers Of Blessings) (feat. John P. Kee)"
+            },
+            {
+              "artists": [
+                "Bishop Michael V. Kelsey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375d200a98f7933dee2e5ad8e",
+              "name": "Run And Tell That"
+            },
+            {
+              "artists": [
+                "Shirley Caesar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273222b671c08fc46ab0323767c",
+              "name": "You Can Make It"
+            },
+            {
+              "artists": [
+                "Luther Barnes",
+                "The Red Budd Gospel Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362ebb19763bc754cec616c8c",
+              "name": "Spirit Fall Down"
+            },
+            {
+              "artists": [
+                "CeCe Winans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b389216b9ae06dfa44cd314",
+              "name": "This World Will Never Be the Same"
+            },
+            {
+              "artists": [
+                "Brenda Jefferson",
+                "Stephen Hurd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27351eadd07712bfe947ce1f065",
+              "name": "Lamb of God"
+            },
+            {
+              "artists": [
+                "Bishop Leonard Scott",
+                "Bishop Kevin Harrison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f219454a93e9cc975d7d1b00",
+              "name": "It's Christmas (feat. Bishop Kevin Harrison)"
+            },
+            {
+              "artists": [
+                "Dottie Peoples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27356f95eb46cd4705b394ce904",
+              "name": "Go Tell It On the Mountain"
+            },
+            {
+              "artists": [
+                "Bay Worship Collective",
+                "Josh Manongdo",
+                "Sarita Canel",
+                "Ariel Catanyag"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7b4d07eaceea15506ad9ba0",
+              "name": "Thanks and Praise"
+            },
+            {
+              "artists": [
+                "Marcus McCauley Sessions",
+                "Aliya Hall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273087f540191a89cc581f276a2",
+              "name": "The First Noel"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23561217/BLUES-TIL-SUNRISE",
+          "station": "KPOO",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/0dQ26DDdOTB8a0JKGasTrD"
         }
       },
       "needs_reconciliation": false
