@@ -123779,7 +123779,7 @@
           "start_time": "2026-12-27T21:00:00-08:00",
           "end_time": "2026-12-28T00:01:11-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "22lA1otljLFE4CaRv7kIll",
         "desired_uris": [
@@ -123820,8 +123820,108 @@
           "spotify:track:1y9Zyz2yfPgl4ubvkQrCfc"
         ],
         "listing": {
+          "broadcast_end": "2026-12-28T00:01:11-08:00",
+          "broadcast_start": "2026-12-27T21:00:00-08:00",
+          "imported_at": "2026-12-28T15:49:59.450587233+00:00",
+          "last_updated": "2026-12-28 15:49 UTC",
           "name": "KEXP - Expansions - 2026-12-27",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Spoek Mathambo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e7747b80644a2abc0ab3d2d",
+              "name": "Smoke Machine"
+            },
+            {
+              "artists": [
+                "Oliver Dollar",
+                "Nils Ohrmann",
+                "Apropos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736569a3f9b14c29de25dad7eb",
+              "name": "The New Is Here - Hallelujah Dub"
+            },
+            {
+              "artists": [
+                "Jorge Bezerra",
+                "Jorge Alabe",
+                "Boogie Vice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e34fbed1973b46d3c5f0ff19",
+              "name": "Reverence - Boogie Vice Remix"
+            },
+            {
+              "artists": [
+                "New Jackson",
+                "Rita Lynn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273167bc14dd0fcb6502e834875",
+              "name": "LOSING MY RELIGION"
+            },
+            {
+              "artists": [
+                "LWS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fdfe7f3da78f9d1706691697",
+              "name": "Gubbins"
+            },
+            {
+              "artists": [
+                "S3A"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bc4856b6b65d212460cad2f",
+              "name": "Jabeau's chords - Extended Mix"
+            },
+            {
+              "artists": [
+                "NZO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d2e4d49cc113a659ff3e862",
+              "name": "Looking for \""
+            },
+            {
+              "artists": [
+                "Jam City"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273984f2e863afdfce554343d19",
+              "name": "My World Dub Mix"
+            },
+            {
+              "artists": [
+                "KÁRYYN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373809950043ec880d738cd12",
+              "name": "PULL"
+            },
+            {
+              "artists": [
+                "Bruce"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c215c8d423656d1227f4b506",
+              "name": "You Were Right"
+            },
+            {
+              "artists": [
+                "Blanka Mazimela",
+                "MBAL'YESIZWE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300e0b343836439ce0a66e8bc",
+              "name": "Dystopian Utopia Pt.II"
+            },
+            {
+              "artists": [
+                "Rocco Rodamaal",
+                "Oliver Night"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b66e0dfddb37f7eb33ec32ff",
+              "name": "Body & Soul"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68699/",
+          "station": "KEXP",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/22lA1otljLFE4CaRv7kIll"
         }
       },
       "needs_reconciliation": false
