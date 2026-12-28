@@ -189833,7 +189833,7 @@
           "start_time": "2026-12-27T12:00:00-0800",
           "end_time": "2026-12-27T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2o2P44myskT2nKfmwKf9I6",
         "desired_uris": [
@@ -189925,8 +189925,110 @@
           "42": "USUYG1060604"
         },
         "listing": {
+          "broadcast_end": "2026-12-27T15:00:00-0800",
+          "broadcast_start": "2026-12-27T12:00:00-0800",
+          "imported_at": "2026-12-28T15:51:25.498990001+00:00",
+          "last_updated": "2026-12-28 15:51 UTC",
           "name": "KPOO - Hip Hop For The People - 2026-12-27",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Khafre Jay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f43c906a20687a0616aba6e9",
+              "name": "Money Don't Come"
+            },
+            {
+              "artists": [
+                "Lak",
+                "Capone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c1ddf2265620a4266f2f7af7",
+              "name": "Wolves"
+            },
+            {
+              "artists": [
+                "Adrian Acosta",
+                "Khmeii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395ff23c83305527f68b81392",
+              "name": "Blue Skies - Remix"
+            },
+            {
+              "artists": [
+                "Casanova Ky"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273850c4ee05beee2075a054079",
+              "name": "Wake Up"
+            },
+            {
+              "artists": [
+                "Liyah Dalani"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee1060715ed5add69117d35f",
+              "name": "Stargaze"
+            },
+            {
+              "artists": [
+                "L*Roneous",
+                "2bers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e2db96d35e13cf27b3e3cb1",
+              "name": "Competition"
+            },
+            {
+              "artists": [
+                "MacArthur Maze",
+                "Londonland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2c254da7821babf1ed14aeb",
+              "name": "Day Dreamin' (feat. Londonland)"
+            },
+            {
+              "artists": [
+                "MAQ STEEZ",
+                "Kanetic Source",
+                "Sean Blak",
+                "Butch Swim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337de57fde41fa98988aca0c0",
+              "name": "Spin the Record"
+            },
+            {
+              "artists": [
+                "Otayo Dubb",
+                "Bambu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362c139cce2c4c088934926ad",
+              "name": "A Lil More (feat. Bambu)"
+            },
+            {
+              "artists": [
+                "Richie Cunning"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a3b90688f639cd13e392b31",
+              "name": "This Particular Moon"
+            },
+            {
+              "artists": [
+                "Qk OfTha MgBoyz",
+                "DJ Fat Rob"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7613c3159045e3af341e207",
+              "name": "Something About You"
+            },
+            {
+              "artists": [
+                "Rocky Rivera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730720c7a5abdc8053ffd66b97",
+              "name": "Find My Way"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23563183/Hip-Hop-For-The-People",
+          "station": "KPOO",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/2o2P44myskT2nKfmwKf9I6"
         }
       },
       "needs_reconciliation": false
