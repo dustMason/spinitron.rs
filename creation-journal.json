@@ -89123,7 +89123,7 @@
           "start_time": "2026-12-27T08:00:00-0800",
           "end_time": "2026-12-27T10:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6SrxzkkJEyXoNnWDTx672u",
         "desired_uris": [
@@ -89177,8 +89177,104 @@
           "23": "USA2Z1410822"
         },
         "listing": {
+          "broadcast_end": "2026-12-27T10:00:00-0800",
+          "broadcast_start": "2026-12-27T08:00:00-0800",
+          "imported_at": "2026-12-28T15:56:56.776593556+00:00",
+          "last_updated": "2026-12-28 15:56 UTC",
           "name": "KALX - FREEFORM - 2026-12-27 8:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Oklou"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b68095c4016bdeabd032e89",
+              "name": "ict"
+            },
+            {
+              "artists": [
+                "Shygirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273386f243bc8f40a2669ba7aa6",
+              "name": "Eternal"
+            },
+            {
+              "artists": [
+                "Flying Lotus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273303935f23de7dea6062f8c88",
+              "name": "Putty Boy Strut"
+            },
+            {
+              "artists": [
+                "Hikaru Utada"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734fa36b14a276fe560940baa0",
+              "name": "Never Let Go"
+            },
+            {
+              "artists": [
+                "ODD OKODDO",
+                "Ogoya Nengo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f768edad4c09e75cb993cbf",
+              "name": "Bara"
+            },
+            {
+              "artists": [
+                "Louis Cole",
+                "Dennis Hamm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f670bf8867870b2557d84eb",
+              "name": "Trying Not To Die"
+            },
+            {
+              "artists": [
+                "Barnt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c290662390a6416aced6d34",
+              "name": "Primesub"
+            },
+            {
+              "artists": [
+                "µ-Ziq"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273adeb52bc7a683ae6324417c6",
+              "name": "Froglets"
+            },
+            {
+              "artists": [
+                "Gift Horse",
+                "Michael Vallera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739189b8fd9d0ef8187f65178a",
+              "name": "A Career in Architecture"
+            },
+            {
+              "artists": [
+                "abracadabra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d899a6af0c1b67ab441d2b5",
+              "name": "peel away"
+            },
+            {
+              "artists": [
+                "Westside Cowboy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c97b7bc0d808573c1813b4f",
+              "name": "Kick Stones (The Boys)"
+            },
+            {
+              "artists": [
+                "Mhaol"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd49f749d6eca3337f2234a7",
+              "name": "You Are Temporary, But the Internet Is Forever"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23562246/FREEFORM",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/6SrxzkkJEyXoNnWDTx672u"
         }
       },
       "needs_reconciliation": false
