@@ -190043,7 +190043,7 @@
           "start_time": "2026-12-27T15:00:00-0800",
           "end_time": "2026-12-27T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3pvgdd38pn1YEnCzT5EbNv",
         "desired_uris": [
@@ -190129,8 +190129,102 @@
           "39": "CAU118201787"
         },
         "listing": {
+          "broadcast_end": "2026-12-27T18:00:00-0800",
+          "broadcast_start": "2026-12-27T15:00:00-0800",
+          "imported_at": "2026-12-28T15:52:08.877852567+00:00",
+          "last_updated": "2026-12-28 15:52 UTC",
           "name": "KPOO - Weekend Soul sounds - 2026-12-27",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Lighter Shade Of Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316c64c43d760dd3a21bd0061",
+              "name": "On A Sunday Afternoon"
+            },
+            {
+              "artists": [
+                "The Sylvers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338655673ba4d3d2642206dea",
+              "name": "Boogie Fever"
+            },
+            {
+              "artists": [
+                "Rufus & Chaka Khan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b46b1e8d62b80f9f87ee413c",
+              "name": "Do You Love What You Feel"
+            },
+            {
+              "artists": [
+                "Three Dog Night"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f5738527a1c7cfada30540f",
+              "name": "Joy To The World - Single Version"
+            },
+            {
+              "artists": [
+                "Invisible Man's Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f776261544e3472c5ef23559",
+              "name": "All Night Thing"
+            },
+            {
+              "artists": [
+                "LaBelle",
+                "Patti LaBelle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390252671b4dada6883d396aa",
+              "name": "Lady Marmalade (feat. Patti LaBelle)"
+            },
+            {
+              "artists": [
+                "John Mayer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738848d57cbfa7751e028f4dc9",
+              "name": "No Such Thing"
+            },
+            {
+              "artists": [
+                "Boyz II Men"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc49247648f020f493c3449c",
+              "name": "Motownphilly"
+            },
+            {
+              "artists": [
+                "Electric Light Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d183a2d842ee145f55c4e9df",
+              "name": "Evil Woman"
+            },
+            {
+              "artists": [
+                "Dobie Gray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341bf81dd00d8f7788406d8d4",
+              "name": "Drift Away"
+            },
+            {
+              "artists": [
+                "Ohio Players"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b57bbcde70ab2b71538ee36",
+              "name": "Fire"
+            },
+            {
+              "artists": [
+                "CHIC"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d72d38b9496dec0cd9bbcc2",
+              "name": "Good Times"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23563874/Weekend-Soul-sounds",
+          "station": "KPOO",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/3pvgdd38pn1YEnCzT5EbNv"
         }
       },
       "needs_reconciliation": false
