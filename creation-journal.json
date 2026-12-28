@@ -123178,7 +123178,7 @@
           "start_time": "2026-12-27T09:00:21-08:00",
           "end_time": "2026-12-27T12:00:16-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3sl56QwvqYN3X8wIy0Fn5V",
         "desired_uris": [
@@ -123226,8 +123226,101 @@
           "spotify:track:0ZA8vOnXFNKQR8utajRaY8"
         ],
         "listing": {
+          "broadcast_end": "2026-12-27T12:00:16-08:00",
+          "broadcast_start": "2026-12-27T09:00:21-08:00",
+          "imported_at": "2026-12-28T15:47:08.868252871+00:00",
+          "last_updated": "2026-12-28 15:47 UTC",
           "name": "KEXP - The Roadhouse - 2026-12-27",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Reverend Baron"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a138948658ab1b45c98c03bf",
+              "name": "Muchacho"
+            },
+            {
+              "artists": [
+                "Hermanos Gutiérrez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f3a9cedd778597ac88c73e5",
+              "name": "Canto Andino"
+            },
+            {
+              "artists": [
+                "Lael Neale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b559de099ad5c718df236f0",
+              "name": "We Can Go Far Out"
+            },
+            {
+              "artists": [
+                "Jonathan Something"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367bbd36df86623ae3c711dff",
+              "name": "Country Rose"
+            },
+            {
+              "artists": [
+                "Leroy from the North"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5ab80a86babafe628cb0093",
+              "name": "My Favorite Gun"
+            },
+            {
+              "artists": [
+                "Chris Lyons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324f531832596b3304e4555f6",
+              "name": "Handsome Jane"
+            },
+            {
+              "artists": [
+                "Alex Amen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf860a557905f03fe10dbf20",
+              "name": "Cabin By The Sea"
+            },
+            {
+              "artists": [
+                "Cactus Lee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0fba397115966f835d17dfb",
+              "name": "Lone Star"
+            },
+            {
+              "artists": [
+                "Spencer Cullum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273611fefda632a64edb053bc68",
+              "name": "Rowan Tree"
+            },
+            {
+              "artists": [
+                "Jeffrey Silverstein"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d9e9c713373192bca6db2e64",
+              "name": "Patchouli"
+            },
+            {
+              "artists": [
+                "Samm Henshaw"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27336bbb38b332f1120ab7a4265",
+              "name": "Hair Down"
+            },
+            {
+              "artists": [
+                "Pokey LaFarge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273afacf8f317e416069f6850f1",
+              "name": "Stick Together"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68695/",
+          "station": "KEXP",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/3sl56QwvqYN3X8wIy0Fn5V"
         }
       },
       "needs_reconciliation": false
