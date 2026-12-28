@@ -89454,7 +89454,7 @@
           "start_time": "2026-12-27T12:00:00-0800",
           "end_time": "2026-12-27T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2ywYKO9CRzvAFUWkS32v63",
         "desired_uris": [
@@ -89530,8 +89530,102 @@
           "37": "GBAZP8100279"
         },
         "listing": {
+          "broadcast_end": "2026-12-27T15:00:00-0800",
+          "broadcast_start": "2026-12-27T12:00:00-0800",
+          "imported_at": "2026-12-28T15:58:22.110305230+00:00",
+          "last_updated": "2026-12-28 15:58 UTC",
           "name": "KALX - In-Between Days - 2026-12-27",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Bunker Hill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313ccbdf26c9b2177ecbaca4d",
+              "name": "The Girl Can't Dance"
+            },
+            {
+              "artists": [
+                "The Sonics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27360d60f7060028564336037b5",
+              "name": "Psycho"
+            },
+            {
+              "artists": [
+                "Enrique Guzman",
+                "Los Teen Tops"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273799bc13d27979737866bff61",
+              "name": "Voy Bien o Me Regreso"
+            },
+            {
+              "artists": [
+                "Quartetto Cetra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b60e8bce37c20b892f769df6",
+              "name": "Un Bacio A Mezzanotte"
+            },
+            {
+              "artists": [
+                "The Peanuts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e7afd5ab65e539fa61e36584",
+              "name": "こっちを向いて"
+            },
+            {
+              "artists": [
+                "The Rock-A-Teens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2619ad73a70f9cb6e5fdf41",
+              "name": "Woo Hoo"
+            },
+            {
+              "artists": [
+                "BI-lOVE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739413d604f775ff1f91d7c892",
+              "name": "Truimp of the Arsenal"
+            },
+            {
+              "artists": [
+                "Cobra Killer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273162c364c5e3b497dc419a0e0",
+              "name": "L.a. Shaker"
+            },
+            {
+              "artists": [
+                "Frankie Valli"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273328ba1034774366865d78ac1",
+              "name": "Can't Take My Eyes off You"
+            },
+            {
+              "artists": [
+                "Allah-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fe822f5868d8a310d28d4e0",
+              "name": "Pt. Conception"
+            },
+            {
+              "artists": [
+                "Angelica Maria"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734e3ae0e6fd53b5f233ae5cfe",
+              "name": "Sábado Y Domingo"
+            },
+            {
+              "artists": [
+                "The Magnetic Fields"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a330cb27d4c507c5eb6c9863",
+              "name": "I'm Tongue-Tied"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23563258/In-Between-Days",
+          "station": "KALX",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/2ywYKO9CRzvAFUWkS32v63"
         }
       },
       "needs_reconciliation": false
