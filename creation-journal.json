@@ -90188,7 +90188,7 @@
           "start_time": "2026-12-28T00:00:00-0800",
           "end_time": "2026-12-28T01:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1XATFFeV5YpFSxAX5uvOVV",
         "desired_uris": [
@@ -90208,8 +90208,63 @@
           "6": "GBDCA2404557"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T01:00:00-0800",
+          "broadcast_start": "2026-12-28T00:00:00-0800",
+          "imported_at": "2026-12-28T16:01:15.688028074+00:00",
+          "last_updated": "2026-12-28 16:01 UTC",
           "name": "KALX - Discourse on the 8th & 9th - 2026-12-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Dmitri Shostakovich"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc73392059b5001f747cb9c9",
+              "name": "Chm Sym for Strs, Op.110a: Largo: Attacca"
+            },
+            {
+              "artists": [
+                "Richard Danielpour",
+                "Boston Modern Orchestra Project",
+                "Gil Rose",
+                "Lisa Pegher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731237fdb7f1a15179bbf0e6a7",
+              "name": "Lacrimae Angeli"
+            },
+            {
+              "artists": [
+                "Theresa Wong",
+                "Jeff Anderle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732053b1cff06062cad0c36353",
+              "name": "Tuyshtak"
+            },
+            {
+              "artists": [
+                "Simon McCorry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731599225ed9165c5021369866",
+              "name": "through clods of stone, earth and skin"
+            },
+            {
+              "artists": [
+                "Helen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273706ed40347d60a9876111635",
+              "name": "Canyon"
+            },
+            {
+              "artists": [
+                "Ava Rasti"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d6e8ee6cb9ae42a3f124bda",
+              "name": "I Told The Stones"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23565728/Discourse-on-the-8th-9th",
+          "station": "KALX",
+          "track_count": 6,
+          "url": "https://open.spotify.com/playlist/1XATFFeV5YpFSxAX5uvOVV"
         }
       },
       "needs_reconciliation": false
