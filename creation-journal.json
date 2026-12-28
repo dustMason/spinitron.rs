@@ -90009,7 +90009,7 @@
           "start_time": "2026-12-27T21:00:00-0800",
           "end_time": "2026-12-28T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3ayUKUtflBvdx30DLwWCv9",
         "desired_uris": [
@@ -90073,8 +90073,107 @@
           "29": "QMBZ91951831"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T00:00:00-0800",
+          "broadcast_start": "2026-12-27T21:00:00-0800",
+          "imported_at": "2026-12-28T16:00:31.401918465+00:00",
+          "last_updated": "2026-12-28 16:00 UTC",
           "name": "KALX - FREEFORM - 2026-12-27 9:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ebi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fd4b64880ec1c7f99a03e91",
+              "name": "Kolbeh Man"
+            },
+            {
+              "artists": [
+                "William Onyeabor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730306cdd60cf3c84ceee37ace",
+              "name": "Fantastic Man"
+            },
+            {
+              "artists": [
+                "Dickson Gawani"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e4372bcf7fe28b8a0a561e1",
+              "name": "So Tinha"
+            },
+            {
+              "artists": [
+                "Rodrigo y Gabriela"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f6efe76649cc82cd2061b39",
+              "name": "Monster"
+            },
+            {
+              "artists": [
+                "Vicente Amigo",
+                "Marcus Miller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d34a7a73fb38875edeaf96ca",
+              "name": "Corcovado"
+            },
+            {
+              "artists": [
+                "Paco de Lucía"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301dd50b8407d226892ec70b2",
+              "name": "Entre Dos Aguas"
+            },
+            {
+              "artists": [
+                "Omar Torrez",
+                "Eric McFadden"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391525dcc3883a7404f517fc1",
+              "name": "Arriba"
+            },
+            {
+              "artists": [
+                "Shuta Hasunuma"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319c2d02b925b7ba92ce5e6f6",
+              "name": "Green Repair"
+            },
+            {
+              "artists": [
+                "Will Bernard",
+                "Freelance Subversives",
+                "John Medeski"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300a596feae238b844bd8198c",
+              "name": "Whereabouts"
+            },
+            {
+              "artists": [
+                "Monty Alexander",
+                "Luke Sellick",
+                "Jason Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7fd178a2ccdb81b8a3a6389",
+              "name": "Hope"
+            },
+            {
+              "artists": [
+                "Jake Blount"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad59739b51811aba0c800290",
+              "name": "Single-Footing Horse"
+            },
+            {
+              "artists": [
+                "The Flying Hats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273172798acb57b380de9fc5614",
+              "name": "Lightning Bottle"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23565124/FREEFORM",
+          "station": "KALX",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/3ayUKUtflBvdx30DLwWCv9"
         }
       },
       "needs_reconciliation": false
