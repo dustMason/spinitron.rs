@@ -88738,7 +88738,7 @@
           "start_time": "2026-12-27T02:00:00-0800",
           "end_time": "2026-12-27T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "20O9kGAdhC6zrf5bkADgk7",
         "desired_uris": [
@@ -88840,8 +88840,103 @@
           "47": "UKXN21959889"
         },
         "listing": {
+          "broadcast_end": "2026-12-27T06:00:00-0800",
+          "broadcast_start": "2026-12-27T02:00:00-0800",
+          "imported_at": "2026-12-28T15:55:31.746693987+00:00",
+          "last_updated": "2026-12-28 15:55 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-27",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Last Dinner Party"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f692ac9302499b098af6c85",
+              "name": "Second Best"
+            },
+            {
+              "artists": [
+                "Nine Inch Nails",
+                "Boys Noize"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358a78d2b246cfd738afb2e73",
+              "name": "Heresy - Nine Inch Noize Version"
+            },
+            {
+              "artists": [
+                "Frost Children"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de825e6f087f44e3b2297645",
+              "name": "ELECTRIC"
+            },
+            {
+              "artists": [
+                "Vanishing Twin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273787772bfe16950fbfe145193",
+              "name": "Familiar Fruit"
+            },
+            {
+              "artists": [
+                "PVA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273441413834d42edfcaba1f55f",
+              "name": "Send"
+            },
+            {
+              "artists": [
+                "Kangding Ray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338c3e67203bd092c3ca65d98",
+              "name": "En La Noche"
+            },
+            {
+              "artists": [
+                "Blood, Sweat & Tears"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322cc5991858c66335a4d9ffd",
+              "name": "Sometimes In Winter"
+            },
+            {
+              "artists": [
+                "Jeremiah Chiu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337baadc9ae36e14b953e09b3",
+              "name": "Doubles"
+            },
+            {
+              "artists": [
+                "Anadol",
+                "Marie Klock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273733bb076544aeb36c6652463",
+              "name": "Rentrer à la maison"
+            },
+            {
+              "artists": [
+                "L'Rain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ea5a26ce4370090fc6698f4",
+              "name": "july 5th"
+            },
+            {
+              "artists": [
+                "Gregory Uhlmann"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b6aba1434488b32f979955c",
+              "name": "Dottie"
+            },
+            {
+              "artists": [
+                "The Vaxxines"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736560b5d6d8412fda7d9572ad",
+              "name": "Rocknrolll Catastrophe"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23561127/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 47,
+          "url": "https://open.spotify.com/playlist/20O9kGAdhC6zrf5bkADgk7"
         }
       },
       "needs_reconciliation": false
