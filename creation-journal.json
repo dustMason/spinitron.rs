@@ -88951,7 +88951,7 @@
           "start_time": "2026-12-27T06:00:00-0800",
           "end_time": "2026-12-27T08:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5ZAjRvo8WXs9M24jGyrcI8",
         "desired_uris": [
@@ -89010,8 +89010,105 @@
           "26": "JPWP02670611"
         },
         "listing": {
+          "broadcast_end": "2026-12-27T08:00:00-0800",
+          "broadcast_start": "2026-12-27T06:00:00-0800",
+          "imported_at": "2026-12-28T15:56:14.118889674+00:00",
+          "last_updated": "2026-12-28 15:56 UTC",
           "name": "KALX - Demonic Executive Orders - 2026-12-27",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Bertolt Brecht",
+                "Marc Blitzstein",
+                "Kurt Weill",
+                "Martin Wolfson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390a7ad6bc2aa3b4df629dac7",
+              "name": "Morning Anthem - The Threepenny Opera/1954 Original Broadway Cast/Remastered"
+            },
+            {
+              "artists": [
+                "Sarah Vaughan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738784c5715d403295be3acc1c",
+              "name": "September Song"
+            },
+            {
+              "artists": [
+                "Kali Malone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736153a93ea0494f7ef19650ab",
+              "name": "Sounding A Void"
+            },
+            {
+              "artists": [
+                "William Castleman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273224de4f2cf74c86ef6edf827",
+              "name": "Infinite Worlds"
+            },
+            {
+              "artists": [
+                "Tom Waits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cdc34d14817a4771010d4afd",
+              "name": "The Fly"
+            },
+            {
+              "artists": [
+                "Chastity Belt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308046179412e6e836de6e3de",
+              "name": "Designs"
+            },
+            {
+              "artists": [
+                "Thurston Moore",
+                "Steve Shelley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf1ad948552e76d4c37f94b5",
+              "name": "The Shape Is In a Trance"
+            },
+            {
+              "artists": [
+                "Amos Lee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f94bf35696f432f2db15028e",
+              "name": "Windows Are Rolled Down"
+            },
+            {
+              "artists": [
+                "Nick Lowe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ecc013e82ac95895947caebd",
+              "name": "Christmas at the Airport"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "Leave Me Alone"
+            },
+            {
+              "artists": [
+                "Little Barrie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273807e295bca1daf60f7142dfb",
+              "name": "Free Salute"
+            },
+            {
+              "artists": [
+                "The Spyrals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368572a105199bf1d59d504ad",
+              "name": "Disguise"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23561830/Demonic-Executive-Orders",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/5ZAjRvo8WXs9M24jGyrcI8"
         }
       },
       "needs_reconciliation": false
