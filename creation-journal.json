@@ -122860,7 +122860,7 @@
           "start_time": "2026-12-27T02:00:54-08:00",
           "end_time": "2026-12-27T06:01:28-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7nX9V6zxmKXts3xCk5wo1m",
         "desired_uris": [
@@ -122915,8 +122915,104 @@
           "spotify:track:3GlYv2EDC7EBoslv2dOE0G"
         ],
         "listing": {
+          "broadcast_end": "2026-12-27T06:01:28-08:00",
+          "broadcast_start": "2026-12-27T02:00:54-08:00",
+          "imported_at": "2026-12-28T15:45:43.015247931+00:00",
+          "last_updated": "2026-12-28 15:45 UTC",
           "name": "KEXP - Variety Mix - 2026-12-27",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Lambrini Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737636d2d91dbbe6a87b80ea7e",
+              "name": "Bang Bang Bang"
+            },
+            {
+              "artists": [
+                "Blondshell",
+                "Bully"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f408df7d59dbee64da13a5fa",
+              "name": "Docket (feat. Bully)"
+            },
+            {
+              "artists": [
+                "Pixies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273322dbc7466c1bb7f7224c7e7",
+              "name": "Bone Machine"
+            },
+            {
+              "artists": [
+                "Gelli Haha"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a328561640563549d6c5c61",
+              "name": "Pluto is not a planet it's a restaurant"
+            },
+            {
+              "artists": [
+                "Vince Staples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f0258c0a34f6a5b6c4d992c",
+              "name": "Go! Go! Gorilla"
+            },
+            {
+              "artists": [
+                "The Distillers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273663d9ef884916f5928d109c9",
+              "name": "Black Daffodils"
+            },
+            {
+              "artists": [
+                "Part Time"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f3cbc5f0cf769239068d4b2",
+              "name": "Lies in the Eyes of Love"
+            },
+            {
+              "artists": [
+                "Sincere Engineer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27351dda31e03d53b0883589cb9",
+              "name": "Fireplace"
+            },
+            {
+              "artists": [
+                "Emi Pop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a77c1fb7746308b0bd44476c",
+              "name": "No Puedo Dormir"
+            },
+            {
+              "artists": [
+                "Art d'Ecco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae72ad76b3e13b14cbd5ec45",
+              "name": "Catch 22"
+            },
+            {
+              "artists": [
+                "Erykah Badu",
+                "The Alchemist",
+                "Kamasi Washington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309f94e5a4dce3beb3c27c4f1",
+              "name": "Black Box - feat. Kamasi Washington"
+            },
+            {
+              "artists": [
+                "GIFT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8412fae6b98937b2b56841e",
+              "name": "Every Step"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68693/",
+          "station": "KEXP",
+          "track_count": 49,
+          "url": "https://open.spotify.com/playlist/7nX9V6zxmKXts3xCk5wo1m"
         }
       },
       "needs_reconciliation": false
