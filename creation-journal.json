@@ -123487,7 +123487,7 @@
           "start_time": "2026-12-27T15:01:33-08:00",
           "end_time": "2026-12-27T18:00:26-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "47AFV3ZxQ9yES5TFYGp0MA",
         "desired_uris": [
@@ -123532,8 +123532,101 @@
           "spotify:track:2PpX1dPTvCvYwsIbBgpWiU"
         ],
         "listing": {
+          "broadcast_end": "2026-12-27T18:00:26-08:00",
+          "broadcast_start": "2026-12-27T15:01:33-08:00",
+          "imported_at": "2026-12-28T15:48:34.439335416+00:00",
+          "last_updated": "2026-12-28 15:48 UTC",
           "name": "KEXP - Variety Mix - 2026-12-27 3:01pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Orbital"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bac71e3f284b524a56fb4690",
+              "name": "Chime (Edit) - Remastered"
+            },
+            {
+              "artists": [
+                "Danz CM"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739318cca6baa0329b85c9049e",
+              "name": "Animal"
+            },
+            {
+              "artists": [
+                "Stereolab"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273293a98de07936765aa8b73a8",
+              "name": "Jenny Ondioline"
+            },
+            {
+              "artists": [
+                "Brimheim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273156030c2f64a6f1ec201fe54",
+              "name": "Somebody Else"
+            },
+            {
+              "artists": [
+                "The Cardigans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f0b23a7f212f18b6ffe55b1",
+              "name": "Lovefool"
+            },
+            {
+              "artists": [
+                "Jazzy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733417fc70ee4b8d7c370cbb73",
+              "name": "Better Days"
+            },
+            {
+              "artists": [
+                "Mei Semones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333b453508a2a6b0a0627d5e3",
+              "name": "Senro"
+            },
+            {
+              "artists": [
+                "Menahan Street Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a65a8ef711234cd2a8ca4b4",
+              "name": "Gentleman's Getaway"
+            },
+            {
+              "artists": [
+                "Big Star"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ece578a226806ad05af7a03d",
+              "name": "In The Street"
+            },
+            {
+              "artists": [
+                "Chris Bell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c48e4c24a0f5c10ade07ed3",
+              "name": "I Am the Cosmos"
+            },
+            {
+              "artists": [
+                "Elliott Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cdf1be0ff556d169eade4368",
+              "name": "Independence Day"
+            },
+            {
+              "artists": [
+                "freekind."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733aa5440c07c1cdd921ca145e",
+              "name": "I'll Try"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68697/",
+          "station": "KEXP",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/47AFV3ZxQ9yES5TFYGp0MA"
         }
       },
       "needs_reconciliation": false
