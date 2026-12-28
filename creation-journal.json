@@ -123641,7 +123641,7 @@
           "start_time": "2026-12-27T18:00:26-08:00",
           "end_time": "2026-12-27T21:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1vnXv19tAsUJjIWwNILBv5",
         "desired_uris": [
@@ -123670,8 +123670,101 @@
           "spotify:track:4Z4Vd4AbUzXW4Lp78CdtCj"
         ],
         "listing": {
+          "broadcast_end": "2026-12-27T21:00:00-08:00",
+          "broadcast_start": "2026-12-27T18:00:26-08:00",
+          "imported_at": "2026-12-28T15:49:16.832656301+00:00",
+          "last_updated": "2026-12-28 15:49 UTC",
           "name": "KEXP - Sunday Soul - 2026-12-27",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Billy Foster & Audio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2faae6896db7648a6a7d392",
+              "name": "Night Music"
+            },
+            {
+              "artists": [
+                "Donald Byrd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273457539021ed3049093c066ea",
+              "name": "Loving You"
+            },
+            {
+              "artists": [
+                "Khruangbin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f94c16116e5e2e850af916d3",
+              "name": "Time (You and I)"
+            },
+            {
+              "artists": [
+                "Lady Jane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731bbd7a2961ef88e9c0c64937",
+              "name": "Space Flight"
+            },
+            {
+              "artists": [
+                "The Manhattans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f78aaa33b7e647b7ba870f2",
+              "name": "Let Your Love Come Down"
+            },
+            {
+              "artists": [
+                "Paprika Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273510cd3869c342004de93d73c",
+              "name": "Come with Me - Sea Breeze"
+            },
+            {
+              "artists": [
+                "Pure Silk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301757f2839eebba115b7db47",
+              "name": "Don't let Love Get You Down"
+            },
+            {
+              "artists": [
+                "Psalms"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732cd048e81509d6ada9a07f37",
+              "name": "Praise the Lord"
+            },
+            {
+              "artists": [
+                "Joseph Washington Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27301e3fdf639a461c0777bb90f",
+              "name": "Whatcha Gonna Bring Me"
+            },
+            {
+              "artists": [
+                "Sweetness"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee0256a3778cc4628c3426d4",
+              "name": "Get Yourself Together"
+            },
+            {
+              "artists": [
+                "The Bang Gang"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe559084edd31e6c1a7f3d4f",
+              "name": "Street Music"
+            },
+            {
+              "artists": [
+                "Teen Machine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f86a401e7e0be45053a4d4a9",
+              "name": "Teen Machine Rap"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68698/",
+          "station": "KEXP",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/1vnXv19tAsUJjIWwNILBv5"
         }
       },
       "needs_reconciliation": false
