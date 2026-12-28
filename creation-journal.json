@@ -190668,7 +190668,7 @@
           "start_time": "2026-12-28T02:00:00-0800",
           "end_time": "2026-12-28T05:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4QDsOY4sM39lLfxXehqa84",
         "desired_uris": [
@@ -190718,8 +190718,102 @@
           "21": "GBGVZ1112559"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T05:00:00-0800",
+          "broadcast_start": "2026-12-28T02:00:00-0800",
+          "imported_at": "2026-12-28T15:54:34.568540857+00:00",
+          "last_updated": "2026-12-28 15:54 UTC",
           "name": "KPOO - Music Variety - 2026-12-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7e25855a74c8ad475a5fa66",
+              "name": "Rapp Payback"
+            },
+            {
+              "artists": [
+                "Evasions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc8058a6e81af6b4be055d64",
+              "name": "Wikka Wrap - Original Mix"
+            },
+            {
+              "artists": [
+                "Village People"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2a6a89d8a88704d822fa494",
+              "name": "San Francisco (You've Got Me)"
+            },
+            {
+              "artists": [
+                "Foxy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7e25855a74c8ad475a5fa66",
+              "name": "Get Off"
+            },
+            {
+              "artists": [
+                "USA-European Connection"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731fe15960dcd457b61bfb5ef6",
+              "name": "Come Into My Heart / Good Loving"
+            },
+            {
+              "artists": [
+                "Sylvester"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732bdf21de1dc828ae12db60d8",
+              "name": "I (Who Have Nothing)"
+            },
+            {
+              "artists": [
+                "Sylvester"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a35b47ed424a47beacf764c2",
+              "name": "Dance (Disco Heat) - Live"
+            },
+            {
+              "artists": [
+                "Sylvester"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a35b47ed424a47beacf764c2",
+              "name": "You Make Me Feel (Mighty Real) - Live"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb7269552d91a68934f6af56",
+              "name": "Holly Rock"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d26d5afa1bc7c8f369e1092",
+              "name": "Let's Work - Dance Remix"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2829416e5011fb749cc3fde",
+              "name": "Let's Go Crazy - 7\" Single Edit; 2017 Remaster"
+            },
+            {
+              "artists": [
+                "CHIC",
+                "StoneBridge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a35eb734d1156f433d8333ff",
+              "name": "I Want Your Love - Stonebridge Mix"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23566090/Music-Variety",
+          "station": "KPOO",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/4QDsOY4sM39lLfxXehqa84"
         }
       },
       "needs_reconciliation": false
