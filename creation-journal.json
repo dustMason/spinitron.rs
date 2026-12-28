@@ -190657,6 +190657,71 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23566090": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23566090,
+          "title": "Music Variety",
+          "url": "https://spinitron.com/KPOO/pl/23566090/Music-Variety",
+          "start_time": "2026-12-28T02:00:00-0800",
+          "end_time": "2026-12-28T05:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3bWZ7W98kwXkJhoFiBYpeu",
+          "spotify:track:4ghxvmioEQgEoeIctxJwEh",
+          "spotify:track:1pTV6j0gtlBNdwZwo1iW1y",
+          "spotify:track:7t4wTcrCHnRIMb8Pr0OJEH",
+          "spotify:track:2fiDC34RLkuNqtenpl3l5E",
+          "spotify:track:66of9t98qEpCuXduxqmWdQ",
+          "spotify:track:0A5t7CjULjkXVY6BKfs5LN",
+          "spotify:track:5lEVvyUBjwMHauZmcyCVel",
+          "spotify:track:3GE5dXFZekgIhZWSIYzSpF",
+          "spotify:track:0HJHRnHZfv4Indy2G2apEW",
+          "spotify:track:21Zwa4cIGqMUE3kRAhQyFB",
+          "spotify:track:6oRHXZpfn10q93kErLiDmJ",
+          "spotify:track:0dUqJt23Un3DaqA2vOQeaq",
+          "spotify:track:2tSzHVPE05bV6mFwm2Tndd",
+          "spotify:track:6395hPtwxSzTMBFicpRXHU",
+          "spotify:track:6Szw3sQC5Zssr15AJsUY9J",
+          "spotify:track:2RPlNcQJEjl22JsLQk7NcP",
+          "spotify:track:0PD7vFrc4FTqJzcNBp5B9f",
+          "spotify:track:1FyOKN5mOHSn58swIOZ5vI",
+          "spotify:track:1CmOlIQp3DlO7RyZ9Yuz81",
+          "spotify:track:3hZ0BSfQQeWqilZtHbv5wy"
+        ],
+        "source_isrcs": {
+          "1": "USBEN0772315",
+          "2": "USNRS0721740",
+          "3": "FR6V80878883",
+          "4": "USBEN0772310",
+          "5": "USGZ20605051",
+          "6": "USC4R0919000",
+          "7": "USFI87900009",
+          "8": "USFI87900010",
+          "9": "USRH11901464",
+          "10": "USWB10600465",
+          "11": "USWB11700635",
+          "12": "USAT20109980",
+          "13": "USAT20505174",
+          "14": "USAT20505173",
+          "15": "USAT20105922",
+          "16": "USIR20400755",
+          "17": "USSM19901280",
+          "18": "QM6N21414770",
+          "19": "GBAJE0506766",
+          "20": "USAT20504564",
+          "21": "GBGVZ1112559"
+        },
+        "listing": {
+          "name": "KPOO - Music Variety - 2026-12-28",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
