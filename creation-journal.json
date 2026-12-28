@@ -190239,7 +190239,7 @@
           "start_time": "2026-12-27T19:00:00-0800",
           "end_time": "2026-12-27T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7dVwORskN0cfy1MvJ9srbo",
         "desired_uris": [
@@ -190305,8 +190305,102 @@
           "29": "USMC16251920"
         },
         "listing": {
+          "broadcast_end": "2026-12-27T22:00:00-0800",
+          "broadcast_start": "2026-12-27T19:00:00-0800",
+          "imported_at": "2026-12-28T15:52:52.196490602+00:00",
+          "last_updated": "2026-12-28 15:52 UTC",
           "name": "KPOO - Sounds of the City - 2026-12-27",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Charles Mingus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed205df0a37cfd8d127c299d",
+              "name": "Pithecanthropus Erectus"
+            },
+            {
+              "artists": [
+                "Erroll Garner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310faa16cefd4374a51b38944",
+              "name": "Misty"
+            },
+            {
+              "artists": [
+                "Roberta Flack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273416aa48f5c6e2515bf8f3813",
+              "name": "The First Time Ever I Saw Your Face - 2006 Remaster"
+            },
+            {
+              "artists": [
+                "The Cannonball Adderley Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8b0042a270c3895252050a4",
+              "name": "Country Preacher - Live"
+            },
+            {
+              "artists": [
+                "Charlie Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6b953a738245bded2f9c98a",
+              "name": "I Can't Believe That You're In Love with Me"
+            },
+            {
+              "artists": [
+                "Charlie Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6b953a738245bded2f9c98a",
+              "name": "Parker's Mood"
+            },
+            {
+              "artists": [
+                "Charlie Parker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6b953a738245bded2f9c98a",
+              "name": "Lester Leaps In"
+            },
+            {
+              "artists": [
+                "Johnny Hartman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8dd604978f6f757b71c1f81",
+              "name": "I See Your Face Before Me"
+            },
+            {
+              "artists": [
+                "Johnny Hartman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8dd604978f6f757b71c1f81",
+              "name": "It Was Almost Like a Song"
+            },
+            {
+              "artists": [
+                "Johnny Hartman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8dd604978f6f757b71c1f81",
+              "name": "For All We Know"
+            },
+            {
+              "artists": [
+                "Lennie Niehaus",
+                "Clint Eastwood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8dd604978f6f757b71c1f81",
+              "name": "Doe Eyes (Love Theme from the Bridges of Madison County) (Reprise) - Love Theme From The Bridges Of Madison County Reprise"
+            },
+            {
+              "artists": [
+                "SBTRKT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732db7e04e3e5e89a0cfcf6226",
+              "name": "Heatwave"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23564775/Sounds-of-the-City",
+          "station": "KPOO",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/7dVwORskN0cfy1MvJ9srbo"
         }
       },
       "needs_reconciliation": false
