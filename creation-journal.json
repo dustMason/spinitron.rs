@@ -122727,7 +122727,7 @@
           "start_time": "2026-12-27T00:01:11-08:00",
           "end_time": "2026-12-27T02:00:54-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2d3infW28Gyy9HPBgJcHoq",
         "desired_uris": [
@@ -122751,8 +122751,101 @@
           "spotify:track:4Gxl4xj8QwfeiWa5uvWuyN"
         ],
         "listing": {
+          "broadcast_end": "2026-12-27T02:00:54-08:00",
+          "broadcast_start": "2026-12-27T00:01:11-08:00",
+          "imported_at": "2026-12-28T15:44:57.423468832+00:00",
+          "last_updated": "2026-12-28 15:44 UTC",
           "name": "KEXP - Seek & Destroy - 2026-12-27",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Morbius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bdaef8005b022c98140539bc",
+              "name": "Malicious Rites"
+            },
+            {
+              "artists": [
+                "Monolord"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f294152bf01fad6cdeea1ec",
+              "name": "You Bastard"
+            },
+            {
+              "artists": [
+                "Devil Master"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273105e93d637e4155912790d6e",
+              "name": "Sex with Succubus"
+            },
+            {
+              "artists": [
+                "Sněť"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ef704369724c062f56a83fd",
+              "name": "Apokalyptický smaragd budoucí doby"
+            },
+            {
+              "artists": [
+                "Invocation Ritual"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d1559f798cb774f0c0c2e4d",
+              "name": "Altered Reality"
+            },
+            {
+              "artists": [
+                "Svrm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273092c25b862d43487a3a38f97",
+              "name": "Упала ніч"
+            },
+            {
+              "artists": [
+                "Fluisteraars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388070682513f23c721d85663",
+              "name": "Condities der Afstraffing"
+            },
+            {
+              "artists": [
+                "Kal-El"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ff7bcb82e32d23aa5792aef",
+              "name": "Juno"
+            },
+            {
+              "artists": [
+                "Khemmis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aaddbe2e030489444cf36af8",
+              "name": "Invocation of the Dreamer"
+            },
+            {
+              "artists": [
+                "Ordh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c6c0ab797891d0a911bd6e4",
+              "name": "Phlegraean Fields"
+            },
+            {
+              "artists": [
+                "Genital Shame"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731707674666e3c391bff5b850",
+              "name": "Punished by Rewards"
+            },
+            {
+              "artists": [
+                "Converge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734576b3c0d15b1200011f1dea",
+              "name": "Love Is Not Enough"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68692/",
+          "station": "KEXP",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/2d3infW28Gyy9HPBgJcHoq"
         }
       },
       "needs_reconciliation": false
