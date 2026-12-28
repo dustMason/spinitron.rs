@@ -89821,7 +89821,7 @@
           "start_time": "2026-12-27T18:00:00-0800",
           "end_time": "2026-12-27T21:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0LnNkN65Me2yXQ7rP2wwgM",
         "desired_uris": [
@@ -89895,8 +89895,106 @@
           "33": "FR9W12625423"
         },
         "listing": {
+          "broadcast_end": "2026-12-27T21:00:00-0800",
+          "broadcast_start": "2026-12-27T18:00:00-0800",
+          "imported_at": "2026-12-28T15:59:49.001285921+00:00",
+          "last_updated": "2026-12-28 15:59 UTC",
           "name": "KALX - Fungal Zoning Permit - Ciao, Big Baby! Edition - 2026-12-27",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "April Limousine"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273838c7a905f502efb1fc4e80c",
+              "name": "Creación del Universo"
+            },
+            {
+              "artists": [
+                "Meridian Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300bbb60ca1e50979cb8f2a0f",
+              "name": "Es mi nueva era"
+            },
+            {
+              "artists": [
+                "Black Marble"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f075abbe6c1e13d5d57d9248",
+              "name": "All I Want for Christmas Is You"
+            },
+            {
+              "artists": [
+                "Selah Jubilee Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6e4f83c6ce9fae3d3604f17",
+              "name": "I Feel Like My Time Ain't Long"
+            },
+            {
+              "artists": [
+                "Automatic",
+                "Nick Zinner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730249a03d0fecd02c6abd445e",
+              "name": "Black Box (Nick Zinner Remix)"
+            },
+            {
+              "artists": [
+                "Fontaines D.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbecc7ddcbffd09181ce01ba",
+              "name": "You Miss Me"
+            },
+            {
+              "artists": [
+                "The Jesus and Mary Chain",
+                "Shane MacGowan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318a189fe4d34dd7cb401f042",
+              "name": "I'll Be Your Handbag"
+            },
+            {
+              "artists": [
+                "Chastity Belt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308046179412e6e836de6e3de",
+              "name": "To Decide"
+            },
+            {
+              "artists": [
+                "Jim Horton",
+                "Rich Gold",
+                "John Bischoff",
+                "David Behrman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a30149ef8ca44777087545b3",
+              "name": "Blind Lemon"
+            },
+            {
+              "artists": [
+                "He Jinhua"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b270584ede75a55a61766ae",
+              "name": "Keel lee lal bee (Threshing Song) - 打谷调"
+            },
+            {
+              "artists": [
+                "Rubblebucket"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736541feeaf801397c29a59c96",
+              "name": "Stella The Begonia"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23564515/Fungal-Zoning-Permit-Ciao-Big-Baby-Edition",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/0LnNkN65Me2yXQ7rP2wwgM"
         }
       },
       "needs_reconciliation": false
