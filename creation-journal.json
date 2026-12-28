@@ -190415,7 +190415,7 @@
           "start_time": "2026-12-27T22:00:00-0800",
           "end_time": "2026-12-28T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4FrZK8ybXyvkeriRBnIbud",
         "desired_uris": [
@@ -190559,8 +190559,101 @@
           "68": "USMC17045568"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T02:00:00-0800",
+          "broadcast_start": "2026-12-27T22:00:00-0800",
+          "imported_at": "2026-12-28T15:53:50.614274795+00:00",
+          "last_updated": "2026-12-28 15:53 UTC",
           "name": "KPOO - From The Vaults Record Shop Oldies - 2026-12-27",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Miracles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cfac19e61eed87512315468b",
+              "name": "I've Been Good To You - Alternate Album Version"
+            },
+            {
+              "artists": [
+                "John Prine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b6dfd4043fa67e33d1c12e4",
+              "name": "I Saw Mommy Kissing Santa Claus"
+            },
+            {
+              "artists": [
+                "Little Anthony"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a94e27dce3e3fbc4f47409e9",
+              "name": "I'll Be Home for Christmas"
+            },
+            {
+              "artists": [
+                "Frankie Valli"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273328ba1034774366865d78ac1",
+              "name": "Can't Take My Eyes off You"
+            },
+            {
+              "artists": [
+                "Frankie Valli & The Four Seasons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b96c21e15c091eb98a6c88a4",
+              "name": "Opus 17 (Don't You Worry 'Bout Me)"
+            },
+            {
+              "artists": [
+                "Champion Jack Dupree"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cde527d86c12ce49f860f4be",
+              "name": "Watchin' My Stuff"
+            },
+            {
+              "artists": [
+                "Frankie Ford"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3696929d1f8d772a83b6404",
+              "name": "Roberta"
+            },
+            {
+              "artists": [
+                "Fats Waller"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f6fe178a24ea04dbaf2de4d",
+              "name": "Swingin' Them Jingle Bells"
+            },
+            {
+              "artists": [
+                "Jimmy Butler"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733814d739df75ed72b6f253bf",
+              "name": "Trim Your Tree"
+            },
+            {
+              "artists": [
+                "Little Richard and His Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27302249e5e6dd727ed74407622",
+              "name": "Rip It Up"
+            },
+            {
+              "artists": [
+                "Redbone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9c036242ce9b0ec02409a98",
+              "name": "Give Our Love Another Try - Live"
+            },
+            {
+              "artists": [
+                "Redbone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9c036242ce9b0ec02409a98",
+              "name": "Come and Get Your Love - Live"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23565415/From-The-Vaults-Record-Shop-Oldies",
+          "station": "KPOO",
+          "track_count": 68,
+          "url": "https://open.spotify.com/playlist/4FrZK8ybXyvkeriRBnIbud"
         }
       },
       "needs_reconciliation": false
