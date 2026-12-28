@@ -89640,7 +89640,7 @@
           "start_time": "2026-12-27T15:00:00-0800",
           "end_time": "2026-12-27T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "72z1iAFtKyuiOkuFjrqEhg",
         "desired_uris": [
@@ -89712,8 +89712,101 @@
           "33": "USRH10111712"
         },
         "listing": {
+          "broadcast_end": "2026-12-27T18:00:00-0800",
+          "broadcast_start": "2026-12-27T15:00:00-0800",
+          "imported_at": "2026-12-28T15:59:05.531799089+00:00",
+          "last_updated": "2026-12-28 15:59 UTC",
           "name": "KALX - I Scream Sundaze - 2026-12-27",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Burl Ives"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734cf05b1159b5a54bd6fbde51",
+              "name": "I'll Be Your Baby Tonight"
+            },
+            {
+              "artists": [
+                "Entropic Hop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c889c70d6673a46f4a84e2c0",
+              "name": "All emissaries of assistance are engaged in pacts elsewhere – your turn shall come…eventually"
+            },
+            {
+              "artists": [
+                "Sex Bob-Omb"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f6691b5c24906e0d1833ff1",
+              "name": "Garbage Truck"
+            },
+            {
+              "artists": [
+                "Spinal Tap"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273437556db769990c690e6978c",
+              "name": "Heavy Duty - 2025 Remaster"
+            },
+            {
+              "artists": [
+                "HMLTD"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733613ca42613fac6193f0c237",
+              "name": "Blitzkrieg"
+            },
+            {
+              "artists": [
+                "Eddie Hazel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732537cc7bf694147250deaf19",
+              "name": "California Dreamin'"
+            },
+            {
+              "artists": [
+                "Luxury Skin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395d3fd45e5ca9b257f0a9631",
+              "name": "Bleed for Me"
+            },
+            {
+              "artists": [
+                "Non Plus Temps"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731231dfe75a101bbc0125649c",
+              "name": "The Limit"
+            },
+            {
+              "artists": [
+                "Stone Coal White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319f45c495b4c9c6a26cb64b1",
+              "name": "Move Your Hand"
+            },
+            {
+              "artists": [
+                "Cameo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca0cdc120cc842867df0712c",
+              "name": "Word Up!"
+            },
+            {
+              "artists": [
+                "Stark Reality"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e296f72d6304fd580e749983",
+              "name": "Comrades"
+            },
+            {
+              "artists": [
+                "Steve Miller Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a5a4e864a19413378404898",
+              "name": "Living In The U.S.A."
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23563989/I-Scream-Sundaze",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/72z1iAFtKyuiOkuFjrqEhg"
         }
       },
       "needs_reconciliation": false
