@@ -128490,6 +128490,60 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68709": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68709,
+          "title": "Variety Mix",
+          "url": "https://api.kexp.org/v2/shows/68709/",
+          "start_time": "2026-12-28T22:00:00-08:00",
+          "end_time": "2026-12-29T01:00:00-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:4lyK8sT0dLpxSBv14wtVet",
+          "spotify:track:73g4TyaqsEgcsa2CR4MJ6i",
+          "spotify:track:0cxTnIXyy13AcnHtfPnxpX",
+          "spotify:track:1EGa3uFmvkGChrZeIKxGwB",
+          "spotify:track:1jMaB19DiVR8OihLSuYFOt",
+          "spotify:track:2JDrYZ31xrSxXMqUBg9S23",
+          "spotify:track:3IVaPHncIZWWNjfg29HVLq",
+          "spotify:track:2OSS0Bj2HzL9miOozjoOyv",
+          "spotify:track:56KqaFSGTb7ifpt16t5Y1N",
+          "spotify:track:79XvFZMjyY6JwCpwkGbaym",
+          "spotify:track:70UPnchx8VWjz80N2zhVpq",
+          "spotify:track:5sZDPiOBT2t1yPYaBTDsh0",
+          "spotify:track:7yi6ExUutNRVa8KPgIiprd",
+          "spotify:track:1pKYYY0dkg23sQQXi0Q5zN",
+          "spotify:track:1kDRbnykdWEBarXFyCYS0q",
+          "spotify:track:3yVlZYmWNX3i7QeNIccr1z",
+          "spotify:track:2Xb6wJYGi0QXwURw5WWvI5",
+          "spotify:track:3WKTUeFWGex9j4MTwUBm4D",
+          "spotify:track:3K0SJUQNbOkUprTFcwwAKN",
+          "spotify:track:0IJUKNbnxD7ODsF7hh1AAV",
+          "spotify:track:0rK3OpQaBdmaXZlnkBTjXD",
+          "spotify:track:4c8XvOCEfmjUXPrVcNvWHP",
+          "spotify:track:0JNWmlZF1kwMRtNz71pMa2",
+          "spotify:track:2FCjyYlVUaWtygoK3czgQa",
+          "spotify:track:3cx7a0GEI5aa2NrUuB1Co1",
+          "spotify:track:3EYOJ48Et32uATr9ZmLnAo",
+          "spotify:track:6aHft25VYx80IT8hijlkos",
+          "spotify:track:3yMFBuIdPBdJkkzaPBDjKY",
+          "spotify:track:0ki28p3v35elzrc3th6y90",
+          "spotify:track:1SY2vughwKmVPm1Lmf5Nl7",
+          "spotify:track:4LGKzrdEeBwR9UHCGlDT0W",
+          "spotify:track:6YtkOhiHmf46w1noltVnF2",
+          "spotify:track:1158ckiB5S4cpsdYHDB9IF"
+        ],
+        "listing": {
+          "name": "KEXP - Variety Mix - 2026-12-28 10:00pm",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
