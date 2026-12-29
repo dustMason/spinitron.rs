@@ -90739,7 +90739,7 @@
           "start_time": "2026-12-28T07:00:00-0800",
           "end_time": "2026-12-28T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1Vdgk4Zo2XXIpQATdyZbmV",
         "desired_uris": [
@@ -90788,8 +90788,104 @@
           "21": "USK110402011"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T09:00:00-0800",
+          "broadcast_start": "2026-12-28T07:00:00-0800",
+          "imported_at": "2026-12-29T14:41:58.776302758+00:00",
+          "last_updated": "2026-12-29 14:41 UTC",
           "name": "KALX - Frisson Glädjé - 2026-12-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Jana Irmert"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399a29c5645179e26449019a3",
+              "name": "Sleeping, Listening To The Stars In Darkness"
+            },
+            {
+              "artists": [
+                "Robert Goulet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed2894746ed47009dd87ce93",
+              "name": "Walk Into the Dawn"
+            },
+            {
+              "artists": [
+                "Peter Principle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ee3d8aaf4e2624733f2cc00",
+              "name": "Werewolves at the Gates"
+            },
+            {
+              "artists": [
+                "A.C. Marias"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6d3047d460fa140589526b3",
+              "name": "Trilby's Couch"
+            },
+            {
+              "artists": [
+                "Michael Nau"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e01341151bad6d00b54afa8",
+              "name": "Hi Beam"
+            },
+            {
+              "artists": [
+                "Karl Biscuit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273037213f98eedd53766fd1ab0",
+              "name": "Les mêmes histoires"
+            },
+            {
+              "artists": [
+                "Aksak Maboul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d351c8d84397d35991322b52",
+              "name": "Montagne"
+            },
+            {
+              "artists": [
+                "Dr. Phibes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b11d9f3bad2bb97078eb7e4",
+              "name": "Acid Story"
+            },
+            {
+              "artists": [
+                "Cavern of Anti-Matter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad03b0b3410d95cb35fdff1c",
+              "name": "Mannequin Mass"
+            },
+            {
+              "artists": [
+                "Allah-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fe822f5868d8a310d28d4e0",
+              "name": "Ultramarine"
+            },
+            {
+              "artists": [
+                "Adele Bertei",
+                "Beth B",
+                "Richard Edson",
+                "Scott B"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273834429e9724f0ee657a637e3",
+              "name": "Black Box Disco"
+            },
+            {
+              "artists": [
+                "La Misa Negra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27330bfec50ebb77e72092733c5",
+              "name": "Acróbata Nacional"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23567024/Frisson-Gl%C3%A4dj%C3%A9",
+          "station": "KALX",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/1Vdgk4Zo2XXIpQATdyZbmV"
         }
       },
       "needs_reconciliation": false
