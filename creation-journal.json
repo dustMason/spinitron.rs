@@ -91384,6 +91384,39 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23569683": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23569683,
+          "title": "FREEFORM",
+          "url": "https://spinitron.com/KALX/pl/23569683/FREEFORM",
+          "start_time": "2026-12-28T18:00:00-0800",
+          "end_time": "2026-12-28T20:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5DapFH9ZtD2D6Hm3noVkjx",
+          "spotify:track:5B6blm3q4LpJotPELigLit",
+          "spotify:track:2QWMlZTBznsuJKMUIKoz95",
+          "spotify:track:0Suchq4JWjeHuXTMx6pr9R",
+          "spotify:track:4n23NofxtEOwrkWmAUspOa"
+        ],
+        "source_isrcs": {
+          "1": "USMRG2688302",
+          "2": "BREMI7200592",
+          "3": "FR2X42076195",
+          "4": "QZARB1890504",
+          "5": "USRH11801724"
+        },
+        "listing": {
+          "name": "KALX - FREEFORM - 2026-12-28 6:00pm",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
