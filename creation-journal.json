@@ -127876,7 +127876,7 @@
           "start_time": "2026-12-28T10:00:30-08:00",
           "end_time": "2026-12-28T13:00:44-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "03iRpFKOs1L6rmEj2UMsZL",
         "desired_uris": [
@@ -127919,8 +127919,101 @@
           "spotify:track:288NVD4jOmqw2yukQ0y77i"
         ],
         "listing": {
+          "broadcast_end": "2026-12-28T13:00:44-08:00",
+          "broadcast_start": "2026-12-28T10:00:30-08:00",
+          "imported_at": "2026-12-29T14:56:49.787595690+00:00",
+          "last_updated": "2026-12-29 14:56 UTC",
           "name": "KEXP - The Midday Show - 2026-12-28",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Mates of State"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e98d27ee164e99b6ebe379b6",
+              "name": "Think Long"
+            },
+            {
+              "artists": [
+                "Being Dead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381c060eeedf7779f9de8a98a",
+              "name": "Man or Myth"
+            },
+            {
+              "artists": [
+                "Twen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ded6416fdfd6529b9afaf72f",
+              "name": "Godlike"
+            },
+            {
+              "artists": [
+                "DIIV"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392eb21c31a0d59b7fe4f3483",
+              "name": "Dare Me"
+            },
+            {
+              "artists": [
+                "Stoneyard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6b05415962b8beecdc7ec72",
+              "name": "Talking Past Me"
+            },
+            {
+              "artists": [
+                "Appleseed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733575196e1c5e1a187754075f",
+              "name": "Is it the Glow of Streetlights or Heaven?"
+            },
+            {
+              "artists": [
+                "PISS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27364dd93c7a3c89fa6dac3f7f6",
+              "name": "i wanted to be a singer"
+            },
+            {
+              "artists": [
+                "Bikini Kill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273796d18ef5544ed83990e8d79",
+              "name": "Distinct Complicity"
+            },
+            {
+              "artists": [
+                "Art d'Ecco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae72ad76b3e13b14cbd5ec45",
+              "name": "The Death of Indie"
+            },
+            {
+              "artists": [
+                "BODEGA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b5222f7cc79e5ee814f81cb",
+              "name": "Weather Me"
+            },
+            {
+              "artists": [
+                "The Breeders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbf772eed6abce36ddf9233c",
+              "name": "Cannonball"
+            },
+            {
+              "artists": [
+                "Dinosaur Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273612e30fdaa4c9d5f758dac6c",
+              "name": "Feel the Pain"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68705/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/03iRpFKOs1L6rmEj2UMsZL"
         }
       },
       "needs_reconciliation": false
