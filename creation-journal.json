@@ -91950,7 +91950,7 @@
           "start_time": "2026-12-29T00:00:00-0800",
           "end_time": "2026-12-29T01:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2kVwtLLdWRbsg3KihhkVRA",
         "desired_uris": [
@@ -91976,8 +91976,80 @@
           "9": "GBE8H2680004"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T01:00:00-0800",
+          "broadcast_start": "2026-12-29T00:00:00-0800",
+          "imported_at": "2026-12-29T14:47:40.999950252+00:00",
+          "last_updated": "2026-12-29 14:47 UTC",
           "name": "KALX - Information Overload - 2026-12-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Jonny Greenwood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273607632c91d0e79c1dc5d9b99",
+              "name": "I Need the Greeting Code"
+            },
+            {
+              "artists": [
+                "Dream Crease"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed8b842580673cae1cbdbe64",
+              "name": "Blue Hour in the Living Room"
+            },
+            {
+              "artists": [
+                "Gregory Uhlmann"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b6aba1434488b32f979955c",
+              "name": "Bristlecone"
+            },
+            {
+              "artists": [
+                "Entropic Hop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c889c70d6673a46f4a84e2c0",
+              "name": "A soft foretoken of fading at the world’s far brink"
+            },
+            {
+              "artists": [
+                "AVA RABIAT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735bcb57b5d5eb41cef42055b1",
+              "name": "Piekło Niebo"
+            },
+            {
+              "artists": [
+                "Alwin Nikolais"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd2e0dacfa202136fcd80a2b",
+              "name": "REVELS: Dance 3"
+            },
+            {
+              "artists": [
+                "Gregory Uhlmann"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b6aba1434488b32f979955c",
+              "name": "Days"
+            },
+            {
+              "artists": [
+                "Mark Vernon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9d703e0f334f7c555f6ca7b",
+              "name": "Anaesthetic Machine 2"
+            },
+            {
+              "artists": [
+                "Adrian Rew"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8c42282f09c547c311ea07c",
+              "name": "1/1/2014 - Greektown Casino, Detroit, MI"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23570926/Information-Overload",
+          "station": "KALX",
+          "track_count": 9,
+          "url": "https://open.spotify.com/playlist/2kVwtLLdWRbsg3KihhkVRA"
         }
       },
       "needs_reconciliation": false
