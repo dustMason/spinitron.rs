@@ -194407,7 +194407,7 @@
           "start_time": "2026-12-28T09:00:00-0800",
           "end_time": "2026-12-28T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4Qd3RZaruV7ZaCBnN6sbuN",
         "desired_uris": [
@@ -194507,8 +194507,102 @@
           "46": "USPR37700004"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T12:00:00-0800",
+          "broadcast_start": "2026-12-28T09:00:00-0800",
+          "imported_at": "2026-12-29T14:49:30.928080142+00:00",
+          "last_updated": "2026-12-29 14:49 UTC",
           "name": "KPOO - The Power of Blues Compels You - 2026-12-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Joe Liggins & His Honeydrippers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27353258a4bccd474b685d26c6a",
+              "name": "Pink Champagne"
+            },
+            {
+              "artists": [
+                "Lambert, Hendricks & Ross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d018ff3d118a5561acdcb41",
+              "name": "Gimme That Wine"
+            },
+            {
+              "artists": [
+                "Billie Holiday",
+                "Sy Oliver & His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ef5677049d3e4a2a7f4747d",
+              "name": "Gimme A Pigfoot And A Bottle Of Beer - Single Version"
+            },
+            {
+              "artists": [
+                "Nina Simone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f2d31ca9c686818b7865fce9",
+              "name": "Gin House Blues"
+            },
+            {
+              "artists": [
+                "Memphis Jug Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ad3e6549086a843a5a53ed9",
+              "name": "Rukus Juice And Chittlin'"
+            },
+            {
+              "artists": [
+                "Vera Hall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385417ded8e35de4414af6ae5",
+              "name": "I Been Drinking"
+            },
+            {
+              "artists": [
+                "Lucille Bogan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ad3e6549086a843a5a53ed9",
+              "name": "Drinking Blues"
+            },
+            {
+              "artists": [
+                "Merline Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ad3e6549086a843a5a53ed9",
+              "name": "Bad Whiskey Blues"
+            },
+            {
+              "artists": [
+                "Oscar Brown, Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273032eedea04d49fe70f18e32b",
+              "name": "Somebody Buy Me a Drink"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273408bdc86ae1bc9d00918f56a",
+              "name": "Let's Go Get Stoned - 2024 Remaster"
+            },
+            {
+              "artists": [
+                "Charley Jordan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ad3e6549086a843a5a53ed9",
+              "name": "Cherry Wine Woman"
+            },
+            {
+              "artists": [
+                "Luther Allison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273413d9f75bbccd9b78822a788",
+              "name": "Cherry Red Wine"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23567560/The-Power-of-Blues-Compels-You",
+          "station": "KPOO",
+          "track_count": 46,
+          "url": "https://open.spotify.com/playlist/4Qd3RZaruV7ZaCBnN6sbuN"
         }
       },
       "needs_reconciliation": false
