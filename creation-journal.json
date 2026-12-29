@@ -91262,6 +91262,47 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23569398": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23569398,
+          "title": "Take Five",
+          "url": "https://spinitron.com/KALX/pl/23569398/Take-Five",
+          "start_time": "2026-12-28T17:00:00-0800",
+          "end_time": "2026-12-28T18:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5H1CdKM0WdoneaA9bBCR4G",
+          "spotify:track:1VXaxky4EGTJw7bFid51rs",
+          "spotify:track:4FWANQ4tsBzP0jX9skPprP",
+          "spotify:track:4i84C5WhvH5CZFtQTYs13F",
+          "spotify:track:0LFsP08b6y2p6ad8c87DZF",
+          "spotify:track:6yzBHTvlLYfwZr75lW4fdY",
+          "spotify:track:46iKX8NtbEaVxuR8I7dI3f",
+          "spotify:track:3asAyVx1OdynBHNWGRiQis",
+          "spotify:track:03dNke2Nl8lG5zRXqSckXl"
+        ],
+        "source_isrcs": {
+          "1": "QT5TR2600004",
+          "2": "USUM72511044",
+          "3": "USA2B2602674",
+          "4": "DEB332487904",
+          "5": "USMAR2524201",
+          "6": "USC4R2665911",
+          "7": "DEA892600078",
+          "8": "GBVEV2600084",
+          "9": "DEA892600111"
+        },
+        "listing": {
+          "name": "KALX - Take Five - 2026-12-28",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
