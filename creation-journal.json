@@ -91097,7 +91097,7 @@
           "start_time": "2026-12-28T15:00:00-0800",
           "end_time": "2026-12-28T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5ReKxCMpI06TZBHwLyBi6v",
         "desired_uris": [
@@ -91155,8 +91155,109 @@
           "25": "DEOV42600153"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T17:00:00-0800",
+          "broadcast_start": "2026-12-28T15:00:00-0800",
+          "imported_at": "2026-12-29T14:43:25.061710741+00:00",
+          "last_updated": "2026-12-29 14:43 UTC",
           "name": "KALX - No Motion Picture - 2026-12-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Andrew Kim",
+                "Rodney Whitaker",
+                "Randy Napoleon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5abb56ebc5f5d4b45235294",
+              "name": "Stella by Starlight"
+            },
+            {
+              "artists": [
+                "Illyah Kuryahkin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6c8ad4b1e6ec4c2043f0bf3",
+              "name": "Sixchannels"
+            },
+            {
+              "artists": [
+                "sachi's mirror"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337b0141bb17fb42d734a7a9e",
+              "name": "Nobody"
+            },
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273522088789d49e216d9818292",
+              "name": "Rainy Day, Dream Away"
+            },
+            {
+              "artists": [
+                "Anna Butterss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a2700472147532e655f4a10",
+              "name": "Breadrich"
+            },
+            {
+              "artists": [
+                "Will Bernard",
+                "Freelance Subversives",
+                "Robert Walter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2c5e783fd6888696c0168c5",
+              "name": "Chapter and Verse"
+            },
+            {
+              "artists": [
+                "Miles Davis",
+                "Michel Legrand",
+                "Chuck Findley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1e5f6bd5c45bb4b28c8ca88",
+              "name": "Letter as Hero - 2015 Remaster"
+            },
+            {
+              "artists": [
+                "Joseph Dee Bradshaw"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbee419768871efdecf7420d",
+              "name": "An Exhausted Jeremiad"
+            },
+            {
+              "artists": [
+                "Al Di Meola",
+                "John McLaughlin",
+                "Paco de Lucía"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27387f12558ec3b8a6e4d6c67ad",
+              "name": "Guardian Angel - Live at Warfield Theatre, San Francisco, CA - December 5, 1980"
+            },
+            {
+              "artists": [
+                "Mammal Hands"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739153b16301e176a01ccb7cd6",
+              "name": "Paper Boats"
+            },
+            {
+              "artists": [
+                "The Durutti Column"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc564e41986d0a1947becb93",
+              "name": "The Truth"
+            },
+            {
+              "artists": [
+                "Robin Trower"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732cabb805fc9358007206bb53",
+              "name": "In This Place - 2007 Remaster"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23568867/No-Motion-Picture",
+          "station": "KALX",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/5ReKxCMpI06TZBHwLyBi6v"
         }
       },
       "needs_reconciliation": false
