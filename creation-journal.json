@@ -91272,7 +91272,7 @@
           "start_time": "2026-12-28T17:00:00-0800",
           "end_time": "2026-12-28T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4U0awxunEUcuqx81XgnWP4",
         "desired_uris": [
@@ -91298,8 +91298,88 @@
           "9": "DEA892600111"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T18:00:00-0800",
+          "broadcast_start": "2026-12-28T17:00:00-0800",
+          "imported_at": "2026-12-29T14:44:07.573323467+00:00",
+          "last_updated": "2026-12-29 14:44 UTC",
           "name": "KALX - Take Five - 2026-12-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Pat Metheny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392de20cccef1edaf203565a0",
+              "name": "SE-O"
+            },
+            {
+              "artists": [
+                "Joel Ross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ceadb16f84c18800f4083500",
+              "name": "Word for Word"
+            },
+            {
+              "artists": [
+                "Christian McBride",
+                "Ursa Major"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c5e7fd2b90a6fd9aabc523c0",
+              "name": "Familiar Steps"
+            },
+            {
+              "artists": [
+                "Steve Swallow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c2fda96993d5782c80c4770",
+              "name": "Four"
+            },
+            {
+              "artists": [
+                "Emmet Cohen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732bfb4ab41f5a579c992b4144",
+              "name": "Budo"
+            },
+            {
+              "artists": [
+                "Nicholas Payton",
+                "Butcher Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273923994f2a27fe6b5d7f47e38",
+              "name": "So What"
+            },
+            {
+              "artists": [
+                "Mammal Hands"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739153b16301e176a01ccb7cd6",
+              "name": "Paper Boats"
+            },
+            {
+              "artists": [
+                "Chris Potter",
+                "Burniss Travis",
+                "Bill Frisell",
+                "Nate Smith",
+                "Rane Moore",
+                "Zekkereya El-Magharbel",
+                "Sara Caswell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379d437d3398c3b5f29239603",
+              "name": "Sister Annie"
+            },
+            {
+              "artists": [
+                "Shalosh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732698e7563520e1215271df6a",
+              "name": "Point of Gravity"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23569398/Take-Five",
+          "station": "KALX",
+          "track_count": 9,
+          "url": "https://open.spotify.com/playlist/4U0awxunEUcuqx81XgnWP4"
         }
       },
       "needs_reconciliation": false
