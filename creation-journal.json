@@ -91796,7 +91796,7 @@
           "start_time": "2026-12-28T22:00:00-0800",
           "end_time": "2026-12-29T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0oseHY2WFxUhi2FkfYHlRm",
         "desired_uris": [
@@ -91837,8 +91837,105 @@
           "17": "GBE8H2680005"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T00:00:00-0800",
+          "broadcast_start": "2026-12-28T22:00:00-0800",
+          "imported_at": "2026-12-29T14:46:58.592303664+00:00",
+          "last_updated": "2026-12-29 14:46 UTC",
           "name": "KALX - Can't Do Nathan Hour - 2026-12-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Hailu Mergia",
+                "The Walias"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317734eeb912b943112ef461a",
+              "name": "Aya Belew Belew"
+            },
+            {
+              "artists": [
+                "The Cookies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273418840efdc3c4f68bb7120cd",
+              "name": "Softly In the Night"
+            },
+            {
+              "artists": [
+                "Ketty Lester"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736848f86845198ef5aee4aff5",
+              "name": "Love Letters"
+            },
+            {
+              "artists": [
+                "Cameron Winter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f7045289e0dc19f1d45aa5d",
+              "name": "It All Fell in the River - Live at Carnegie Hall"
+            },
+            {
+              "artists": [
+                "Robert Wyatt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323fb9509f6194ad5dcefe3ca",
+              "name": "Heaps Of Sheeps"
+            },
+            {
+              "artists": [
+                "Captain Beefheart & His Magic Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391e47aa4c7dff1b0a537f0d6",
+              "name": "A Carrot Is As Close As A Rabbit Gets To A Diamond"
+            },
+            {
+              "artists": [
+                "Mike Cooper",
+                "Pierre Bastien",
+                "Mark Cunningham"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fe3d442a0d7a83d30821077",
+              "name": "HAT YAI"
+            },
+            {
+              "artists": [
+                "Lou Reed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b76ad3818a93316616776f9",
+              "name": "Metal Machine Music, Pt. 1"
+            },
+            {
+              "artists": [
+                "Happy Jawbone Family Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273321ca78c1e9046953dc6e94b",
+              "name": "Livin' Foul"
+            },
+            {
+              "artists": [
+                "Holy Shit",
+                "Ariel Pink"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346b11c24067bf17c1717d714",
+              "name": "Tokyo Gamblers"
+            },
+            {
+              "artists": [
+                "Julian Arthur Young"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f066015dd1666db0be321ce",
+              "name": "Dream Whispering Stardust"
+            },
+            {
+              "artists": [
+                "Daniel Johnston"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737adb75a590be058c199fd923",
+              "name": "Don't Let the Sun Go Down"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23570542/Can-t-Do-Nathan-Hour",
+          "station": "KALX",
+          "track_count": 17,
+          "url": "https://open.spotify.com/playlist/0oseHY2WFxUhi2FkfYHlRm"
         }
       },
       "needs_reconciliation": false
