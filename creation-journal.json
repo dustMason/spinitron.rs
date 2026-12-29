@@ -194154,7 +194154,7 @@
           "start_time": "2026-12-28T05:00:00-0800",
           "end_time": "2026-12-28T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5pZ8BJRl8LWDLoCcxuxliI",
         "desired_uris": [
@@ -194298,8 +194298,101 @@
           "68": "US9391100130"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T09:00:00-0800",
+          "broadcast_start": "2026-12-28T05:00:00-0800",
+          "imported_at": "2026-12-29T14:48:43.125665907+00:00",
+          "last_updated": "2026-12-29 14:48 UTC",
           "name": "KPOO - Record Shop Oldies - Variety Oldies - 2026-12-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "The Penguins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2e2e8168be7808756f982e8",
+              "name": "Memories - digitally remastered"
+            },
+            {
+              "artists": [
+                "Big Star"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b322aa654ef1a3807f2fec2",
+              "name": "In The Street - Single Mix"
+            },
+            {
+              "artists": [
+                "The Ronettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734694c5b97d3a88efb5fc71b5",
+              "name": "Walking In the Rain"
+            },
+            {
+              "artists": [
+                "Frankie Valli & The Four Seasons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ab7c6a329a5230b3e763d0b",
+              "name": "Silence Is Golden - 2007 Remaster"
+            },
+            {
+              "artists": [
+                "Frankie Valli & The Four Seasons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b96c21e15c091eb98a6c88a4",
+              "name": "Opus 17 (Don't You Worry 'Bout Me)"
+            },
+            {
+              "artists": [
+                "Dobie Gray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27341bf81dd00d8f7788406d8d4",
+              "name": "Drift Away"
+            },
+            {
+              "artists": [
+                "The Everly Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e56f3356110c0bb75a907379",
+              "name": "The Wayward Wind - 2007 Remaster"
+            },
+            {
+              "artists": [
+                "Jody Reynolds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389213f4ce6d147d8c6bc24d3",
+              "name": "Endless Sleep"
+            },
+            {
+              "artists": [
+                "Gogi Grant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4110b9793a5400bfba7c97f",
+              "name": "The Wayward Wind"
+            },
+            {
+              "artists": [
+                "The Shangri-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739bd4306ef696c6fcfd8e417b",
+              "name": "Past, Present & Future"
+            },
+            {
+              "artists": [
+                "Rufus Wonder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273257052373f3fcdfffb91e27e",
+              "name": "Under the Moon"
+            },
+            {
+              "artists": [
+                "The Five Satins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ac9397249b7fe94a56d5f896",
+              "name": "She's Gone"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23566680/Record-Shop-Oldies-Variety-Oldies",
+          "station": "KPOO",
+          "track_count": 68,
+          "url": "https://open.spotify.com/playlist/5pZ8BJRl8LWDLoCcxuxliI"
         }
       },
       "needs_reconciliation": false
