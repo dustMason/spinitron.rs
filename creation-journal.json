@@ -90900,7 +90900,7 @@
           "start_time": "2026-12-28T09:00:00-0800",
           "end_time": "2026-12-28T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "77Jl6I3KxqekPCzyTUeSgu",
         "desired_uris": [
@@ -90986,8 +90986,103 @@
           "40": "USRY22200007"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T12:00:00-0800",
+          "broadcast_start": "2026-12-28T09:00:00-0800",
+          "imported_at": "2026-12-29T14:42:42.682304005+00:00",
+          "last_updated": "2026-12-29 14:42 UTC",
           "name": "KALX - FREEFORM - 2026-12-28 9:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ricky Nelson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731643ddadb5ae034cdab6ea90",
+              "name": "Lonesome Town"
+            },
+            {
+              "artists": [
+                "The Peanuts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335a30e3a27607823b1840264",
+              "name": "恋のバカンス"
+            },
+            {
+              "artists": [
+                "Peter And Gordon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4aa71fa30e2132133b55943",
+              "name": "A World Without Love - Stereo; 1999 Remaster"
+            },
+            {
+              "artists": [
+                "The Devilettes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342ab3a7eb7147a63be2d0761",
+              "name": "I'll Say Yes"
+            },
+            {
+              "artists": [
+                "Elvis Presley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736811d4dc78f72315abe34553",
+              "name": "Tomorrow Is A Long Time"
+            },
+            {
+              "artists": [
+                "The Delmore Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c487c843a89896380176ba22",
+              "name": "Blues Stay Away From Me"
+            },
+            {
+              "artists": [
+                "Hiroshi Yoshimura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9d0d885187cf705bdf6ebe9",
+              "name": "Dancing Creek"
+            },
+            {
+              "artists": [
+                "Phoebe Bridgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325a647ace83ba32770ab5d0f",
+              "name": "The Governor’s Waltz"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Haruomi Hosono"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d100df0be7285a2f1176c7a",
+              "name": "The Pavements Light (feat. Haruomi Hosono)"
+            },
+            {
+              "artists": [
+                "Rostam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a2f03f46ee2ebeae5f9f47f",
+              "name": "Gwan (Instrumental)"
+            },
+            {
+              "artists": [
+                "Hailu Mergia",
+                "The Walias"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317734eeb912b943112ef461a",
+              "name": "Endegena"
+            },
+            {
+              "artists": [
+                "The Who"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273692c12f604e384578a70272f",
+              "name": "Magic Bus - Live"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23567456/FREEFORM",
+          "station": "KALX",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/77Jl6I3KxqekPCzyTUeSgu"
         }
       },
       "needs_reconciliation": false
