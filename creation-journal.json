@@ -194706,7 +194706,7 @@
           "start_time": "2026-12-28T13:00:00-0800",
           "end_time": "2026-12-28T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0s93BI8fdqH4bRp0bymSuZ",
         "desired_uris": [
@@ -194756,8 +194756,101 @@
           "21": "USUM70984241"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T15:00:00-0800",
+          "broadcast_start": "2026-12-28T13:00:00-0800",
+          "imported_at": "2026-12-29T14:50:55.960087439+00:00",
+          "last_updated": "2026-12-29 14:50 UTC",
           "name": "KPOO - Soul Explosion - 2026-12-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Stevie Wonder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a14b08b9a6616e121df5e8b0",
+              "name": "Big Brother"
+            },
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273554460de620d4e9ccda4f552",
+              "name": "Save The Children"
+            },
+            {
+              "artists": [
+                "Earth, Wind & Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f01bece420afd9d24468d620",
+              "name": "Keep Your Head to the Sky"
+            },
+            {
+              "artists": [
+                "Earth, Wind & Fire"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273980caf4dd525a15f08f8cb87",
+              "name": "That's The Way Of The World"
+            },
+            {
+              "artists": [
+                "Johnnie Morisette"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365d00dfdb5420906ab4ff135",
+              "name": "Gotta Keep Smiling (So Trouble Won't Come)"
+            },
+            {
+              "artists": [
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273940050377c3d71ce35d5b118",
+              "name": "Mashed Potatoes '66 - Instrumental"
+            },
+            {
+              "artists": [
+                "Sly Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361774b61ac796209346464fd",
+              "name": "Out of Sight"
+            },
+            {
+              "artists": [
+                "The Jackson 5"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739df68560791d0b3dab491867",
+              "name": "2-4-6-8"
+            },
+            {
+              "artists": [
+                "The O'Jays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f47ddc9a784c4502e446f36",
+              "name": "Stairway to Heaven"
+            },
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e5e1bcd0cb3d1485b6b74e1",
+              "name": "For the Good Times"
+            },
+            {
+              "artists": [
+                "Al Green"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735bba82fc0d047f6f23177767",
+              "name": "Oh, Pretty Woman"
+            },
+            {
+              "artists": [
+                "Curtis Mayfield"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273177fea3fc7f8075fdb40f167",
+              "name": "Give Me Your Love (Love Song)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23568462/Soul-Explosion",
+          "station": "KPOO",
+          "track_count": 21,
+          "url": "https://open.spotify.com/playlist/0s93BI8fdqH4bRp0bymSuZ"
         }
       },
       "needs_reconciliation": false
