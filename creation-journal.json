@@ -194865,7 +194865,7 @@
           "start_time": "2026-12-28T15:00:00-0800",
           "end_time": "2026-12-28T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "21iUXGScf1G9TVJSDjBTF5",
         "desired_uris": [
@@ -194941,8 +194941,106 @@
           "34": "DEPZ67648237"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T18:00:00-0800",
+          "broadcast_start": "2026-12-28T15:00:00-0800",
+          "imported_at": "2026-12-29T14:51:41.495999669+00:00",
+          "last_updated": "2026-12-29 14:51 UTC",
           "name": "KPOO - Gramophoney Baloney - 2026-12-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "David Gómez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27390ca61362e890acfd2af3dd2",
+              "name": "La Nuit de Déborah"
+            },
+            {
+              "artists": [
+                "Mississippi Sheiks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b5bf1abbdc0f4133fc30cc2",
+              "name": "Unhappy Blues"
+            },
+            {
+              "artists": [
+                "Rita Abatzi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273528f843905cd97a1aa0b2143",
+              "name": "Gia Tin Agapi Sou"
+            },
+            {
+              "artists": [
+                "La Niña de los Peines",
+                "Antonio Moreno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324d404119f35c81b85f5107a",
+              "name": "Bulerías: Manolo Reyes (with Antonio Moreno)"
+            },
+            {
+              "artists": [
+                "Sonny Boy Williamson I"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a78b8e10bfe20026238aad9d",
+              "name": "Insurance Man Blues"
+            },
+            {
+              "artists": [
+                "Markos Vamvakaris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfb40445fe66c39a1568b761",
+              "name": "Arap"
+            },
+            {
+              "artists": [
+                "Mohammed Rafi",
+                "H Khan Mastana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dbdac32298d9046380ca408a",
+              "name": "Watan Ki Raah Mein"
+            },
+            {
+              "artists": [
+                "Tau Moe's Hawaiian Jazzites"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735abc86f2f163f36f2f136eb5",
+              "name": "U Like, Noa Like"
+            },
+            {
+              "artists": [
+                "Various Artists"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2fa6b4e1ba4fb204825760a",
+              "name": "Saint-Saens Carnival Of The Animals - Aquarium"
+            },
+            {
+              "artists": [
+                "La Niña de los Peines",
+                "Melchor De Marchena"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c621a4e09bcfc180cf84e02b",
+              "name": "Fiestas: Cai Es una Población / Según Unos Amigos (with Melchor de Marchena)"
+            },
+            {
+              "artists": [
+                "Alexander Glazunov",
+                "Pablo Casals",
+                "Edouard Gendron"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c8a0a6a8c3ddb57aebb12db",
+              "name": "2 Pieces for Cello & Orchestra, Op. 20: No. 1, Mélodie (Arr. for Cello & Piano)"
+            },
+            {
+              "artists": [
+                "The Syncopations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b6097454a473175bc5f563b",
+              "name": "Out In The Cold Again"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23568947/Gramophoney-Baloney",
+          "station": "KPOO",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/21iUXGScf1G9TVJSDjBTF5"
         }
       },
       "needs_reconciliation": false
