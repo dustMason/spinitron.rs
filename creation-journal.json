@@ -194617,7 +194617,7 @@
           "start_time": "2026-12-28T12:00:00-0800",
           "end_time": "2026-12-28T13:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2wBl5ipmS1vxkTppu2LgrH",
         "desired_uris": [
@@ -194637,8 +194637,61 @@
           "6": "USNLR1600917"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T13:00:00-0800",
+          "broadcast_start": "2026-12-28T12:00:00-0800",
+          "imported_at": "2026-12-29T14:50:13.328736266+00:00",
+          "last_updated": "2026-12-29 14:50 UTC",
           "name": "KPOO - Let Me Touch Your Mind - 2026-12-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Journey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370b5c118e7ac6b8a457e81e8",
+              "name": "Lights (2024 Remaster)"
+            },
+            {
+              "artists": [
+                "Otis Redding"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273359ef0f3768656061aaf8115",
+              "name": "(Sittin' On) the Dock of the Bay"
+            },
+            {
+              "artists": [
+                "Sly & The Family Stone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de27ae35f785ac370120ab14",
+              "name": "Luv N' Haight - Single Version"
+            },
+            {
+              "artists": [
+                "Crazy Ex-Girlfriend Cast",
+                "Rachel Bloom"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2682f9803c2d2f1531ecd39",
+              "name": "Heavy Boobs (feat. Rachel Bloom)"
+            },
+            {
+              "artists": [
+                "B.B. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d57ff05b7e84b53452e9982e",
+              "name": "Mean Ole Frisco"
+            },
+            {
+              "artists": [
+                "Crazy Ex-Girlfriend Cast",
+                "Santino Fontana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa3293e605dec5efa704caa3",
+              "name": "Greg's Drinking Song (feat. Santino Fontana)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23568347/Let-Me-Touch-Your-Mind",
+          "station": "KPOO",
+          "track_count": 6,
+          "url": "https://open.spotify.com/playlist/2wBl5ipmS1vxkTppu2LgrH"
         }
       },
       "needs_reconciliation": false
