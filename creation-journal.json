@@ -91394,7 +91394,7 @@
           "start_time": "2026-12-28T18:00:00-0800",
           "end_time": "2026-12-28T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1TbGMzH8gvyhFUn47iAuiM",
         "desired_uris": [
@@ -91412,8 +91412,54 @@
           "5": "USRH11801724"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T20:00:00-0800",
+          "broadcast_start": "2026-12-28T18:00:00-0800",
+          "imported_at": "2026-12-29T14:44:50.141451594+00:00",
+          "last_updated": "2026-12-29 14:44 UTC",
           "name": "KALX - FREEFORM - 2026-12-28 6:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Elanor Moss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a6f249e10af403bc3b514d6",
+              "name": "Again, My Love"
+            },
+            {
+              "artists": [
+                "Nelson Angelo",
+                "Joyce Moreno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dbfa1bf175786a9bd2d3afa7",
+              "name": "Um Gosto De Fruta"
+            },
+            {
+              "artists": [
+                "Luiz Bonfá"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc68119636179eb966102594",
+              "name": "Pernambuco"
+            },
+            {
+              "artists": [
+                "Blvck Spvde",
+                "Arshad Goods"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6c0883dec87b7f7346648df",
+              "name": "Miss Me"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273105086205323b81177c709d4",
+              "name": "17 Days - Piano & A Microphone 1983 Version"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23569683/FREEFORM",
+          "station": "KALX",
+          "track_count": 5,
+          "url": "https://open.spotify.com/playlist/1TbGMzH8gvyhFUn47iAuiM"
         }
       },
       "needs_reconciliation": false
