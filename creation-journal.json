@@ -128500,7 +128500,7 @@
           "start_time": "2026-12-28T22:00:00-08:00",
           "end_time": "2026-12-29T01:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5r0dakJsrqD3W38AbcYdWV",
         "desired_uris": [
@@ -128539,8 +128539,106 @@
           "spotify:track:1158ckiB5S4cpsdYHDB9IF"
         ],
         "listing": {
+          "broadcast_end": "2026-12-29T01:00:00-08:00",
+          "broadcast_start": "2026-12-28T22:00:00-08:00",
+          "imported_at": "2026-12-29T14:59:43.061893201+00:00",
+          "last_updated": "2026-12-29 14:59 UTC",
           "name": "KEXP - Variety Mix - 2026-12-28 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Vince Staples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f66ba1e9dc850969f65ce5a5",
+              "name": "Tulsa, OK"
+            },
+            {
+              "artists": [
+                "Tierra Whack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273392f5d72b8ce4dc3d3311356",
+              "name": "SCARECROW"
+            },
+            {
+              "artists": [
+                "BALACLAVA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273091bed3f76ab132d987381c4",
+              "name": "WHAT A REGULAR DAY"
+            },
+            {
+              "artists": [
+                "The Smashing Pumpkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735274788f34fc7656d2856dfd",
+              "name": "Soma - 2011 Remaster"
+            },
+            {
+              "artists": [
+                "Soundgarden"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735124ed45a94033830b320500",
+              "name": "Spoonman"
+            },
+            {
+              "artists": [
+                "Josiah De Disciple",
+                "Fency",
+                "Kabza De Small"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a055fea964ac8d12c8356b39",
+              "name": "Sponono"
+            },
+            {
+              "artists": [
+                "Teddy Pendergrass"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392814491369f15e56003306b",
+              "name": "Love T.K.O."
+            },
+            {
+              "artists": [
+                "monolog",
+                "Patrice Rushen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ca6f0108c8cf79e5ca472bb",
+              "name": "Remind me"
+            },
+            {
+              "artists": [
+                "The Clash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273280b72ca76b4734debfc190e",
+              "name": "Rock the Casbah - Remastered"
+            },
+            {
+              "artists": [
+                "Ezra Collective",
+                "Leona Lewis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d02e8be17bfe4eb4afb2141",
+              "name": "All I Need (feat. Leona Lewis)"
+            },
+            {
+              "artists": [
+                "Brittany Howard",
+                "Robert Glasper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2812723eb3ac27cd45bd976",
+              "name": "Makings of Tomorrow (from the Netflix Film \"14TH\")"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "King Of The Lower East Side"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68709/",
+          "station": "KEXP",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/5r0dakJsrqD3W38AbcYdWV"
         }
       },
       "needs_reconciliation": false
