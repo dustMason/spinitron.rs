@@ -91474,7 +91474,7 @@
           "start_time": "2026-12-28T18:00:00-0800",
           "end_time": "2026-12-28T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4SnRUTj04YsUiutLeGJBul",
         "desired_uris": [
@@ -91522,8 +91522,102 @@
           "20": "USSM17700133"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T20:00:00-0800",
+          "broadcast_start": "2026-12-28T18:00:00-0800",
+          "imported_at": "2026-12-29T14:45:33.104324424+00:00",
+          "last_updated": "2026-12-29 14:45 UTC",
           "name": "KALX - Explorar El Espacio - 2026-12-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Paul Lowe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365ed3d482f96fbd6541cfc5e",
+              "name": "Let's Work It Out"
+            },
+            {
+              "artists": [
+                "Johnny Nash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f63a349a3a8d7c73ac6b4c33",
+              "name": "Stir It Up"
+            },
+            {
+              "artists": [
+                "Karate Boogaloo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0e0e9e7d8eabdc14eccd6f7",
+              "name": "Butterfly"
+            },
+            {
+              "artists": [
+                "Kadhja Bonet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a90c9a1df21961fa5b1dc754",
+              "name": "Honeycomb"
+            },
+            {
+              "artists": [
+                "L'Rain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ea5a26ce4370090fc6698f4",
+              "name": "elmyra"
+            },
+            {
+              "artists": [
+                "Richard Swift"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a2011c0dd39ed6cec55777e2",
+              "name": "Lady Luck"
+            },
+            {
+              "artists": [
+                "Marco Benevento"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734f4a70717c8795494e03b0eb",
+              "name": "Frizzante"
+            },
+            {
+              "artists": [
+                "Johnny \"Hammond\" Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fdac986356f97ecd7e7b20bb",
+              "name": "Tell Me What To Do"
+            },
+            {
+              "artists": [
+                "Gabriel Garzón-Montano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa65ae0d892b16c6ce01a49f",
+              "name": "Fruitflies (Instrumental)"
+            },
+            {
+              "artists": [
+                "Cargo Cult"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e62da2f8b333c6eb110cdff5",
+              "name": "Plaid City"
+            },
+            {
+              "artists": [
+                "Bembeya Jazz National"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273168637755e70db9d9b9e1e6f",
+              "name": "Armée guinéenne"
+            },
+            {
+              "artists": [
+                "Daniel Ögren",
+                "Anna Ahnlund"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f5c45988d06c5cfc766f4db",
+              "name": "Idag"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23569747/Explorar-El-Espacio",
+          "station": "KALX",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/4SnRUTj04YsUiutLeGJBul"
         }
       },
       "needs_reconciliation": false
