@@ -91632,7 +91632,7 @@
           "start_time": "2026-12-28T20:00:00-0800",
           "end_time": "2026-12-28T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6hI4TBpCuQNTnCeD3kOKib",
         "desired_uris": [
@@ -91684,8 +91684,104 @@
           "22": "QM84B2610901"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T22:00:00-0800",
+          "broadcast_start": "2026-12-28T20:00:00-0800",
+          "imported_at": "2026-12-29T14:46:15.697345733+00:00",
+          "last_updated": "2026-12-29 14:46 UTC",
           "name": "KALX - Maltodextrin's Fantastic Contraption - 2026-12-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Blue Aeroplanes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea06c4cedbc32eea9ce46bf7",
+              "name": "Veils of Colour"
+            },
+            {
+              "artists": [
+                "IROIRO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f023636718d6f3e636136768",
+              "name": "Once - Single Mix"
+            },
+            {
+              "artists": [
+                "Decisive Pink",
+                "Kate NV",
+                "Deradoorian"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738d4ff9fe613d31e7fdbf36fe",
+              "name": "Ode to Boy"
+            },
+            {
+              "artists": [
+                "The Fall"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1172bc8806d12311f01be20",
+              "name": "Serum"
+            },
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90986196d15b366f05a844",
+              "name": "The Spinning Continuous"
+            },
+            {
+              "artists": [
+                "Frankie Valli & The Four Seasons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab35761162c2d26e94c54aee",
+              "name": "Beggin' (Pilooski Re-Edit) - Remix"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Panda Bear"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d100df0be7285a2f1176c7a",
+              "name": "Highfield (feat. Panda Bear)"
+            },
+            {
+              "artists": [
+                "Chat Pile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab1229a45362b56b4d06a405",
+              "name": "Deep Blue"
+            },
+            {
+              "artists": [
+                "my bloody valentine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a9e1c1a36e241f3e1db48ee",
+              "name": "thorn"
+            },
+            {
+              "artists": [
+                "Shovel Dance Collective"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730dc9aa89ee62271a4764d33d",
+              "name": "Tally Ho! Hark Away!"
+            },
+            {
+              "artists": [
+                "Fruited Planes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391bfe26bb33ad21acd7d14b5",
+              "name": "Little Dictator"
+            },
+            {
+              "artists": [
+                "Westside Cowboy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359b4c22ba76349483371d480",
+              "name": "Kick Stones (The Boys)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23569997/Maltodextrin-s-Fantastic-Contraption",
+          "station": "KALX",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/6hI4TBpCuQNTnCeD3kOKib"
         }
       },
       "needs_reconciliation": false
