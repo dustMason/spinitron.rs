@@ -127296,7 +127296,7 @@
           "start_time": "2026-12-28T01:00:04-08:00",
           "end_time": "2026-12-28T03:01:32-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0NFCmQjTCM46LqcGER5gEq",
         "desired_uris": [
@@ -127319,8 +127319,106 @@
           "spotify:track:7sjgP2exTUrnShFEHmjdSP"
         ],
         "listing": {
+          "broadcast_end": "2026-12-28T03:01:32-08:00",
+          "broadcast_start": "2026-12-28T01:00:04-08:00",
+          "imported_at": "2026-12-29T14:53:55.841791451+00:00",
+          "last_updated": "2026-12-29 14:53 UTC",
           "name": "KEXP - Jazz Theatre - 2026-12-28",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "JD Allen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374dd9cf6242429dcd4b3105c",
+              "name": "SÖWT"
+            },
+            {
+              "artists": [
+                "Adam O'Farrill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e467004f72895aa907d23015",
+              "name": "Flowering - Bonus Track"
+            },
+            {
+              "artists": [
+                "Jimmy Scott"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736aab61742440f9148ce19e94",
+              "name": "Heaven"
+            },
+            {
+              "artists": [
+                "James Brandon Lewis",
+                "Red Lily"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734776a524f260fae90beabf02",
+              "name": "I Want Jesus To Walk With Me"
+            },
+            {
+              "artists": [
+                "Nate Smith",
+                "Kiefer",
+                "CARRTOONS",
+                "Kenny Beats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c47a36acd008ee13c36117c",
+              "name": "PATCHWORK"
+            },
+            {
+              "artists": [
+                "Marc Ribot"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273075a95867183b528f1962ac4",
+              "name": "New Monster"
+            },
+            {
+              "artists": [
+                "Kahil El Zabar",
+                "Ritual Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c32748b122d222cd16266fa",
+              "name": "Save Your Love for Me"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273407106860c03986532238176",
+              "name": "My Favourite Things"
+            },
+            {
+              "artists": [
+                "Geri Allen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396ce8ed346d8a8e46a612cf9",
+              "name": "O Come, O Come, Emmanuel, Pt. 1"
+            },
+            {
+              "artists": [
+                "Jaimeo Brown Transcendence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732846303596e32daac05b7dd3",
+              "name": "Power of God"
+            },
+            {
+              "artists": [
+                "Jaimeo Brown Transcendence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273504e3e25063b697c1e6680c1",
+              "name": "For Mama Lucy"
+            },
+            {
+              "artists": [
+                "Trilok Gurtu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376805ef7d55fbbc600ea4c52",
+              "name": "Cherry Town"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68701/",
+          "station": "KEXP",
+          "track_count": 17,
+          "url": "https://open.spotify.com/playlist/0NFCmQjTCM46LqcGER5gEq"
         }
       },
       "needs_reconciliation": false
