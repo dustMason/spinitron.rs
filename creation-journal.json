@@ -59341,7 +59341,7 @@
           "start_time": "2026-12-28T12:00:00-0800",
           "end_time": "2026-12-28T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7pxcAX3EurybU6nKPgduTP",
         "desired_uris": [
@@ -59416,8 +59416,104 @@
           "36": "QZDMQ2550186"
         },
         "listing": {
+          "broadcast_end": "2026-12-28T15:00:00-0800",
+          "broadcast_start": "2026-12-28T12:00:00-0800",
+          "imported_at": "2026-12-29T14:41:16.400135915+00:00",
+          "last_updated": "2026-12-29 14:41 UTC",
           "name": "KALX - Ears of Maize is DEAD - 2026-12-28",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Kool Keith",
+                "Mike Redman",
+                "DJ Shadow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a027441b0186a755a2f5d77",
+              "name": "Uh-Oh It's Me Again"
+            },
+            {
+              "artists": [
+                "Cosmo Sheldrake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b92440f789d42eca1014ae5",
+              "name": "Ifs, Possibles and Coulds"
+            },
+            {
+              "artists": [
+                "Warren Ellis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bedd364714813dc8cf108500",
+              "name": "On est dans ce qui s'en va"
+            },
+            {
+              "artists": [
+                "Space Ghost"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c531dd30d5267737664b5a08",
+              "name": "Escapism"
+            },
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90986196d15b366f05a844",
+              "name": "Path of the Parallels IV - Membraned Wings"
+            },
+            {
+              "artists": [
+                "Space Ghost"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c531dd30d5267737664b5a08",
+              "name": "Escapism"
+            },
+            {
+              "artists": [
+                "Allison De Groot",
+                "Rich Ruth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eb0c9068659226f8e9e0fec",
+              "name": "Sorgin"
+            },
+            {
+              "artists": [
+                "Les Elgart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d95aa4b2c880977ead0000aa",
+              "name": "Moonlight In Vermont"
+            },
+            {
+              "artists": [
+                "el-g"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e70efc9ff56d94ba8d79e140",
+              "name": "Ce Russe Blanc"
+            },
+            {
+              "artists": [
+                "Gulshan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273351a0b37d310e27beb044725",
+              "name": "Hey, Sanam!"
+            },
+            {
+              "artists": [
+                "Paul Dresher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d9e9dd86a1ace57904ce033",
+              "name": "Pygmy Vocal Music"
+            },
+            {
+              "artists": [
+                "Com Truise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9b7311dbd384e4737e04dfd",
+              "name": "Memory"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23472991/Ears-of-Maize-is-DEAD",
+          "station": "KALX",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/7pxcAX3EurybU6nKPgduTP"
         }
       },
       "needs_reconciliation": false
