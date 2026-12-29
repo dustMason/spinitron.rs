@@ -195152,7 +195152,7 @@
           "start_time": "2026-12-28T21:00:00-0800",
           "end_time": "2026-12-29T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "44esymzxNle9jsAWYYaPDo",
         "desired_uris": [
@@ -195232,8 +195232,104 @@
           "36": "FR96X2020991"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T00:00:00-0800",
+          "broadcast_start": "2026-12-28T21:00:00-0800",
+          "imported_at": "2026-12-29T14:52:51.359488185+00:00",
+          "last_updated": "2026-12-29 14:52 UTC",
           "name": "KPOO - Grinders Grooveyard - 2026-12-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Tommy Olivencia y Su Orquesta",
+                "Chamaco Ramírez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739cb15bec9adf592166f0dbf6",
+              "name": "Casimira"
+            },
+            {
+              "artists": [
+                "José Alberto \"El Canario\""
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f80574da9a252d5703d312cc",
+              "name": "A La Hora Que Me Llamen Voy"
+            },
+            {
+              "artists": [
+                "Roberto Roena Y Su Apollo Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e057ef03ef9e1e4673daf34c",
+              "name": "Consolación"
+            },
+            {
+              "artists": [
+                "Justo Betancourt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a41ea51f5faf4381a3701fb8",
+              "name": "Sigo Bravo"
+            },
+            {
+              "artists": [
+                "Marvin Santiago"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dca4d92ca7750afd187720af",
+              "name": "El Mangoneo"
+            },
+            {
+              "artists": [
+                "Ismael Miranda",
+                "Orquesta Harlow",
+                "Larry Harlow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736184779a8be50693024343ca",
+              "name": "Lamento De Un Guajiro - Live"
+            },
+            {
+              "artists": [
+                "Héctor Lavoe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359247dea8375659833b79cfc",
+              "name": "La Fama"
+            },
+            {
+              "artists": [
+                "Tommy Olivencia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273519a86b44f501256338b6374",
+              "name": "Periquito Pin Pin"
+            },
+            {
+              "artists": [
+                "Roberto Roena Y Su Apollo Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b779a7c228ed8d0be289b867",
+              "name": "El Que Se Fue"
+            },
+            {
+              "artists": [
+                "Justo Betancourt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d243e78331786a8e53de2bfc",
+              "name": "Pedregal"
+            },
+            {
+              "artists": [
+                "Tommy Olivencia y Su Orquesta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397c93680ee44b8bde152ac4e",
+              "name": "Cuero Na Ma"
+            },
+            {
+              "artists": [
+                "Ismael Miranda"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb85712bf49754ebd470c253",
+              "name": "La Cosa No Es Como Antes"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23570379/Grinders-Grooveyard",
+          "station": "KPOO",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/44esymzxNle9jsAWYYaPDo"
         }
       },
       "needs_reconciliation": false
