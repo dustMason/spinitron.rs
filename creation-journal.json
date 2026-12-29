@@ -128028,7 +128028,7 @@
           "start_time": "2026-12-28T13:00:44-08:00",
           "end_time": "2026-12-28T16:05:09-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1d07hAfgPy7VhL7PXKLNq4",
         "desired_uris": [
@@ -128075,8 +128075,104 @@
           "spotify:track:12aouEbQ2CAzBg7yc4IYVf"
         ],
         "listing": {
+          "broadcast_end": "2026-12-28T16:05:09-08:00",
+          "broadcast_start": "2026-12-28T13:00:44-08:00",
+          "imported_at": "2026-12-29T14:57:32.930343528+00:00",
+          "last_updated": "2026-12-29 14:57 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-28",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Marika Hackman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbc5832a2746424471a6dfa3",
+              "name": "Slime"
+            },
+            {
+              "artists": [
+                "Factory Floor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e976f3f74bcb99e96dbdb479",
+              "name": "Tell Me"
+            },
+            {
+              "artists": [
+                "Lykke Li"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dec1bd45f39d2e801e4ce217",
+              "name": "I Follow Rivers"
+            },
+            {
+              "artists": [
+                "Still Ruins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d00c04610cfa1ce2ce3b9d39",
+              "name": "Armor Of Mourning"
+            },
+            {
+              "artists": [
+                "Milou Moon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735becc92a674843019ed35a99",
+              "name": "Time"
+            },
+            {
+              "artists": [
+                "School Of Seven Bells"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cac0869ef455b3ad658c88b8",
+              "name": "On My Heart"
+            },
+            {
+              "artists": [
+                "Ladytron"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731bf7207e5295702e368b3ba6",
+              "name": "Destroy Everything You Touch"
+            },
+            {
+              "artists": [
+                "Operators"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb5e2daf8209e406d5b51374",
+              "name": "Book Of Love"
+            },
+            {
+              "artists": [
+                "Tierra Whack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273392f5d72b8ce4dc3d3311356",
+              "name": "BET HER"
+            },
+            {
+              "artists": [
+                "The Avalanches",
+                "Rivers Cuomo",
+                "Vegyn",
+                "Baby Marlboro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d100df0be7285a2f1176c7a",
+              "name": "All The Time In The World (feat. Rivers Cuomo, Vegyn & Baby Marlboro)"
+            },
+            {
+              "artists": [
+                "Grauzone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ee1bc7fa8e2bc75b8fada71",
+              "name": "FILM 2"
+            },
+            {
+              "artists": [
+                "De La Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273425d6882cbb8165986ca7c40",
+              "name": "Breakadawn"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68706/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/1d07hAfgPy7VhL7PXKLNq4"
         }
       },
       "needs_reconciliation": false
