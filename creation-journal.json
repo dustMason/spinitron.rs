@@ -128177,6 +128177,51 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68707": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68707,
+          "title": "Drive Time",
+          "url": "https://api.kexp.org/v2/shows/68707/",
+          "start_time": "2026-12-28T16:05:09-08:00",
+          "end_time": "2026-12-28T18:59:41-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:0sQs4CfjuT7h3WM3MwN18m",
+          "spotify:track:05bCkH1y1Z2CmDFUuP9g5Y",
+          "spotify:track:0b6u5RhZd8H8rVHROCKgsF",
+          "spotify:track:7xqlk3oecoGSOwp5Ftykab",
+          "spotify:track:74FIryFbS2I806y8G8Nt4t",
+          "spotify:track:54IZNX0m68y3swRlkldfiG",
+          "spotify:track:53FpFbHH7Vwi1VILRl1Dvg",
+          "spotify:track:1Q3UUPU4Pl4zVsmIDsQxDU",
+          "spotify:track:4hcwqSKIzvl7PuhPpcoBUO",
+          "spotify:track:7K6cffmxYOONmpBisphwym",
+          "spotify:track:5qJ61GoLLmfqI6GjiCAwHj",
+          "spotify:track:0wKBXR2lOyDv8YzhVzmwr7",
+          "spotify:track:6VflG4mpZSlpKnqNRL3NO9",
+          "spotify:track:7kDWwFekRc1ZlzNX0VTjfr",
+          "spotify:track:1HRVRHKaLA0YdByOO4C4xp",
+          "spotify:track:6nDz5vT24fvc86YUSbLqWB",
+          "spotify:track:6OqosV4EUfxY0mOF8aKk9W",
+          "spotify:track:1ReeEHQXLjHWYLQ4b9cSca",
+          "spotify:track:478axsuFAiPEs4pv4nwIui",
+          "spotify:track:7gPnOSaYRgpoSkAAIQWix9",
+          "spotify:track:48wlWis0lcOLmWpNu9sDwl",
+          "spotify:track:2vGqXs5Un0RMCEKK57bsC6",
+          "spotify:track:2moGyV6FXEWHr0DinWsFMP",
+          "spotify:track:2uEu12tx4HRBJcieMhTRnc"
+        ],
+        "listing": {
+          "name": "KEXP - Drive Time - 2026-12-28",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
