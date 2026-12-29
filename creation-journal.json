@@ -127572,7 +127572,7 @@
           "start_time": "2026-12-28T05:01:00-08:00",
           "end_time": "2026-12-28T07:01:40-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7biuMUWELym8HaubO7nEaI",
         "desired_uris": [
@@ -127596,8 +127596,110 @@
           "spotify:track:0ZCs6DZnq2GifODJZsUZXV"
         ],
         "listing": {
+          "broadcast_end": "2026-12-28T07:01:40-08:00",
+          "broadcast_start": "2026-12-28T05:01:00-08:00",
+          "imported_at": "2026-12-29T14:55:21.457072638+00:00",
+          "last_updated": "2026-12-29 14:55 UTC",
           "name": "KEXP - Early - 2026-12-28",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Kristin Hersh"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfe86c8a822c42ec9f69386e",
+              "name": "Your Ghost"
+            },
+            {
+              "artists": [
+                "Youssou N'Dour",
+                "Neneh Cherry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b27641785cd303ca55c8a5bd",
+              "name": "7 Seconds (feat. Neneh Cherry)"
+            },
+            {
+              "artists": [
+                "Tricky",
+                "Martina Topley-Bird",
+                "PJ Harvey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348345feecb8fe3aa8db5c142",
+              "name": "Broken Homes"
+            },
+            {
+              "artists": [
+                "Sharon Van Etten",
+                "Angel Olsen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c41b85984ea6cc3b987fe73",
+              "name": "Like I Used To"
+            },
+            {
+              "artists": [
+                "Orville Peck",
+                "Beck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379437444a090de76c4bc62ae",
+              "name": "Death Valley High"
+            },
+            {
+              "artists": [
+                "The Jesus and Mary Chain"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273756f4c523014a3068937e83a",
+              "name": "Sometimes Always"
+            },
+            {
+              "artists": [
+                "Low"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737956a443809e59c5b1f5a10f",
+              "name": "(That's How You Sing) Amazing Grace"
+            },
+            {
+              "artists": [
+                "Gaby Moreno",
+                "Oscar Isaac"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b36ff223909b26b8f227fbd8",
+              "name": "Luna de Xelajú"
+            },
+            {
+              "artists": [
+                "Laraaji",
+                "Brian Eno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a16b4647d826f271634f666c",
+              "name": "The Dance No. 1"
+            },
+            {
+              "artists": [
+                "Nick Cave & The Bad Seeds",
+                "PJ Harvey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368ff574ecb5b8eeb3f580ebc",
+              "name": "Henry Lee - feat. PJ Harvey - 2011 Remaster"
+            },
+            {
+              "artists": [
+                "Catherine Wheel",
+                "Tanya Donelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f201064be58fd1a9fbdb610c",
+              "name": "Judy Staring At The Sun"
+            },
+            {
+              "artists": [
+                "The Breeders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbf772eed6abce36ddf9233c",
+              "name": "Cannonball"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68703/",
+          "station": "KEXP",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/7biuMUWELym8HaubO7nEaI"
         }
       },
       "needs_reconciliation": false
