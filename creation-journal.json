@@ -128333,7 +128333,7 @@
           "start_time": "2026-12-28T18:59:41-08:00",
           "end_time": "2026-12-28T22:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "23YQT5TR197xNUudy79Rd9",
         "desired_uris": [
@@ -128386,8 +128386,106 @@
           "spotify:track:5bzbSvDsASnUxqin1Z5KUy"
         ],
         "listing": {
+          "broadcast_end": "2026-12-28T22:00:00-08:00",
+          "broadcast_start": "2026-12-28T18:59:41-08:00",
+          "imported_at": "2026-12-29T14:59:00.335450758+00:00",
+          "last_updated": "2026-12-29 14:59 UTC",
           "name": "KEXP - El Sonido - 2026-12-28",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Los Eclipses",
+                "Eva de Marce",
+                "Dan Solo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d9209380692286c8fbeb5b0",
+              "name": "Veuve Noire"
+            },
+            {
+              "artists": [
+                "Wyyrd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5978e7b190f05856203b6dd",
+              "name": "Bandini"
+            },
+            {
+              "artists": [
+                "El Ruido Inmersivo de los Sueños"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f78909818e2ce201813b6a1",
+              "name": "Orquídea"
+            },
+            {
+              "artists": [
+                "starbelliedbug"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7c580bb1398ac0e36d9e8bf",
+              "name": "crayola car"
+            },
+            {
+              "artists": [
+                "Karen y Los Remedios"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ca2964542a0e053db7f45dc",
+              "name": "Creación del Universo"
+            },
+            {
+              "artists": [
+                "Edgar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27311fb1fe922eef41c5b821308",
+              "name": "Panteón"
+            },
+            {
+              "artists": [
+                "Sonido Gallo Negro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e433b4ebbe17c188fc956b59",
+              "name": "WHIP IT"
+            },
+            {
+              "artists": [
+                "Amantes del Futuro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738701e97877ea5d471ea9d7cf",
+              "name": "Techno Syndrome (Mortal Kumbia Version) - from \"Mortal Kombat II\""
+            },
+            {
+              "artists": [
+                "RIXXIA",
+                "Maria Daniela Y Su Sonido Lasser"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734699186e1d4ed78053e3ca35",
+              "name": "OBVIAMENTE!"
+            },
+            {
+              "artists": [
+                "Cherry Chola",
+                "Chico Sonido"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad8eba490c8a2666f25477b4",
+              "name": "Cristalina"
+            },
+            {
+              "artists": [
+                "Soltera",
+                "Sonido Sex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d06549c5be4c4c24fd044c4",
+              "name": "Bass In My Thong"
+            },
+            {
+              "artists": [
+                "Austin TV"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273abb6ce03a1681884cbfb5a48",
+              "name": "171 (∅ ⊆ A)"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68708/",
+          "station": "KEXP",
+          "track_count": 47,
+          "url": "https://open.spotify.com/playlist/23YQT5TR197xNUudy79Rd9"
         }
       },
       "needs_reconciliation": false
