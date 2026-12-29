@@ -127714,7 +127714,7 @@
           "start_time": "2026-12-28T07:01:40-08:00",
           "end_time": "2026-12-28T10:00:30-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1CCetFUF1ncMmL8SXimiE2",
         "desired_uris": [
@@ -127767,8 +127767,101 @@
           "spotify:track:0pT1m2UpNBliUb6W7S7YzA"
         ],
         "listing": {
+          "broadcast_end": "2026-12-28T10:00:30-08:00",
+          "broadcast_start": "2026-12-28T07:01:40-08:00",
+          "imported_at": "2026-12-29T14:56:06.926881927+00:00",
+          "last_updated": "2026-12-29 14:56 UTC",
           "name": "KEXP - The Morning Show - 2026-12-28",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Earl Hines"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273099bdc4550149b2659514f60",
+              "name": "You're Gettin' To Be A Habit"
+            },
+            {
+              "artists": [
+                "Everything But The Girl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb2db3dcea87ba1346bc8872",
+              "name": "Young And Dumb"
+            },
+            {
+              "artists": [
+                "Bitter:Sweet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338931c43178d3db7ff55a0fc",
+              "name": "Heaven - Nicola Conte 'West Coast Vibes Remix'"
+            },
+            {
+              "artists": [
+                "Bazaazal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273308e1d433455ec214f8acfef",
+              "name": "Peace & Love - Vocal Version"
+            },
+            {
+              "artists": [
+                "Supreme Beings of Leisure"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a64e5b69e6dafce3f5710749",
+              "name": "Last Girl On Earth"
+            },
+            {
+              "artists": [
+                "Saya Gray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27329a432d34983040d1e355554",
+              "name": "H.B.W"
+            },
+            {
+              "artists": [
+                "Portishead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dc20397b139223620af148f6",
+              "name": "Numb"
+            },
+            {
+              "artists": [
+                "Fine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9726801e71a6899eb01bfac",
+              "name": "I could"
+            },
+            {
+              "artists": [
+                "Lael Neale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b559de099ad5c718df236f0",
+              "name": "Down With The Mind"
+            },
+            {
+              "artists": [
+                "Dehd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273468aaba3c95935d523c3ddcf",
+              "name": "Bad Love"
+            },
+            {
+              "artists": [
+                "Nabihah Iqbal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f7bc1c9543f011ad82a661b",
+              "name": "Heaven Can Wait"
+            },
+            {
+              "artists": [
+                "The Cure"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f22337546d61faca55e0f4f",
+              "name": "Just like Heaven"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68704/",
+          "station": "KEXP",
+          "track_count": 47,
+          "url": "https://open.spotify.com/playlist/1CCetFUF1ncMmL8SXimiE2"
         }
       },
       "needs_reconciliation": false
