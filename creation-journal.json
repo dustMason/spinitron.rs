@@ -194695,6 +194695,71 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23568462": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23568462,
+          "title": "Soul Explosion",
+          "url": "https://spinitron.com/KPOO/pl/23568462/Soul-Explosion",
+          "start_time": "2026-12-28T13:00:00-0800",
+          "end_time": "2026-12-28T15:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5EQlqS41fwTJE40wtF1NGk",
+          "spotify:track:1a6z9zcgbgokOMgucg0PyR",
+          "spotify:track:0iPy1MWCrOT7SjGs14zSSv",
+          "spotify:track:0Dak6Pn4FQk6FhxnxlLXfv",
+          "spotify:track:2pzoqkUZpiySjjOOoVqeD7",
+          "spotify:track:7MrV3KIOn2pB5APZopR0fr",
+          "spotify:track:5ExEEdlRHPFdG5fLg0iBYX",
+          "spotify:track:2rGmfNqk1uVPTOVtuKB6QQ",
+          "spotify:track:2aXwGfpVO9Mwlo6nuTPZpu",
+          "spotify:track:1lRcKtjXlqcemLvShWPK8C",
+          "spotify:track:7qrAVtI09sDkSyAR5WKugO",
+          "spotify:track:72aE17MO1hgAziGJa6bQQe",
+          "spotify:track:14Zdigity9O3iuDlKifcyr",
+          "spotify:track:4r37hOjYThkXcpf6QvqifI",
+          "spotify:track:3jSclahhmzRYTPd4LLmuHt",
+          "spotify:track:04R1XpcPsbeJP2t2duwwSe",
+          "spotify:track:3siowA42NaMMsPGF5lxi3T",
+          "spotify:track:22x78MgJbL34mxmV3BRxwG",
+          "spotify:track:3bJhVduzDlXCrWYNfZSMGO",
+          "spotify:track:2AbtGBpHFLZaIVMZnnpGFg",
+          "spotify:track:71XrCznfp4syEK9tEHPNL0"
+        ],
+        "source_isrcs": {
+          "1": "USMO17282857",
+          "2": "USMO17100044",
+          "3": "USSM11104010",
+          "4": "USSM17500558",
+          "5": "USX7N0902988",
+          "6": "USWWW0135579",
+          "7": "USRH12504292",
+          "8": "USMO17000385",
+          "9": "USSM19914216",
+          "10": "USFP71329108",
+          "11": "US2HK0913606",
+          "12": "NLHR50972100",
+          "13": "USRH10106126",
+          "14": "USSM19918767",
+          "15": "USTR80600693",
+          "16": "QZTVM2103969",
+          "17": "USAR19700077",
+          "18": "GBBLG7200026",
+          "19": "USMO17300038",
+          "20": "QZBRF1817336",
+          "21": "USUM70984241"
+        },
+        "listing": {
+          "name": "KPOO - Soul Explosion - 2026-12-28",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
