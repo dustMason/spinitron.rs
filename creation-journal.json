@@ -127433,7 +127433,7 @@
           "start_time": "2026-12-28T03:01:32-08:00",
           "end_time": "2026-12-28T05:01:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0MP2DUyvILXlcha39nQKfZ",
         "desired_uris": [
@@ -127462,8 +127462,102 @@
           "spotify:track:3qJImzh896FdKl5mJfpFaC"
         ],
         "listing": {
+          "broadcast_end": "2026-12-28T05:01:00-08:00",
+          "broadcast_start": "2026-12-28T03:01:32-08:00",
+          "imported_at": "2026-12-29T14:54:39.506711084+00:00",
+          "last_updated": "2026-12-29 14:54 UTC",
           "name": "KEXP - Variety Mix - 2026-12-28",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "King Khan and the Shrines"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273335f08c517bdd2862d481acd",
+              "name": "Shivers Down My Spine"
+            },
+            {
+              "artists": [
+                "T. Rex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5c3f0126bd9b57d1d826171",
+              "name": "Children Of The Revolution"
+            },
+            {
+              "artists": [
+                "Land of Talk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c2b51197e4173a4ed4e1668",
+              "name": "Broken Tongue"
+            },
+            {
+              "artists": [
+                "Heartless Bastards"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b7ab410202ecd5aa7a61eb1",
+              "name": "The Arrow Killed the Beast"
+            },
+            {
+              "artists": [
+                "Sylvan Esso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d4729027c3a089f1f01b9d6",
+              "name": "PARAD(w/m)E"
+            },
+            {
+              "artists": [
+                "SUN ATLAS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273808232d2ee36ea48f841b954",
+              "name": "Follow Your Sun"
+            },
+            {
+              "artists": [
+                "Tierra Whack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273392f5d72b8ce4dc3d3311356",
+              "name": "BET HER"
+            },
+            {
+              "artists": [
+                "Drinking Boys and Girls Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e285ca68358a2371f59bd73",
+              "name": "Linda Linda - Japanese"
+            },
+            {
+              "artists": [
+                "Chinese American Bear"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273719e12c5c2560bc9e6dfb3f8",
+              "name": "All The People (所有人)"
+            },
+            {
+              "artists": [
+                "Diana Ross"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730cffb0c99017447b04d4e4da",
+              "name": "Love Hangover"
+            },
+            {
+              "artists": [
+                "PJ Harvey",
+                "Thom Yorke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309e4ac9a68d9ea5ef0ad9b05",
+              "name": "This Mess We're In"
+            },
+            {
+              "artists": [
+                "The Kills"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273160d4d0ad326af0a5825f84a",
+              "name": "Black Balloon"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68702/",
+          "station": "KEXP",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/0MP2DUyvILXlcha39nQKfZ"
         }
       },
       "needs_reconciliation": false
