@@ -128187,7 +128187,7 @@
           "start_time": "2026-12-28T16:05:09-08:00",
           "end_time": "2026-12-28T18:59:41-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1pcdBLFxRbxL78ttpfOH0V",
         "desired_uris": [
@@ -128217,8 +128217,108 @@
           "spotify:track:2uEu12tx4HRBJcieMhTRnc"
         ],
         "listing": {
+          "broadcast_end": "2026-12-28T18:59:41-08:00",
+          "broadcast_start": "2026-12-28T16:05:09-08:00",
+          "imported_at": "2026-12-29T14:58:15.486770689+00:00",
+          "last_updated": "2026-12-29 14:58 UTC",
           "name": "KEXP - Drive Time - 2026-12-28",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "B.J. Smith",
+                "Roots Artefact",
+                "Joe Harvey-Whyte"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b32fdd70a83ddfb32646a2b5",
+              "name": "Don't Be Cruel (Dub Earth) - Roots Artefact Dub 7"
+            },
+            {
+              "artists": [
+                "Atlas Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350883e12ee4cafcaa63bd2a1",
+              "name": "My Ship Sank In Daylight"
+            },
+            {
+              "artists": [
+                "Joshua Idehen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a239ff8ebed28ef5b07d0d6e",
+              "name": "Mum Does the Washing"
+            },
+            {
+              "artists": [
+                "Honey Dijon",
+                "Jacob Lusk",
+                "Quentin Harris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a95bec79257125f4f4256e12",
+              "name": "Satisfied - Quentin Harris Remix"
+            },
+            {
+              "artists": [
+                "Marcell Marias",
+                "Sistah Luv"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739282efbaba4998ebe9036add",
+              "name": "Radiate Your Love"
+            },
+            {
+              "artists": [
+                "Meshell Ndegeocello",
+                "Madison Cunningham"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736cd4a28c470b59f3d07cba39",
+              "name": "It Ain't Me Babe (with Madison Cunningham)"
+            },
+            {
+              "artists": [
+                "Coco Elise"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c8f2b9537b9125ed27a3172",
+              "name": "Sadie"
+            },
+            {
+              "artists": [
+                "SAULT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737839922e620494fee4f7fd62",
+              "name": "Good Things Will Come After the Pressure"
+            },
+            {
+              "artists": [
+                "Astrønne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737cfc9d739dd03b899d467c9a",
+              "name": "Psycho Killer"
+            },
+            {
+              "artists": [
+                "Guazuncho"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392c3e28d3d25c7b7f6ae337e",
+              "name": "Perder Es Encontrar"
+            },
+            {
+              "artists": [
+                "Dawn Richard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c8108fd43ef3e53de129c63",
+              "name": "fiesta"
+            },
+            {
+              "artists": [
+                "Nubiyan Twist",
+                "Bootie Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcd9f05623f94b1a105976f8",
+              "name": "Red Herring"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68707/",
+          "station": "KEXP",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/1pcdBLFxRbxL78ttpfOH0V"
         }
       },
       "needs_reconciliation": false
