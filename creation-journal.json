@@ -91940,6 +91940,47 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23570926": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23570926,
+          "title": "Information Overload",
+          "url": "https://spinitron.com/KALX/pl/23570926/Information-Overload",
+          "start_time": "2026-12-29T00:00:00-0800",
+          "end_time": "2026-12-29T01:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:4NVPjfs9nmkfO1kkd82cqW",
+          "spotify:track:7Mci5oR7eKNEVQrHercADb",
+          "spotify:track:7h9Jy3SKiCDj1kakCPFTsh",
+          "spotify:track:5F3wYQQVejEOmWcMlXh0ub",
+          "spotify:track:2GrGZWiwSmOiKvPODi9z2N",
+          "spotify:track:3XzPGCCcGz7VBjTvyTgVK7",
+          "spotify:track:6aS5Xayl3O58k3JEeihU1m",
+          "spotify:track:6XDPhHdHiZ7yX3x9Ew6Gec",
+          "spotify:track:3BV3cDC5RVFjoFwcIdUD1H"
+        ],
+        "source_isrcs": {
+          "1": "USNO12500372",
+          "2": "QT7692600040",
+          "3": "QM84B2510709",
+          "4": "QMPFN2630484",
+          "5": "QM6P42676037",
+          "6": "USZC70665101",
+          "7": "QM84B2510705",
+          "8": "GBE8H2630010",
+          "9": "GBE8H2680004"
+        },
+        "listing": {
+          "name": "KALX - Information Overload - 2026-12-29",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
