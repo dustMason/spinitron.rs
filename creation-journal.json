@@ -129416,6 +129416,58 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68715": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68715,
+          "title": "Drive Time",
+          "url": "https://api.kexp.org/v2/shows/68715/",
+          "start_time": "2026-12-29T16:01:47-08:00",
+          "end_time": "2026-12-29T19:00:31-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3HjYVIeetCUbojYFHBC3l4",
+          "spotify:track:3EY4O2ZQFIgVU4BSz5rSYx",
+          "spotify:track:0lJIZRlTlTbTvdfuiptbDQ",
+          "spotify:track:4c8XvOCEfmjUXPrVcNvWHP",
+          "spotify:track:6TcxxINfeaBEQ35sHMldTD",
+          "spotify:track:0cwQ2L08MjAwtpDyEaY9aM",
+          "spotify:track:68gabAfTpCEuw3bXSNNVyN",
+          "spotify:track:4Mgbn4wXCDl7W2depYvZ1E",
+          "spotify:track:3QjN1jKJpgigVuqLtQvKop",
+          "spotify:track:6yhca6TNRzwG2zp6AuidaE",
+          "spotify:track:7uy3fN7TaX7YkPecOYHf5S",
+          "spotify:track:3i9QKRl5Ql3pgUfNdYBVTc",
+          "spotify:track:1GnFQL9XnxrXFloKm1yjuW",
+          "spotify:track:19NdiithlwC8EfytiHVk7a",
+          "spotify:track:6Tr9LvUSIiyFnS1bThNcvg",
+          "spotify:track:5iRbsOaGLM4luBHpb5YBAi",
+          "spotify:track:4FuBIkfhZMoRgrDiHL6TYG",
+          "spotify:track:0ty1r8RmOX637JjCu8hrNw",
+          "spotify:track:0NXJ0NZc4VbNWgCY3V7s2y",
+          "spotify:track:78uf7QYfexQ1sggf2fsKzg",
+          "spotify:track:0PmsZe3h7GBbpI1ILNtSav",
+          "spotify:track:35U536KGiFTKtd1RwGoRNx",
+          "spotify:track:42TZ8v1FCmjONt811taDFA",
+          "spotify:track:7K3ap19YPGeA9VG1MKLXPa",
+          "spotify:track:6JuEshIRliNXRU1LXctRjZ",
+          "spotify:track:0r0KojwrtamRtolNxNz2W3",
+          "spotify:track:5kOlBd458e3QJ63H6Rd1oy",
+          "spotify:track:2QNtIMAWqm9xY3OA6Le5pC",
+          "spotify:track:45WnGRTBE0ZXnUT4O25A45",
+          "spotify:track:2aJDlirz6v2a4HREki98cP",
+          "spotify:track:50vWp1Z7jTeR70X6bMmQE5"
+        ],
+        "listing": {
+          "name": "KEXP - Drive Time - 2026-12-29",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
