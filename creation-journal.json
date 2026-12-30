@@ -93906,7 +93906,7 @@
           "start_time": "2026-12-30T00:00:00-0800",
           "end_time": "2026-12-30T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2Zt8ct8KrHSiPbV3VdHYsQ",
         "desired_uris": [
@@ -93942,8 +93942,102 @@
           "14": "GBCKK2683601"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T03:00:00-0800",
+          "broadcast_start": "2026-12-30T00:00:00-0800",
+          "imported_at": "2026-12-30T14:08:28.357738814+00:00",
+          "last_updated": "2026-12-30 14:08 UTC",
           "name": "KALX - FREEFORM - 2026-12-30 12:00am -0800 [KALX:23576040]",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sarah Davachi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273633eec77538dc204a829a0c1",
+              "name": "Canto Duo"
+            },
+            {
+              "artists": [
+                "Marielle V Jakobsons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732870b99d47774d3df42fdec0",
+              "name": "Silently Spinning Around You"
+            },
+            {
+              "artists": [
+                "Somesurprises"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4f322187a34c73ba7d1fb13",
+              "name": "Be Reasonable"
+            },
+            {
+              "artists": [
+                "Abronia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27302c0c297c131908ee3b1048e",
+              "name": "New Imposition"
+            },
+            {
+              "artists": [
+                "San Kazakgascar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b25821635c55d0e25938e249",
+              "name": "Fangs of Commerce"
+            },
+            {
+              "artists": [
+                "Mama's Broke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273695c63e04132e57af553b6c1",
+              "name": "Failing"
+            },
+            {
+              "artists": [
+                "Julianna Barwick",
+                "Mary Lattimore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734916f2d1d3d33114a2a1edc1",
+              "name": "Melted Moon"
+            },
+            {
+              "artists": [
+                "Marissa Nadler"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370b6155770452771ab6d99a0",
+              "name": "It Hits Harder"
+            },
+            {
+              "artists": [
+                "Colleen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273519a385e0139be0398575d0c",
+              "name": "Libres antes del final"
+            },
+            {
+              "artists": [
+                "Eleanora"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27397ab8d7ba997ab3ae04de96c",
+              "name": "Cirripedia"
+            },
+            {
+              "artists": [
+                "The World Sinks Except Japan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273047757a7ad6662896790268d",
+              "name": "Abyss Tamer"
+            },
+            {
+              "artists": [
+                "Rrose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731dda78bcb4882aed777c83d7",
+              "name": "Joy of the Worm"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23576040/FREEFORM",
+          "station": "KALX",
+          "track_count": 14,
+          "url": "https://open.spotify.com/playlist/2Zt8ct8KrHSiPbV3VdHYsQ"
         }
       },
       "needs_reconciliation": false
