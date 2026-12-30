@@ -93324,7 +93324,7 @@
           "start_time": "2026-12-29T18:00:00-0800",
           "end_time": "2026-12-29T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1fNNmygJm0yZ2BFze9Paif",
         "desired_uris": [
@@ -93398,8 +93398,102 @@
           "33": "GBBKS2600154"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T20:00:00-0800",
+          "broadcast_start": "2026-12-29T18:00:00-0800",
+          "imported_at": "2026-12-30T14:05:38.657533109+00:00",
+          "last_updated": "2026-12-30 14:05 UTC",
           "name": "KALX - BUZZ - 2026-12-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "This Is The Kit"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d17baa3b1c1743062d82d51",
+              "name": "Lamp Post"
+            },
+            {
+              "artists": [
+                "Andy Boay"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a744e0f6f35d895c565084a7",
+              "name": "Child"
+            },
+            {
+              "artists": [
+                "The Bumps"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d678224bb310bd4754f7d8e",
+              "name": "Shining"
+            },
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bfdcc5707e04f9418d2b69d",
+              "name": "Fire"
+            },
+            {
+              "artists": [
+                "Count Basie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1134f6accac04d6a3d137fd",
+              "name": "Splanky"
+            },
+            {
+              "artists": [
+                "CAKE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ae6f1296b466d3c34011cb8",
+              "name": "Love You Madly"
+            },
+            {
+              "artists": [
+                "Chandelier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27302a093e128ec2ba3099ab87a",
+              "name": "The Sound"
+            },
+            {
+              "artists": [
+                "Zilla Mayes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734827e939db8158f8cd731741",
+              "name": "All I Want Is You"
+            },
+            {
+              "artists": [
+                "Faye Carol",
+                "Kirk Whalum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e83eccf053daa7b66d3f0fe",
+              "name": "How Long Blues"
+            },
+            {
+              "artists": [
+                "Yusuf / Cat Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27380f234b445d2b98d956bee25",
+              "name": "Wild World"
+            },
+            {
+              "artists": [
+                "The Rutles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca6bfad6714a21acb3443e73",
+              "name": "Ouch! - 2006 Remaster"
+            },
+            {
+              "artists": [
+                "Dead Moon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733412e902b2826ff576f63232",
+              "name": "DOA"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23574597/BUZZ",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/1fNNmygJm0yZ2BFze9Paif"
         }
       },
       "needs_reconciliation": false
