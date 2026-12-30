@@ -92799,7 +92799,7 @@
           "start_time": "2026-12-29T20:00:00-0800",
           "end_time": "2026-12-29T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6zcquSk0yUSpSYvpzfM7eB",
         "desired_uris": [
@@ -92859,8 +92859,108 @@
           "26": "MXF160100062"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T22:00:00-0800",
+          "broadcast_start": "2026-12-29T20:00:00-0800",
+          "imported_at": "2026-12-30T14:04:51.021932745+00:00",
+          "last_updated": "2026-12-30 14:04 UTC",
           "name": "KALX - FREEFORM - 2026-12-29 8:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Styx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d966b6109886232d026419f",
+              "name": "Nothing Ever Goes As Planned"
+            },
+            {
+              "artists": [
+                "America"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273865a956fe40cf54597e97fd2",
+              "name": "Sister Golden Hair"
+            },
+            {
+              "artists": [
+                "Steely Dan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf39e4261576717ff4737bb6",
+              "name": "Black Cow"
+            },
+            {
+              "artists": [
+                "Jaffa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273238dd663de97f31c85fce941",
+              "name": "Elevator"
+            },
+            {
+              "artists": [
+                "Stan Getz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377c7d46b45da573c0ab20a17",
+              "name": "Invitation"
+            },
+            {
+              "artists": [
+                "Zoh Amba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ffc837d884b1bb360254aff",
+              "name": "Weed Eating"
+            },
+            {
+              "artists": [
+                "Jaffa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273238dd663de97f31c85fce941",
+              "name": "Elevator"
+            },
+            {
+              "artists": [
+                "Juha Mäki-Patola"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da849bfe730b92fad10b8fde",
+              "name": "Moment 8"
+            },
+            {
+              "artists": [
+                "El Búho",
+                "Plu Con Pla",
+                "Miguel Guerra Guerrero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5cd59314bcef42f02e8dc25",
+              "name": "La Vida Se Va"
+            },
+            {
+              "artists": [
+                "Jaffa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273238dd663de97f31c85fce941",
+              "name": "Elevator"
+            },
+            {
+              "artists": [
+                "mars kumari",
+                "Del The Funky Homosapien",
+                "Qthree",
+                "Baslonious.Funk",
+                "Lord Takim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273159677ae3ab43d84da46dde8",
+              "name": "Land of the Lost"
+            },
+            {
+              "artists": [
+                "Dawn Richard",
+                "Durand Bernarr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c43e4f159c35a71798aca5c",
+              "name": "baby, can we?"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23573196/FREEFORM",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/6zcquSk0yUSpSYvpzfM7eB"
         }
       },
       "needs_reconciliation": false
