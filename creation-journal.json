@@ -197838,7 +197838,7 @@
           "start_time": "2026-12-29T18:00:00-0800",
           "end_time": "2026-12-29T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3B5bblHKuUKKJ6wEoW03nQ",
         "desired_uris": [
@@ -197872,8 +197872,118 @@
           "13": "DEC689300044"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T20:00:00-0800",
+          "broadcast_start": "2026-12-29T18:00:00-0800",
+          "imported_at": "2026-12-30T13:52:51.915516180+00:00",
+          "last_updated": "2026-12-30 13:52 UTC",
           "name": "KPOO - On The Spot - 2026-12-29",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Dexter Gordon",
+                "Slide Hampton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab1b967cb0274f41ba23a139",
+              "name": "The Shadow of Your Smile"
+            },
+            {
+              "artists": [
+                "Patrice Rushen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1f1fc01f604ab73d25140d6",
+              "name": "Traverse"
+            },
+            {
+              "artists": [
+                "Keith Jarrett",
+                "Gary Peacock",
+                "Jack DeJohnette"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b0aba6f72c03d9fac830064",
+              "name": "Autumn Leaves - Live"
+            },
+            {
+              "artists": [
+                "Miles Davis",
+                "John Coltrane",
+                "Bill Evans",
+                "Cannonball Adderley",
+                "Paul Chambers",
+                "Jimmy Cobb"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348713eebe44a437d9cb7a452",
+              "name": "Bye Bye Blackbird (feat. John Coltrane, Bill Evans, Cannonball Adderley, Paul Chambers & Jimmy Cobb) - Live at the Newport Jazz Festival, Newport, RI - July 1958"
+            },
+            {
+              "artists": [
+                "Miles Davis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ebc17239b6b18ba88cfb8ca",
+              "name": "Love For Sale"
+            },
+            {
+              "artists": [
+                "Keith Jarrett",
+                "Gary Peacock",
+                "Jack DeJohnette"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0c5918f61abb78efbbf0c53",
+              "name": "Flying, Part 1"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f85a975f3012fe2319b398ca",
+              "name": "My Favorite Things - Live At Newport Jazz Festival, Newport, RI, 7/7/1963"
+            },
+            {
+              "artists": [
+                "Miles Davis Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732800415d1c5be0c78b40082f",
+              "name": "I Could Write A Book"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c00913832628c23c7952ae7b",
+              "name": "Summertime"
+            },
+            {
+              "artists": [
+                "Members Of The Glenn Miller Orchestra",
+                "Members Of The Tommy Dorsey Orchestra",
+                "The Charlie Barnet Orchestra",
+                "Stan Kenton & His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273560530c80356e1f6c5498ff0",
+              "name": "American Patrol"
+            },
+            {
+              "artists": [
+                "The Vision",
+                "Nikki-O",
+                "Andreya Triana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389ee55a15a9e1e7e4fe8cf91",
+              "name": "Remember"
+            },
+            {
+              "artists": [
+                "Keith Jarrett",
+                "Gary Peacock",
+                "Jack DeJohnette"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be1dfa8ac10ba04fb25812ba",
+              "name": "Somewhere / Everywhere - Live"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23574763/On-The-Spot",
+          "station": "KPOO",
+          "track_count": 13,
+          "url": "https://open.spotify.com/playlist/3B5bblHKuUKKJ6wEoW03nQ"
         }
       },
       "needs_reconciliation": false
