@@ -93675,7 +93675,7 @@
           "start_time": "2026-12-29T22:00:00-0800",
           "end_time": "2026-12-30T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2l1rSMX1twKj5eslezWnZq",
         "desired_uris": [
@@ -93740,8 +93740,107 @@
           "29": "USMC15852181"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T00:00:00-0800",
+          "broadcast_start": "2026-12-29T22:00:00-0800",
+          "imported_at": "2026-12-30T14:07:03.950801963+00:00",
+          "last_updated": "2026-12-30 14:07 UTC",
           "name": "KALX - Supermarket of Sound - 2026-12-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273644aec058f5a108fac6ec0fb",
+              "name": "Linus And Lucy - Remastered 2012"
+            },
+            {
+              "artists": [
+                "Monty Alexander",
+                "Luke Sellick",
+                "Jason Brown",
+                "Bobby Thomas Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7fd178a2ccdb81b8a3a6389",
+              "name": "Marcus Garvey"
+            },
+            {
+              "artists": [
+                "Fruited Planes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340f8fd156bfd0e2f6c4ea062",
+              "name": "Charm Kitten Rebellion"
+            },
+            {
+              "artists": [
+                "Rain Parade",
+                "Kendra Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a621b312b8f0ee802cf50059",
+              "name": "This Can't Be Today - 2023 Remaster"
+            },
+            {
+              "artists": [
+                "Whitney's Playland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a52c8ef5b503e37f666ba54",
+              "name": "39"
+            },
+            {
+              "artists": [
+                "Matt Costa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27353c6fc1da586b67dba4e61cb",
+              "name": "Sit With Timothy"
+            },
+            {
+              "artists": [
+                "The Melodians"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737fd920c53fb640c37559d870",
+              "name": "Sweet Sensation"
+            },
+            {
+              "artists": [
+                "The Winstons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a7105305d3127f0772bd32d",
+              "name": "Amen Brother"
+            },
+            {
+              "artists": [
+                "Joel Scott Hill",
+                "John Barbata",
+                "Chris Ethridge"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c43b268b5e9331a819d72fcd",
+              "name": "Bring It to Jerome"
+            },
+            {
+              "artists": [
+                "Alex Chilton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27360c94765ed3388e817b90a77",
+              "name": "Lost My Job"
+            },
+            {
+              "artists": [
+                "Joshua Hill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323585dd49bafc05e05fd6cd4",
+              "name": "Four Flat Tires"
+            },
+            {
+              "artists": [
+                "Incredible Bongo Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddd7d1f511033195d8c93f7e",
+              "name": "Bongolia"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23575499/Supermarket-of-Sound",
+          "station": "KALX",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/2l1rSMX1twKj5eslezWnZq"
         }
       },
       "needs_reconciliation": false
