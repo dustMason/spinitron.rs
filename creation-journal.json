@@ -197827,6 +197827,55 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23574763": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23574763,
+          "title": "On The Spot",
+          "url": "https://spinitron.com/KPOO/pl/23574763/On-The-Spot",
+          "start_time": "2026-12-29T18:00:00-0800",
+          "end_time": "2026-12-29T20:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:0sRAziWSeUedBSKjapsy9F",
+          "spotify:track:00nna4dUDStmpwY2OoLwVz",
+          "spotify:track:5fzibWs6iJDcAOUFKJzVgH",
+          "spotify:track:0ptfUz3Ef1KbzkWnII1tuG",
+          "spotify:track:66vrjgMvWOLyeKBuMGA0Cz",
+          "spotify:track:7ohYyaCW3GRguBT8TngL69",
+          "spotify:track:18zMsNzloLbwwLIkXae9mn",
+          "spotify:track:2Pkw7jFh59lHxExwJKBzVZ",
+          "spotify:track:2urSBQat1mXT6bLgCunxAy",
+          "spotify:track:6jDPMBMnLqjt62N5VWh0nJ",
+          "spotify:track:3AnAWNiN1dSu2BQUJv7tIS",
+          "spotify:track:3Q6rMcAiej3tbpojfy4WbU",
+          "spotify:track:120u7DsRwQtFT4VCl7aYoz"
+        ],
+        "source_isrcs": {
+          "1": "US2Y30606818",
+          "2": "USFI87400134",
+          "3": "DEB339859004",
+          "4": "USSM15800968",
+          "5": "USSM15800963",
+          "6": "DEB338303201",
+          "7": "USGR19900574",
+          "8": "USFI85800051",
+          "9": "FR6V81518160",
+          "10": "GB67V1115208",
+          "11": "GBCPZ1817792",
+          "12": "DEB330920004",
+          "13": "DEC689300044"
+        },
+        "listing": {
+          "name": "KPOO - On The Spot - 2026-12-29",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
