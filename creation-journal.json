@@ -128965,7 +128965,7 @@
           "start_time": "2026-12-29T07:01:33-08:00",
           "end_time": "2026-12-29T10:00:39-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7wkyEELLfMqxdShEWEYIRf",
         "desired_uris": [
@@ -129013,8 +129013,102 @@
           "spotify:track:6fpaLxz4zYgxTWzioHfxSJ"
         ],
         "listing": {
+          "broadcast_end": "2026-12-29T10:00:39-08:00",
+          "broadcast_start": "2026-12-29T07:01:33-08:00",
+          "imported_at": "2026-12-30T13:55:43.873200351+00:00",
+          "last_updated": "2026-12-30 13:55 UTC",
           "name": "KEXP - The Morning Show - 2026-12-29",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Hante."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335f7b30e994ba7dafedf4eda",
+              "name": "This is not the End"
+            },
+            {
+              "artists": [
+                "Meshcut"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e9217b28a93420ceb1c60030",
+              "name": "Dream in a Dream"
+            },
+            {
+              "artists": [
+                "Bonobo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd6e0f2e911f3d04f576aba9",
+              "name": "ID700"
+            },
+            {
+              "artists": [
+                "TVAM",
+                "Sharon Van Etten"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5d9794faf87f20a3a9ca74a",
+              "name": "Every Building Casts a Shadow - Extended Mix"
+            },
+            {
+              "artists": [
+                "The Pains Of Being Pure At Heart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b3d33f22faf0a8d56275116",
+              "name": "Contender"
+            },
+            {
+              "artists": [
+                "CHVRCHES"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734fb447649e5fd65d84e1d9e4",
+              "name": "Overthinker"
+            },
+            {
+              "artists": [
+                "The Cranberries"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731eab8368d90f9c87692e6474",
+              "name": "When You're Gone"
+            },
+            {
+              "artists": [
+                "St. Panther"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d47d415ff1969fb770835e0b",
+              "name": "WHEN I THINK ABOUT IT"
+            },
+            {
+              "artists": [
+                "Amber Mark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d38e9545b73b9711204701f2",
+              "name": "Sweet Serotonin"
+            },
+            {
+              "artists": [
+                "Leon Bridges"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb0c51f02a25bef0a34f3dd1",
+              "name": "Your Love Is Electric"
+            },
+            {
+              "artists": [
+                "Bill Withers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f64b9ea8a8a409c6af86134f",
+              "name": "Sweet Wanomi"
+            },
+            {
+              "artists": [
+                "Marianne Faithfull"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c402b8aedd609ac34d98020e",
+              "name": "What Have They Done To The Rain - Mono / Remastered 2025"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68712/",
+          "station": "KEXP",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/7wkyEELLfMqxdShEWEYIRf"
         }
       },
       "needs_reconciliation": false
