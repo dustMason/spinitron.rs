@@ -197690,7 +197690,7 @@
           "start_time": "2026-12-29T16:00:00-0800",
           "end_time": "2026-12-29T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4UmpO7ToP7h4vrS5vh28BN",
         "desired_uris": [
@@ -197726,8 +197726,104 @@
           "14": "USFI85700093"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T18:00:00-0800",
+          "broadcast_start": "2026-12-29T16:00:00-0800",
+          "imported_at": "2026-12-30T13:52:10.055325628+00:00",
+          "last_updated": "2026-12-30 13:52 UTC",
           "name": "KPOO - Wake Up Everybody - 2026-12-29",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Erroll Garner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310faa16cefd4374a51b38944",
+              "name": "Misty"
+            },
+            {
+              "artists": [
+                "Ann Peebles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732892bb7a1131412200835a29",
+              "name": "I Can't Stand The Rain"
+            },
+            {
+              "artists": [
+                "Joshua Redman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef23cd04b9a802ca4f20b98d",
+              "name": "The Second Time Around"
+            },
+            {
+              "artists": [
+                "Lou Rawls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731dbf8cd16d251f989a4a0e0f",
+              "name": "Auld Lang Syne"
+            },
+            {
+              "artists": [
+                "Lou Rawls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731dbf8cd16d251f989a4a0e0f",
+              "name": "What Are You Doing New Year's Eve?"
+            },
+            {
+              "artists": [
+                "The Dramatics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27346600ad82a300d1eaed2dc2e",
+              "name": "In The Rain - Single Version"
+            },
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273841614f523de50e23eb90fb6",
+              "name": "I Wish It Would Rain"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
+              "name": "Purple Rain"
+            },
+            {
+              "artists": [
+                "Tony! Toni! Toné!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8c2b421b01bf2d03e3e5013",
+              "name": "It Never Rains (In Southern California) - All The Way Live"
+            },
+            {
+              "artists": [
+                "Idris Muhammad",
+                "Walter Booker",
+                "Pharoah Sanders",
+                "John Hicks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357c828c8bef2a6ff01cf6fe9",
+              "name": "Pharomba"
+            },
+            {
+              "artists": [
+                "Bobby Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273380bbbce94f0e915bad8936e",
+              "name": "Don't Be Cruel - Single Version"
+            },
+            {
+              "artists": [
+                "R. Kelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f06ed757791f7aa92ffa254b",
+              "name": "Feelin' Single"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23574257/Wake-Up-Everybody",
+          "station": "KPOO",
+          "track_count": 14,
+          "url": "https://open.spotify.com/playlist/4UmpO7ToP7h4vrS5vh28BN"
         }
       },
       "needs_reconciliation": false
