@@ -92851,7 +92851,7 @@
           "start_time": "2026-12-29T15:00:00-0800",
           "end_time": "2026-12-29T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3IvuIfxFZZ7Pv6yFOYum6x",
         "desired_uris": [
@@ -92893,8 +92893,106 @@
           "17": "US6PQ2600100"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T17:00:00-0800",
+          "broadcast_start": "2026-12-29T15:00:00-0800",
+          "imported_at": "2026-12-30T14:03:26.525635996+00:00",
+          "last_updated": "2026-12-30 14:03 UTC",
           "name": "KALX - Queasy Listening - 2026-12-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Piebald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27323fe8a3ef7da6d5b9568f6d7",
+              "name": "Just a Simple Plan"
+            },
+            {
+              "artists": [
+                "The Dresden Dolls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e40a366bd5e9b44e85e268f9",
+              "name": "Coin-Operated Boy"
+            },
+            {
+              "artists": [
+                "Allah-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fe822f5868d8a310d28d4e0",
+              "name": "Snakes of Hydra"
+            },
+            {
+              "artists": [
+                "Dawn Richard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c8108fd43ef3e53de129c63",
+              "name": "enough"
+            },
+            {
+              "artists": [
+                "Carol Fran"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5513bbe318d107061a00fbb",
+              "name": "Tou' les jours c'est pas la meme (Every Day Is Not the Same)"
+            },
+            {
+              "artists": [
+                "The Young Tuxedo Brass Band",
+                "Herman Sherman",
+                "Michael White",
+                "Walter Payton",
+                "Charles Barbarin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273536b0c8a0e7d846fd7981fb1",
+              "name": "Just a Closer Walk with Thee"
+            },
+            {
+              "artists": [
+                "The Flying Hats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273172798acb57b380de9fc5614",
+              "name": "Lightning Bottle"
+            },
+            {
+              "artists": [
+                "Sairie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ce458fc01e74ca856016c52",
+              "name": "How Many"
+            },
+            {
+              "artists": [
+                "Gilberto Gil"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27366c5779d3cc8bbe4894e44cc",
+              "name": "Roda"
+            },
+            {
+              "artists": [
+                "Thee Sinseers",
+                "Joey Quiñones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cea5e810a36bf0e912d4bcab",
+              "name": "Minute By Minute"
+            },
+            {
+              "artists": [
+                "Los Destellos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b814616e07b07fb71f42124",
+              "name": "Onsta la Yerbita"
+            },
+            {
+              "artists": [
+                "Phish"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ac90eafcda7dab52cf8aac3",
+              "name": "Contact"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23573670/Queasy-Listening",
+          "station": "KALX",
+          "track_count": 17,
+          "url": "https://open.spotify.com/playlist/3IvuIfxFZZ7Pv6yFOYum6x"
         }
       },
       "needs_reconciliation": false
