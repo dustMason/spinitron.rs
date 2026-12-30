@@ -197302,7 +197302,7 @@
           "start_time": "2026-12-29T09:00:00-0800",
           "end_time": "2026-12-29T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3ElbPA4psACfu26WRE3A7z",
         "desired_uris": [
@@ -197418,8 +197418,101 @@
           "54": "USMO16700534"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T12:00:00-0800",
+          "broadcast_start": "2026-12-29T09:00:00-0800",
+          "imported_at": "2026-12-30T13:50:46.785581371+00:00",
+          "last_updated": "2026-12-30 13:50 UTC",
           "name": "KPOO - Grown Folks Music - 2026-12-29",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Oscar Peterson Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273100b3c306ae748cce187ac2c",
+              "name": "Quiet Nights Of Quiet Stars (Corcovado)"
+            },
+            {
+              "artists": [
+                "Boney James"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f5fa16756bbabe0522ab138",
+              "name": "Ain't No Sunshine"
+            },
+            {
+              "artists": [
+                "Frank Sinatra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff0dae802acb38075786b58c",
+              "name": "Days Of Wine And Roses"
+            },
+            {
+              "artists": [
+                "Tony Bennett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb37d234352872ebe0021a57",
+              "name": "Who Can I Turn To (When Nobody Needs Me)"
+            },
+            {
+              "artists": [
+                "Pawcut"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27316ff4d66e291234b0aa684fd",
+              "name": "Never"
+            },
+            {
+              "artists": [
+                "Tony Bennett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27312ef587817f80ab898430e11",
+              "name": "I Left My Heart in San Francisco"
+            },
+            {
+              "artists": [
+                "Tanya Hart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273403f62dd3ccbf7faada041ea",
+              "name": "The Music Lives On: Chapter Three"
+            },
+            {
+              "artists": [
+                "Ray Charles"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d4110362da043673812d1d55",
+              "name": "You Are My Sunshine"
+            },
+            {
+              "artists": [
+                "Nancy Wilson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fa38afdf0b32a8dfd39ddca4",
+              "name": "Reach Out For Me - Mono"
+            },
+            {
+              "artists": [
+                "Natalie Cole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a28053be6971c04fa30f654f",
+              "name": "I Wish You Love"
+            },
+            {
+              "artists": [
+                "Percy Faith & His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731aa563a0b9688f3c0a5e8ffa",
+              "name": "Rhythm of the Rain"
+            },
+            {
+              "artists": [
+                "Joe Williams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731cbe6d06025ea46689429f32",
+              "name": "Just Friends"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23572684/Grown-Folks-Music",
+          "station": "KPOO",
+          "track_count": 54,
+          "url": "https://open.spotify.com/playlist/3ElbPA4psACfu26WRE3A7z"
         }
       },
       "needs_reconciliation": false
