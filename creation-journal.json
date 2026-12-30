@@ -129123,7 +129123,7 @@
           "start_time": "2026-12-29T10:00:39-08:00",
           "end_time": "2026-12-29T13:00:46-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "42FjmWGGoyRQWawvbF9Bey",
         "desired_uris": [
@@ -129168,8 +129168,101 @@
           "spotify:track:6AFchAk1WiYMnWVZcm82s5"
         ],
         "listing": {
+          "broadcast_end": "2026-12-29T13:00:46-08:00",
+          "broadcast_start": "2026-12-29T10:00:39-08:00",
+          "imported_at": "2026-12-30T13:56:26.667338822+00:00",
+          "last_updated": "2026-12-30 13:56 UTC",
           "name": "KEXP - The Midday Show - 2026-12-29",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Sudan Archives"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c351edcaee4de7d242e7aea",
+              "name": "Selfish Soul"
+            },
+            {
+              "artists": [
+                "Jazzy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733417fc70ee4b8d7c370cbb73",
+              "name": "Better Days"
+            },
+            {
+              "artists": [
+                "Roosevelt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739271c7fee46244179ae2993f",
+              "name": "Out of Time"
+            },
+            {
+              "artists": [
+                "Surfer Blood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273298dc664fcaf7cccaecb974c",
+              "name": "Floating Vibes"
+            },
+            {
+              "artists": [
+                "Ducks Ltd."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273abf0b10104f5d8719edfd63a",
+              "name": "18 Cigarettes"
+            },
+            {
+              "artists": [
+                "Brittle Stars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf7512ba92749ff1023fe809",
+              "name": "Tripping Me Up"
+            },
+            {
+              "artists": [
+                "The Lemonheads"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fca885b9169b98bd1258a417",
+              "name": "Fare Thee Well, Miss Carousel"
+            },
+            {
+              "artists": [
+                "Seapony"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d65a62c9745b689204824fc",
+              "name": "Where We Go"
+            },
+            {
+              "artists": [
+                "Caroline Polachek"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de17893c581b6f4fbeba51e1",
+              "name": "Welcome To My Island"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "Full Spectrum Dominance"
+            },
+            {
+              "artists": [
+                "Dazy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738146bb4be5393ef97c704330",
+              "name": "Beat Change"
+            },
+            {
+              "artists": [
+                "Guerilla Toss"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273834c6102f26da76cf299c3fa",
+              "name": "Betty Dreams of Green Men"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68713/",
+          "station": "KEXP",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/42FjmWGGoyRQWawvbF9Bey"
         }
       },
       "needs_reconciliation": false
