@@ -197679,6 +197679,57 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23574257": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23574257,
+          "title": "Wake Up Everybody",
+          "url": "https://spinitron.com/KPOO/pl/23574257/Wake-Up-Everybody",
+          "start_time": "2026-12-29T16:00:00-0800",
+          "end_time": "2026-12-29T18:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:0gjAHRlZptQ1oahk0HNVvU",
+          "spotify:track:2vIMf356EBI1vnNZxpIJDU",
+          "spotify:track:3ASeVCFFmP83BW3xUSsEEy",
+          "spotify:track:4Y2BpzIMK9NqW0XJdv5MyL",
+          "spotify:track:1SLdaChIiCZaeAInYWl5Ih",
+          "spotify:track:6NDAcBZXsw5pu1r8lHPFsW",
+          "spotify:track:1tjpccwiGZTMDfHr5VGCmT",
+          "spotify:track:1uvyZBs4IZYRebHIB1747m",
+          "spotify:track:64o3596TiiINjTW8cMrDRL",
+          "spotify:track:1OninpGulASf9Ja3udCnVH",
+          "spotify:track:2qjXXdvaMHMXQfRDrNyyHY",
+          "spotify:track:3h9uGxM4NhujCqfhmZYQBH",
+          "spotify:track:0HfW7zmRUpsrwg3nVWn7GC",
+          "spotify:track:5ou1pxpJkGmzZ3KtHrHNri"
+        ],
+        "source_isrcs": {
+          "1": "USQX91601714",
+          "2": "USBU19251511",
+          "3": "USWB10002302",
+          "4": "USBN29300452",
+          "5": "USCA29000247",
+          "6": "USFI87100022",
+          "7": "USMO16790001",
+          "8": "USWB10001880",
+          "9": "USF069027500",
+          "10": "USZG60300004",
+          "11": "USMC18858668",
+          "12": "USRC11200465",
+          "13": "USFI87400590",
+          "14": "USFI85700093"
+        },
+        "listing": {
+          "name": "KPOO - Wake Up Everybody - 2026-12-29",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
