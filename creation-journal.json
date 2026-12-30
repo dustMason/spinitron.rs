@@ -92484,7 +92484,7 @@
           "start_time": "2026-12-29T09:30:00-0800",
           "end_time": "2026-12-29T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6XaVcQR1Ln6Dm57NDmSAX0",
         "desired_uris": [
@@ -92547,8 +92547,103 @@
           "28": "QMAAK2629500"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T12:00:00-0800",
+          "broadcast_start": "2026-12-29T09:30:00-0800",
+          "imported_at": "2026-12-30T14:02:03.376185380+00:00",
+          "last_updated": "2026-12-30 14:02 UTC",
           "name": "KALX - Slighty Sour - 2026-12-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Contractions"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27360c832272dfd63ae03d7ece3",
+              "name": "Early Warning"
+            },
+            {
+              "artists": [
+                "Gal Costa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738803b2faa193b98a43f69b95",
+              "name": "Dê Um Rolê - Ao Vivo"
+            },
+            {
+              "artists": [
+                "Smog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273268ea25669489d3c194c83eb",
+              "name": "I Feel Like The Mother Of The World"
+            },
+            {
+              "artists": [
+                "Gorky's Zygotic Mynci"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737b14bec34e88381433c636de",
+              "name": "Spanish Dance Troupe"
+            },
+            {
+              "artists": [
+                "Dummy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+              "name": "Heaven's What You Make of It"
+            },
+            {
+              "artists": [
+                "Helen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273706ed40347d60a9876111635",
+              "name": "darkblue"
+            },
+            {
+              "artists": [
+                "Aziz Balouch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a0fb173e0dce64cc9a58253",
+              "name": "Granaina"
+            },
+            {
+              "artists": [
+                "Jake Blount",
+                "Cathy Fink"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad59739b51811aba0c800290",
+              "name": "When The Angels Call My Name"
+            },
+            {
+              "artists": [
+                "The Crooked Jades"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ec1c384da4afb0fe827c4c9",
+              "name": "Just Like Heaven"
+            },
+            {
+              "artists": [
+                "Chastity Belt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308046179412e6e836de6e3de",
+              "name": "Designs"
+            },
+            {
+              "artists": [
+                "Norma Tanega",
+                "Aida Pavletich"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8174265cc1009461b5a2378",
+              "name": "Baths of Caracalla"
+            },
+            {
+              "artists": [
+                "Kevin Ayers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c33116424cc15ac7ed235285",
+              "name": "May I? - 2003 Remaster"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23572746/Slighty-Sour",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/6XaVcQR1Ln6Dm57NDmSAX0"
         }
       },
       "needs_reconciliation": false
