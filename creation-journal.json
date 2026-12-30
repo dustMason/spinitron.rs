@@ -92064,7 +92064,7 @@
           "start_time": "2026-12-29T01:00:00-0800",
           "end_time": "2026-12-29T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3Fgmk4vknrT2qTE01K3gji",
         "desired_uris": [
@@ -92202,8 +92202,105 @@
           "65": "USUM71823133"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T07:00:00-0800",
+          "broadcast_start": "2026-12-29T01:00:00-0800",
+          "imported_at": "2026-12-30T14:00:42.248915326+00:00",
+          "last_updated": "2026-12-30 14:00 UTC",
           "name": "KALX - FREEFORM - 2026-12-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "New Monsoon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337645011fef61a95329d4517",
+              "name": "Song for Marie"
+            },
+            {
+              "artists": [
+                "Dream Crease"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec86a92f8e45a945c263ee8c",
+              "name": "Drift From"
+            },
+            {
+              "artists": [
+                "Kali Malone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736153a93ea0494f7ef19650ab",
+              "name": "Bells On A Branch"
+            },
+            {
+              "artists": [
+                "David Moore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388a0458624876c2a82d551c0",
+              "name": "Offering"
+            },
+            {
+              "artists": [
+                "Hello Seahorse!"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0f4ee98589b9e3a93817371",
+              "name": "Tres Beau"
+            },
+            {
+              "artists": [
+                "The Crooked Jades"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ec1c384da4afb0fe827c4c9",
+              "name": "Go"
+            },
+            {
+              "artists": [
+                "Simon Popp",
+                "Polygonia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d4c1105ed644744a67076ba",
+              "name": "Honeydrop"
+            },
+            {
+              "artists": [
+                "Eliana Pittman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cb9124b5329853b32aa970af",
+              "name": "Vou Pular Neste Carnaval"
+            },
+            {
+              "artists": [
+                "Nubiyan Twist",
+                "The Zawose Queens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcd9f05623f94b1a105976f8",
+              "name": "Mlonje: Voices Joined"
+            },
+            {
+              "artists": [
+                "Xiaolin",
+                "Eli"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b58be3cb2caedbff622c6a9",
+              "name": "Pressure - feat. Eli"
+            },
+            {
+              "artists": [
+                "Fred Ho Featuring The Asian American Art Ensemble And Kulintang Arts"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9e3affa84a766f33b4af3df",
+              "name": "Lapu Lapu's Battle Preparation / Jihad"
+            },
+            {
+              "artists": [
+                "Jeremiah Chiu",
+                "Booker Stardrum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f742a4074dca365fb9faf22",
+              "name": "Plastic Mind / Elastic Machines"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23571173/FREEFORM",
+          "station": "KALX",
+          "track_count": 65,
+          "url": "https://open.spotify.com/playlist/3Fgmk4vknrT2qTE01K3gji"
         }
       },
       "needs_reconciliation": false
