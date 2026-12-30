@@ -129277,7 +129277,7 @@
           "start_time": "2026-12-29T13:00:46-08:00",
           "end_time": "2026-12-29T16:01:47-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2Xjrk5OLE3Ibz4XYCmbcSv",
         "desired_uris": [
@@ -129317,8 +129317,101 @@
           "spotify:track:0DeymXCmEkaP84aGgzoI6I"
         ],
         "listing": {
+          "broadcast_end": "2026-12-29T16:01:47-08:00",
+          "broadcast_start": "2026-12-29T13:00:46-08:00",
+          "imported_at": "2026-12-30T13:57:08.360266467+00:00",
+          "last_updated": "2026-12-30 13:57 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-29",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Lords Of The New Church"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730515735be7f99eb93fe1dd39",
+              "name": "Dance With Me"
+            },
+            {
+              "artists": [
+                "Porno for Pyros"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2934d94eadbe69f1875b468",
+              "name": "Tahitian Moon"
+            },
+            {
+              "artists": [
+                "Delivery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b4c91be6cbf36558029a2fb",
+              "name": "Measuring Cup"
+            },
+            {
+              "artists": [
+                "Crate"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317d8233ef7f280a450bd5768",
+              "name": "Julia"
+            },
+            {
+              "artists": [
+                "Soft Loft"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733249fd6e7c4fbf75b9837ef0",
+              "name": "Gravity's Pull"
+            },
+            {
+              "artists": [
+                "Breeze"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d71cb1c68fb023cc4b3fb002",
+              "name": "Own The Place"
+            },
+            {
+              "artists": [
+                "GÅS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfbcbc43dc894d6450245479",
+              "name": "Petrodollar (Part 1)"
+            },
+            {
+              "artists": [
+                "Art d'Ecco"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ae72ad76b3e13b14cbd5ec45",
+              "name": "The Death of Indie"
+            },
+            {
+              "artists": [
+                "Ride"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738bae79ccb51dcfed81da1a06",
+              "name": "Black Nite Crash"
+            },
+            {
+              "artists": [
+                "Temples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d227aac8a805c0afcfaa807f",
+              "name": "Glimmer"
+            },
+            {
+              "artists": [
+                "Vince Staples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737f0258c0a34f6a5b6c4d992c",
+              "name": "Cotton"
+            },
+            {
+              "artists": [
+                "Sampa the Great"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319c8cdb7769bbfd66587f26f",
+              "name": "Location"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68714/",
+          "station": "KEXP",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/2Xjrk5OLE3Ibz4XYCmbcSv"
         }
       },
       "needs_reconciliation": false
