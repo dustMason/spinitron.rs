@@ -197527,7 +197527,7 @@
           "start_time": "2026-12-29T12:00:00-0800",
           "end_time": "2026-12-29T16:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6Tbfwgk7ZiSd28RH25CQ57",
         "desired_uris": [
@@ -197579,8 +197579,103 @@
           "23": "GBCPZ1817792"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T16:00:00-0800",
+          "broadcast_start": "2026-12-29T12:00:00-0800",
+          "imported_at": "2026-12-30T13:51:27.947887572+00:00",
+          "last_updated": "2026-12-30 13:51 UTC",
           "name": "KPOO - Uplift Show - 2026-12-29",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea42191f549dce4d9c8ecd1a",
+              "name": "A Love Supreme, Pt. I – Acknowledgement"
+            },
+            {
+              "artists": [
+                "Duke Ellington",
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732def9ef3f6a82c8d6fd8c143",
+              "name": "Take The Coltrane"
+            },
+            {
+              "artists": [
+                "John Coltrane Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c62cffc3dd35358689c28af8",
+              "name": "Greensleeves"
+            },
+            {
+              "artists": [
+                "The Cannonball Adderley Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273171c0fe541724983ba05247c",
+              "name": "You're A Weaver Of Dreams"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f02c76d5fde7e9364f7bbd5",
+              "name": "Shifting Down"
+            },
+            {
+              "artists": [
+                "John Coltrane Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c43e81166cfa4c9be997efd3",
+              "name": "Song Of Praise - First Version"
+            },
+            {
+              "artists": [
+                "John Coltrane Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c43e81166cfa4c9be997efd3",
+              "name": "Feelin' Good - Alternate Take"
+            },
+            {
+              "artists": [
+                "Pharoah Sanders"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f145db884554946335bc3710",
+              "name": "Lazy Bird (Live)"
+            },
+            {
+              "artists": [
+                "Red Garland Quintet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe9f776acb707f871be28303",
+              "name": "Birks’ Works - Remastered 2026"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313797cf3d8fc38e78065c6a7",
+              "name": "Lonnie's Lament - Live In Berlin / 1963"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313797cf3d8fc38e78065c6a7",
+              "name": "Naima - Live In Stockholm / 1963"
+            },
+            {
+              "artists": [
+                "John Coltrane",
+                "Wilbur Harden"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e40103a69297d0f11f4162fc",
+              "name": "Once In A While"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23573410/Uplift-Show",
+          "station": "KPOO",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/6Tbfwgk7ZiSd28RH25CQ57"
         }
       },
       "needs_reconciliation": false
