@@ -197013,7 +197013,7 @@
           "start_time": "2026-12-29T06:00:00-0800",
           "end_time": "2026-12-29T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5Uh7Jq6V9k2bUmfCwfW9Nq",
         "desired_uris": [
@@ -197043,8 +197043,94 @@
           "11": "USK6P0702312"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T07:00:00-0800",
+          "broadcast_start": "2026-12-29T06:00:00-0800",
+          "imported_at": "2026-12-30T13:49:16.731114366+00:00",
+          "last_updated": "2026-12-30 13:49 UTC",
           "name": "KPOO - More Overnight - 2026-12-29",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Rey Ruiz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8eb78c0aa8a1dff08bb5890",
+              "name": "No Me Acostumbro"
+            },
+            {
+              "artists": [
+                "Roberto Roena Y Su Apollo Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc0992ce7d983174c21a1014",
+              "name": "Como Te Hago Entender"
+            },
+            {
+              "artists": [
+                "Tony Vega"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ce28547b6756667210e2e18",
+              "name": "Aparentemente"
+            },
+            {
+              "artists": [
+                "Party Tyme Karaoke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273afcb8b3680b73a66faf6d991",
+              "name": "Que Locura Enamorarme De Ti (Made Popular By Eddie Santiago) [Karaoke Version]"
+            },
+            {
+              "artists": [
+                "David Pabon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273caa2dfca5176135b3bb1d829",
+              "name": "Aquél Viejo Motel"
+            },
+            {
+              "artists": [
+                "Eddie Santiago"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e73f5ac54951d4a00a262c29",
+              "name": "Hasta Aquí Te Fui Fiel"
+            },
+            {
+              "artists": [
+                "Fruko Y Sus Tesos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ff5449cbea83c1343bb3c63",
+              "name": "El Preso"
+            },
+            {
+              "artists": [
+                "Latin Groove"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381468ab59d8b12a42a7e42e8",
+              "name": "O Me Quieres O Me Dejas"
+            },
+            {
+              "artists": [
+                "Luisito Ayala Y La Puerto Rican Power"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306f1abaa2777b0395dec7d54",
+              "name": "A Donde Iras"
+            },
+            {
+              "artists": [
+                "Kevin Davidson & The Voices"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333c298576778b098ceac159c",
+              "name": "I Can't Feel At Home"
+            },
+            {
+              "artists": [
+                "Kevin Davidson & The Voices"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333c298576778b098ceac159c",
+              "name": "I Am The Lord"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23572000/More-Overnight",
+          "station": "KPOO",
+          "track_count": 11,
+          "url": "https://open.spotify.com/playlist/5Uh7Jq6V9k2bUmfCwfW9Nq"
         }
       },
       "needs_reconciliation": false
