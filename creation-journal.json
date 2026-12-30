@@ -196735,7 +196735,7 @@
           "start_time": "2026-12-28T23:00:00-0800",
           "end_time": "2026-12-29T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6bN0q3dVo5GFNCksv93pi5",
         "desired_uris": [
@@ -196903,8 +196903,102 @@
           "80": "COC011305229"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T06:00:00-0800",
+          "broadcast_start": "2026-12-28T23:00:00-0800",
+          "imported_at": "2026-12-30T13:48:34.672873676+00:00",
+          "last_updated": "2026-12-30 13:48 UTC",
           "name": "KPOO - Over Nite Sounds - 2026-12-28",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Alegre All Stars"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f6e51509e694d9274a09003",
+              "name": "Y Yo Ganga"
+            },
+            {
+              "artists": [
+                "Sonora Ponceña"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273296536332cde2a348e5abc0a",
+              "name": "Moreno Soy"
+            },
+            {
+              "artists": [
+                "Tipica 73"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273984e892070872d7ea1380a76",
+              "name": "Baila Que Baila"
+            },
+            {
+              "artists": [
+                "Ismael Rivera Y Sus Cachimbos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b707900529534dcc3c4908a2",
+              "name": "Qué Te Pasa A Ti"
+            },
+            {
+              "artists": [
+                "Justo Betancourt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d243e78331786a8e53de2bfc",
+              "name": "Como Lo Canto Yo"
+            },
+            {
+              "artists": [
+                "Jimmy Bosch"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b8a2299daa680d2a299d366",
+              "name": "La Soledad"
+            },
+            {
+              "artists": [
+                "Sonora Ponceña"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c21ca8465ec033a5e41dd3e1",
+              "name": "Ahora Sí"
+            },
+            {
+              "artists": [
+                "Frankie Ruiz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ebf7aaf28b1d922cab35d5b",
+              "name": "Tú Con Él"
+            },
+            {
+              "artists": [
+                "Oscar D'León",
+                "La Dimensión Latina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731cf65529bb23eaad3632771c",
+              "name": "Lloraras"
+            },
+            {
+              "artists": [
+                "Christian Alicea"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f6d08136cdd3b812edb1baa",
+              "name": "Sube Tela"
+            },
+            {
+              "artists": [
+                "Héctor Lavoe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273373f51cd425bd2594e8f0c6b",
+              "name": "Ella Mintió"
+            },
+            {
+              "artists": [
+                "Moa Rivera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c26318e38ccf20fe19145199",
+              "name": "Regrésame Mi Corazón"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23570942/Over-Nite-Sounds",
+          "station": "KPOO",
+          "track_count": 80,
+          "url": "https://open.spotify.com/playlist/6bN0q3dVo5GFNCksv93pi5"
         }
       },
       "needs_reconciliation": false
