@@ -129426,7 +129426,7 @@
           "start_time": "2026-12-29T16:01:47-08:00",
           "end_time": "2026-12-29T19:00:31-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4fo40I0t9GephdzuY1bp2F",
         "desired_uris": [
@@ -129463,8 +129463,105 @@
           "spotify:track:50vWp1Z7jTeR70X6bMmQE5"
         ],
         "listing": {
+          "broadcast_end": "2026-12-29T19:00:31-08:00",
+          "broadcast_start": "2026-12-29T16:01:47-08:00",
+          "imported_at": "2026-12-30T13:57:50.500492705+00:00",
+          "last_updated": "2026-12-30 13:57 UTC",
           "name": "KEXP - Drive Time - 2026-12-29",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Yo La Tengo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a21398630267da58a5a1dfc3",
+              "name": "Ohm"
+            },
+            {
+              "artists": [
+                "The Cure"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0fcd768753456e78294c8d6",
+              "name": "Inbetween Days"
+            },
+            {
+              "artists": [
+                "Caroline Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392dac5b7002b6da9ba53159c",
+              "name": "Calm"
+            },
+            {
+              "artists": [
+                "Black Belt Eagle Scout"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e75ebeb3fcec59fc97d7f083",
+              "name": "Fantasy"
+            },
+            {
+              "artists": [
+                "Alvvays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391390d24abb65f6fae0323f0",
+              "name": "Dreams Tonite"
+            },
+            {
+              "artists": [
+                "Roxy Music"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27362568953d4c4141c140df9ba",
+              "name": "Both Ends Burning"
+            },
+            {
+              "artists": [
+                "Ladytron"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379f7d2f5e874893865e690cb",
+              "name": "Sing"
+            },
+            {
+              "artists": [
+                "Danz CM"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739318cca6baa0329b85c9049e",
+              "name": "Animal"
+            },
+            {
+              "artists": [
+                "Palo Canto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273829f6fd448234c16e4c93b53",
+              "name": "With You"
+            },
+            {
+              "artists": [
+                "Caribou"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d42385d59b273f740ed19aeb",
+              "name": "Can't Do Without You"
+            },
+            {
+              "artists": [
+                "Aphex Twin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c29db5b9a54737ba7780255f",
+              "name": "On"
+            },
+            {
+              "artists": [
+                "Fred again..",
+                "Duskus",
+                "Four Tet",
+                "Joy Anonymous",
+                "Skrillex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739574df129a4a2f4fa4990286",
+              "name": "glow"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68715/",
+          "station": "KEXP",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/4fo40I0t9GephdzuY1bp2F"
         }
       },
       "needs_reconciliation": false
