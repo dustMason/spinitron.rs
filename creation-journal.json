@@ -197998,7 +197998,7 @@
           "start_time": "2026-12-29T20:00:00-0800",
           "end_time": "2026-12-30T01:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1yrZuK7ZurNzmi96RyZMWM",
         "desired_uris": [
@@ -198083,8 +198083,111 @@
           "39": "USUAS1700014"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T01:00:00-0800",
+          "broadcast_start": "2026-12-29T20:00:00-0800",
+          "imported_at": "2026-12-30T13:53:33.943809963+00:00",
+          "last_updated": "2026-12-30 13:53 UTC",
           "name": "KPOO - Fingersnaps Salon...Music & Conversation - 2026-12-29",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Dr. Alban"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df4081b3abb76eb3b4292971",
+              "name": "Sing Hallelujah!"
+            },
+            {
+              "artists": [
+                "Nuyorican Soul",
+                "Jocelyn Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfd2a2bd4955fd8c4591f9f8",
+              "name": "It's Alright, I Feel It"
+            },
+            {
+              "artists": [
+                "Donna Summer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730a2a7141d9f9f1e4c5470246",
+              "name": "Melody Of Love (Wanna Be Loved) - Classic Club Mix"
+            },
+            {
+              "artists": [
+                "James Taylor Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395c43c185c7746159934d7f6",
+              "name": "Love The Life"
+            },
+            {
+              "artists": [
+                "Dua Lipa",
+                "Madonna",
+                "Missy Elliott",
+                "The Blessed Madonna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b48af20f8c44708884d527a3",
+              "name": "Levitating (feat. Madonna and Missy Elliott) [The Blessed Madonna Remix]"
+            },
+            {
+              "artists": [
+                "Terry Hunter",
+                "Estelle",
+                "Chantay Savage",
+                "J. Ivy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27386fe2bc3a7d1d7050fbeb63f",
+              "name": "Self-Love (feat. Estelle, Chantay Savage & J. Ivy)"
+            },
+            {
+              "artists": [
+                "Linda Clifford"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0cf7aabcd083755326a5d7c",
+              "name": "Bridge over Troubled Water - Remastered"
+            },
+            {
+              "artists": [
+                "Shaun Escoffery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739918c08ad52e5b409c14e126",
+              "name": "Let It Go"
+            },
+            {
+              "artists": [
+                "Ezra Collective",
+                "Yazmin Lacey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f2b70106bbb0850d36b48d2d",
+              "name": "God Gave Me Feet For Dancing - Instrumental"
+            },
+            {
+              "artists": [
+                "Kiasmos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2298636efb6842302191dc3",
+              "name": "Blurred"
+            },
+            {
+              "artists": [
+                "Leon Bridges",
+                "Robert Glasper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273844ffc904e2464236a71b5f6",
+              "name": "Born Again (feat. Robert Glasper)"
+            },
+            {
+              "artists": [
+                "Janelle Monáe",
+                "DJ Moma"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322ae9914a8bd7278588fb223",
+              "name": "Float - DJ Moma Amapiano Remix"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23575157/Fingersnaps-Salon-Music-Conversation",
+          "station": "KPOO",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/1yrZuK7ZurNzmi96RyZMWM"
         }
       },
       "needs_reconciliation": false
