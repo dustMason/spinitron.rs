@@ -128814,7 +128814,7 @@
           "start_time": "2026-12-29T04:59:27-08:00",
           "end_time": "2026-12-29T07:01:33-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4ImiahCnG9C7xFhI660hLk",
         "desired_uris": [
@@ -128847,8 +128847,110 @@
           "spotify:track:1uFFzjbkD01dffpPpBeFmO"
         ],
         "listing": {
+          "broadcast_end": "2026-12-29T07:01:33-08:00",
+          "broadcast_start": "2026-12-29T04:59:27-08:00",
+          "imported_at": "2026-12-30T13:55:01.126563619+00:00",
+          "last_updated": "2026-12-30 13:55 UTC",
           "name": "KEXP - Early - 2026-12-29",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Nina Simone"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273892abb1ade35b4863b29e051",
+              "name": "Feeling Good"
+            },
+            {
+              "artists": [
+                "Billie Holiday",
+                "Buster Harding & His Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb16ba2cff869c1d4b5fe114",
+              "name": "Baby Get Lost"
+            },
+            {
+              "artists": [
+                "Sarah Vaughan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d628af476e9102563c3bf6aa",
+              "name": "Black Coffee"
+            },
+            {
+              "artists": [
+                "Brittany Howard",
+                "Robert Glasper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2812723eb3ac27cd45bd976",
+              "name": "Makings of Tomorrow (from the Netflix Film \"14TH\")"
+            },
+            {
+              "artists": [
+                "Preservation Hall Jazz Band",
+                "Eme Alfonso"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a6fda36950cce6653f8f9e3",
+              "name": "Keep Your Head Up"
+            },
+            {
+              "artists": [
+                "Sampa the Great",
+                "Sia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27319c8cdb7769bbfd66587f26f",
+              "name": "Supernova [Feat. Sia]"
+            },
+            {
+              "artists": [
+                "Atlas Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350883e12ee4cafcaa63bd2a1",
+              "name": "This Property Is Condemned"
+            },
+            {
+              "artists": [
+                "Astrud Gilberto",
+                "Antônio Carlos Jobim"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c3156745b1fb0259ff52088",
+              "name": "Água de Beber"
+            },
+            {
+              "artists": [
+                "Tuxedo",
+                "Zapp",
+                "Gavin Turek"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f425a2a0f2181754745e00f8",
+              "name": "Genius of Love (featuring Gavin Turek)"
+            },
+            {
+              "artists": [
+                "Jungle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377619f14cb03e11baf5761d1",
+              "name": "Problemz"
+            },
+            {
+              "artists": [
+                "Earthtones",
+                "Verito Asprilla",
+                "El Búho"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399aba84117f34838f65dd310",
+              "name": "Quiero Que Mami - El Búho Remix"
+            },
+            {
+              "artists": [
+                "Kedr Livanskiy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a27746c3f0816f9fb3a24d2",
+              "name": "Looose You"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68711/",
+          "station": "KEXP",
+          "track_count": 27,
+          "url": "https://open.spotify.com/playlist/4ImiahCnG9C7xFhI660hLk"
         }
       },
       "needs_reconciliation": false
