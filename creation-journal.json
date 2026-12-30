@@ -92658,7 +92658,7 @@
           "start_time": "2026-12-29T12:00:00-0800",
           "end_time": "2026-12-29T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4RTB2Em1IADPA3GBD6waEc",
         "desired_uris": [
@@ -92739,8 +92739,104 @@
           "39": "USNO12500687"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T15:00:00-0800",
+          "broadcast_start": "2026-12-29T12:00:00-0800",
+          "imported_at": "2026-12-30T14:02:44.861029736+00:00",
+          "last_updated": "2026-12-30 14:02 UTC",
           "name": "KALX - Deep Beats - 2026-12-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Lizzy Mercier Descloux"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320ebb31165b3e2e4ec0ae792",
+              "name": "Mission Impossible"
+            },
+            {
+              "artists": [
+                "Eurythmics",
+                "Annie Lennox",
+                "Dave Stewart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b784ce5d33a5c12bb289afccee",
+              "name": "Here Comes the Rain Again - Peacetour Live"
+            },
+            {
+              "artists": [
+                "Debbie Reynolds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374b2f78ff82f878a928c859c",
+              "name": "Singin' In The Rain (In A-Flat) - Extended Version"
+            },
+            {
+              "artists": [
+                "Rhiannon Giddens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273761c1892de7bd7c94b987eac",
+              "name": "Carolina Rain"
+            },
+            {
+              "artists": [
+                "Grateful Dead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fd3f66a9ce4371f7ffa0346f",
+              "name": "Box of Rain - 2013 Remaster"
+            },
+            {
+              "artists": [
+                "Rod Gator"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f8228fc55c6d347d957b6ae",
+              "name": "Lights of Carencro"
+            },
+            {
+              "artists": [
+                "Mayya"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27364c91b3e6e1cb290f5a0ba16",
+              "name": "Same Wavelength // Different Timeline"
+            },
+            {
+              "artists": [
+                "Ryan \"Bluwrath\" Newman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a49488152fc73dd8e2562c43",
+              "name": "Miss You"
+            },
+            {
+              "artists": [
+                "Hermanos Gutiérrez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab3616916b7a89b58a21768e",
+              "name": "Canto Andino"
+            },
+            {
+              "artists": [
+                "Marianne Faithfull"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ababf9f8c994043ce761f12f",
+              "name": "Boulevard Of Broken Dreams"
+            },
+            {
+              "artists": [
+                "Thee Sinseers",
+                "Joey Quiñones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cea5e810a36bf0e912d4bcab",
+              "name": "What Can I Do?"
+            },
+            {
+              "artists": [
+                "Matt Murphy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273185d420c36578c8c9689069d",
+              "name": "Way Down South"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23573225/Deep-Beats",
+          "station": "KALX",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/4RTB2Em1IADPA3GBD6waEc"
         }
       },
       "needs_reconciliation": false
