@@ -129720,7 +129720,7 @@
           "start_time": "2026-12-29T22:00:28-08:00",
           "end_time": "2026-12-30T01:02:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6ycHPXTVh7Sys0Xy5UutOD",
         "desired_uris": [
@@ -129771,8 +129771,102 @@
           "spotify:track:0BnepvoveEw7fJIpuwdLT4"
         ],
         "listing": {
+          "broadcast_end": "2026-12-30T01:02:00-08:00",
+          "broadcast_start": "2026-12-29T22:00:28-08:00",
+          "imported_at": "2026-12-30T13:59:15.139503353+00:00",
+          "last_updated": "2026-12-30 13:59 UTC",
           "name": "KEXP - Variety Mix - 2026-12-29 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Sūn Byrd"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273628808988fba39655679b904",
+              "name": "Could We Just Pretend"
+            },
+            {
+              "artists": [
+                "Them",
+                "Van Morrison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fdf8b7763e56f84820e47c16",
+              "name": "It's All Over Now, Baby Blue"
+            },
+            {
+              "artists": [
+                "Beck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733eedff0a0202da69fe1078de",
+              "name": "Jack-Ass"
+            },
+            {
+              "artists": [
+                "Françoise Hardy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9905ad357e6f6cabe384307",
+              "name": "Tous les garçons et les filles - Remastered"
+            },
+            {
+              "artists": [
+                "The Rezillos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734fe12919edf4201ca62ef2fc",
+              "name": "Top of the Pops"
+            },
+            {
+              "artists": [
+                "Appleseed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733575196e1c5e1a187754075f",
+              "name": "Is it the Glow of Streetlights or Heaven?"
+            },
+            {
+              "artists": [
+                "Fugazi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f18ce5dc5f6b0843d3acb3a1",
+              "name": "Waiting Room"
+            },
+            {
+              "artists": [
+                "Pottery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27364f8736518a85acdc9979c3e",
+              "name": "Hot Like Jungle"
+            },
+            {
+              "artists": [
+                "Horsegirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735879fd55abc5b89852ce08c8",
+              "name": "In Twos"
+            },
+            {
+              "artists": [
+                "CCFX"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d197c40af9430ac602748d34",
+              "name": "The One to Wait"
+            },
+            {
+              "artists": [
+                "Twisted Teens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d3cb1617c4102f951a24e8b",
+              "name": "Lock And Key"
+            },
+            {
+              "artists": [
+                "LISP"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738cb917f78d1429935d35ed06",
+              "name": "Good 2 Yourself"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68717/",
+          "station": "KEXP",
+          "track_count": 45,
+          "url": "https://open.spotify.com/playlist/6ycHPXTVh7Sys0Xy5UutOD"
         }
       },
       "needs_reconciliation": false
