@@ -197134,6 +197134,61 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23572320": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23572320,
+          "title": "70's and 60's Soul for Breakfast",
+          "url": "https://spinitron.com/KPOO/pl/23572320/70-s-and-60-s-Soul-for-Breakfast",
+          "start_time": "2026-12-29T07:00:00-0800",
+          "end_time": "2026-12-29T09:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:7vEHg9PmikxLspVYmhpLHJ",
+          "spotify:track:0auhlzgqKAIxn8vnRoP0MU",
+          "spotify:track:4xy8ggFkgOpMDQkjSZChNH",
+          "spotify:track:19Fe2sTbQvc37qD0csrLEk",
+          "spotify:track:1o2hPmXGOXxTvdwqgtNBSG",
+          "spotify:track:1b1DJcEns0hVmkECO734Cc",
+          "spotify:track:6PkF1bhtOEvmyQF4dSb0Ca",
+          "spotify:track:2iAasfkyWiQ5C7jaFcsAPe",
+          "spotify:track:23cvY4aFaSc3HEANbsxA9e",
+          "spotify:track:5DkMT6dFAU0ModlevqN98P",
+          "spotify:track:6CBVWK2Y89hGzydfguzXin",
+          "spotify:track:4PR5j5MHSNFHuw62LbTE7F",
+          "spotify:track:0lMrcqu6cQj8HvHxYqbrCw",
+          "spotify:track:1ad70G1YFyYXkJH4aLqZlo",
+          "spotify:track:5vafH68gZnicjkrNlIWONm",
+          "spotify:track:3yQnxPJ6yI6DLSMnxHfZbi"
+        ],
+        "source_isrcs": {
+          "1": "USWR60252524",
+          "2": "USSM19000429",
+          "3": "USSM19100317",
+          "4": "US1SR0914164",
+          "5": "US1SR0914165",
+          "6": "US1SR0914166",
+          "7": "US1SR0914174",
+          "8": "US1SR0914175",
+          "9": "US1SR0914176",
+          "10": "USAL10900705",
+          "11": "USAL10900704",
+          "12": "USMR50871122",
+          "13": "USJZZ0500129",
+          "14": "QZHN91948802",
+          "15": "USARL8574004",
+          "16": "USL4Q0823451"
+        },
+        "listing": {
+          "name": "KPOO - 70's and 60's Soul for Breakfast - 2026-12-29",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
