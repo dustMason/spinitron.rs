@@ -93855,7 +93855,7 @@
           "start_time": "2026-12-30T00:00:00-0800",
           "end_time": "2026-12-30T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3xjASdhP9Du7sx4qPeDP92",
         "desired_uris": [
@@ -93867,8 +93867,31 @@
           "2": "USTJ22664607"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T03:00:00-0800",
+          "broadcast_start": "2026-12-30T00:00:00-0800",
+          "imported_at": "2026-12-30T14:07:46.428960418+00:00",
+          "last_updated": "2026-12-30 14:07 UTC",
           "name": "KALX - FREEFORM - 2026-12-30",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Sarah Davachi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273633eec77538dc204a829a0c1",
+              "name": "Canto Duo"
+            },
+            {
+              "artists": [
+                "Marielle V Jakobsons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732870b99d47774d3df42fdec0",
+              "name": "Silently Spinning Around You"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23575946/FREEFORM",
+          "station": "KALX",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/3xjASdhP9Du7sx4qPeDP92"
         }
       },
       "needs_reconciliation": false
