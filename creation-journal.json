@@ -93508,7 +93508,7 @@
           "start_time": "2026-12-29T20:00:00-0800",
           "end_time": "2026-12-29T20:15:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4qaghJFYEIolimPeKY31ET",
         "desired_uris": [
@@ -93562,8 +93562,105 @@
           "23": "MXF160100062"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T20:15:00-0800",
+          "broadcast_start": "2026-12-29T20:00:00-0800",
+          "imported_at": "2026-12-30T14:06:21.891317700+00:00",
+          "last_updated": "2026-12-30 14:06 UTC",
           "name": "KALX - SHOW #9 - 2026-12-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Jaffa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273238dd663de97f31c85fce941",
+              "name": "Elevator"
+            },
+            {
+              "artists": [
+                "@"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27393c812017763535bb202b703",
+              "name": "Your Dog"
+            },
+            {
+              "artists": [
+                "Japanese Breakfast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e58724521fe7e84276b4c373",
+              "name": "Kokomo, IN"
+            },
+            {
+              "artists": [
+                "Will Bernard",
+                "Freelance Subversives",
+                "John Medeski"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300a596feae238b844bd8198c",
+              "name": "Action Figure"
+            },
+            {
+              "artists": [
+                "Styx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d966b6109886232d026419f",
+              "name": "Too Much Time On My Hands"
+            },
+            {
+              "artists": [
+                "America"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273865a956fe40cf54597e97fd2",
+              "name": "Sister Golden Hair"
+            },
+            {
+              "artists": [
+                "Steely Dan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf39e4261576717ff4737bb6",
+              "name": "Black Cow"
+            },
+            {
+              "artists": [
+                "Stan Getz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377c7d46b45da573c0ab20a17",
+              "name": "Invitation"
+            },
+            {
+              "artists": [
+                "Cal Tjader"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c2c51084af2f1f0e3033b605",
+              "name": "Linda Chicana"
+            },
+            {
+              "artists": [
+                "Zoh Amba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730ffc837d884b1bb360254aff",
+              "name": "Weed Eating"
+            },
+            {
+              "artists": [
+                "Juha Mäki-Patola"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f3786488c330b006ca1a5fc1",
+              "name": "Moment 8"
+            },
+            {
+              "artists": [
+                "El Búho",
+                "Plu Con Pla",
+                "Miguel Guerra Guerrero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5cd59314bcef42f02e8dc25",
+              "name": "La Vida Se Va"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23575035/SHOW-9",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/4qaghJFYEIolimPeKY31ET"
         }
       },
       "needs_reconciliation": false
