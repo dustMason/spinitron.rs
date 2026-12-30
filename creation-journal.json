@@ -21453,7 +21453,7 @@
           "start_time": "2026-12-29T17:00:00-0800",
           "end_time": "2026-12-29T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4XEsgECJfeIktHQJcBsrVF",
         "desired_uris": [
@@ -21485,8 +21485,101 @@
           "12": "USMA20215041"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T18:00:00-0800",
+          "broadcast_start": "2026-12-29T17:00:00-0800",
+          "imported_at": "2026-12-30T14:04:08.576772943+00:00",
+          "last_updated": "2026-12-30 14:04 UTC",
           "name": "KALX - Crossroads & Common Ground - 2026-12-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Jayhawks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27393aa53b2062d78a646359a1a",
+              "name": "Two Angels"
+            },
+            {
+              "artists": [
+                "Joe Henry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273828688795d2e1cee5034c0af",
+              "name": "King's Highway"
+            },
+            {
+              "artists": [
+                "The Jayhawks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8a4c9b486ba2527f468f878",
+              "name": "Bad Time"
+            },
+            {
+              "artists": [
+                "Maria McKee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fde7836c9f35634a85ae946f",
+              "name": "Precious Time"
+            },
+            {
+              "artists": [
+                "Golden Smog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399400e56b962500e9df545bb",
+              "name": "Won't Be Coming Home"
+            },
+            {
+              "artists": [
+                "Kelly Willis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27328041cf68533fddf852bf9b1",
+              "name": "What World Are You Living in?"
+            },
+            {
+              "artists": [
+                "Uncle Tupelo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273009c6d89ecdf0d1d7c7bad9b",
+              "name": "Watch Me Fall"
+            },
+            {
+              "artists": [
+                "Son Volt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27329a5b4e501f8033aa8a247a1",
+              "name": "Mystifies Me - 2015 Remaster"
+            },
+            {
+              "artists": [
+                "Soul Asylum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dab87f9391f130f542ece248",
+              "name": "Summer of Drugs"
+            },
+            {
+              "artists": [
+                "Victoria Williams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e637ce0df38437b94a5daef2",
+              "name": "When We Sing Together"
+            },
+            {
+              "artists": [
+                "Jim White"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730de218448943b08e298f4a86",
+              "name": "When Jesus Gets a Brand New Name"
+            },
+            {
+              "artists": [
+                "Joe Henry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ddecdae1dfb6e4af0b166163",
+              "name": "Go With God (Topless Shoeshine)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23347599/Crossroads-Common-Ground",
+          "station": "KALX",
+          "track_count": 12,
+          "url": "https://open.spotify.com/playlist/4XEsgECJfeIktHQJcBsrVF"
         }
       },
       "needs_reconciliation": false
