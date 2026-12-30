@@ -197145,7 +197145,7 @@
           "start_time": "2026-12-29T07:00:00-0800",
           "end_time": "2026-12-29T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "74TeY3965V3551s0ZLbud2",
         "desired_uris": [
@@ -197185,8 +197185,109 @@
           "16": "USL4Q0823451"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T09:00:00-0800",
+          "broadcast_start": "2026-12-29T07:00:00-0800",
+          "imported_at": "2026-12-30T13:49:58.725667997+00:00",
+          "last_updated": "2026-12-30 13:49 UTC",
           "name": "KPOO - 70's and 60's Soul for Breakfast - 2026-12-29",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Helen Baylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f39146d47737cb4895bcbafb",
+              "name": "Lifting Up the Name of Jesus"
+            },
+            {
+              "artists": [
+                "Helen Baylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734913bc85595ce2bdf45977ac",
+              "name": "Can You Reach My Friend"
+            },
+            {
+              "artists": [
+                "Helen Baylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2100ee73b6457e26c1b28ac",
+              "name": "Worthy"
+            },
+            {
+              "artists": [
+                "Rev. Timothy Wright",
+                "Bishop Eric R. Figueroa & The New Life Tabernacle Mass Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a01cce2f24800cf75054f72",
+              "name": "My Hope Is Built"
+            },
+            {
+              "artists": [
+                "Rev. Timothy Wright",
+                "Bishop Eric R. Figueroa & The New Life Tabernacle Mass Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a01cce2f24800cf75054f72",
+              "name": "He Cares for Me"
+            },
+            {
+              "artists": [
+                "Rev. Timothy Wright",
+                "Bishop Eric R. Figueroa & The New Life Tabernacle Mass Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a01cce2f24800cf75054f72",
+              "name": "When I See Jesus"
+            },
+            {
+              "artists": [
+                "Rev. Timothy Wright",
+                "Bishop Eric R. Figueroa & The New Life Tabernacle Mass Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a01cce2f24800cf75054f72",
+              "name": "Lord Your Favor"
+            },
+            {
+              "artists": [
+                "Rev. Timothy Wright",
+                "Bishop Eric R. Figueroa & The New Life Tabernacle Mass Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a01cce2f24800cf75054f72",
+              "name": "I'll Never Turn Back"
+            },
+            {
+              "artists": [
+                "Rev. Timothy Wright",
+                "Bishop Eric R. Figueroa & The New Life Tabernacle Mass Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a01cce2f24800cf75054f72",
+              "name": "A Miracle"
+            },
+            {
+              "artists": [
+                "Luther Barnes",
+                "The Red Budd Gospel Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318ca6ea840a9bbdb336ee4c6",
+              "name": "Can I Get a Witness"
+            },
+            {
+              "artists": [
+                "Luther Barnes",
+                "The Red Budd Gospel Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318ca6ea840a9bbdb336ee4c6",
+              "name": "Someone to Lean On"
+            },
+            {
+              "artists": [
+                "Marvin Sease"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5fa3e86fd6987d8fce443d4",
+              "name": "Gone On"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23572320/70-s-and-60-s-Soul-for-Breakfast",
+          "station": "KPOO",
+          "track_count": 16,
+          "url": "https://open.spotify.com/playlist/74TeY3965V3551s0ZLbud2"
         }
       },
       "needs_reconciliation": false
