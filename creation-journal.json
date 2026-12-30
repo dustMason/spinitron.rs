@@ -92315,7 +92315,7 @@
           "start_time": "2026-12-29T07:00:00-0800",
           "end_time": "2026-12-29T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2YfbpXDqSmoAM8ig5nSZlz",
         "desired_uris": [
@@ -92375,8 +92375,101 @@
           "26": "BGA472135371"
         },
         "listing": {
+          "broadcast_end": "2026-12-29T09:00:00-0800",
+          "broadcast_start": "2026-12-29T07:00:00-0800",
+          "imported_at": "2026-12-30T14:01:21.907405144+00:00",
+          "last_updated": "2026-12-30 14:01 UTC",
           "name": "KALX - It's My Birthday - 2026-12-29",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ernest Hood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f5fb5db155ccf84bfc9468e",
+              "name": "Rain"
+            },
+            {
+              "artists": [
+                "Gordan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273418cee85efd8df615b4029d1",
+              "name": "Mara"
+            },
+            {
+              "artists": [
+                "H.P. Lovecraft"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384cdd7e5008497f02df51f2a",
+              "name": "At The Mountains Of Madness"
+            },
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90986196d15b366f05a844",
+              "name": "California Demise 4"
+            },
+            {
+              "artists": [
+                "The Sugarcubes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c406b6ff703fc07c16296633",
+              "name": "Birthday"
+            },
+            {
+              "artists": [
+                "Tennis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5ace842e928725b67780d71",
+              "name": "Late Night"
+            },
+            {
+              "artists": [
+                "Mecano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324391b27b1f7a0e421e178f2",
+              "name": "Cruz de Navajas"
+            },
+            {
+              "artists": [
+                "Pan-American"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273acbc40696ad4eb8b04172aa8",
+              "name": "Golden Gate, Silver City"
+            },
+            {
+              "artists": [
+                "The Pixies Three"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733240940df6c3d9566a3b01c3",
+              "name": "Birthday Party"
+            },
+            {
+              "artists": [
+                "Sabine McCalla"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730dad527cabe1279c736e3907",
+              "name": "Sunshine Kisses"
+            },
+            {
+              "artists": [
+                "The Three Degrees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27398d17031f747c320789624d9",
+              "name": "When Will I See You Again"
+            },
+            {
+              "artists": [
+                "Ebo Taylor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342874a761b229aa87d4b8493",
+              "name": "Will You Promise"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23572131/It-s-My-Birthday",
+          "station": "KALX",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/2YfbpXDqSmoAM8ig5nSZlz"
         }
       },
       "needs_reconciliation": false
