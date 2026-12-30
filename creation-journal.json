@@ -128653,7 +128653,7 @@
           "start_time": "2026-12-29T01:00:00-08:00",
           "end_time": "2026-12-29T04:59:27-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4MPLshz5AArGKhf89RD6L0",
         "desired_uris": [
@@ -128704,8 +128704,102 @@
           "spotify:track:369MFeIwetr874Qkw4OaUm"
         ],
         "listing": {
+          "broadcast_end": "2026-12-29T04:59:27-08:00",
+          "broadcast_start": "2026-12-29T01:00:00-08:00",
+          "imported_at": "2026-12-30T13:54:19.694810332+00:00",
+          "last_updated": "2026-12-30 13:54 UTC",
           "name": "KEXP - Variety Mix - 2026-12-29",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Goosey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d687ef198b2d867a9bc1866e",
+              "name": "Wrapped Up In Your Love"
+            },
+            {
+              "artists": [
+                "moktar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d9a8183b347c31b59e66b60",
+              "name": "Bang"
+            },
+            {
+              "artists": [
+                "Papa Nugs",
+                "DJ ADHD"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f170230a30c35a80ac779f09",
+              "name": "The Voices"
+            },
+            {
+              "artists": [
+                "AceMo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ac8935ef3e98820bb62724e",
+              "name": "All Style"
+            },
+            {
+              "artists": [
+                "Eliza Rose"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734fe81a6e02d8f9e11f9c4514",
+              "name": "Pingers - Extended Mix"
+            },
+            {
+              "artists": [
+                "Interplanetary Criminal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ff5738490a43e600f1a452e3",
+              "name": "Lola"
+            },
+            {
+              "artists": [
+                "MICROMECHA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27359a750140be121f734385a2c",
+              "name": "big raver"
+            },
+            {
+              "artists": [
+                "Aquarium"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ad279ad3ebbc55865338727",
+              "name": "The Pursuit"
+            },
+            {
+              "artists": [
+                "Initiate"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27372b0f7f63fa9067607a5c664",
+              "name": "Burn After Reading"
+            },
+            {
+              "artists": [
+                "Cherub Chains"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273142d31103886a3d01436e06b",
+              "name": "Purge / Cleanse"
+            },
+            {
+              "artists": [
+                "Pain of Truth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732f83b74ff5eaa49471673c52",
+              "name": "Obliteration"
+            },
+            {
+              "artists": [
+                "44go"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8524ee05e0e72ac181e6e83",
+              "name": "mockstarr"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68710/",
+          "station": "KEXP",
+          "track_count": 45,
+          "url": "https://open.spotify.com/playlist/4MPLshz5AArGKhf89RD6L0"
         }
       },
       "needs_reconciliation": false
