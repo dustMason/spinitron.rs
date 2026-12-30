@@ -129576,7 +129576,7 @@
           "start_time": "2026-12-29T19:00:31-08:00",
           "end_time": "2026-12-29T22:00:28-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3EDen1wegfOrqlpYu8tAap",
         "desired_uris": [
@@ -129608,8 +129608,104 @@
           "spotify:track:7brbSE3YmGXshpAlcT6zrD"
         ],
         "listing": {
+          "broadcast_end": "2026-12-29T22:00:28-08:00",
+          "broadcast_start": "2026-12-29T19:00:31-08:00",
+          "imported_at": "2026-12-30T13:58:32.250198728+00:00",
+          "last_updated": "2026-12-30 13:58 UTC",
           "name": "KEXP - Wo' Pop - 2026-12-29",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Daymé Arocena"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b179fa3d297b4f36ce83c94c",
+              "name": "Cómo"
+            },
+            {
+              "artists": [
+                "Mala"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273784f88ffd2a27923ba486232",
+              "name": "Mulata"
+            },
+            {
+              "artists": [
+                "The Creole Choir Of Cuba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734cc2835d5d667155b0f2f019",
+              "name": "Fey Oh Di Nou"
+            },
+            {
+              "artists": [
+                "Orishas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273614d9d01ca196a230a981c55",
+              "name": "Represent"
+            },
+            {
+              "artists": [
+                "Rita Montaner",
+                "Alvariño Y Echegoyen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7a408172bb051e11956809c",
+              "name": "Ay Que Sospecha Tengo"
+            },
+            {
+              "artists": [
+                "Bebeshito"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730328bf79bbbb108e4a43f68e",
+              "name": "Tacto Que Llegó El Reparto"
+            },
+            {
+              "artists": [
+                "Los Guaracheros De Oriente"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736cc1d98a54f759f4c50add0b",
+              "name": "Cubanito"
+            },
+            {
+              "artists": [
+                "Los Chavales De España"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273694bfc866a54ed1d8917d596",
+              "name": "Cuba De Mi Amor"
+            },
+            {
+              "artists": [
+                "Miguelito Cuní",
+                "Conjunto Chappottin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734df7850280f98090b16fa97a",
+              "name": "La Guarapachanga"
+            },
+            {
+              "artists": [
+                "Mongo Santamaria"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738345cbf725cd2c1849dc46f3",
+              "name": "Afro Blue"
+            },
+            {
+              "artists": [
+                "見砂直照と東京キューバン・ボーイズ"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273852256648b6d935eff43000c",
+              "name": "Jongara Reggae (Tsugaru Jonkara Bushi)"
+            },
+            {
+              "artists": [
+                "Tito Puente",
+                "The DeCastro Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370e61041bebb9b44d430c555",
+              "name": "Cuban Nightingale"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68716/",
+          "station": "KEXP",
+          "track_count": 26,
+          "url": "https://open.spotify.com/playlist/3EDen1wegfOrqlpYu8tAap"
         }
       },
       "needs_reconciliation": false
