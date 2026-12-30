@@ -197516,6 +197516,73 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23573410": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23573410,
+          "title": "Uplift Show",
+          "url": "https://spinitron.com/KPOO/pl/23573410/Uplift-Show",
+          "start_time": "2026-12-29T12:00:00-0800",
+          "end_time": "2026-12-29T16:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:0CLbmkYmQIWiEwnsbOkLpd",
+          "spotify:track:6aNnVdpAQu8R0qGq5NMXyZ",
+          "spotify:track:71RPjNw25QN44DbMHhNlFO",
+          "spotify:track:7qY8GbX5e77rlAhWB90CbV",
+          "spotify:track:45yFVM6LlfVHVsxNW45pz9",
+          "spotify:track:2ozJBscowbyI8Uxzt8dw2S",
+          "spotify:track:52uoh7oWiCl7wc5bRwHrby",
+          "spotify:track:1eLAwyUjQdi37vlvVnXssI",
+          "spotify:track:1p1TWb7nkMcFYv6BEtagGG",
+          "spotify:track:0s5QFXo8u8foDSl6oQLw1R",
+          "spotify:track:54TN3Efzz1RZiH0o6BUO3d",
+          "spotify:track:6R1KMFm4PgdqsfPGrPwyhk",
+          "spotify:track:5hYvWeBqdE5v2dqSv67iUw",
+          "spotify:track:3ZikLQCnH3SIswlGENBcKe",
+          "spotify:track:4zxd4tiXPlWMqoJltbVTbE",
+          "spotify:track:2aTDEtwojm5gjhZstYkc1g",
+          "spotify:track:3Wglt4wIgeXIBp8nDTh7mQ",
+          "spotify:track:6aQjtWVOYLhaatELyPBt12",
+          "spotify:track:1yDngUM0Ho4337zJUWSYzP",
+          "spotify:track:6hMeSfuMy2u92yyZeZOrdU",
+          "spotify:track:1PVzejwaJGPnVppCjLhrPo",
+          "spotify:track:3flWR3qjTVQHur7Qoqwhf8",
+          "spotify:track:3AnAWNiN1dSu2BQUJv7tIS"
+        ],
+        "source_isrcs": {
+          "1": "USMC16490243",
+          "2": "USMC16354646",
+          "3": "USGR19900566",
+          "4": "USGR10000935",
+          "5": "USBN29100127",
+          "6": "USMC16454407",
+          "7": "USMC16554409",
+          "8": "FRT152500041",
+          "9": "USC4R2500845",
+          "10": "USC4R1301906",
+          "11": "USC4R1301907",
+          "12": "USSJ17000558",
+          "13": "USBN20300528",
+          "15": "USSM15800962",
+          "16": "GBAYE6500201",
+          "17": "USMC16147534",
+          "18": "USMC16353797",
+          "19": "USSM10016691",
+          "20": "USGR19900573",
+          "21": "USPR35000090",
+          "23": "GBCPZ1817792"
+        },
+        "listing": {
+          "name": "KPOO - Uplift Show - 2026-12-29",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
