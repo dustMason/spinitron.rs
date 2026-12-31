@@ -204591,7 +204591,7 @@
           "start_time": "2026-12-30T15:00:00-0800",
           "end_time": "2026-12-30T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5Sp5ksbyivt67BlHbLYVPN",
         "desired_uris": [
@@ -204645,8 +204645,105 @@
           "23": "GBHWT0500072"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T17:30:00-0800",
+          "broadcast_start": "2026-12-30T15:00:00-0800",
+          "imported_at": "2026-12-31T14:15:49.862270104+00:00",
+          "last_updated": "2026-12-31 14:15 UTC",
           "name": "KPOO - Wake The Town - 2026-12-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Murray Man"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f20b07dcb11d364623e83c6",
+              "name": "Cool & Humble - Jacin remix"
+            },
+            {
+              "artists": [
+                "Samory I"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731405e7daaea14d023cd0b425",
+              "name": "My Son"
+            },
+            {
+              "artists": [
+                "Keteis Oyonde"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ebf9151814783526a74296a",
+              "name": "Coronation"
+            },
+            {
+              "artists": [
+                "Ras Iba"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ebf9151814783526a74296a",
+              "name": "One Life"
+            },
+            {
+              "artists": [
+                "Rootsman Rebel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273203caa9768cc4ce116ee251b",
+              "name": "Dry Tear River"
+            },
+            {
+              "artists": [
+                "EyeZiyah I"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c5c83bde0bb8b13a766b21a",
+              "name": "Roots Revival - Dub"
+            },
+            {
+              "artists": [
+                "BLACKBOARD JUNGLE",
+                "The Rockers Disciples"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd9f9b5def4e09ad22405191",
+              "name": "Universal Love - Dub Version"
+            },
+            {
+              "artists": [
+                "Sgt. Remo",
+                "Lutan Fyah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfafe8bfb726772e17d02b1f",
+              "name": "Roots Rock Reggae"
+            },
+            {
+              "artists": [
+                "Reggae Roast",
+                "Jah Screechy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b14c8c05e438722191d017a7",
+              "name": "Love Me Culture (feat. Jah Screechy)"
+            },
+            {
+              "artists": [
+                "Jah Eyes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ea2fea9f5295f9f41f075e7",
+              "name": "Sweat of Thy Brow"
+            },
+            {
+              "artists": [
+                "Beezy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4929bc06bf8ded74768be0c",
+              "name": "Ten To One"
+            },
+            {
+              "artists": [
+                "Tiawa",
+                "Jack-Chi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273652656575726c13a29c10a6b",
+              "name": "Pain Killa - Jack-Chi Remix"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23579082/Wake-The-Town",
+          "station": "KPOO",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/5Sp5ksbyivt67BlHbLYVPN"
         }
       },
       "needs_reconciliation": false
