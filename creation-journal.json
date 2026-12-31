@@ -94985,7 +94985,7 @@
           "start_time": "2026-12-30T11:00:00-0800",
           "end_time": "2026-12-30T14:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3nLbdQwrjFSrQ4deXyjt9D",
         "desired_uris": [
@@ -95035,8 +95035,104 @@
           "22": "USRH11603156"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T14:00:00-0800",
+          "broadcast_start": "2026-12-30T11:00:00-0800",
+          "imported_at": "2026-12-31T14:08:43.972519614+00:00",
+          "last_updated": "2026-12-31 14:08 UTC",
           "name": "KALX - Around The Bend - 2026-12-30",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Grace Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375a8b4d86fb3a88401b38282",
+              "name": "Walking In The Rain"
+            },
+            {
+              "artists": [
+                "John Foxx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732142a7f8ead15f522871f4bc",
+              "name": "030"
+            },
+            {
+              "artists": [
+                "Space Ghost"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c531dd30d5267737664b5a08",
+              "name": "Visit Water"
+            },
+            {
+              "artists": [
+                "Electric Light Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c18c4e6c2978fb6cbdef85e2",
+              "name": "Standin' in the Rain"
+            },
+            {
+              "artists": [
+                "Frankie Valli & The Four Seasons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c535d46dccb0a6e919116a8",
+              "name": "Tell It to the Rain"
+            },
+            {
+              "artists": [
+                "Babe Rainbow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317f839370b6035d0e7ed858c",
+              "name": "Waterfall"
+            },
+            {
+              "artists": [
+                "Madness"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e8216082e92d7722fefbaf2",
+              "name": "In the Rain"
+            },
+            {
+              "artists": [
+                "David Bowie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e464904cc3fed2b40fc55120",
+              "name": "Kooks - 2015 Remaster"
+            },
+            {
+              "artists": [
+                "Will Bernard",
+                "Freelance Subversives",
+                "Robert Walter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300a596feae238b844bd8198c",
+              "name": "Cyclone Club"
+            },
+            {
+              "artists": [
+                "The Monkees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342360a57337ab2482d8ae27f",
+              "name": "Daily Nightly"
+            },
+            {
+              "artists": [
+                "Joni Mitchell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b80ea8399313aeffb10b0acb",
+              "name": "Rainy Night House"
+            },
+            {
+              "artists": [
+                "Dallas Good",
+                "Richard Reed Parry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3ac070de998883734e396a0",
+              "name": "The Brightest Light"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23580271/Around-The-Bend",
+          "station": "KALX",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/3nLbdQwrjFSrQ4deXyjt9D"
         }
       },
       "needs_reconciliation": false
