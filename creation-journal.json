@@ -95130,7 +95130,7 @@
           "start_time": "2026-12-30T18:00:00-0800",
           "end_time": "2026-12-30T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3za5FhZd4dVnJhFNyG2zvf",
         "desired_uris": [
@@ -95140,8 +95140,24 @@
           "1": "DETP62600082"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T20:00:00-0800",
+          "broadcast_start": "2026-12-30T18:00:00-0800",
+          "imported_at": "2026-12-31T14:10:07.210393192+00:00",
+          "last_updated": "2026-12-31 14:10 UTC",
           "name": "KALX - The Lovecats - 2026-12-30",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ana Lua Caiano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365118b7e90f1751da68132f4",
+              "name": "Uma Vida A Menos"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23579791/The-Lovecats",
+          "station": "KALX",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/3za5FhZd4dVnJhFNyG2zvf"
         }
       },
       "needs_reconciliation": false
