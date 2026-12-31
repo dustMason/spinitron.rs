@@ -95332,7 +95332,7 @@
           "start_time": "2026-12-30T20:00:00-0800",
           "end_time": "2026-12-30T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1UskbY3N1lrNS0kxODSSzs",
         "desired_uris": [
@@ -95386,8 +95386,103 @@
           "23": "USRH10552504"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T22:00:00-0800",
+          "broadcast_start": "2026-12-30T20:00:00-0800",
+          "imported_at": "2026-12-31T14:11:30.694979109+00:00",
+          "last_updated": "2026-12-31 14:11 UTC",
           "name": "KALX - Around The Bend - 2026-12-30 8:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Grace Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375a8b4d86fb3a88401b38282",
+              "name": "Walking In The Rain"
+            },
+            {
+              "artists": [
+                "John Foxx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736ff6c4b1047b8ebcddabd20b",
+              "name": "030 - 2014 Remastered Version"
+            },
+            {
+              "artists": [
+                "Space Ghost"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c531dd30d5267737664b5a08",
+              "name": "Visit Water"
+            },
+            {
+              "artists": [
+                "Electric Light Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c18c4e6c2978fb6cbdef85e2",
+              "name": "Standin' in the Rain"
+            },
+            {
+              "artists": [
+                "Electric Light Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c18c4e6c2978fb6cbdef85e2",
+              "name": "Big Wheels"
+            },
+            {
+              "artists": [
+                "Babe Rainbow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317f839370b6035d0e7ed858c",
+              "name": "Waterfall"
+            },
+            {
+              "artists": [
+                "Frankie Valli & The Four Seasons"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27350f3d571585aaa02bd493c2c",
+              "name": "Tell It to the Rain - Remastered"
+            },
+            {
+              "artists": [
+                "Madness"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737e8216082e92d7722fefbaf2",
+              "name": "In the Rain"
+            },
+            {
+              "artists": [
+                "David Bowie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e464904cc3fed2b40fc55120",
+              "name": "Kooks - 2015 Remaster"
+            },
+            {
+              "artists": [
+                "Will Bernard",
+                "Freelance Subversives",
+                "Robert Walter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300a596feae238b844bd8198c",
+              "name": "Cyclone Club"
+            },
+            {
+              "artists": [
+                "The Monkees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27342360a57337ab2482d8ae27f",
+              "name": "Daily Nightly"
+            },
+            {
+              "artists": [
+                "Joni Mitchell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732f36eed11db9698cb1064e78",
+              "name": "Rainy Night House - Live at Universal Amphitheatre, Los Angeles, CA, 8/14-17, 1974"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23580202/Around-The-Bend",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/1UskbY3N1lrNS0kxODSSzs"
         }
       },
       "needs_reconciliation": false
