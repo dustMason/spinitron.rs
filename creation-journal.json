@@ -204864,7 +204864,7 @@
           "start_time": "2026-12-30T18:00:00-0800",
           "end_time": "2026-12-30T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0K8APCN58i9aJ2oArqghCv",
         "desired_uris": [
@@ -204886,8 +204886,69 @@
           "7": "USDEA1410320"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T20:00:00-0800",
+          "broadcast_start": "2026-12-30T18:00:00-0800",
+          "imported_at": "2026-12-31T14:17:12.868462057+00:00",
+          "last_updated": "2026-12-31 14:17 UTC",
           "name": "KPOO - Voices of the Native Nations - 2026-12-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Willie Thrasher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f6b6b1aad88726fc8f2bbda",
+              "name": "Spirit Child"
+            },
+            {
+              "artists": [
+                "John Trudell",
+                "Bad Dog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273113559a8ee1b49138c8a8d5b",
+              "name": "It Is What It Is"
+            },
+            {
+              "artists": [
+                "Robbie Robertson",
+                "The Red Road Ensemble"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cebd5aee9f406a11e922c9b7",
+              "name": "Ghost Dance"
+            },
+            {
+              "artists": [
+                "John Trudell",
+                "Bad Dog"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273113559a8ee1b49138c8a8d5b",
+              "name": "Crazier Than Hell"
+            },
+            {
+              "artists": [
+                "Tzinquaw"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273773177295a52235c93c2eb5c",
+              "name": "Dance of the wild thunder"
+            },
+            {
+              "artists": [
+                "Tracy Lee Nelson & The Native Blues Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a17a49c560201e8065100f80",
+              "name": "California Natives"
+            },
+            {
+              "artists": [
+                "Lloyd Cheechoo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f6b6b1aad88726fc8f2bbda",
+              "name": "Winds of Change"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23579721/Voices-of-the-Native-Nations",
+          "station": "KPOO",
+          "track_count": 7,
+          "url": "https://open.spotify.com/playlist/0K8APCN58i9aJ2oArqghCv"
         }
       },
       "needs_reconciliation": false
