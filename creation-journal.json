@@ -204758,7 +204758,7 @@
           "start_time": "2026-12-30T17:30:00-0800",
           "end_time": "2026-12-30T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3KjlAKltLOWULu5JUz5vAg",
         "desired_uris": [
@@ -204782,8 +204782,74 @@
           "8": "USMC16453799"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T18:00:00-0800",
+          "broadcast_start": "2026-12-30T17:30:00-0800",
+          "imported_at": "2026-12-31T14:16:31.219384002+00:00",
+          "last_updated": "2026-12-31 14:16 UTC",
           "name": "KPOO - KPOO Community News - 2026-12-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Mariah Carey",
+                "The Clark Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738923b2fb0074a7a01ce01571",
+              "name": "Jesus I Do (feat. The Clark Sisters)"
+            },
+            {
+              "artists": [
+                "Ricky Dillard & New G"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf1b22e15863583f4131b71e",
+              "name": "One More Chance - Live"
+            },
+            {
+              "artists": [
+                "Adia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27327d2237e0bf305cc1c58e6ff",
+              "name": "On The Way"
+            },
+            {
+              "artists": [
+                "Spike Jones & His City Slickers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273260c844af4325aaa0b08570e",
+              "name": "Drip, Drip, Drip (Sloppy Lagoon)"
+            },
+            {
+              "artists": [
+                "Cameo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b20ff3354bfdae079579f73",
+              "name": "Back And Forth - 7\" Version"
+            },
+            {
+              "artists": [
+                "R. Kelly"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f06ed757791f7aa92ffa254b",
+              "name": "Feelin' Single"
+            },
+            {
+              "artists": [
+                "Stanley Turrentine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f27dc359770c63c0abfb3247",
+              "name": "Pieces Of Dreams"
+            },
+            {
+              "artists": [
+                "John Coltrane"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273732e42c6f9045b8f673e681c",
+              "name": "Afro-Blue - Live At Birdland Jazzclub, New York City, NY, 10/8/1963"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23579597/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 8,
+          "url": "https://open.spotify.com/playlist/3KjlAKltLOWULu5JUz5vAg"
         }
       },
       "needs_reconciliation": false
