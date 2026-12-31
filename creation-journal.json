@@ -132182,7 +132182,7 @@
           "start_time": "2026-12-30T10:00:28-08:00",
           "end_time": "2026-12-30T13:00:52-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7ba27swc38NoAoDl9Lw9RG",
         "desired_uris": [
@@ -132228,8 +132228,101 @@
           "spotify:track:7jGo9r76szhYVDDl481GvK"
         ],
         "listing": {
+          "broadcast_end": "2026-12-30T13:00:52-08:00",
+          "broadcast_start": "2026-12-30T10:00:28-08:00",
+          "imported_at": "2026-12-31T14:03:27.486094224+00:00",
+          "last_updated": "2026-12-31 14:03 UTC",
           "name": "KEXP - The Midday Show - 2026-12-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Amii Stewart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731aac1a2a12652e23e7a5277a",
+              "name": "Knock on Wood"
+            },
+            {
+              "artists": [
+                "Brooke Combe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736c438c4926283a3a41b0f817",
+              "name": "Passing Faces"
+            },
+            {
+              "artists": [
+                "Jungle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377619f14cb03e11baf5761d1",
+              "name": "Back On 74"
+            },
+            {
+              "artists": [
+                "Kool & The Gang"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2eec6d3df2ed9bde807fd90",
+              "name": "Summer Madness"
+            },
+            {
+              "artists": [
+                "Great Grandpa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fe94f6e5bb885a3589ea95a",
+              "name": "Digger"
+            },
+            {
+              "artists": [
+                "beabadoobee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0a694701ef34b3bfb4ab6f0",
+              "name": "No Punctuation"
+            },
+            {
+              "artists": [
+                "Built To Spill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27314f0cf9ef52c7b08519ecd47",
+              "name": "The Weather"
+            },
+            {
+              "artists": [
+                "Palehound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737113f9b18511c3cf23db9ceb",
+              "name": "Natural Disasters"
+            },
+            {
+              "artists": [
+                "Fontaines D.C."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fbecc7ddcbffd09181ce01ba",
+              "name": "Mimesis"
+            },
+            {
+              "artists": [
+                "DEBBY FRIDAY"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732595c12862cb0752a4b0dcac",
+              "name": "WHAT A MAN"
+            },
+            {
+              "artists": [
+                "Depeche Mode"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313ccc3e363f27a4a3d06d1b1",
+              "name": "Never Let Me Down Again"
+            },
+            {
+              "artists": [
+                "Viagra Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f77d64b0ee2dc42b32606faa",
+              "name": "Punk Rock Loser"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68721/",
+          "station": "KEXP",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/7ba27swc38NoAoDl9Lw9RG"
         }
       },
       "needs_reconciliation": false
