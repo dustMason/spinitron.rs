@@ -94985,7 +94985,7 @@
           "start_time": "2026-12-30T17:00:00-0800",
           "end_time": "2026-12-30T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "44fHfkdSbqyaxF6DDNSrRx",
         "desired_uris": [
@@ -95017,8 +95017,105 @@
           "12": "US4GZ2608508"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T18:00:00-0800",
+          "broadcast_start": "2026-12-30T17:00:00-0800",
+          "imported_at": "2026-12-31T14:09:25.178379026+00:00",
+          "last_updated": "2026-12-31 14:09 UTC",
           "name": "KALX - Radio Dunya - 2026-12-30",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mi3raj"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273acff00df7ed7a3783b07c8de",
+              "name": "This Nightingale Cried Carnage, Pt. 2 - عندليب العنف - الجزء ٢"
+            },
+            {
+              "artists": [
+                "Altin Gün"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396c21c27c17f25093487a9c3",
+              "name": "Niğde Bağları"
+            },
+            {
+              "artists": [
+                "Khalab",
+                "Baba Sissoko"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358ac3d6e8f75c34c63967fed",
+              "name": "Sebaya"
+            },
+            {
+              "artists": [
+                "Pooja Goswami Pavan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe5b8cabc68ca77bbe588ef8",
+              "name": "This Body, A Beautiful Tambura"
+            },
+            {
+              "artists": [
+                "Palladam Sanjeeva Rao"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcdd2af98fef09f9046f832e",
+              "name": "Palukuva Demira In Rag Devamanohari"
+            },
+            {
+              "artists": [
+                "Gulshan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273351a0b37d310e27beb044725",
+              "name": "Hey, Sanam!"
+            },
+            {
+              "artists": [
+                "Tengerton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732d98472b07b2bad2b22ac383",
+              "name": "Zakhias"
+            },
+            {
+              "artists": [
+                "the FVL."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730dcd40069be3bb83212de243",
+              "name": "The Favorlang 法佛朗"
+            },
+            {
+              "artists": [
+                "Koichi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273622ee019154afdb747b0b376",
+              "name": "Winter Journey Зимний путь"
+            },
+            {
+              "artists": [
+                "LEENALCHI"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734d568b2fabde7d6be9c10728",
+              "name": "Look At Me Look At Me"
+            },
+            {
+              "artists": [
+                "Minyo Crusaders",
+                "Frente Cumbiero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738964f1cac00a4c6bcf5b514f",
+              "name": "Hanagasa Ondo"
+            },
+            {
+              "artists": [
+                "Orquesta Akokán",
+                "Mireya Ramos",
+                "Papote Jimenez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273515e239648537ec6810e8a7e",
+              "name": "Cha Cha Cha Ooh La La"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23579374/Radio-Dunya",
+          "station": "KALX",
+          "track_count": 12,
+          "url": "https://open.spotify.com/playlist/44fHfkdSbqyaxF6DDNSrRx"
         }
       },
       "needs_reconciliation": false
