@@ -94644,7 +94644,7 @@
           "start_time": "2026-12-30T12:00:00-0800",
           "end_time": "2026-12-30T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0XYmqqR4OlhtMCaiqTubKb",
         "desired_uris": [
@@ -94717,8 +94717,106 @@
           "33": "QM84B2611510"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T15:00:00-0800",
+          "broadcast_start": "2026-12-30T12:00:00-0800",
+          "imported_at": "2026-12-31T14:07:19.631582422+00:00",
+          "last_updated": "2026-12-31 14:07 UTC",
           "name": "KALX - Digging Deep - 2026-12-30",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Roy Orbison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f6212adb4de364a1c633582a",
+              "name": "In Dreams"
+            },
+            {
+              "artists": [
+                "Zephyr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aebf5d04eef21e8d7a97e672",
+              "name": "Winter Always Finds Me"
+            },
+            {
+              "artists": [
+                "Karate Boogaloo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0e0e9e7d8eabdc14eccd6f7",
+              "name": "Butterfly"
+            },
+            {
+              "artists": [
+                "El Michels Affair",
+                "Lee Fields",
+                "The Shacks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f7d06cdb7f22f4c14c842ee",
+              "name": "Tearz feat. Lee Fields & The Shacks"
+            },
+            {
+              "artists": [
+                "The Dramatics"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27337d72ef3ab696fe485b55993",
+              "name": "In The Rain"
+            },
+            {
+              "artists": [
+                "Durand Jones & The Indications",
+                "Aaron Frazer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de6c8eddb5cada637afaa082",
+              "name": "Private Space"
+            },
+            {
+              "artists": [
+                "The Sylvers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273087758e7c1c1afaed953e796",
+              "name": "Wish That I Could Talk To You - Kenny Dope Edit"
+            },
+            {
+              "artists": [
+                "Lonnie Liston Smith",
+                "The Cosmic Echoes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0268c15c7354acb23454159",
+              "name": "Inner Beauty"
+            },
+            {
+              "artists": [
+                "Tiago Caetano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27377a0e0eb445e7899db6a8510",
+              "name": "Prisme Latin"
+            },
+            {
+              "artists": [
+                "Bolbec"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273106112a64ade199c28ffd8fe",
+              "name": "À L'instar Du Flair"
+            },
+            {
+              "artists": [
+                "Resavoir",
+                "Gregory Uhlmann"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273763725716304cadbf068e255",
+              "name": "4th Cloud"
+            },
+            {
+              "artists": [
+                "Dennis Coffey & The Detroit Guitar Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf5f0b1afe9e237800ba34f1",
+              "name": "Garden Of The Moon"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23578012/Digging-Deep",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/0XYmqqR4OlhtMCaiqTubKb"
         }
       },
       "needs_reconciliation": false
