@@ -132040,7 +132040,7 @@
           "start_time": "2026-12-30T05:01:16-08:00",
           "end_time": "2026-12-30T06:59:18-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6AW0X8McM5GAunK0cbgLei",
         "desired_uris": [
@@ -132063,8 +132063,111 @@
           "spotify:track:6rGaC8DL5tXacRaV1z4ZJG"
         ],
         "listing": {
+          "broadcast_end": "2026-12-30T06:59:18-08:00",
+          "broadcast_start": "2026-12-30T05:01:16-08:00",
+          "imported_at": "2026-12-31T14:02:35.847784158+00:00",
+          "last_updated": "2026-12-31 14:02 UTC",
           "name": "KEXP - Early - 2026-12-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "D'Angelo",
+                "Erykah Badu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273291ce4fb50f2185e1addbf0b",
+              "name": "Your Precious Love"
+            },
+            {
+              "artists": [
+                "Hikaru Utada",
+                "Sheena Ringo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f5c5e06d31160668cd48c22",
+              "name": "二時間だけのバカンス"
+            },
+            {
+              "artists": [
+                "caroline",
+                "Caroline Polachek"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d81dcb2fcf72fccce04ac381",
+              "name": "Tell me I never knew that"
+            },
+            {
+              "artists": [
+                "PJ Harvey",
+                "Thom Yorke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27309e4ac9a68d9ea5ef0ad9b05",
+              "name": "This Mess We're In"
+            },
+            {
+              "artists": [
+                "Japanese Breakfast",
+                "Jeff Bridges"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4bc7e73c7144849aeab3f0c",
+              "name": "Men in Bars"
+            },
+            {
+              "artists": [
+                "Sonic Youth",
+                "Kim Deal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf39299046e82c56f9471245",
+              "name": "Little Trouble Girl"
+            },
+            {
+              "artists": [
+                "The Staves"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a07c9e0a780b5ac61a44847",
+              "name": "Wisely & Slow"
+            },
+            {
+              "artists": [
+                "Ibeyi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e959ae0826298e77430b5360",
+              "name": "River"
+            },
+            {
+              "artists": [
+                "Eryn Allen Kane",
+                "aja monet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d90f60a5c9453e49343e08e7",
+              "name": "Deeply Rooted"
+            },
+            {
+              "artists": [
+                "Sevdaliza",
+                "Elyanna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273073e82daca18b7477eb9a679",
+              "name": "Good Torture (with Elyanna)"
+            },
+            {
+              "artists": [
+                "The Cactus Blossoms"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273869b0d6bed29aa4846266e62",
+              "name": "Mississippi"
+            },
+            {
+              "artists": [
+                "THAO",
+                "Tune-Yards",
+                "The Linda Lindas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731fe69c3cdc754450cb3d3817",
+              "name": "Sick of the Times"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68719/",
+          "station": "KEXP",
+          "track_count": 17,
+          "url": "https://open.spotify.com/playlist/6AW0X8McM5GAunK0cbgLei"
         }
       },
       "needs_reconciliation": false
