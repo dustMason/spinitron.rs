@@ -95823,7 +95823,7 @@
           "start_time": "2026-12-31T00:00:00-0800",
           "end_time": "2026-12-31T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "40RrJNUn45XksT4TV4VHa3",
         "desired_uris": [
@@ -95904,8 +95904,101 @@
           "38": "TCADB1746308"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T03:00:00-0800",
+          "broadcast_start": "2026-12-31T00:00:00-0800",
+          "imported_at": "2026-12-31T14:12:56.241381714+00:00",
+          "last_updated": "2026-12-31 14:12 UTC",
           "name": "KALX - Nom de plume - 2026-12-31",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Alvvays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27391390d24abb65f6fae0323f0",
+              "name": "In Undertow"
+            },
+            {
+              "artists": [
+                "The Hang-Ups"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aacb824a6a934e93089eed29",
+              "name": "Top of Morning"
+            },
+            {
+              "artists": [
+                "Allo Darlin'"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357d9aa688b4f2910998f2e53",
+              "name": "Northern Lights"
+            },
+            {
+              "artists": [
+                "untitled (halo)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a00988b30de44831ff54d637",
+              "name": "how to make your love (stay)"
+            },
+            {
+              "artists": [
+                "Barnt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c290662390a6416aced6d34",
+              "name": "Kliff"
+            },
+            {
+              "artists": [
+                "The Cords"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4e188dfb12f2a8892f4275d",
+              "name": "Side Street Walker"
+            },
+            {
+              "artists": [
+                "The Catburgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d381bc7e70b4db753b197f5",
+              "name": "I've Got a Friend"
+            },
+            {
+              "artists": [
+                "Charlotte Leslie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cac78589f6aabd6a59b34585",
+              "name": "Les filles c'est fait pour faire l'amour"
+            },
+            {
+              "artists": [
+                "Liz Brady"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367efc92bce3b584d4f87b0ac",
+              "name": "Qu'est-ce que tu fais ? - 2023 Remastered Version"
+            },
+            {
+              "artists": [
+                "Johnnie Richardson"
+              ],
+              "image_url": "https://i.scdn.co/image/dfb2e0faf779846ffca8ab462b488753722df891",
+              "name": "Every Night The Same Time"
+            },
+            {
+              "artists": [
+                "Severine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a57df733ee1a4943652ad42",
+              "name": "Je suis bien la même"
+            },
+            {
+              "artists": [
+                "Sylvie Vartan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c219c6fdaf17b7798a2036d",
+              "name": "Je le vois"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23580931/Nom-de-plume",
+          "station": "KALX",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/40RrJNUn45XksT4TV4VHa3"
         }
       },
       "needs_reconciliation": false
