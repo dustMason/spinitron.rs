@@ -95172,7 +95172,7 @@
           "start_time": "2026-12-30T18:00:00-0800",
           "end_time": "2026-12-30T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "69t8HlnJWapa0ubuUMV50C",
         "desired_uris": [
@@ -95222,8 +95222,102 @@
           "22": "GBFVJ0900002"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T20:00:00-0800",
+          "broadcast_start": "2026-12-30T18:00:00-0800",
+          "imported_at": "2026-12-31T14:10:48.574920020+00:00",
+          "last_updated": "2026-12-31 14:10 UTC",
           "name": "KALX - Petra Core and Last Will are Sonic Outlaws - 2026-12-30",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Papin y sus Rumberos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ed104af405ba4c5638d1065",
+              "name": "Yo Soy Cubano"
+            },
+            {
+              "artists": [
+                "Ana Lua Caiano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd0e158809eaeace3d33b886",
+              "name": "Uma Vida A Menos"
+            },
+            {
+              "artists": [
+                "cubalibre.exe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f37895da393c88a85df75618",
+              "name": "El vacío"
+            },
+            {
+              "artists": [
+                "Matter Baby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d28fda3dc204c1ea1060a61",
+              "name": "dreamtaker"
+            },
+            {
+              "artists": [
+                "lay / lie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392bf19c02dfde9ff52f5dead",
+              "name": "The Placater"
+            },
+            {
+              "artists": [
+                "Lakou Mizik",
+                "Anders Osborne"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338ef82545bd07b051c0506af",
+              "name": "Lakou Dogwe"
+            },
+            {
+              "artists": [
+                "Patti Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b9cf42f267a8c162b9594b1",
+              "name": "Gloria: In Excelsis Deo"
+            },
+            {
+              "artists": [
+                "Nina Winder-Lind"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27326d5753c5db30d8c069ff284",
+              "name": "Headfirst"
+            },
+            {
+              "artists": [
+                "Cream"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7d3ba2473d4452b83ba61c4",
+              "name": "Tales Of Brave Ulysses"
+            },
+            {
+              "artists": [
+                "Marianne Faithfull"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349e5b4c54c7c113927724434",
+              "name": "This Little Bird"
+            },
+            {
+              "artists": [
+                "Kathy & Carol"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ad7c8ae4067dbc2217a2fbbe",
+              "name": "Swallow Song - Live"
+            },
+            {
+              "artists": [
+                "Werner Dafeldecker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ffe8a04fa7801c0acf7cc8d",
+              "name": "Breath"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23579814/Petra-Core-and-Last-Will-are-Sonic-Outlaws",
+          "station": "KALX",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/69t8HlnJWapa0ubuUMV50C"
         }
       },
       "needs_reconciliation": false
