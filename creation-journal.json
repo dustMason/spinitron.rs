@@ -94831,7 +94831,7 @@
           "start_time": "2026-12-30T15:00:00-0800",
           "end_time": "2026-12-30T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2do2k0ZLWZVvYZ2AUmDABA",
         "desired_uris": [
@@ -94875,8 +94875,102 @@
           "18": "FR9W12625419"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T17:00:00-0800",
+          "broadcast_start": "2026-12-30T15:00:00-0800",
+          "imported_at": "2026-12-31T14:08:01.548630779+00:00",
+          "last_updated": "2026-12-31 14:08 UTC",
           "name": "KALX - FREEFORM - 2026-12-30 3:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Water Damage"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8293981d6b6a127a03002ed",
+              "name": "Reel 45"
+            },
+            {
+              "artists": [
+                "Chandelier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27302a093e128ec2ba3099ab87a",
+              "name": "The Sound"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "In The Ranks Of Death Pt 1"
+            },
+            {
+              "artists": [
+                "IROIRO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27348905382d25909e861929fba",
+              "name": "Once"
+            },
+            {
+              "artists": [
+                "Pateka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c38a20b568558f3d338bb3a6",
+              "name": "Cafe Chroma"
+            },
+            {
+              "artists": [
+                "Patti Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273297dd2e5a0e6f916364eddc8",
+              "name": "Fire Of Unknown Origin"
+            },
+            {
+              "artists": [
+                "Blue Öyster Cult"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27383400798f9809d48e8245668",
+              "name": "Fire of Unknown Origin"
+            },
+            {
+              "artists": [
+                "Phil Manzanera",
+                "Quiet Sun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739406c5bed3a462e434578664",
+              "name": "Sol Caliente"
+            },
+            {
+              "artists": [
+                "Swans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27395561c2c7e7a1982e1c8e8f1",
+              "name": "Time Is Money (Bastard) - Time Is Money Bastard EP"
+            },
+            {
+              "artists": [
+                "Sweeping Promises"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731202a359bc1c2774bc1eb704",
+              "name": "Rapture, Or..."
+            },
+            {
+              "artists": [
+                "Paper Jam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0f3eb6d8b4005c138d8f764",
+              "name": "Never Know"
+            },
+            {
+              "artists": [
+                "CAN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737fdd86bf4516528c474af15c",
+              "name": "Moonshake"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23578928/FREEFORM",
+          "station": "KALX",
+          "track_count": 18,
+          "url": "https://open.spotify.com/playlist/2do2k0ZLWZVvYZ2AUmDABA"
         }
       },
       "needs_reconciliation": false
