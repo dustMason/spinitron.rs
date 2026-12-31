@@ -203996,7 +203996,7 @@
           "start_time": "2026-12-30T00:00:00-0800",
           "end_time": "2026-12-30T06:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3uForXOYPhg5dtcOlq6mTs",
         "desired_uris": [
@@ -204081,8 +204081,103 @@
           "39": "QMEUS1900391"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T06:00:00-0800",
+          "broadcast_start": "2026-12-30T00:00:00-0800",
+          "imported_at": "2026-12-31T14:13:40.924147887+00:00",
+          "last_updated": "2026-12-31 14:13 UTC",
           "name": "KPOO - Over Nite Sounds - 2026-12-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "LeGerald Normand"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733985e5f6ecb8fa44a465fbc7",
+              "name": "Music Revolution"
+            },
+            {
+              "artists": [
+                "The Vision",
+                "Andreya Triana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c753d4f798bf90d5c231b45d",
+              "name": "Heaven - Mixed"
+            },
+            {
+              "artists": [
+                "Stacy Kidd",
+                "Jamie Lewis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305af3bda3449b7c111b7103f",
+              "name": "U Ain't Really Down - Jamie Lewis Re-Twisted"
+            },
+            {
+              "artists": [
+                "Chaka Khan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273895ac2862b5c06e058fa09c8",
+              "name": "The End of a Love Affair"
+            },
+            {
+              "artists": [
+                "Gregory Porter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27310f24a19d2498497d9c47f5f",
+              "name": "When Love Was King"
+            },
+            {
+              "artists": [
+                "Yolanda Adams"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273174e6716ae7e4fd8fec33388",
+              "name": "Open My Heart"
+            },
+            {
+              "artists": [
+                "Eliane Elias"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f8c57b685568aa331d86fb7",
+              "name": "Running"
+            },
+            {
+              "artists": [
+                "Michael Kiwanuka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0f484563c0bb42e8327aaa1",
+              "name": "You Ain't The Problem"
+            },
+            {
+              "artists": [
+                "Lianne La Havas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731020612148d9a31d2dbd5b00",
+              "name": "Sour Flower"
+            },
+            {
+              "artists": [
+                "Sammy Davis Jr."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273641a973fbd85a3b3687ce0c9",
+              "name": "Who Can I Turn To (When Nobody Needs Me)"
+            },
+            {
+              "artists": [
+                "Vitamin String Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c80ac9c3660f929463ca2fb7",
+              "name": "Keep Ya Head Up"
+            },
+            {
+              "artists": [
+                "Zap Mama"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317cd31fba7e5549db395c276",
+              "name": "My Own Zero"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23576135/Over-Nite-Sounds",
+          "station": "KPOO",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/3uForXOYPhg5dtcOlq6mTs"
         }
       },
       "needs_reconciliation": false
