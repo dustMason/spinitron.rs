@@ -204392,7 +204392,7 @@
           "start_time": "2026-12-30T12:00:00-0800",
           "end_time": "2026-12-30T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7pMS4I1MZRTgToUK75rGFy",
         "desired_uris": [
@@ -204470,8 +204470,113 @@
           "35": "GBLJF0506103"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T15:00:00-0800",
+          "broadcast_start": "2026-12-30T12:00:00-0800",
+          "imported_at": "2026-12-31T14:15:07.525989098+00:00",
+          "last_updated": "2026-12-31 14:15 UTC",
           "name": "KPOO - THE MUSIC FILL SHOW - 2026-12-30",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Dillgin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c4848fb92f1b05ddbba1a96d",
+              "name": "Shining"
+            },
+            {
+              "artists": [
+                "Sly & Robbie",
+                "SPICY CHOCOLATE",
+                "Romain Virgo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736981f77ba8dd61fe723dfc8f",
+              "name": "Star Across The Sky (feat. Romain Virgo)"
+            },
+            {
+              "artists": [
+                "Rappa Robert",
+                "Rootstime"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305c87f6d366e6253128a2ffb",
+              "name": "Tables Turning"
+            },
+            {
+              "artists": [
+                "New Kingston"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aaf37dc623df7d98577c377a",
+              "name": "Kingston Fyah"
+            },
+            {
+              "artists": [
+                "Super Cat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e230b2cdf17dc059ecef77d9",
+              "name": "Don Dada"
+            },
+            {
+              "artists": [
+                "DJ Khaled",
+                "Buju Banton",
+                "Sizzla",
+                "Mavado",
+                "070 Shake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388eead23472ba26fed484102",
+              "name": "Holy Mountain (feat. Buju Banton, Sizzla, Mavado & 070 Shake)"
+            },
+            {
+              "artists": [
+                "Pressure",
+                "Turbulence",
+                "Lutan Fyah"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306aa2802187219b71639d846",
+              "name": "Real Ganjaman"
+            },
+            {
+              "artists": [
+                "Black Uhuru"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733eacbafaa2a9baf61da10d66",
+              "name": "Guess Who's Coming To Dinner"
+            },
+            {
+              "artists": [
+                "Aidonia 1V"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7d13b594e561ff03b966460",
+              "name": "Nuh Boring Gyal"
+            },
+            {
+              "artists": [
+                "Grace Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375a8b4d86fb3a88401b38282",
+              "name": "I've Seen That Face Before (Libertango)"
+            },
+            {
+              "artists": [
+                "Shaggy",
+                "Mohombi",
+                "Faydee",
+                "Costi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732524247a34b368c436296272",
+              "name": "I Need Your Love (feat. Mohombi, Faydee & Costi)"
+            },
+            {
+              "artists": [
+                "Galaxy P"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d674080c72cdb9b4a131b2ae",
+              "name": "Tickle Her Fancy"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23578378/THE-MUSIC-FILL-SHOW",
+          "station": "KPOO",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/7pMS4I1MZRTgToUK75rGFy"
         }
       },
       "needs_reconciliation": false
