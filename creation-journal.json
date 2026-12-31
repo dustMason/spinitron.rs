@@ -95120,6 +95120,31 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23579791": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23579791,
+          "title": "The Lovecats",
+          "url": "https://spinitron.com/KALX/pl/23579791/The-Lovecats",
+          "start_time": "2026-12-30T18:00:00-0800",
+          "end_time": "2026-12-30T20:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:4dFQijCjXWu6Vkr6kHT5VO"
+        ],
+        "source_isrcs": {
+          "1": "DETP62600082"
+        },
+        "listing": {
+          "name": "KALX - The Lovecats - 2026-12-30",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KALX:23580271": {
       "entry": {
         "station": "KALX",
