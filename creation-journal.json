@@ -132337,7 +132337,7 @@
           "start_time": "2026-12-30T13:00:52-08:00",
           "end_time": "2026-12-30T16:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7lp5ikPwzVlfJskwyeiD7y",
         "desired_uris": [
@@ -132374,8 +132374,104 @@
           "spotify:track:32YzjV133gteg9LMBGO2OA"
         ],
         "listing": {
+          "broadcast_end": "2026-12-30T16:00:00-08:00",
+          "broadcast_start": "2026-12-30T13:00:52-08:00",
+          "imported_at": "2026-12-31T14:04:16.979168102+00:00",
+          "last_updated": "2026-12-31 14:04 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "DJ Shadow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c02294cf9b5ec88cd939a8a6",
+              "name": "Building Steam With A Grain Of Salt"
+            },
+            {
+              "artists": [
+                "Friedberg"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317f5fa287dc4e2ac4b0219ed",
+              "name": "Goodwife"
+            },
+            {
+              "artists": [
+                "hazy waters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273868d91f46514969f101f93ee",
+              "name": "take me home"
+            },
+            {
+              "artists": [
+                "Nine Inch Nails"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273237a21c8ba1bfc2d85a83585",
+              "name": "Complication"
+            },
+            {
+              "artists": [
+                "Bodysync"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f35f9db8d7705c30ac9855b",
+              "name": "Together"
+            },
+            {
+              "artists": [
+                "Blonde Redhead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d82468f1a702e0516e8c420a",
+              "name": "23"
+            },
+            {
+              "artists": [
+                "The Jesus and Mary Chain",
+                "Shane MacGowan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318a189fe4d34dd7cb401f042",
+              "name": "I'll Be Your Handbag"
+            },
+            {
+              "artists": [
+                "LCD Soundsystem"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738482101c0729ba0e51cc9557",
+              "name": "Jump into the Fire - Radio One Live Session"
+            },
+            {
+              "artists": [
+                "Cold War Kids",
+                "Phantogram"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739b38a7e7d72d5b521a3eaedf",
+              "name": "Hang Me Up To Dry - Phantogram Version"
+            },
+            {
+              "artists": [
+                "Christine and the Queens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273213563c7e5fe58e101ef996c",
+              "name": "Rendez-vous in your arms"
+            },
+            {
+              "artists": [
+                "MGMT",
+                "Christine and the Queens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d39d0a744ae757f045d7c93",
+              "name": "Dancing In Babylon (feat. Christine and the Queens)"
+            },
+            {
+              "artists": [
+                "White Town"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ba926beec02e61bfe7ec5a14",
+              "name": "Your Woman"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68722/",
+          "station": "KEXP",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/7lp5ikPwzVlfJskwyeiD7y"
         }
       },
       "needs_reconciliation": false
