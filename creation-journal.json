@@ -94272,7 +94272,7 @@
           "start_time": "2026-12-30T07:00:00-0800",
           "end_time": "2026-12-30T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1TAKgmHdR5wSlQ0q537Pbh",
         "desired_uris": [
@@ -94343,8 +94343,104 @@
           "32": "USUM71021482"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T09:00:00-0800",
+          "broadcast_start": "2026-12-30T07:00:00-0800",
+          "imported_at": "2026-12-31T14:05:56.365544773+00:00",
+          "last_updated": "2026-12-31 14:05 UTC",
           "name": "KALX - Lucky Lucky You - 2026-12-30",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Exploding Zones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f9c8f803df31ec43b9504e7",
+              "name": "Interluude 2"
+            },
+            {
+              "artists": [
+                "Gapeseed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730dc6aff5f53c48fcdf085919",
+              "name": "1:59"
+            },
+            {
+              "artists": [
+                "Chandelier"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273914da9a024622deaa1fba988",
+              "name": "Bowl"
+            },
+            {
+              "artists": [
+                "Eurythmics",
+                "Annie Lennox",
+                "Dave Stewart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3994c94dfb241923664bb4d",
+              "name": "Love Is a Stranger - 2005 Remaster"
+            },
+            {
+              "artists": [
+                "Plustwo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734463766d27bbb06e798f54f3",
+              "name": "Melody"
+            },
+            {
+              "artists": [
+                "Vicious Pink"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb422b3894690c99bb205a4c",
+              "name": "Cccan't You See"
+            },
+            {
+              "artists": [
+                "Aphex Twin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338906032688bb13b135ce19a",
+              "name": "Delphium"
+            },
+            {
+              "artists": [
+                "Miharu Koshi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cf6f2f7059bf4eef59580a8",
+              "name": "ラムール・トゥジュール - 2021 Remastering"
+            },
+            {
+              "artists": [
+                "Pet Shop Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27307fa8907dc1b034370d5816f",
+              "name": "It's Alright - 2018 Remaster"
+            },
+            {
+              "artists": [
+                "Aphex Twin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338906032688bb13b135ce19a",
+              "name": "Delphium"
+            },
+            {
+              "artists": [
+                "Manufacture",
+                "Sarah McLachlan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27305423e427dd6aba63f160ae9",
+              "name": "As the End Draws Near"
+            },
+            {
+              "artists": [
+                "Grace Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f87d28f015af5d7cca3255e",
+              "name": "Love Is The Drug"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23577148/Lucky-Lucky-You",
+          "station": "KALX",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/1TAKgmHdR5wSlQ0q537Pbh"
         }
       },
       "needs_reconciliation": false
