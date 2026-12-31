@@ -94455,7 +94455,7 @@
           "start_time": "2026-12-30T09:00:00-0800",
           "end_time": "2026-12-30T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5TffgsargCAxnTR7xT5elp",
         "desired_uris": [
@@ -94535,8 +94535,101 @@
           "36": "GBBYC1101287"
         },
         "listing": {
+          "broadcast_end": "2026-12-30T12:00:00-0800",
+          "broadcast_start": "2026-12-30T09:00:00-0800",
+          "imported_at": "2026-12-31T14:06:38.211682530+00:00",
+          "last_updated": "2026-12-31 14:06 UTC",
           "name": "KALX - FREEFORM - 2026-12-30 9:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Gaspard Royant"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a9de4070b5a9ebd6ebd0366",
+              "name": "New Year's Day"
+            },
+            {
+              "artists": [
+                "Bing Crosby"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf171ac047c517ffc8e14fca",
+              "name": "Looks Like A Cold, Cold Winter"
+            },
+            {
+              "artists": [
+                "HTRK"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334bfd2771808e2781b182031",
+              "name": "New Year's Eve"
+            },
+            {
+              "artists": [
+                "Steve Morse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733bed58a3a0b4f67409267e67",
+              "name": "New Year's Day"
+            },
+            {
+              "artists": [
+                "Cheap Beat"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b69ca5d51dfbebe48cc839b6",
+              "name": "New Year's"
+            },
+            {
+              "artists": [
+                "The Rosebuds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273066a418850acd701d8ecef73",
+              "name": "I Hear (Click, Click, Click)"
+            },
+            {
+              "artists": [
+                "Los Abandoned"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f3e3c65801d5f96b69c56aa",
+              "name": "Office Xmas Party"
+            },
+            {
+              "artists": [
+                "Geri Allen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396ce8ed346d8a8e46a612cf9",
+              "name": "Let Us Break Bread Together"
+            },
+            {
+              "artists": [
+                "The Go! Team"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273799e218691106502aad93c00",
+              "name": "Look Outside (A New Year's Coming)"
+            },
+            {
+              "artists": [
+                "The Go Find"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735456bafdcef8d9a60d6497fe",
+              "name": "New Year"
+            },
+            {
+              "artists": [
+                "Beach House"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb9f22f4b196fa10308d77a7",
+              "name": "New Year"
+            },
+            {
+              "artists": [
+                "Tyler Read"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7dc2995bbe38df2c9f4abfb",
+              "name": "New Year"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23577600/FREEFORM",
+          "station": "KALX",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/5TffgsargCAxnTR7xT5elp"
         }
       },
       "needs_reconciliation": false
