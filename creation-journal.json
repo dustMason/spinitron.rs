@@ -95659,7 +95659,7 @@
           "start_time": "2026-12-30T22:00:00-0800",
           "end_time": "2026-12-31T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "22JL27EPM2RXCNUe6x8izV",
         "desired_uris": [
@@ -95714,8 +95714,101 @@
           "24": "GBK3W1000336"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T00:00:00-0800",
+          "broadcast_start": "2026-12-30T22:00:00-0800",
+          "imported_at": "2026-12-31T14:12:12.297235187+00:00",
+          "last_updated": "2026-12-31 14:12 UTC",
           "name": "KALX - FREEFORM - 2026-12-30 10:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Creedence Clearwater Revival"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27386175cc3d8fcd0e15b5382ec",
+              "name": "Have You Ever Seen The Rain"
+            },
+            {
+              "artists": [
+                "This Is Lorelei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c456875e0df6d8195f4b5545",
+              "name": "Hey Sarah Is It Gonna Rain Forever"
+            },
+            {
+              "artists": [
+                "Squirrel Flower"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d76b1f617a4da88b5509773b",
+              "name": "I Was Born Swimming"
+            },
+            {
+              "artists": [
+                "MJ Lenderman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273167e429b8c9284a10b90cb9d",
+              "name": "Someone Get The Grill Out of The Rain - Live"
+            },
+            {
+              "artists": [
+                "Lenny Kravitz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273542d87e4d1512bf7facb3860",
+              "name": "Are You Gonna Go My Way"
+            },
+            {
+              "artists": [
+                "The Doors"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27311d9db4f0db1e2689ca22c3d",
+              "name": "Riders on the Storm"
+            },
+            {
+              "artists": [
+                "Television"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27318b36d985b0ae01163ca9cf6",
+              "name": "Marquee Moon"
+            },
+            {
+              "artists": [
+                "John Buzon Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d23b3fa9808eaa02159cbe09",
+              "name": "Mr. Ghost Goes To Town - Remastered"
+            },
+            {
+              "artists": [
+                "Patti Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735941deb8268230e93bc8ef4c",
+              "name": "Because the Night"
+            },
+            {
+              "artists": [
+                "Lambchop"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27324ddc2250421c57b05a57a3e",
+              "name": "Weakened"
+            },
+            {
+              "artists": [
+                "Styrofoam Winos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c14c88ec27e8d346b1bdc7ad",
+              "name": "Pearls"
+            },
+            {
+              "artists": [
+                "Biita Houdei"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b4f5ea4dbc7790c8b1047b4",
+              "name": "The Ground Here"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23580539/FREEFORM",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/22JL27EPM2RXCNUe6x8izV"
         }
       },
       "needs_reconciliation": false
