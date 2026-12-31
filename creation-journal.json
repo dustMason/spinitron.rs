@@ -131869,7 +131869,7 @@
           "start_time": "2026-12-30T01:02:00-08:00",
           "end_time": "2026-12-30T05:01:16-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4niqqpcNGUSi1CRgkDgaLw",
         "desired_uris": [
@@ -131930,8 +131930,102 @@
           "spotify:track:3onYsieuDICdVt5ULZSExF"
         ],
         "listing": {
+          "broadcast_end": "2026-12-30T05:01:16-08:00",
+          "broadcast_start": "2026-12-30T01:02:00-08:00",
+          "imported_at": "2026-12-31T14:01:51.507390764+00:00",
+          "last_updated": "2026-12-31 14:01 UTC",
           "name": "KEXP - Variety Mix - 2026-12-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Charli xcx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ead1ebf6081fd25fb571e06",
+              "name": "Boom Clap"
+            },
+            {
+              "artists": [
+                "CHVRCHES"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ac0c542cc7e3d29e5d3728d",
+              "name": "Roses"
+            },
+            {
+              "artists": [
+                "Lambrini Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6198b5c5d0d1f55bca2dee6",
+              "name": "The Basement"
+            },
+            {
+              "artists": [
+                "PISS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27364dd93c7a3c89fa6dac3f7f6",
+              "name": "i wanted to be a singer"
+            },
+            {
+              "artists": [
+                "Slayyyter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313823d6fa982add5b750bf15",
+              "name": "DANCE..."
+            },
+            {
+              "artists": [
+                "Sudan Archives",
+                "DJ Manny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b11ef8e95b8711494ae3e50f",
+              "name": "YEA YEA YEA (DJ Manny Remix)"
+            },
+            {
+              "artists": [
+                "Candi Staton"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e18a7b375dd2d9c8c8a3d67",
+              "name": "Young Hearts Run Free"
+            },
+            {
+              "artists": [
+                "Indeep"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273123e9aa89968436fc62e6296",
+              "name": "Last Night a D.J. Saved My Life"
+            },
+            {
+              "artists": [
+                "Jessie Ware"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f276bb51bbeae7fb97852af",
+              "name": "Middle Of The Night"
+            },
+            {
+              "artists": [
+                "Justice"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d4a2f9a24620e329d2db7078",
+              "name": "Safe and Sound"
+            },
+            {
+              "artists": [
+                "Philip Frobos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331cd04fe71fb129aeac2a865",
+              "name": "Fulton County Stadium at 8:05 AM"
+            },
+            {
+              "artists": [
+                "Jerome Blazé"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27371c67de6f32b62a6094d6ada",
+              "name": "Heat"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68718/",
+          "station": "KEXP",
+          "track_count": 55,
+          "url": "https://open.spotify.com/playlist/4niqqpcNGUSi1CRgkDgaLw"
         }
       },
       "needs_reconciliation": false
