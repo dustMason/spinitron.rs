@@ -137541,7 +137541,7 @@
           "start_time": "2026-12-31T13:01:06-08:00",
           "end_time": "2026-12-31T16:10:55-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0D8GwIZ9OnOp7rcCvALlwZ",
         "desired_uris": [
@@ -137583,8 +137583,104 @@
           "spotify:track:6CiruV6qVDmXgidpxJDqce"
         ],
         "listing": {
+          "broadcast_end": "2026-12-31T16:10:55-08:00",
+          "broadcast_start": "2026-12-31T13:01:06-08:00",
+          "imported_at": "2027-01-01T14:57:22.362960406+00:00",
+          "last_updated": "2027-01-01 14:57 UTC",
           "name": "KEXP - The Afternoon Show - 2026-12-31",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Black Rebel Motorcycle Club"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736344fa132200adc172571913",
+              "name": "Spread Your Love"
+            },
+            {
+              "artists": [
+                "Being Dead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27381c060eeedf7779f9de8a98a",
+              "name": "Man or Myth"
+            },
+            {
+              "artists": [
+                "Breeze"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d71cb1c68fb023cc4b3fb002",
+              "name": "Own The Place"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "Leave Me Alone"
+            },
+            {
+              "artists": [
+                "The Budos Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27339acda8dc623de9b03fb8b77",
+              "name": "Gun Metal Grey"
+            },
+            {
+              "artists": [
+                "Middle Kids"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273821d4389ef75e86eccc282dd",
+              "name": "big freak"
+            },
+            {
+              "artists": [
+                "The Black Keys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e77e076882eb529a3c16112",
+              "name": "Thickfreakness"
+            },
+            {
+              "artists": [
+                "Dina Summer",
+                "Local Suicide",
+                "Kalipo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd24de0a1163ec8dcf257ec5",
+              "name": "Bats In Paris"
+            },
+            {
+              "artists": [
+                "Sudan Archives"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c351edcaee4de7d242e7aea",
+              "name": "Freakalizer"
+            },
+            {
+              "artists": [
+                "L'Trimm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fd848a68d3505146137f80f",
+              "name": "Cars With The Boom"
+            },
+            {
+              "artists": [
+                "The Human League"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735579d8a505c727349a203074",
+              "name": "Seconds - Remaster 2002"
+            },
+            {
+              "artists": [
+                "Brittany Howard",
+                "Robert Glasper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2812723eb3ac27cd45bd976",
+              "name": "Makings of Tomorrow (from the Netflix Film \"14TH\")"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68730/",
+          "station": "KEXP",
+          "track_count": 36,
+          "url": "https://open.spotify.com/playlist/0D8GwIZ9OnOp7rcCvALlwZ"
         }
       },
       "needs_reconciliation": false
