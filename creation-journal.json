@@ -137222,7 +137222,7 @@
           "start_time": "2026-12-31T07:00:03-08:00",
           "end_time": "2026-12-31T10:01:29-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "10S8N9mNCdKAmODU8Spkm9",
         "desired_uris": [
@@ -137267,8 +137267,107 @@
           "spotify:track:13Zz75ZnMXnfBGTMHf9E5s"
         ],
         "listing": {
+          "broadcast_end": "2026-12-31T10:01:29-08:00",
+          "broadcast_start": "2026-12-31T07:00:03-08:00",
+          "imported_at": "2027-01-01T14:55:57.804410622+00:00",
+          "last_updated": "2027-01-01 14:55 UTC",
           "name": "KEXP - The Morning Show - 2026-12-31",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Roger Goula"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27382f91327723b65483ed7a80b",
+              "name": "She Hides Her Feelings"
+            },
+            {
+              "artists": [
+                "oskar med k"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27300a95bcdc81ee655fe59237b",
+              "name": "Sweet Nothings"
+            },
+            {
+              "artists": [
+                "Nina Simone",
+                "DESIREE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273599b3b5cfc26e22abb4eae01",
+              "name": "Four Women - DESIREE Remix / Extended Version"
+            },
+            {
+              "artists": [
+                "Alewya",
+                "Dagmawit Ameha"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ee28f525d2cbe7813e242d2",
+              "name": "Night Drive (feat. Dagmawit Ameha)"
+            },
+            {
+              "artists": [
+                "Arlo Parks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732484ff82a37d8d94d21a0f4b",
+              "name": "Nightswimming"
+            },
+            {
+              "artists": [
+                "effe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738a2bdd54518d51a120268992",
+              "name": "See-through"
+            },
+            {
+              "artists": [
+                "Ellur"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dcef265a0b91ba569f984634",
+              "name": "God Help Me Now"
+            },
+            {
+              "artists": [
+                "Kelsey Lu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cae4914e4fb885c817fcc39e",
+              "name": "Running To Pain"
+            },
+            {
+              "artists": [
+                "Fine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9726801e71a6899eb01bfac",
+              "name": "The thing"
+            },
+            {
+              "artists": [
+                "The Womack Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273359d25b180ae95c95cde86b8",
+              "name": "If I Let You"
+            },
+            {
+              "artists": [
+                "Kathleen Hanna",
+                "Ad-Rock",
+                "Money Mark",
+                "Fredo Ortiz",
+                "Frank Figueroa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ecf441549dd68d29c54f39c2",
+              "name": "Let Me Love You"
+            },
+            {
+              "artists": [
+                "Chinese American Bear"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273719e12c5c2560bc9e6dfb3f8",
+              "name": "Turn Up The Radio (把收音机开大点)"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68728/",
+          "station": "KEXP",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/10S8N9mNCdKAmODU8Spkm9"
         }
       },
       "needs_reconciliation": false
