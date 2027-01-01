@@ -205466,7 +205466,7 @@
           "start_time": "2026-12-31T11:00:00-0800",
           "end_time": "2026-12-31T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "66x0pHlbDW2OqIxeRLl0Ze",
         "desired_uris": [
@@ -205488,8 +205488,67 @@
           "7": "USMO16200028"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T15:00:00-0800",
+          "broadcast_start": "2026-12-31T11:00:00-0800",
+          "imported_at": "2027-01-01T14:39:36.195524080+00:00",
+          "last_updated": "2027-01-01 14:39 UTC",
           "name": "KPOO - KPOO Public Affairs Programming - 2026-12-31",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Minister King X Pyeface",
+                "Louis C. Powell Jr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b085f999ed3313b237630fa",
+              "name": "The STRIKE soundtrack California Prison Focus The Menticide Project"
+            },
+            {
+              "artists": [
+                "Steel Pulse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273082fb191d07d4a2386068a6d",
+              "name": "Revolution - Dub / Take 1 / Extended Mix"
+            },
+            {
+              "artists": [
+                "Tom Morello: the Nightwatchman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273623368f45d47277c6e04f307",
+              "name": "Union Town"
+            },
+            {
+              "artists": [
+                "Bensound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea21cd53b7cf22433dd722c1",
+              "name": "Adventure"
+            },
+            {
+              "artists": [
+                "Tom Morello: the Nightwatchman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273623368f45d47277c6e04f307",
+              "name": "Union Town"
+            },
+            {
+              "artists": [
+                "Bensound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ea21cd53b7cf22433dd722c1",
+              "name": "Adventure"
+            },
+            {
+              "artists": [
+                "Marvin Gaye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373e861365c127f4d8f4b7d0d",
+              "name": "Stubborn Kind Of Fellow - Mono Single"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23583153/KPOO-Public-Affairs-Programming",
+          "station": "KPOO",
+          "track_count": 7,
+          "url": "https://open.spotify.com/playlist/66x0pHlbDW2OqIxeRLl0Ze"
         }
       },
       "needs_reconciliation": false
