@@ -93145,7 +93145,7 @@
           "start_time": "2026-12-31T22:00:00-0800",
           "end_time": "2027-01-01T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6Q9MzeF9Saq7M5UjHcB4BW",
         "desired_uris": [
@@ -93209,8 +93209,104 @@
           "28": "GBKPL2290761"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T00:00:00-0800",
+          "broadcast_start": "2026-12-31T22:00:00-0800",
+          "imported_at": "2027-01-01T14:48:06.013006991+00:00",
+          "last_updated": "2027-01-01 14:48 UTC",
           "name": "KALX - BLOOM & DOOM - 2026-12-31",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Flower Face"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363f8f5b8eff4041a543c2b38",
+              "name": "Better The Devil"
+            },
+            {
+              "artists": [
+                "Phoebe Bridgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27325a647ace83ba32770ab5d0f",
+              "name": "The Governor’s Waltz"
+            },
+            {
+              "artists": [
+                "LCD Soundsystem"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e72b9a6bcb90b33b01e881b7",
+              "name": "Dance Yrself Clean"
+            },
+            {
+              "artists": [
+                "Japanese Telecom"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b31d29a8c73860840f4f099",
+              "name": "Kubi"
+            },
+            {
+              "artists": [
+                "Slayyyter"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c6a0c9499470002aa8ba96f",
+              "name": "DANCE..."
+            },
+            {
+              "artists": [
+                "Blaqk Audio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273421d97aff43cf9ad486a604b",
+              "name": "Stiff Kittens"
+            },
+            {
+              "artists": [
+                "SOPHIE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e9c0c7255ac40aa40d29bfb3",
+              "name": "Ponyboy"
+            },
+            {
+              "artists": [
+                "Lil Texas"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f1917a8f429cd2e25ff9673",
+              "name": "Die Young"
+            },
+            {
+              "artists": [
+                "Tinashe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf",
+              "name": "Popstar"
+            },
+            {
+              "artists": [
+                "Charli xcx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59",
+              "name": "365"
+            },
+            {
+              "artists": [
+                "M.I.A."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731490c6c1693048278cc510f0",
+              "name": "Bad Girls"
+            },
+            {
+              "artists": [
+                "clipping.",
+                "Daveed Diggs",
+                "Jonathan Snipes",
+                "William Hutson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273740a60916212b75a624f15e6",
+              "name": "Dominator"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23573213/BLOOM-DOOM",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/6Q9MzeF9Saq7M5UjHcB4BW"
         }
       },
       "needs_reconciliation": false
