@@ -205803,6 +205803,79 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23584848": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23584848,
+          "title": "Pajaro Latinoamericano",
+          "url": "https://spinitron.com/KPOO/pl/23584848/Pajaro-Latinoamericano",
+          "start_time": "2026-12-31T18:00:00-0800",
+          "end_time": "2026-12-31T20:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:27MN81oANimeLuRnJIpgcg",
+          "spotify:track:1Lyg0T9xKFXIyIj3jHpOm8",
+          "spotify:track:4guUX2YppY1kPGpjDaenhQ",
+          "spotify:track:6Sh5qYcUgtlj2OJ6UU8Au9",
+          "spotify:track:6RwSArRqIkevufNYbpeapz",
+          "spotify:track:5gd0kS2rZysbJwO41xU2xv",
+          "spotify:track:0ts1WwPHshF26Qg1VevKih",
+          "spotify:track:5VNdgQQE0pkq4HUiPRaPM6",
+          "spotify:track:6OC9l1o9awJS0HGBZ4vrvc",
+          "spotify:track:6o221EsS11nmxMMPJRIN4N",
+          "spotify:track:7pmzOOG2Z4ljuOjh2nTnk4",
+          "spotify:track:4fZrgC2yPod6nIUvxPJ5aC",
+          "spotify:track:7h4WXTSbJEEbhA6UaAz6Gd",
+          "spotify:track:5evx5is4W5iLY7A5zv82Ut",
+          "spotify:track:2NhPukGr9bpCJbIzKo6SR2",
+          "spotify:track:0KPajt76dlg67yRg1RlDvC",
+          "spotify:track:74oY6f7KrgDWtbwkHxNj3y",
+          "spotify:track:1i2yBsnCHSanfHCVmw3dE0",
+          "spotify:track:465HHiW6FPUO4tTluWB1y9",
+          "spotify:track:0EBkntTPUGN0hjg7Nzo5f3",
+          "spotify:track:3kWdP01aQOtBun2FumlqTm",
+          "spotify:track:4QJ8PA10URC9cY6ZNDbv38",
+          "spotify:track:0BGDijO05WJ1kpqVLwUU5d",
+          "spotify:track:1NuZZtaMgOVzVoYAlM5eZN",
+          "spotify:track:1Dkb4SLNv9DzsERxsY5zOH"
+        ],
+        "source_isrcs": {
+          "1": "QM6N21781256",
+          "2": "USR010610497",
+          "3": "COSO10900594",
+          "4": "USDBB0609202",
+          "5": "USUL10200099",
+          "6": "USDBB0600291",
+          "7": "USDBB0607773",
+          "8": "ES5021601413",
+          "9": "USUL10000255",
+          "10": "USDBB0600206",
+          "11": "USDBB0600223",
+          "12": "USCGJ1269884",
+          "13": "USUL10200468",
+          "14": "ES6600200647",
+          "15": "USUL19900116",
+          "16": "USDBB0609795",
+          "17": "QZ5FN1708831",
+          "18": "USUL10401611",
+          "19": "USAK60610039",
+          "20": "COSO11300066",
+          "21": "COC018114900",
+          "22": "USDHM1112647",
+          "23": "USDBB0600767",
+          "24": "USMP69661921",
+          "25": "FRX762012542"
+        },
+        "listing": {
+          "name": "KPOO - Pajaro Latinoamericano - 2026-12-31",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
