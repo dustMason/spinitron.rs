@@ -205989,7 +205989,7 @@
           "start_time": "2026-12-31T20:00:00-0800",
           "end_time": "2026-12-31T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5Hy8Q0v6fw18bSVGzcoxEK",
         "desired_uris": [
@@ -206043,8 +206043,109 @@
           "23": "USQX91300809"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T22:00:00-0800",
+          "broadcast_start": "2026-12-31T20:00:00-0800",
+          "imported_at": "2027-01-01T14:42:26.675917457+00:00",
+          "last_updated": "2027-01-01 14:42 UTC",
           "name": "KPOO - Da Madd Houze - 2026-12-31",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Bad Bunny"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
+              "name": "Tití Me Preguntó"
+            },
+            {
+              "artists": [
+                "Too Tough",
+                "Bazooka Joe",
+                "J.Lately",
+                "Qm"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ff4cc31f92a1a889d7bbc6c",
+              "name": "We Don't Need No Water (feat. J. Lately, Bazooka Joe & Qm)"
+            },
+            {
+              "artists": [
+                "Abellmx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273268bbb0f34ad5395678bfa8b",
+              "name": "LUZ VERDE (Te quiero probar)"
+            },
+            {
+              "artists": [
+                "Ant Mays",
+                "Alia Faye"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732dc3a327116f740fba0ebf8a",
+              "name": "Food4Soul"
+            },
+            {
+              "artists": [
+                "Ant Mays",
+                "Itz Julius"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27367af6057f537f38f1feeb39c",
+              "name": "Five2Nine"
+            },
+            {
+              "artists": [
+                "Coolio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732729a5c5fb3756653da57b0c",
+              "name": "Fantastic Voyage"
+            },
+            {
+              "artists": [
+                "J.Lately"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736932982c2f039967d9937538",
+              "name": "Papayas & Blunt Smoke"
+            },
+            {
+              "artists": [
+                "Lil MC"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27349e12858e40fcf0b963c172d",
+              "name": "Energia Cabrona"
+            },
+            {
+              "artists": [
+                "Kehlani",
+                "Justin Bieber"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd318840ba8784421377b5a0",
+              "name": "up at night (feat. justin bieber)"
+            },
+            {
+              "artists": [
+                "Infinite Density"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27389cb7b397e0ef3b47786edb5",
+              "name": "With You Desires"
+            },
+            {
+              "artists": [
+                "Russ Coson",
+                "Iamsu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733d22a5d63c47d2dddee04cc6",
+              "name": "Right Now"
+            },
+            {
+              "artists": [
+                "Chromeo",
+                "DRAM"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a85b7f4cb31e2b091f428f3f",
+              "name": "Must've Been (feat. DRAM)"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23585225/Da-Madd-Houze",
+          "station": "KPOO",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/5Hy8Q0v6fw18bSVGzcoxEK"
         }
       },
       "needs_reconciliation": false
