@@ -96756,7 +96756,7 @@
           "start_time": "2026-12-31T15:00:00-0800",
           "end_time": "2026-12-31T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1GVSn6ieK2PxPu4jD5o1oq",
         "desired_uris": [
@@ -96815,8 +96815,102 @@
           "29": "QMV8L2332509"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T17:00:00-0800",
+          "broadcast_start": "2026-12-31T15:00:00-0800",
+          "imported_at": "2027-01-01T14:46:40.368262914+00:00",
+          "last_updated": "2027-01-01 14:46 UTC",
           "name": "KALX - Fanfare in the Garden - 2026-12-31",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90986196d15b366f05a844",
+              "name": "The Spinning Continuous"
+            },
+            {
+              "artists": [
+                "Pardoner"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273359850ed9578794c4854dd73",
+              "name": "Canary"
+            },
+            {
+              "artists": [
+                "Stuporhero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732a5ff69f9ff3025e9bc7cef4",
+              "name": "Last Star Shining"
+            },
+            {
+              "artists": [
+                "Bow Wow Wow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732245bac4b654fe1f1e370903",
+              "name": "I Want My Baby On Mars"
+            },
+            {
+              "artists": [
+                "National Health"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e45f4cc9609d9cc39235f44d",
+              "name": "Tenemos Roads"
+            },
+            {
+              "artists": [
+                "Crying Laughing"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e2b1d75f557e45a125c1709",
+              "name": "Ricemeat"
+            },
+            {
+              "artists": [
+                "Mr. Quark"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c5f45842141f77f6ada61ba",
+              "name": "There's Nothingnew Under The Sea"
+            },
+            {
+              "artists": [
+                "Mei Semones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733638de7a9734c4a280ad8937",
+              "name": "Inaka"
+            },
+            {
+              "artists": [
+                "The New Stan Getz Quartet",
+                "Astrud Gilberto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399b0e358a6b66d9b7dc2b1c2",
+              "name": "Corcovado (Quiet Nights Of Quiet Stars) - Live At Café Au Go Go, 1964 / 2025 Remaster"
+            },
+            {
+              "artists": [
+                "Wynton Kelly Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c5d9c7dfaf9a948c9bc96a3",
+              "name": "Never"
+            },
+            {
+              "artists": [
+                "Mary Lou Williams Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27392d780d47c75cb6120079022",
+              "name": "Taurus Mood"
+            },
+            {
+              "artists": [
+                "Blind Yeo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee644b0ff70758b48bade741",
+              "name": "Right side of the round"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23584020/Fanfare-in-the-Garden",
+          "station": "KALX",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/1GVSn6ieK2PxPu4jD5o1oq"
         }
       },
       "needs_reconciliation": false
