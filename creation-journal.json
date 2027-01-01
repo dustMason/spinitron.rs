@@ -97271,7 +97271,7 @@
           "start_time": "2026-12-31T17:00:00-0800",
           "end_time": "2026-12-31T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2jRojuZ7zgIYQcbjMEIqIZ",
         "desired_uris": [
@@ -97299,8 +97299,89 @@
           "10": "GBARL1501373"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T18:00:00-0800",
+          "broadcast_start": "2026-12-31T17:00:00-0800",
+          "imported_at": "2027-01-01T14:48:48.355231995+00:00",
+          "last_updated": "2027-01-01 14:48 UTC",
           "name": "KALX - Dealer's Choice - 2026-12-31",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Basia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ecafb63ca31166d6186d32ad",
+              "name": "An Olive Tree"
+            },
+            {
+              "artists": [
+                "Gloria Estefan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733cb9be82317dd903149e840f",
+              "name": "Tres Deseos (Three Wishes) - 12 \" Remix"
+            },
+            {
+              "artists": [
+                "Amparo Sandino"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a16d8428f90298378b7df76b",
+              "name": "Gózate la vida"
+            },
+            {
+              "artists": [
+                "The Crusaders",
+                "B.B. King",
+                "Royal Philharmonic Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc2481fee7329aee5388ba44",
+              "name": "Better Not Look Down - Live (1981/Royal Festival Hall, London)"
+            },
+            {
+              "artists": [
+                "Johnny Kemp"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b61398caf958feb6132549c8",
+              "name": "Just Like Flyin'"
+            },
+            {
+              "artists": [
+                "Hot Lips Page"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcaf51cc5d161ee1efeb783e",
+              "name": "Feelin' High and Happy"
+            },
+            {
+              "artists": [
+                "The Proclaimers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cebdf1f7660ace8c2a80585c",
+              "name": "Sunshine on Leith"
+            },
+            {
+              "artists": [
+                "Oysterband"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ed5f93fcb4dda914372edf29",
+              "name": "When I'm up I Can't Get Down"
+            },
+            {
+              "artists": [
+                "Steve Winwood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c833aad3e1bd21ddcdf0cab0",
+              "name": "Roll With It"
+            },
+            {
+              "artists": [
+                "George Michael"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fcfe16b59dd398fe8b79e0a8",
+              "name": "Freedom! '90 - Remastered"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23584629/Dealer-s-Choice",
+          "station": "KALX",
+          "track_count": 10,
+          "url": "https://open.spotify.com/playlist/2jRojuZ7zgIYQcbjMEIqIZ"
         }
       },
       "needs_reconciliation": false
