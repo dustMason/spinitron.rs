@@ -96377,7 +96377,7 @@
           "start_time": "2026-12-31T09:30:00-0800",
           "end_time": "2026-12-31T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "77TwNmA2LxfpYrkBfggDLK",
         "desired_uris": [
@@ -96442,8 +96442,104 @@
           "29": "SEPQA0650597"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T12:00:00-0800",
+          "broadcast_start": "2026-12-31T09:30:00-0800",
+          "imported_at": "2027-01-01T14:45:16.084735437+00:00",
+          "last_updated": "2027-01-01 14:45 UTC",
           "name": "KALX - Sonic Sounds - 2026-12-31",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Hawkwind"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738683a479caf2ca1719eeae26",
+              "name": "Silver Machine - Live At The Paris Theatre, Stereo"
+            },
+            {
+              "artists": [
+                "The Drin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e11cd65ed998d277f4a4d45",
+              "name": "The Sky Has Lost the Smile"
+            },
+            {
+              "artists": [
+                "Odd Nosdam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df458c9976de62a96ccd01e6",
+              "name": "Here to Know - Adéu Mix"
+            },
+            {
+              "artists": [
+                "The Beach Boys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cbd4dfface5a8154e471e229",
+              "name": "Auld Lang Syne - 1991 Remix"
+            },
+            {
+              "artists": [
+                "Ella Fitzgerald"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731209c27327cbaa7e5b08c467",
+              "name": "What Are You Doing New Year's Eve?"
+            },
+            {
+              "artists": [
+                "Prince"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273941184843e7b225654dd5a7a",
+              "name": "1999 - 2019 Remaster"
+            },
+            {
+              "artists": [
+                "The Zombies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731745b63f9866f75c76626a40",
+              "name": "This Will Be Our Year - Mono Remastered"
+            },
+            {
+              "artists": [
+                "Cécile McLorin Salvant",
+                "Metropole Orkest",
+                "Jules Buckley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273716fc810bf2b3dc5b6dfbc2c",
+              "name": "With Every Breath I Take"
+            },
+            {
+              "artists": [
+                "Emma Swift"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273edd55ef9c72491df50c92522",
+              "name": "Down And Out In Party City"
+            },
+            {
+              "artists": [
+                "Buzzy Linhart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a471aa731b7b53c18e976030",
+              "name": "Talk About a Morning"
+            },
+            {
+              "artists": [
+                "Cincinnati Joe and Mad Lydia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d678224bb310bd4754f7d8e",
+              "name": "Get It Together"
+            },
+            {
+              "artists": [
+                "Nubiyan Twist",
+                "eniola"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bcd9f05623f94b1a105976f8",
+              "name": "Echoes"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23582865/Sonic-Sounds",
+          "station": "KALX",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/77TwNmA2LxfpYrkBfggDLK"
         }
       },
       "needs_reconciliation": false
