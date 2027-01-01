@@ -136607,7 +136607,7 @@
           "start_time": "2026-12-30T19:00:01-08:00",
           "end_time": "2026-12-30T22:00:05-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0UEUsFvN5x7D8dOukpR0OW",
         "desired_uris": [
@@ -136643,8 +136643,101 @@
           "spotify:track:21rsiCXG7sA0CqEUOTMHNY"
         ],
         "listing": {
+          "broadcast_end": "2026-12-30T22:00:05-08:00",
+          "broadcast_start": "2026-12-30T19:00:01-08:00",
+          "imported_at": "2027-01-01T14:53:04.462236724+00:00",
+          "last_updated": "2027-01-01 14:53 UTC",
           "name": "KEXP - Astral Plane - 2026-12-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Mildlife"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6e8c40a49daeed689cc4ba3",
+              "name": "Musica"
+            },
+            {
+              "artists": [
+                "Toro y Moi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273664073ab240d9475a9ebc3c2",
+              "name": "Still Sound"
+            },
+            {
+              "artists": [
+                "Unknown Mortal Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331b65d25e03fc22dfe5c66e5",
+              "name": "That Life"
+            },
+            {
+              "artists": [
+                "Stereolab"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf5f267432315f5fcda7970a",
+              "name": "Lo Boob Oscillator"
+            },
+            {
+              "artists": [
+                "Spacemoth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273caaa6dd8839deca760d28f43",
+              "name": "A Photograph Replaced My Mind"
+            },
+            {
+              "artists": [
+                "Motrik"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273576383c856c2846803ebff4a",
+              "name": "Blaupunkt"
+            },
+            {
+              "artists": [
+                "Beak>"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730156f48607ebb8827d06adef",
+              "name": "RSI"
+            },
+            {
+              "artists": [
+                "Herbie Hancock"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b170840d6fdbc754ba304058",
+              "name": "Watermelon Man"
+            },
+            {
+              "artists": [
+                "BADBADNOTGOOD"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27340080ed5a2ec3c92bf445247",
+              "name": "Speaking Gently"
+            },
+            {
+              "artists": [
+                "Jerry Paper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27378a600f92d9f7c4aca4576d4",
+              "name": "Kill the Dream"
+            },
+            {
+              "artists": [
+                "Pearl & The Oysters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f0e6e03932ef3170d7041de0",
+              "name": "Konami"
+            },
+            {
+              "artists": [
+                "Screen Frogs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738894fa43b7e2dd7d927749a5",
+              "name": "Fly on the Wall"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68724/",
+          "station": "KEXP",
+          "track_count": 30,
+          "url": "https://open.spotify.com/playlist/0UEUsFvN5x7D8dOukpR0OW"
         }
       },
       "needs_reconciliation": false
