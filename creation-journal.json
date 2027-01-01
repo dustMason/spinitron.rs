@@ -205763,7 +205763,7 @@
           "start_time": "2026-12-31T17:30:00-0800",
           "end_time": "2026-12-31T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "263UmuYl66mGnmMf4BgHYJ",
         "desired_uris": [
@@ -205775,8 +205775,31 @@
           "2": "USDBB0600073"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T18:00:00-0800",
+          "broadcast_start": "2026-12-31T17:30:00-0800",
+          "imported_at": "2027-01-01T14:41:02.317569170+00:00",
+          "last_updated": "2027-01-01 14:41 UTC",
           "name": "KPOO - KPOO Community News - 2026-12-31",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Stanley Turrentine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f27dc359770c63c0abfb3247",
+              "name": "Pieces Of Dreams"
+            },
+            {
+              "artists": [
+                "Ismael Miranda"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273419a2eee67156f25c00e863f",
+              "name": "Asi Se Compone un Son"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23584693/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 2,
+          "url": "https://open.spotify.com/playlist/263UmuYl66mGnmMf4BgHYJ"
         }
       },
       "needs_reconciliation": false
