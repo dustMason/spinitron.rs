@@ -96210,7 +96210,7 @@
           "start_time": "2026-12-31T07:00:00-0800",
           "end_time": "2026-12-31T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4dzbEJEz9lkYkW4b6cbaPk",
         "desired_uris": [
@@ -96266,8 +96266,103 @@
           "24": "GBAFL1200258"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T09:00:00-0800",
+          "broadcast_start": "2026-12-31T07:00:00-0800",
+          "imported_at": "2027-01-01T14:44:33.358358974+00:00",
+          "last_updated": "2027-01-01 14:44 UTC",
           "name": "KALX - FREEFORM - 2026-12-31",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Tomorrow Tomorrow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c508aa344a9425fa9531ba7",
+              "name": "Obsequy"
+            },
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27332a8498ea892ccd4fcf3f6cf",
+              "name": "My Red Little Fox"
+            },
+            {
+              "artists": [
+                "Lau Ro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27303257114b4009621243355ad",
+              "name": "O Nó"
+            },
+            {
+              "artists": [
+                "Radiohead"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27345643f5cf119cbc9d2811c22",
+              "name": "Burn the Witch"
+            },
+            {
+              "artists": [
+                "The World Sinks Except Japan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273047757a7ad6662896790268d",
+              "name": "In A Soylent Way"
+            },
+            {
+              "artists": [
+                "Henry Threadgill",
+                "Vijay Iyer",
+                "Dafnis Prieto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273895ca849663e51b4f2e1d940",
+              "name": "I Wanted a Map"
+            },
+            {
+              "artists": [
+                "Beck"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733eedff0a0202da69fe1078de",
+              "name": "Readymade"
+            },
+            {
+              "artists": [
+                "Stereolab"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ddd84b60781533959829cb2",
+              "name": "Melodie Is A Wound"
+            },
+            {
+              "artists": [
+                "Jamie xx"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e512588704373fdc8c8d7001",
+              "name": "Sleep Sound"
+            },
+            {
+              "artists": [
+                "DJ Shadow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c02294cf9b5ec88cd939a8a6",
+              "name": "Building Steam With A Grain Of Salt"
+            },
+            {
+              "artists": [
+                "Lena Raine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b351fafcb334009c3216a039",
+              "name": "Resurrections"
+            },
+            {
+              "artists": [
+                "Oneohtrix Point Never"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c81557c04a17a6efaca23470",
+              "name": "Still Life"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23582314/FREEFORM",
+          "station": "KALX",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/4dzbEJEz9lkYkW4b6cbaPk"
         }
       },
       "needs_reconciliation": false
