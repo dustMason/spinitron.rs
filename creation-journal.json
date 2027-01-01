@@ -136459,7 +136459,7 @@
           "start_time": "2026-12-30T16:00:00-08:00",
           "end_time": "2026-12-30T19:00:01-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7BCi5wFqbuRKoXpK30K4iX",
         "desired_uris": [
@@ -136497,8 +136497,102 @@
           "spotify:track:4cDMQ1kgOVpeSZ7INbwJHd"
         ],
         "listing": {
+          "broadcast_end": "2026-12-30T19:00:01-08:00",
+          "broadcast_start": "2026-12-30T16:00:00-08:00",
+          "imported_at": "2027-01-01T14:52:22.242668733+00:00",
+          "last_updated": "2027-01-01 14:52 UTC",
           "name": "KEXP - Drive Time - 2026-12-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Jayda G"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308faaf1f588fd4f60759968a",
+              "name": "All I Need (DJ-Kicks) - Edit"
+            },
+            {
+              "artists": [
+                "Jazzy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733417fc70ee4b8d7c370cbb73",
+              "name": "Peace & Patience"
+            },
+            {
+              "artists": [
+                "Fcukers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27386b7c80f34422c3c287f698e",
+              "name": "L.U.C.K.Y"
+            },
+            {
+              "artists": [
+                "Deftones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730b1129853982ea17845d4eb6",
+              "name": "Be Quiet and Drive (Far Away)"
+            },
+            {
+              "artists": [
+                "Appleseed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733575196e1c5e1a187754075f",
+              "name": "Stockholm Lover"
+            },
+            {
+              "artists": [
+                "The Rentals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a3302363c1256a75043a20a",
+              "name": "Friends of P."
+            },
+            {
+              "artists": [
+                "The Replacements"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be0e526ac5c11a47171d10fd",
+              "name": "Kiss Me on the Bus"
+            },
+            {
+              "artists": [
+                "The B-52's"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e2d3bc7ecb09e5124cd3f97",
+              "name": "Rock Lobster"
+            },
+            {
+              "artists": [
+                "BALACLAVA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273330dac33d4881725d0def4c7",
+              "name": "SWIMMING UP"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "Ocotillo"
+            },
+            {
+              "artists": [
+                "Lord Sko",
+                "CARRTOONS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273687f83a90032d46e11a97d3b",
+              "name": "ZOINKS!"
+            },
+            {
+              "artists": [
+                "Outkast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384be563c5931d7ef35706148",
+              "name": "Two Dope Boyz (In a Cadillac)"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68723/",
+          "station": "KEXP",
+          "track_count": 32,
+          "url": "https://open.spotify.com/playlist/7BCi5wFqbuRKoXpK30K4iX"
         }
       },
       "needs_reconciliation": false
