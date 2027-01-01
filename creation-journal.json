@@ -91413,7 +91413,7 @@
           "start_time": "2026-12-31T20:00:00-0800",
           "end_time": "2026-12-31T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4gzj3ey6WMIvwc2PFpamhk",
         "desired_uris": [
@@ -91474,8 +91474,101 @@
           "29": "QM84B2611702"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T22:00:00-0800",
+          "broadcast_start": "2026-12-31T20:00:00-0800",
+          "imported_at": "2027-01-01T14:47:23.264970515+00:00",
+          "last_updated": "2027-01-01 14:47 UTC",
           "name": "KALX - Perpetual Night - 2026-12-31",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Home Blitz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ad525886419fdcc997e0c13",
+              "name": "Perpetual Night"
+            },
+            {
+              "artists": [
+                "The Faith Healers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730d7f2ce3bb6aa8c5c9d0f92d",
+              "name": "Heart Fog"
+            },
+            {
+              "artists": [
+                "Whitney's Playland"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a52c8ef5b503e37f666ba54",
+              "name": "Find and Seek"
+            },
+            {
+              "artists": [
+                "Slumber Party"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273accfbc5bda9472ce7082b755",
+              "name": "Everyone Else I Know"
+            },
+            {
+              "artists": [
+                "Spacemen 3"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273128afa70473c1e502a0e648b",
+              "name": "Ode To Street Hassle"
+            },
+            {
+              "artists": [
+                "Double Happys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a14fe269c4a1a39f02f986dc",
+              "name": "Others Way"
+            },
+            {
+              "artists": [
+                "Y Pants"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d9e9dd86a1ace57904ce033",
+              "name": "Magnetic Attraction"
+            },
+            {
+              "artists": [
+                "Pulsallama"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5325c66ea958afa9e991fde",
+              "name": "The Devil Lives in My Husband's Body"
+            },
+            {
+              "artists": [
+                "French Vanilla"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273607eb404b8e8e8c94f2d67e9",
+              "name": "Suddenly"
+            },
+            {
+              "artists": [
+                "Sweet Trip"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732aa34d5906e01231eff70f82",
+              "name": "Dsco"
+            },
+            {
+              "artists": [
+                "Broadcast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732fea6398cbc2a8afef584714",
+              "name": "Poem Of Dead Song"
+            },
+            {
+              "artists": [
+                "Shawn Lee's Ping Pong Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dd8af232037e320c5a21157e",
+              "name": "Song for David"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23569071/Perpetual-Night",
+          "station": "KALX",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/4gzj3ey6WMIvwc2PFpamhk"
         }
       },
       "needs_reconciliation": false
