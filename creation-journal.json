@@ -92975,7 +92975,7 @@
           "start_time": "2026-12-31T09:00:00-0800",
           "end_time": "2026-12-31T09:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5sn44alBWImcySG3Ptd3Fu",
         "desired_uris": [
@@ -92985,8 +92985,24 @@
           "1": "USMO10111066"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T09:30:00-0800",
+          "broadcast_start": "2026-12-31T09:00:00-0800",
+          "imported_at": "2027-01-01T14:43:08.354025610+00:00",
+          "last_updated": "2027-01-01 14:43 UTC",
           "name": "KALX - North Gate Radio - 2026-12-31",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Temptations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737a6407c28bdd61ea3923c300",
+              "name": "Ol' Man River"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23573215/North-Gate-Radio",
+          "station": "KALX",
+          "track_count": 1,
+          "url": "https://open.spotify.com/playlist/5sn44alBWImcySG3Ptd3Fu"
         }
       },
       "needs_reconciliation": false
