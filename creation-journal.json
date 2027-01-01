@@ -92965,6 +92965,31 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23573215": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23573215,
+          "title": "North Gate Radio",
+          "url": "https://spinitron.com/KALX/pl/23573215/North-Gate-Radio",
+          "start_time": "2026-12-31T09:00:00-0800",
+          "end_time": "2026-12-31T09:30:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5mNCABssnJejc3VgWCGuTd"
+        ],
+        "source_isrcs": {
+          "1": "USMO10111066"
+        },
+        "listing": {
+          "name": "KALX - North Gate Radio - 2026-12-31",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KALX:23573225": {
       "entry": {
         "station": "KALX",
