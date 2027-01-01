@@ -135993,7 +135993,7 @@
           "start_time": "2026-12-30T06:59:18-08:00",
           "end_time": "2026-12-30T10:00:28-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3WpE34EztZ8Tw4Rei6zZrq",
         "desired_uris": [
@@ -136040,8 +136040,107 @@
           "spotify:track:3YgHspN6eVzfGcICbdU8q6"
         ],
         "listing": {
+          "broadcast_end": "2026-12-30T10:00:28-08:00",
+          "broadcast_start": "2026-12-30T06:59:18-08:00",
+          "imported_at": "2027-01-01T14:51:39.664861078+00:00",
+          "last_updated": "2027-01-01 14:51 UTC",
           "name": "KEXP - The Morning Show - 2026-12-30",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Biig Piig"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd9a06d0dcc84263a5325f37",
+              "name": "4AM"
+            },
+            {
+              "artists": [
+                "Tourist",
+                "Sofia Kourtesis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738efccae9504971a70d0cc717",
+              "name": "Your Love (Sofia Kourtesis Remix)"
+            },
+            {
+              "artists": [
+                "Louie El Ser"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732b4525e8a0f880dc2ef63aa3",
+              "name": "track10 pero despacio"
+            },
+            {
+              "artists": [
+                "London Grammar",
+                "Claude VonStroke"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738e0e75a7dd690a1d1567ddd4",
+              "name": "Strong - Claude VonStroke Remix"
+            },
+            {
+              "artists": [
+                "Jazzy",
+                "MJ Cole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733417fc70ee4b8d7c370cbb73",
+              "name": "Genuine"
+            },
+            {
+              "artists": [
+                "Celeste"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273590443ab0631233261d93da1",
+              "name": "Stop This Flame"
+            },
+            {
+              "artists": [
+                "Jamiroquai"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a025e9b10f8afd0dcd257cfb",
+              "name": "Virtual Insanity"
+            },
+            {
+              "artists": [
+                "Abyssinian Creole",
+                "Khingz",
+                "Gabriel Teodros"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cca39d23086a5dde30ba10b7",
+              "name": "Homies"
+            },
+            {
+              "artists": [
+                "Brittany Howard",
+                "Robert Glasper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2812723eb3ac27cd45bd976",
+              "name": "Makings of Tomorrow (from the Netflix Film \"14TH\")"
+            },
+            {
+              "artists": [
+                "The Black Keys"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27343f5bd543a2a1ab37fb40a8b",
+              "name": "Everlasting Light"
+            },
+            {
+              "artists": [
+                "The Monkees"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df5f381a77489ddc6810dc6a",
+              "name": "Last Train to Clarksville - Stereo Mix"
+            },
+            {
+              "artists": [
+                "Lael Neale"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b559de099ad5c718df236f0",
+              "name": "Slip Away"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68720/",
+          "station": "KEXP",
+          "track_count": 41,
+          "url": "https://open.spotify.com/playlist/3WpE34EztZ8Tw4Rei6zZrq"
         }
       },
       "needs_reconciliation": false
