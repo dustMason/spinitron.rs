@@ -96055,7 +96055,7 @@
           "start_time": "2026-12-31T03:00:00-0800",
           "end_time": "2026-12-31T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0PN2PnGQgc0PFUxOozvXlL",
         "desired_uris": [
@@ -96101,8 +96101,101 @@
           "19": "USA2Z1511032"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T07:00:00-0800",
+          "broadcast_start": "2026-12-31T03:00:00-0800",
+          "imported_at": "2027-01-01T14:43:50.746027988+00:00",
+          "last_updated": "2027-01-01 14:43 UTC",
           "name": "KALX - OVERNIGHTS - 2026-12-31",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Laura Nyro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357f637c0fa6c45ef0e2fc3ac",
+              "name": "Christmas In My Soul"
+            },
+            {
+              "artists": [
+                "Hal Stephens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ee8fd064cffb4387be31a492",
+              "name": "Long Distance"
+            },
+            {
+              "artists": [
+                "Dan Blake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357ee8e2ca203b673317ede44",
+              "name": "Pema"
+            },
+            {
+              "artists": [
+                "The Residents"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739fbcce53be6c4fe2217e6d98",
+              "name": "Day 1"
+            },
+            {
+              "artists": [
+                "Y Pants"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8fc04b647d1e5265edea5a5",
+              "name": "Magnetic Attraction"
+            },
+            {
+              "artists": [
+                "The Residents"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737bb79f6d479d7e362bdc2747",
+              "name": "Seasoned Greetings"
+            },
+            {
+              "artists": [
+                "Low"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0be988f5626c732e89107ce",
+              "name": "Long Way Around the Sea"
+            },
+            {
+              "artists": [
+                "Joni Mitchell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e79dc1438d650f426b5e99a7",
+              "name": "River"
+            },
+            {
+              "artists": [
+                "The Rooftop Singers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d4c29627143435154cb86d3",
+              "name": "Walk Right In"
+            },
+            {
+              "artists": [
+                "Lake Street Dive"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec4d3adfcb30635a14d9d241",
+              "name": "I Want A Hippopotamus For Christmas"
+            },
+            {
+              "artists": [
+                "Benjamin Fulwood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e18d9799252fd7fd79bd6279",
+              "name": "Over Shinkamejima Bridge I"
+            },
+            {
+              "artists": [
+                "Lana Del Rey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be7a7944cf37e5c6d6eec354",
+              "name": "Calico Christmas"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23581521/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 19,
+          "url": "https://open.spotify.com/playlist/0PN2PnGQgc0PFUxOozvXlL"
         }
       },
       "needs_reconciliation": false
