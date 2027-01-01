@@ -137845,7 +137845,7 @@
           "start_time": "2026-12-31T19:00:33-08:00",
           "end_time": "2026-12-31T22:14:36-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1nOltUS4gJosCKEb6D7kbH",
         "desired_uris": [
@@ -137886,8 +137886,102 @@
           "spotify:track:2GFoUxiVX6COBDHYlOBSTk"
         ],
         "listing": {
+          "broadcast_end": "2026-12-31T22:14:36-08:00",
+          "broadcast_start": "2026-12-31T19:00:33-08:00",
+          "imported_at": "2027-01-01T14:58:47.339861442+00:00",
+          "last_updated": "2027-01-01 14:58 UTC",
           "name": "KEXP - Eastern Echoes - 2026-12-31",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Sheila Chandra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf0083629ce0afec039b8619",
+              "name": "Strange Minaret"
+            },
+            {
+              "artists": [
+                "Madboy Mink"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d3ccd812a6231dbef3b4acc4",
+              "name": "Laika"
+            },
+            {
+              "artists": [
+                "Aili & Orson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273811888bdd0c2e8ce9e01d1d7",
+              "name": "Ichibansen"
+            },
+            {
+              "artists": [
+                "Yuka Mizuhara"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27383dac67bb60a247648f1b010",
+              "name": "Moon Dust"
+            },
+            {
+              "artists": [
+                "HYUKOH",
+                "Yaeji"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a2166c710b16c03de41570a",
+              "name": "ICICIC"
+            },
+            {
+              "artists": [
+                "Helena Gao"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d61651dcf2006b4fa3669d4",
+              "name": "nanana"
+            },
+            {
+              "artists": [
+                "Chanpan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373912845daff6f89bbf1ea8f",
+              "name": "driving away"
+            },
+            {
+              "artists": [
+                "Kyoto Jazz Massive"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273423844ed3edd7e3bf07e4852",
+              "name": "A Calmaria"
+            },
+            {
+              "artists": [
+                "TOWA TEI"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737463215d629030491462c75a",
+              "name": "BATUCADA"
+            },
+            {
+              "artists": [
+                "TOKiMONSTA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374c6d744350a82796ad9a7a5",
+              "name": "Joy Without Sound"
+            },
+            {
+              "artists": [
+                "Peggy Gou"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ca6eb064be8e68ec47e621bd",
+              "name": "It Makes You Forget (Itgehane)"
+            },
+            {
+              "artists": [
+                "Prudence Liew"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739ff556a9a0d71032283c2c42",
+              "name": "玩玩"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68732/",
+          "station": "KEXP",
+          "track_count": 35,
+          "url": "https://open.spotify.com/playlist/1nOltUS4gJosCKEb6D7kbH"
         }
       },
       "needs_reconciliation": false
