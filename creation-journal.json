@@ -137695,7 +137695,7 @@
           "start_time": "2026-12-31T16:10:55-08:00",
           "end_time": "2026-12-31T19:00:33-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0E8biEZtaADflzQHbdUaKa",
         "desired_uris": [
@@ -137732,8 +137732,105 @@
           "spotify:track:0dMd4rilfd6gPbXaLpNYhu"
         ],
         "listing": {
+          "broadcast_end": "2026-12-31T19:00:33-08:00",
+          "broadcast_start": "2026-12-31T16:10:55-08:00",
+          "imported_at": "2027-01-01T14:58:05.194701842+00:00",
+          "last_updated": "2027-01-01 14:58 UTC",
           "name": "KEXP - Drive Time - 2026-12-31",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "PVA",
+                "Mura Masa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e7302c93dd5134a939b18ea",
+              "name": "Talks - Mura Masa Remix"
+            },
+            {
+              "artists": [
+                "Sextile"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369920ea45c4829ef58bdaa6a",
+              "name": "Freak Eyes"
+            },
+            {
+              "artists": [
+                "Confidence Man",
+                "Tame Impala"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e04536ceae69ccfb60b8988e",
+              "name": "Holiday - Tame Impala Remix"
+            },
+            {
+              "artists": [
+                "Madonna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f1d95f4dbd086792e3ea5aa3",
+              "name": "Into the Groove"
+            },
+            {
+              "artists": [
+                "Jessie Ware",
+                "Majestic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739f276bb51bbeae7fb97852af",
+              "name": "Don’t You Know Who I Am? - Majestic Remix"
+            },
+            {
+              "artists": [
+                "Fcukers",
+                "Eli Escobar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8623d0f80655c6b0d879b6d",
+              "name": "if you wanna party, come over to my house - Eli Escobar Remix"
+            },
+            {
+              "artists": [
+                "Inspector Spacetime"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c0c89b96295072ada274a667",
+              "name": "Party at My House"
+            },
+            {
+              "artists": [
+                "LCD Soundsystem"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a0ceab8776e20d715e6b9fd2",
+              "name": "Daft Punk Is Playing at My House"
+            },
+            {
+              "artists": [
+                "Daft Punk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e81bff9807a9e629fce5ade",
+              "name": "One More Time"
+            },
+            {
+              "artists": [
+                "Mandy, Indiana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273515f91e90266ff3cdc78e7c8",
+              "name": "Cursive"
+            },
+            {
+              "artists": [
+                "Adult DVD"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306f993fd7e7d849bc2dbeafd",
+              "name": "Because I Like It"
+            },
+            {
+              "artists": [
+                "Lip Critic"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d227b4a78040b1b71a8def7e",
+              "name": "Legs In A Snare"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68731/",
+          "station": "KEXP",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/0E8biEZtaADflzQHbdUaKa"
         }
       },
       "needs_reconciliation": false
