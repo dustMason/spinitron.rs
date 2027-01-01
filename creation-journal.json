@@ -205814,7 +205814,7 @@
           "start_time": "2026-12-31T18:00:00-0800",
           "end_time": "2026-12-31T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2N5fv6LTw4NyHqjoihnsW0",
         "desired_uris": [
@@ -205872,8 +205872,109 @@
           "25": "FRX762012542"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T20:00:00-0800",
+          "broadcast_start": "2026-12-31T18:00:00-0800",
+          "imported_at": "2027-01-01T14:41:44.825155233+00:00",
+          "last_updated": "2027-01-01 14:41 UTC",
           "name": "KPOO - Pajaro Latinoamericano - 2026-12-31",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Tommy Olivencia y Su Orquesta",
+                "Chamaco Ramírez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739cb15bec9adf592166f0dbf6",
+              "name": "Planté Bandera"
+            },
+            {
+              "artists": [
+                "Velvet Salsa All Stars",
+                "Andy Montañez",
+                "Maritza Blanco De Puchi",
+                "PABLO ÁLVAREZ"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365799ee888f00b9ca9e5541f",
+              "name": "Sandra Mora"
+            },
+            {
+              "artists": [
+                "Guayacán Orquesta"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a8ccacb0680fb9829b055fae",
+              "name": "Carro de Fuego"
+            },
+            {
+              "artists": [
+                "Orquesta La Conspiración"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315b5ddd14ed01486ced13fbc",
+              "name": "Magdalena"
+            },
+            {
+              "artists": [
+                "José Alberto \"El Canario\""
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273854074103701d542b46752b3",
+              "name": "Hoy Quiero Confesar"
+            },
+            {
+              "artists": [
+                "Ismael Miranda",
+                "Orquesta Harlow"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dfa9a1ec2ff6b98fd05ea976",
+              "name": "Abran Paso"
+            },
+            {
+              "artists": [
+                "Lebrón Brothers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736371595fc4c481e3937644cf",
+              "name": "Llegamos"
+            },
+            {
+              "artists": [
+                "Juan Formell",
+                "Los Van Van"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b575d606f10fcfee3aafcedc",
+              "name": "Después de Todo - Remasterizado"
+            },
+            {
+              "artists": [
+                "Marvin Santiago"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375413353dc367f222b0da2da",
+              "name": "Fuego A La Jicotea"
+            },
+            {
+              "artists": [
+                "Roberto Roena Y Su Apollo Sound"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273900a3bd241ed2aa2e62f6e89",
+              "name": "Cui Cui"
+            },
+            {
+              "artists": [
+                "Sonora Ponceña",
+                "Luigui Gomez",
+                "Tito Gómez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d0f07e2deafbedd527818f1b",
+              "name": "Fuego En El 23"
+            },
+            {
+              "artists": [
+                "Tromboranga"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731f28939786586179b316f137",
+              "name": "Agua Que Va Caer"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23584848/Pajaro-Latinoamericano",
+          "station": "KPOO",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/2N5fv6LTw4NyHqjoihnsW0"
         }
       },
       "needs_reconciliation": false
