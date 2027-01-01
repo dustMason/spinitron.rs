@@ -97396,7 +97396,7 @@
           "start_time": "2026-12-31T18:00:00-0800",
           "end_time": "2026-12-31T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3GdxzcsKsgrJEPPs1pf7RJ",
         "desired_uris": [
@@ -97460,8 +97460,103 @@
           "28": "USFI88800204"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T20:00:00-0800",
+          "broadcast_start": "2026-12-31T18:00:00-0800",
+          "imported_at": "2027-01-01T14:49:30.571251187+00:00",
+          "last_updated": "2027-01-01 14:49 UTC",
           "name": "KALX - FREEFORM - 2026-12-31 6:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Bad Brains"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273518d1a9d162cfce8a7db5c5e",
+              "name": "Big Take Over"
+            },
+            {
+              "artists": [
+                "Portraits Of Tracy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374338cc5b4a3908e95b7e440",
+              "name": "This Song May Or May Not Be About An Alt-Right Influencer"
+            },
+            {
+              "artists": [
+                "Death"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d99af6f57fbd5c27d4a9ca7d",
+              "name": "Who Am I?"
+            },
+            {
+              "artists": [
+                "The World"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d60be2bbd1d560decfb87fc0",
+              "name": "You're Going Down"
+            },
+            {
+              "artists": [
+                "Flying Lotus"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736f0c962b04f02c839726f41f",
+              "name": "Do The Astral Plane"
+            },
+            {
+              "artists": [
+                "Aphex Twin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338906032688bb13b135ce19a",
+              "name": "Pulsewidth"
+            },
+            {
+              "artists": [
+                "Space Ghost"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c531dd30d5267737664b5a08",
+              "name": "Escapism"
+            },
+            {
+              "artists": [
+                "Andre Mateo",
+                "Anthony Ferraro"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b09fdd82eb1a821d8bb2bf54",
+              "name": "Aquamarina"
+            },
+            {
+              "artists": [
+                "SOPHIE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e9c0c7255ac40aa40d29bfb3",
+              "name": "Immaterial"
+            },
+            {
+              "artists": [
+                "2hollis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db3c4c37735a6bd7fcadbc33",
+              "name": "Spring (Love Me)"
+            },
+            {
+              "artists": [
+                "Shygirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273386f243bc8f40a2669ba7aa6",
+              "name": "Eternal"
+            },
+            {
+              "artists": [
+                "Bing Crosby",
+                "David Bowie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273603bf87ede8d4ffb287e9532",
+              "name": "Peace On Earth / Little Drummer Boy"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23584795/FREEFORM",
+          "station": "KALX",
+          "track_count": 28,
+          "url": "https://open.spotify.com/playlist/3GdxzcsKsgrJEPPs1pf7RJ"
         }
       },
       "needs_reconciliation": false
