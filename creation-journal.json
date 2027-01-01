@@ -136597,6 +136597,57 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68724": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68724,
+          "title": "Astral Plane",
+          "url": "https://api.kexp.org/v2/shows/68724/",
+          "start_time": "2026-12-30T19:00:01-08:00",
+          "end_time": "2026-12-30T22:00:05-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:3dVJb81RGXQmCP076vsB6a",
+          "spotify:track:6LvK1Iheda7hw31Qu1Y2yw",
+          "spotify:track:0M2hckQzSt0AZFytuTC2Hp",
+          "spotify:track:5uriUCTByK25sTt1zp2UeK",
+          "spotify:track:4trkCprNNaAGdt9NOwNlqf",
+          "spotify:track:7MCWPk5kOlRj4630YotcAF",
+          "spotify:track:03fMj4g0eTpCZ89gF3xyZS",
+          "spotify:track:2zQl59dZMzwhrmeSBEgiXY",
+          "spotify:track:4B61IBnoLZOUO3RWRVzUJ1",
+          "spotify:track:1xyTr1E6Svb9jEnbzP6jU6",
+          "spotify:track:5OC8mgtkuhOr10lpkBuKT6",
+          "spotify:track:7eqe13tOR9BxgXq6n9t9P4",
+          "spotify:track:3QY3Oy2kfa5MYMs4IY3Fom",
+          "spotify:track:0l2kEdf5XjlckyybbNjmYS",
+          "spotify:track:2Wsm4Qd1TPuXIPqhFXcBtW",
+          "spotify:track:5zvnL7RyT7Q3pXqYRHcpQQ",
+          "spotify:track:7ww3ZrwEJbZjWhmAac71Mk",
+          "spotify:track:0SfIHS5x1gOCVVvnYFbw26",
+          "spotify:track:7DvvUCZQzyFu5b7vW0cM3K",
+          "spotify:track:4gX8uV7Cx0VYsw1nPaL2qC",
+          "spotify:track:2pspqiK4PgC7xezcRg79Me",
+          "spotify:track:1e87nOAdpzt7LhDGCROotU",
+          "spotify:track:5LpWfsrB3z0MmWZiSvlEqB",
+          "spotify:track:4BIENzb0LHr1yvSL9HFV42",
+          "spotify:track:4kD4r6ZO8Xq4M6PFghqlSB",
+          "spotify:track:4sRe0G3ZFZsVSgsSrxSfzj",
+          "spotify:track:4iMQTZPHzqEbyTIC1QjTB1",
+          "spotify:track:6idZRXQ1eaoZgjyt0swyvA",
+          "spotify:track:29gcX9mtuqStKckvfz9wWX",
+          "spotify:track:21rsiCXG7sA0CqEUOTMHNY"
+        ],
+        "listing": {
+          "name": "KEXP - Astral Plane - 2026-12-30",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
