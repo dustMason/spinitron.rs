@@ -205300,6 +205300,67 @@
         }
       },
       "needs_reconciliation": false
+    },
+    "KPOO:23582749": {
+      "entry": {
+        "station": "KPOO",
+        "broadcast": {
+          "id": 23582749,
+          "title": "JIVIN' AROUND",
+          "url": "https://spinitron.com/KPOO/pl/23582749/JIVIN-AROUND",
+          "start_time": "2026-12-31T09:00:00-0800",
+          "end_time": "2026-12-31T11:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:6Y3ZRbwgdJzNFkd8knmtha",
+          "spotify:track:7hPv1lfCZmK5EGKzZgxxIA",
+          "spotify:track:1cRTAPP2FG9h2WiYMOIVIK",
+          "spotify:track:2JrxqUksBwyRvJYVabn9f7",
+          "spotify:track:6h0LLmMVZY108wNzD5UM6O",
+          "spotify:track:22MC8KY0fN7m2s7sTvPqzu",
+          "spotify:track:1rKL4fvZMqFElTZspttq4S",
+          "spotify:track:1noAQpvoCEoUw9LiTnWhuj",
+          "spotify:track:1LziKsFJM2A0Uu68gtKWGH",
+          "spotify:track:0x2pthvkITCkjqE1Olp81R",
+          "spotify:track:4N5byXfPzLrNYEm2g6B6Po",
+          "spotify:track:3xY7sD1mmOiCAeDfVZ4Qv5",
+          "spotify:track:5v0XbmGIE54dm10ZwQdygo",
+          "spotify:track:11m7lwYqMzhDMTACqEHtCU",
+          "spotify:track:0HfW7zmRUpsrwg3nVWn7GC",
+          "spotify:track:4fQMGlCawbTkH9yPPZ49kP",
+          "spotify:track:72OfN6EHGzIOizvzhnnhKT",
+          "spotify:track:4Y2BpzIMK9NqW0XJdv5MyL",
+          "spotify:track:37FCRA2uu5jzkM0Ar6usd8"
+        ],
+        "source_isrcs": {
+          "1": "USEW20180249",
+          "2": "NZME01400041",
+          "3": "USAR10000082",
+          "4": "USMC16420002",
+          "5": "GBACC1417107",
+          "6": "USBT21606368",
+          "7": "USAT20106151",
+          "8": "USBN20200380",
+          "9": "USMC16615136",
+          "10": "GB03A0915229",
+          "11": "IT0412001623",
+          "12": "USVI26400001",
+          "13": "USMO16700446",
+          "14": "USAT20000311",
+          "15": "USFI87400590",
+          "16": "USAT20000736",
+          "17": "USAT20108881",
+          "18": "USBN29300452",
+          "19": "USBN21100412"
+        },
+        "listing": {
+          "name": "KPOO - JIVIN' AROUND - 2026-12-31",
+          "station": "KPOO"
+        }
+      },
+      "needs_reconciliation": false
     }
   }
 }
