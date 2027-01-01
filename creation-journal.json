@@ -205563,7 +205563,7 @@
           "start_time": "2026-12-31T15:00:00-0800",
           "end_time": "2026-12-31T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4kqmOxZVTOADXm7rRaqBSF",
         "desired_uris": [
@@ -205651,8 +205651,104 @@
           "40": "USMC15445367"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T17:30:00-0800",
+          "broadcast_start": "2026-12-31T15:00:00-0800",
+          "imported_at": "2027-01-01T14:40:20.172615859+00:00",
+          "last_updated": "2027-01-01 14:40 UTC",
           "name": "KPOO - Blues and Oldies - 2026-12-31",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Robert Cray",
+                "The Robert Cray Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335c9091ddb506f3de100d069",
+              "name": "Neighbor, Neighbor"
+            },
+            {
+              "artists": [
+                "The Electric Prunes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273655a9f32259dd2cbcb057f89",
+              "name": "I Had Too Much to Dream (Last Night) - Mono Single Version; 2007 Remaster"
+            },
+            {
+              "artists": [
+                "Elvis Costello & The Imposters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fc76a2f48bf71a8a869e7f3a",
+              "name": "Tear Off Your Own Head (It's A Doll Revolution) - Live"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb24b14315fbab2553a53489",
+              "name": "Runnin' Out of Fools"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273eb24b14315fbab2553a53489",
+              "name": "Rough Lover"
+            },
+            {
+              "artists": [
+                "Beau Terry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730198e477eb7f901f851257b8",
+              "name": "Angel Baby"
+            },
+            {
+              "artists": [
+                "The Cameos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4fcf463376667585b38b5c6",
+              "name": "New Years Eve"
+            },
+            {
+              "artists": [
+                "B.B. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c5d616b777d65c67df5aee87",
+              "name": "Jump With You Baby"
+            },
+            {
+              "artists": [
+                "Johnny Otis",
+                "Marci Lee"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273531696e2c1e920e59d39a216",
+              "name": "Castin' My Spell"
+            },
+            {
+              "artists": [
+                "B.B. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cc8591492be4509025f80089",
+              "name": "Shake It Up And Go"
+            },
+            {
+              "artists": [
+                "B.B. King"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c5d616b777d65c67df5aee87",
+              "name": "Jump With You Baby"
+            },
+            {
+              "artists": [
+                "Mickey Baker",
+                "Eddie Riff"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273067c9336c6eba50151efe418",
+              "name": "Ain't That Loving You Baby"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23584123/Blues-and-Oldies",
+          "station": "KPOO",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/4kqmOxZVTOADXm7rRaqBSF"
         }
       },
       "needs_reconciliation": false
