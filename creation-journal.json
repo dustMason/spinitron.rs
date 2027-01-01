@@ -136908,7 +136908,7 @@
           "start_time": "2026-12-31T01:00:02-08:00",
           "end_time": "2026-12-31T05:00:10-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1CvgirUi4Jo47OM9FSrPnK",
         "desired_uris": [
@@ -136967,8 +136967,105 @@
           "spotify:track:3r95VLLeIrOGSPTtqWg15Z"
         ],
         "listing": {
+          "broadcast_end": "2026-12-31T05:00:10-08:00",
+          "broadcast_start": "2026-12-31T01:00:02-08:00",
+          "imported_at": "2027-01-01T14:54:32.776727975+00:00",
+          "last_updated": "2027-01-01 14:54 UTC",
           "name": "KEXP - Variety Mix - 2026-12-31",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Arlo Parks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732484ff82a37d8d94d21a0f4b",
+              "name": "Get Go"
+            },
+            {
+              "artists": [
+                "Jazzy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733417fc70ee4b8d7c370cbb73",
+              "name": "Playin"
+            },
+            {
+              "artists": [
+                "Jorja Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334a240756817a921ef657fa4",
+              "name": "Young Heart"
+            },
+            {
+              "artists": [
+                "Kareem Ali"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ba313ff9a5d86e4d34ac23c",
+              "name": "Gallantry"
+            },
+            {
+              "artists": [
+                "Rochelle Jordan",
+                "Honey Dijon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320646cc7e2ae8194c278e727",
+              "name": "Ladida - Honey Dijon Remix"
+            },
+            {
+              "artists": [
+                "Alchemical Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f224496376a72c04834c0407",
+              "name": "This is How it Should Be Done"
+            },
+            {
+              "artists": [
+                "Alchemical Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f224496376a72c04834c0407",
+              "name": "We've Seen Great Power"
+            },
+            {
+              "artists": [
+                "Darlynn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ac6c6afd39eef7ff73fc1f0",
+              "name": "Make Yr Move"
+            },
+            {
+              "artists": [
+                "Shygirl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273386f243bc8f40a2669ba7aa6",
+              "name": "Lucky[Hymn]"
+            },
+            {
+              "artists": [
+                "Kelela",
+                "PinkPantheress"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315c00fa655da7d2b186a470c",
+              "name": "the bridge"
+            },
+            {
+              "artists": [
+                "Helado Tropical",
+                "Helado Negro",
+                "Reyna Tropical"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737afec93c5a9d6a95fa001e20",
+              "name": "Soledad"
+            },
+            {
+              "artists": [
+                "Lucha Luna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273470dc2bb2cd746c03f4468f6",
+              "name": "No Me Voy"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68726/",
+          "station": "KEXP",
+          "track_count": 53,
+          "url": "https://open.spotify.com/playlist/1CvgirUi4Jo47OM9FSrPnK"
         }
       },
       "needs_reconciliation": false
