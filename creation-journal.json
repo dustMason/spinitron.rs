@@ -136752,7 +136752,7 @@
           "start_time": "2026-12-30T22:00:05-08:00",
           "end_time": "2026-12-31T01:00:02-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6tCp2SQYkPhmzCb081OjwR",
         "desired_uris": [
@@ -136797,8 +136797,103 @@
           "spotify:track:5m3Uzjuiyj8656EGM1bwhk"
         ],
         "listing": {
+          "broadcast_end": "2026-12-31T01:00:02-08:00",
+          "broadcast_start": "2026-12-30T22:00:05-08:00",
+          "imported_at": "2027-01-01T14:53:47.050700654+00:00",
+          "last_updated": "2027-01-01 14:53 UTC",
           "name": "KEXP - Variety Mix - 2026-12-30 10:00pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "SAULT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9155e45066848a613bd631f",
+              "name": "No Limit"
+            },
+            {
+              "artists": [
+                "Aquiestoy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273711444f87d81a1f418f8e931",
+              "name": "Si Fueras Tú"
+            },
+            {
+              "artists": [
+                "aja monet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e3c87fb12f6627713cab7da",
+              "name": "indigo"
+            },
+            {
+              "artists": [
+                "megiapa"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b7b75023db921b1a16504d26",
+              "name": "Black Gold of the Sun"
+            },
+            {
+              "artists": [
+                "pitschouse"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736dbe455ae5ba7198260e64e7",
+              "name": "Mule"
+            },
+            {
+              "artists": [
+                "Hermanos Gutiérrez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273336267ef13760f7c7bfd8b21",
+              "name": "Yanantin"
+            },
+            {
+              "artists": [
+                "Devon Gilfillian"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27363b743080d4f27c195126dd8",
+              "name": "Glad To Be Here"
+            },
+            {
+              "artists": [
+                "Ego Ella May"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cfde51beff66bcc261827a3d",
+              "name": "Hold On"
+            },
+            {
+              "artists": [
+                "Fatoumata Diawara"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733183c448955f8ab3eed00a8a",
+              "name": "Fala"
+            },
+            {
+              "artists": [
+                "Whitney Johnson",
+                "Lia Kohl",
+                "Macie Stewart"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730884df836349b95ba7bf131a",
+              "name": "dawn | pulse"
+            },
+            {
+              "artists": [
+                "Flea"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273017eb062be58097ec134eeb6",
+              "name": "Thinkin Bout You"
+            },
+            {
+              "artists": [
+                "Parlor Greens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb5f82236247a1264cf18132",
+              "name": "Queen Of My Heart"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68725/",
+          "station": "KEXP",
+          "track_count": 39,
+          "url": "https://open.spotify.com/playlist/6tCp2SQYkPhmzCb081OjwR"
         }
       },
       "needs_reconciliation": false
