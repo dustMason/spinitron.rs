@@ -137080,7 +137080,7 @@
           "start_time": "2026-12-31T05:00:10-08:00",
           "end_time": "2026-12-31T07:00:03-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2Ea7Al2WWWJZpjrk72CWDK",
         "desired_uris": [
@@ -137110,8 +137110,104 @@
           "spotify:track:6LWP6mzo3kJSZAQ3iUJij1"
         ],
         "listing": {
+          "broadcast_end": "2026-12-31T07:00:03-08:00",
+          "broadcast_start": "2026-12-31T05:00:10-08:00",
+          "imported_at": "2027-01-01T14:55:15.453307550+00:00",
+          "last_updated": "2027-01-01 14:55 UTC",
           "name": "KEXP - Early - 2026-12-31",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Patrice Rushen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273621543473504b7735ceb2292",
+              "name": "Settle For My Love"
+            },
+            {
+              "artists": [
+                "Sainté"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732e23d3a9165dbd93f48d6c43",
+              "name": "Stylin'"
+            },
+            {
+              "artists": [
+                "Amaria"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733b0b3227d6dda808469e3c03",
+              "name": "Morning"
+            },
+            {
+              "artists": [
+                "John Holt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8ba5c863a135a1cdab2a12f",
+              "name": "You Will Never Find"
+            },
+            {
+              "artists": [
+                "Gabriel Garzón-Montano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273208012d1a28b281697cc0dda",
+              "name": "Pour Maman"
+            },
+            {
+              "artists": [
+                "L'Orange",
+                "Blu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2611a73fbc394fad9025757",
+              "name": "Alone (feat. Blu)"
+            },
+            {
+              "artists": [
+                "Lord Sko",
+                "CARRTOONS"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273687f83a90032d46e11a97d3b",
+              "name": "IN MY EXPERT OPINION"
+            },
+            {
+              "artists": [
+                "Tierra Whack"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273392f5d72b8ce4dc3d3311356",
+              "name": "BET HER"
+            },
+            {
+              "artists": [
+                "Dabrye",
+                "Kadence"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738b9d221f8efd72f7ae200806",
+              "name": "Reconsider (feat. Kadence)"
+            },
+            {
+              "artists": [
+                "The Jones Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d7d79833d280bd1dbeea645b",
+              "name": "Who Can I Run To"
+            },
+            {
+              "artists": [
+                "Lynda Dawn"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f9a4a3d330eb5a2c6fa0f11b",
+              "name": "11th Hour"
+            },
+            {
+              "artists": [
+                "SAULT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736a12b209185b576cf836efe3",
+              "name": "Masterpiece"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68727/",
+          "station": "KEXP",
+          "track_count": 24,
+          "url": "https://open.spotify.com/playlist/2Ea7Al2WWWJZpjrk72CWDK"
         }
       },
       "needs_reconciliation": false
