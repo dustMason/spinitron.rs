@@ -137996,7 +137996,7 @@
           "start_time": "2026-12-31T22:14:36-08:00",
           "end_time": "2027-01-01T01:00:57-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2I5B5K56fR1MAVaE320dVp",
         "desired_uris": [
@@ -138024,8 +138024,105 @@
           "spotify:track:0v2E5BAsFcXNiRUnAtAgOW"
         ],
         "listing": {
+          "broadcast_end": "2027-01-01T01:00:57-08:00",
+          "broadcast_start": "2026-12-31T22:14:36-08:00",
+          "imported_at": "2027-01-01T14:59:30.218209360+00:00",
+          "last_updated": "2027-01-01 14:59 UTC",
           "name": "KEXP - Variety Mix - 2026-12-31 10:14pm",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Stro Elliot",
+                "James Brown"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a238c8ff433751355e2b494",
+              "name": "Machine No Make Sex"
+            },
+            {
+              "artists": [
+                "Incognito"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27383a8b2a3b0a0cfb07d3101e7",
+              "name": "Nights Over Egypt"
+            },
+            {
+              "artists": [
+                "Candice Hoyes",
+                "Natasha Diggs"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d32b3d1444f37618c9bc6180",
+              "name": "Zora's Moon - Natasha Diggs Remix"
+            },
+            {
+              "artists": [
+                "Janet Jackson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d43ed38753792fe6606568f2",
+              "name": "He Doesn't Know I'm Alive"
+            },
+            {
+              "artists": [
+                "Say She She"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e4f53d2a2cb5cfcce1f37fe7",
+              "name": "C'est Si Bon"
+            },
+            {
+              "artists": [
+                "Jasper Street Co."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b9f9ffe3c22083e000d2104",
+              "name": "Praying For You - Louie Vega Main Remix"
+            },
+            {
+              "artists": [
+                "Bebe Winans"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273299c608168ed90cd004d99c2",
+              "name": "Thank You"
+            },
+            {
+              "artists": [
+                "dublon",
+                "Deza"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bc413db6cde937be5b6eb763",
+              "name": "Sweet Nothings"
+            },
+            {
+              "artists": [
+                "The Blackbyrds"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fecbb709e781bb8fafc09ed",
+              "name": "Street Games"
+            },
+            {
+              "artists": [
+                "Midnight Express"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b6acaa8df0c8c73834f44774",
+              "name": "Danger Zone"
+            },
+            {
+              "artists": [
+                "Mothers Favorite Child",
+                "Saeeda Wright"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfb660e00a8d6ccc89968e2d",
+              "name": "Hey DJ"
+            },
+            {
+              "artists": [
+                "Lucy Pearl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737faa4455bdba540c4599ed6c",
+              "name": "Dance Tonight"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68733/",
+          "station": "KEXP",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/2I5B5K56fR1MAVaE320dVp"
         }
       },
       "needs_reconciliation": false
