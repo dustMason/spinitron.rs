@@ -96554,7 +96554,7 @@
           "start_time": "2026-12-31T12:00:00-0800",
           "end_time": "2026-12-31T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6NcFATuXNk1CnXajSymieZ",
         "desired_uris": [
@@ -96643,8 +96643,105 @@
           "42": "US2S72508031"
         },
         "listing": {
+          "broadcast_end": "2026-12-31T15:00:00-0800",
+          "broadcast_start": "2026-12-31T12:00:00-0800",
+          "imported_at": "2027-01-01T14:45:58.362828289+00:00",
+          "last_updated": "2027-01-01 14:45 UTC",
           "name": "KALX - What Are You Playing For New Years? - 2026-12-31",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Arash"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273779129017a289b292cd662ea",
+              "name": "Iran Iran"
+            },
+            {
+              "artists": [
+                "Verka Serduchka"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737fb889fe88a799fc3220bc1d",
+              "name": "Гоп-гоп"
+            },
+            {
+              "artists": [
+                "Spike Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730de4e0b647e925ca0cc9be56",
+              "name": "Happy New Year"
+            },
+            {
+              "artists": [
+                "Leila Forouhar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cff70225876795cde4854919",
+              "name": "Hamsafar"
+            },
+            {
+              "artists": [
+                "Baek Z Young"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c8808da2fc6d186c5e0990a",
+              "name": "KEEP THE FAITH"
+            },
+            {
+              "artists": [
+                "Alewya"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731ee28f525d2cbe7813e242d2",
+              "name": "Maktoub"
+            },
+            {
+              "artists": [
+                "DREAMGALS",
+                "MILLI",
+                "Flower.far",
+                "GALCHANIE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273677dc7b004958b2e54b2f296",
+              "name": "KARMA"
+            },
+            {
+              "artists": [
+                "Sampa the Great",
+                "Mwanje"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b947fa8070f618705da706e1",
+              "name": "Can't Hold Us [Feat. Mwanjé]"
+            },
+            {
+              "artists": [
+                "of Montreal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6458c69d33139ff88f2e70d",
+              "name": "The Party's Crashing Us"
+            },
+            {
+              "artists": [
+                "Yelle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735da1104c8104431eb16f831c",
+              "name": "Ce jeu"
+            },
+            {
+              "artists": [
+                "XAMIYA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b4b0661d09aaf21499ca69af",
+              "name": "RON"
+            },
+            {
+              "artists": [
+                "Got A Girl"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e2ce0d12fab81f5167cebaf2",
+              "name": "There's A Revolution"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23583493/What-Are-You-Playing-For-New-Years",
+          "station": "KALX",
+          "track_count": 42,
+          "url": "https://open.spotify.com/playlist/6NcFATuXNk1CnXajSymieZ"
         }
       },
       "needs_reconciliation": false
