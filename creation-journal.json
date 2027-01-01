@@ -137986,6 +137986,49 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68733": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68733,
+          "title": "Variety Mix",
+          "url": "https://api.kexp.org/v2/shows/68733/",
+          "start_time": "2026-12-31T22:14:36-08:00",
+          "end_time": "2027-01-01T01:00:57-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:49Ea2ArI7yugDZCmTlLXux",
+          "spotify:track:08UyzwkyN0habv4suABEoV",
+          "spotify:track:57mFba5YoyVV4nqhBKRS5D",
+          "spotify:track:0yneCr7BtccMuszp95XDFR",
+          "spotify:track:4jtP4U5A8kKyVev2sEn0lt",
+          "spotify:track:0KTRyKTE6WRLeBqy0CO0HD",
+          "spotify:track:53zToR3mMpFSqqGTTMegNd",
+          "spotify:track:1xX614z6tmeEtKYU9eOyxH",
+          "spotify:track:0eaLnYcHw5gndlyFyrUs6w",
+          "spotify:track:3cnYiE0UEUyb3Hu3NSNMws",
+          "spotify:track:44rRmNvk3UQrIRK6Eo8q98",
+          "spotify:track:1TwVcKR6JojvPwBGbWZT36",
+          "spotify:track:6Zs3F2lrr3L3kugrniFG5R",
+          "spotify:track:4anqYZt4APNlFwQixpbdZR",
+          "spotify:track:1In4jRErHjpZm9Qh2GKx24",
+          "spotify:track:0cnFFH620Dz5Lgv8eiOpOR",
+          "spotify:track:0Vh4cYw0m2xqUzihLHpK61",
+          "spotify:track:2EzE511iwy5L4zA6EogZLE",
+          "spotify:track:00UCZIZxSi5cpiF7efojRt",
+          "spotify:track:3gmDt19KzEtvJpglmntz0l",
+          "spotify:track:1AVwxdQVV9OhwykAbhbfuf",
+          "spotify:track:0v2E5BAsFcXNiRUnAtAgOW"
+        ],
+        "listing": {
+          "name": "KEXP - Variety Mix - 2026-12-31 10:14pm",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
