@@ -97571,7 +97571,7 @@
           "start_time": "2027-01-01T00:00:00-0800",
           "end_time": "2027-01-01T02:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "5U6JNJwf7LQOT4jR7tgI7F",
         "desired_uris": [
@@ -97611,8 +97611,102 @@
           "16": "US2J72609909"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T02:00:00-0800",
+          "broadcast_start": "2027-01-01T00:00:00-0800",
+          "imported_at": "2027-01-01T14:50:12.054920895+00:00",
+          "last_updated": "2027-01-01 14:50 UTC",
           "name": "KALX - 2027 Already Ended. 2028 Gonna Be My Year! - 2027-01-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Vince Guaraldi Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273de789966220a67bc24a8393b",
+              "name": "Linus & Lucy"
+            },
+            {
+              "artists": [
+                "Unidos X La Cumbia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d99e37693d73171444e29c4a",
+              "name": "eres mi cine, te podría mirar para siempre - En vivo"
+            },
+            {
+              "artists": [
+                "Nick León",
+                "Dj Babatr"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f11a00a37b80a51bfa59d214",
+              "name": "Xtasis"
+            },
+            {
+              "artists": [
+                "Nourished by Time"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a3aa51a22f09990bad35633c",
+              "name": "Automatic Love"
+            },
+            {
+              "artists": [
+                "Portraits Of Tracy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273588603e17ec61c5462a0ca9c",
+              "name": "Caught In A Jam"
+            },
+            {
+              "artists": [
+                "untitled (halo)"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8a3f1123dd2fa8c5bda0b34",
+              "name": "aimee lou wood freestyle"
+            },
+            {
+              "artists": [
+                "Sophia Stel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344a4c9a4310ee9410655caef",
+              "name": "I Do"
+            },
+            {
+              "artists": [
+                "Orbital"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313be62609b461b316907f351",
+              "name": "Belfast"
+            },
+            {
+              "artists": [
+                "Oklou"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739a98ab28e412f0a7a83adc36",
+              "name": "family and friends"
+            },
+            {
+              "artists": [
+                "Kelela"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352bf40deb7c02ca8686ca4ba",
+              "name": "linknb"
+            },
+            {
+              "artists": [
+                "Ecco2k"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b00a5b78dcd1c0aae569f546",
+              "name": "Loveless Animal, Lawless Criminal"
+            },
+            {
+              "artists": [
+                "@"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731c5a4e456d268a2f5abd1de6",
+              "name": "Autosmile"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23585959/2027-Already-Ended-2028-Gonna-Be-My-Year",
+          "station": "KALX",
+          "track_count": 16,
+          "url": "https://open.spotify.com/playlist/5U6JNJwf7LQOT4jR7tgI7F"
         }
       },
       "needs_reconciliation": false
