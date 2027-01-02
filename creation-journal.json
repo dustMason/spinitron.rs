@@ -138137,7 +138137,7 @@
           "start_time": "2027-01-01T01:00:57-08:00",
           "end_time": "2027-01-01T05:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2GwNXCykN5Kvht7E633dq3",
         "desired_uris": [
@@ -138186,8 +138186,102 @@
           "spotify:track:5Mhf6GA6G6ugP2x7mnAGyY"
         ],
         "listing": {
+          "broadcast_end": "2027-01-01T05:00:00-08:00",
+          "broadcast_start": "2027-01-01T01:00:57-08:00",
+          "imported_at": "2027-01-02T13:09:59.583798243+00:00",
+          "last_updated": "2027-01-02 13:09 UTC",
           "name": "KEXP - Variety Mix - 2027-01-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Jimi Hendrix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b8401ca1936bb84a881d64ce",
+              "name": "Auld Lang Syne - Live at the Fillmore East, NY - 12/31/69 - 2nd Set"
+            },
+            {
+              "artists": [
+                "Mary Jane Girls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d0fcaaf97f590228fc2ab446",
+              "name": "All Night Long"
+            },
+            {
+              "artists": [
+                "Celia Cruz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a5b7361d812542cd93e54c16",
+              "name": "El Año Viejo"
+            },
+            {
+              "artists": [
+                "Los Lobos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735ec2e7f1a3043756968e8a29",
+              "name": "Will the Wolf Survive?"
+            },
+            {
+              "artists": [
+                "Santigold"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27383272a60f67c2ef65f5c2c5b",
+              "name": "Lights Out"
+            },
+            {
+              "artists": [
+                "Giorgio Moroder"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737988823e7312381cde5e9d78",
+              "name": "Leopard Tree Dream"
+            },
+            {
+              "artists": [
+                "The Dan Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa0ae7bd3e4347e9be0dca38",
+              "name": "Total Eclipse of the Heart - Live"
+            },
+            {
+              "artists": [
+                "Pat Benatar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739cae5f4f846bac5844d04898",
+              "name": "Love Is A Battlefield"
+            },
+            {
+              "artists": [
+                "Gorillaz",
+                "De La Soul"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273622aefd794f6fe4d8e714358",
+              "name": "Feel Good Inc."
+            },
+            {
+              "artists": [
+                "LCD Soundsystem"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e6272ad26e7a55bc342a6dd0",
+              "name": "All My Friends"
+            },
+            {
+              "artists": [
+                "Hole"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273be245e5b673371e6f95b19e2",
+              "name": "Jennifer's Body"
+            },
+            {
+              "artists": [
+                "Res"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273df26bd55e2f55850efc3eee7",
+              "name": "They-Say Vision"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68734/",
+          "station": "KEXP",
+          "track_count": 43,
+          "url": "https://open.spotify.com/playlist/2GwNXCykN5Kvht7E633dq3"
         }
       },
       "needs_reconciliation": false
