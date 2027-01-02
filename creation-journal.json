@@ -98739,6 +98739,53 @@
       },
       "needs_reconciliation": false
     },
+    "KALX:23589469": {
+      "entry": {
+        "station": "KALX",
+        "broadcast": {
+          "id": 23589469,
+          "title": "Shortrave",
+          "url": "https://spinitron.com/KALX/pl/23589469/Shortrave",
+          "start_time": "2027-01-01T17:00:00-0800",
+          "end_time": "2027-01-01T18:00:00-0800"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:2Swq7lTBdPRdHiGwEI3YxN",
+          "spotify:track:3SLdqITV52xxMWuRY2uPoq",
+          "spotify:track:5C08UkmaSz8T8hCfDAaZgc",
+          "spotify:track:4pbZGLTDISlz8Xa6f0KXph",
+          "spotify:track:4HuBxZCfyXYea0AazleDkY",
+          "spotify:track:4dLgqMwWUiM1FzyedzhU2u",
+          "spotify:track:3IrcvqIf3ZiBhf3xdsctRX",
+          "spotify:track:4vfyoPQE2QhJ1ZrU6ZEvgN",
+          "spotify:track:3pgsdOL0d8ba0FMCpvnwMa",
+          "spotify:track:34oqO4JfKJ67CLLsB7wbXB",
+          "spotify:track:0HFfHg6bebnHcifpn07gCe",
+          "spotify:track:74XeMN8imehG4cqAoYWRoA"
+        ],
+        "source_isrcs": {
+          "1": "DEMM41801276",
+          "2": "GBBPW1900255",
+          "3": "US36X2401103",
+          "4": "GBZSD2100004",
+          "5": "GBBPW1800061",
+          "6": "GB7CH1400005",
+          "7": "TCAAZ1179722",
+          "8": "FRT152400198",
+          "9": "GBHQZ8100011",
+          "10": "GBBPW1200051",
+          "11": "US78Q0810069",
+          "12": "NLQ4L2200021"
+        },
+        "listing": {
+          "name": "KALX - Shortrave - 2027-01-01",
+          "station": "KALX"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KEXP:68455": {
       "entry": {
         "station": "KEXP",
