@@ -98386,7 +98386,7 @@
           "start_time": "2027-01-01T12:00:00-0800",
           "end_time": "2027-01-01T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3iX8aSNfmqXoSquELpqHzv",
         "desired_uris": [
@@ -98468,8 +98468,103 @@
           "38": "US3R42653604"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T15:00:00-0800",
+          "broadcast_start": "2027-01-01T12:00:00-0800",
+          "imported_at": "2027-01-02T13:23:23.105046665+00:00",
+          "last_updated": "2027-01-02 13:23 UTC",
           "name": "KALX - Last Of The Independents - 2027-01-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "The Klezmatics",
+                "La Manga",
+                "Lavender Light Gospel Choir"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ffd518c6e3543bc1fd7614fb",
+              "name": "Un Du Akerst"
+            },
+            {
+              "artists": [
+                "Tom Waits"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273343cdcc47cfcbc43a4c66ae5",
+              "name": "New Year's Eve"
+            },
+            {
+              "artists": [
+                "Leonard Cohen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731570b8b58aa7c0ce5e3af2e6",
+              "name": "Leaving Green Sleeves"
+            },
+            {
+              "artists": [
+                "Andrew Bird"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c9691b2ea564acb37ab8cb61",
+              "name": "Greenwine"
+            },
+            {
+              "artists": [
+                "The Crooked Jades"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ec1c384da4afb0fe827c4c9",
+              "name": "Just Like Heaven"
+            },
+            {
+              "artists": [
+                "Lightnin' Hopkins"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734096515e35001fd52db73075",
+              "name": "Happy New Year"
+            },
+            {
+              "artists": [
+                "Maya De Vitry"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d91a015ac14d2beae4f237f",
+              "name": "All My Faith"
+            },
+            {
+              "artists": [
+                "The Milk Carton Kids"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731275379210c89d7fd7f46312",
+              "name": "Ribbon"
+            },
+            {
+              "artists": [
+                "Wreckless Strangers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732ac3cf326cc09ed30f530d43",
+              "name": "Christmas Tears"
+            },
+            {
+              "artists": [
+                "Eyal Vilner Big Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27399a2cc38f6f5039dc006d28c",
+              "name": "Comté Fruité"
+            },
+            {
+              "artists": [
+                "Sweet Emma Barrett"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f2b10516fb77e8e36c75fd0f",
+              "name": "None of My Jelly Roll"
+            },
+            {
+              "artists": [
+                "Don McLean"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e605895ae33f7b7df82f59f",
+              "name": "Dreidel"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23588401/Last-Of-The-Independents",
+          "station": "KALX",
+          "track_count": 38,
+          "url": "https://open.spotify.com/playlist/3iX8aSNfmqXoSquELpqHzv"
         }
       },
       "needs_reconciliation": false
