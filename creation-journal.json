@@ -99214,7 +99214,7 @@
           "start_time": "2027-01-01T22:00:00-0800",
           "end_time": "2027-01-02T00:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "7dKjbJdUbsW2hffHaG6iuz",
         "desired_uris": [
@@ -99284,8 +99284,103 @@
           "31": "DEZ752610502"
         },
         "listing": {
+          "broadcast_end": "2027-01-02T00:00:00-0800",
+          "broadcast_start": "2027-01-01T22:00:00-0800",
+          "imported_at": "2027-01-02T13:26:50.885674278+00:00",
+          "last_updated": "2027-01-02 13:26 UTC",
           "name": "KALX - Can't Do Nathan Hour II - 2027-01-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Lou Reed"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27370e4184a74e18e0396588c58",
+              "name": "Real Good Time Together"
+            },
+            {
+              "artists": [
+                "Moe Tucker"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e520772efee7d193086db552",
+              "name": "Around and Around"
+            },
+            {
+              "artists": [
+                "The Ventures"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d864d1caf35ea80c4ce38c94",
+              "name": "The Creeper"
+            },
+            {
+              "artists": [
+                "Six Organs Of Admittance"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273dbb6d9eadb482c6e69fee090",
+              "name": "Coming To Get You"
+            },
+            {
+              "artists": [
+                "Vinton Wight"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a9a8f9c6a785538ba41a4e12",
+              "name": "No. 5335 Pulling into Yards"
+            },
+            {
+              "artists": [
+                "Roland Ray"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361c16839dc28277731d05ad2",
+              "name": "Girl On My Mind"
+            },
+            {
+              "artists": [
+                "Lee Tracy",
+                "Isaac Manning"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273db4a8eba2f6dddf79cb655dd",
+              "name": "Jesus Going to Clean House"
+            },
+            {
+              "artists": [
+                "R. Stevie Moore"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a4f22590d21ef2b631e24d34",
+              "name": "Pink Litmus Paper Shirt"
+            },
+            {
+              "artists": [
+                "Raw Thrills",
+                "Weyes Blood"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7d76c44e56a7f28a0e7376a",
+              "name": "Where (feat. Weyes Blood)"
+            },
+            {
+              "artists": [
+                "Dirt Buyer"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27352a1373879f1c67b509fd025",
+              "name": "When You Were a Kid"
+            },
+            {
+              "artists": [
+                "Neutral Milk Hotel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af3b3b6e5cb8dc4aafb8abe7",
+              "name": "Engine"
+            },
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90986196d15b366f05a844",
+              "name": "Path of the Parallels IV - Membraned Wings"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23590553/Can-t-Do-Nathan-Hour-II",
+          "station": "KALX",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/7dKjbJdUbsW2hffHaG6iuz"
         }
       },
       "needs_reconciliation": false
