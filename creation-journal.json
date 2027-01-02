@@ -99047,7 +99047,7 @@
           "start_time": "2027-01-01T20:00:00-0800",
           "end_time": "2027-01-01T22:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3IaJIaJs7Pe7D0S3PWIIGz",
         "desired_uris": [
@@ -99101,8 +99101,105 @@
           "23": "FR6V80228417"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T22:00:00-0800",
+          "broadcast_start": "2027-01-01T20:00:00-0800",
+          "imported_at": "2027-01-02T13:26:08.654685237+00:00",
+          "last_updated": "2027-01-02 13:26 UTC",
           "name": "KALX - FREEFORM - 2027-01-01 8:00pm",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Mike Cooper",
+                "Pierre Bastien",
+                "Mark Cunningham"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738fe3d442a0d7a83d30821077",
+              "name": "KUPA KUBANA"
+            },
+            {
+              "artists": [
+                "Josephine Foster",
+                "Víctor Herrero"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273708aff8b9271ea911e4dfa60",
+              "name": "Puerto de Santa Maria"
+            },
+            {
+              "artists": [
+                "Beirut"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27388f2b031d26e8eb57e49abe1",
+              "name": "El Zócalo"
+            },
+            {
+              "artists": [
+                "Worldpeace DMT"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737c7b0cfd5373865b8e6fd1cb",
+              "name": "Jesus Jesus (Mariachi Rey UK)"
+            },
+            {
+              "artists": [
+                "Harmonic Sounds Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27396fc17c168ddb05150fa6fdc",
+              "name": "Untitled Studio Moves"
+            },
+            {
+              "artists": [
+                "Aquarium"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732c51c70816a99c60c253956f",
+              "name": "212-85-06"
+            },
+            {
+              "artists": [
+                "mary in the junkyard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27385100b5afeb570091446d7e3",
+              "name": "Candelabra"
+            },
+            {
+              "artists": [
+                "Dream Crease"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ec86a92f8e45a945c263ee8c",
+              "name": "Hoja Volante"
+            },
+            {
+              "artists": [
+                "Faye Wong"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731075f281ba0e414b08c82ab8",
+              "name": "分裂"
+            },
+            {
+              "artists": [
+                "Icarus Himself"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d805f54ee082dd21094e5425",
+              "name": "Digging Holes"
+            },
+            {
+              "artists": [
+                "Cat Power",
+                "Steve Shelley"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c3840474332e41579fb85ca",
+              "name": "Rockets"
+            },
+            {
+              "artists": [
+                "THAO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d2936f7a8d49d127a62b430d",
+              "name": "Fossils"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23590106/FREEFORM",
+          "station": "KALX",
+          "track_count": 23,
+          "url": "https://open.spotify.com/playlist/3IaJIaJs7Pe7D0S3PWIIGz"
         }
       },
       "needs_reconciliation": false
