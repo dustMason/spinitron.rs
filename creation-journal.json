@@ -208906,7 +208906,7 @@
           "start_time": "2027-01-01T09:00:00-0800",
           "end_time": "2027-01-01T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "1dQiWLnCp20ua0fZoDkMZ7",
         "desired_uris": [
@@ -208984,8 +208984,104 @@
           "43": "QMEU31503274"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T12:00:00-0800",
+          "broadcast_start": "2027-01-01T09:00:00-0800",
+          "imported_at": "2027-01-02T13:15:41.337835485+00:00",
+          "last_updated": "2027-01-02 13:15 UTC",
           "name": "KPOO - Cuba Canta - 2027-01-01",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Rubén Blades",
+                "Seis del Solar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273942ef34c6da8e27761fd6abd",
+              "name": "Buscando América"
+            },
+            {
+              "artists": [
+                "Arsenio Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733f2e628cdfb184a7ffb3cfe1",
+              "name": "Adorenla Como Marti"
+            },
+            {
+              "artists": [
+                "Arsenio Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b5cb7cf7339032da5f28833",
+              "name": "Adorenla Como A Marti"
+            },
+            {
+              "artists": [
+                "Arsenio Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737041985b7db43cd941ec78b2",
+              "name": "Pobre Mi Cuba"
+            },
+            {
+              "artists": [
+                "Arsenio Rodríguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273227f353ce502866759d17926",
+              "name": "Pobre Mi Cuba"
+            },
+            {
+              "artists": [
+                "Daniel Santos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27338e5be34811b8137fbd0923e",
+              "name": "Yankee Go Home"
+            },
+            {
+              "artists": [
+                "Tito Puente"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27308af7ab6ca7e13bed5795445",
+              "name": "Tito On Timbales"
+            },
+            {
+              "artists": [
+                "Celia Cruz",
+                "La Sonora Matancera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e798f9ec5ed5a775cdc3d60",
+              "name": "Guajiro Ya Llegó Tu Dia"
+            },
+            {
+              "artists": [
+                "Celia Cruz",
+                "La Sonora Matancera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733e798f9ec5ed5a775cdc3d60",
+              "name": "Guajiro Ya Llegó Tu Dia"
+            },
+            {
+              "artists": [
+                "Gema 4"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab58adc4f48bb7455a4fbd80",
+              "name": "Canción del Elegido"
+            },
+            {
+              "artists": [
+                "Gema 4"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab58adc4f48bb7455a4fbd80",
+              "name": "Canción del Elegido"
+            },
+            {
+              "artists": [
+                "Joseito Fernández"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334aaf1b4d22ce3e2ce6b5c25",
+              "name": "Tu Tierra y Tu Libertad - Remasterizado"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23575238/Cuba-Canta",
+          "station": "KPOO",
+          "track_count": 43,
+          "url": "https://open.spotify.com/playlist/1dQiWLnCp20ua0fZoDkMZ7"
         }
       },
       "needs_reconciliation": false
