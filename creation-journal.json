@@ -98749,7 +98749,7 @@
           "start_time": "2027-01-01T17:00:00-0800",
           "end_time": "2027-01-01T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "6xaku8s8HQ64F5whFy2Wp6",
         "desired_uris": [
@@ -98781,8 +98781,101 @@
           "12": "NLQ4L2200021"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T18:00:00-0800",
+          "broadcast_start": "2027-01-01T17:00:00-0800",
+          "imported_at": "2027-01-02T13:24:45.718703019+00:00",
+          "last_updated": "2027-01-02 13:24 UTC",
           "name": "KALX - Shortrave - 2027-01-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ancient Methods"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738f770d6d0caa64c52bb7cc22",
+              "name": "The House of Rahab"
+            },
+            {
+              "artists": [
+                "Squarepusher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d33169269ba02588efb8fd7",
+              "name": "Mekrev Bass"
+            },
+            {
+              "artists": [
+                "Melt-Banana"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d779eaea34feb63c718e6678",
+              "name": "Case D"
+            },
+            {
+              "artists": [
+                "Calibre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732700eb428fef277b270c808c",
+              "name": "Change With Me"
+            },
+            {
+              "artists": [
+                "Autechre"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734563a91cf34e821819579dc5",
+              "name": "acid mwan idle"
+            },
+            {
+              "artists": [
+                "SOPHIE"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e77ecae9169e22bbe544e479",
+              "name": "HARD"
+            },
+            {
+              "artists": [
+                "Death Grips"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273811a32b902a348e313563dcd",
+              "name": "Guillotine"
+            },
+            {
+              "artists": [
+                "Sun Ra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273126d475e06cebd4f30a553cc",
+              "name": "We Travel The Spaceways - Live at Fondation Maeght, 3 Aug. 1970"
+            },
+            {
+              "artists": [
+                "Chris & Cosey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27366d8107a0517ec31063f16ae",
+              "name": "Heartbeat"
+            },
+            {
+              "artists": [
+                "Squarepusher"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f7789e5d85a251e23b0c62c4",
+              "name": "Drax 2"
+            },
+            {
+              "artists": [
+                "Venetian Snares"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e5d204b4e865371c3d6eda75",
+              "name": "Flashforward"
+            },
+            {
+              "artists": [
+                "Pluto Junkies"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273adf871ca8271155988ab058d",
+              "name": "6th Element"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23589469/Shortrave",
+          "station": "KALX",
+          "track_count": 12,
+          "url": "https://open.spotify.com/playlist/6xaku8s8HQ64F5whFy2Wp6"
         }
       },
       "needs_reconciliation": false
