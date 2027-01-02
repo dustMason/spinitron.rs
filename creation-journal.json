@@ -139216,7 +139216,7 @@
           "start_time": "2027-01-01T22:00:00-08:00",
           "end_time": "2027-01-02T01:00:31-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4CeZsQIluZ8eEu2YccDS3j",
         "desired_uris": [
@@ -139244,8 +139244,105 @@
           "spotify:track:2EW7ClMoM6t26dDnpNJprP"
         ],
         "listing": {
+          "broadcast_end": "2027-01-02T01:00:31-08:00",
+          "broadcast_start": "2027-01-01T22:00:00-08:00",
+          "imported_at": "2027-01-02T13:14:53.339060247+00:00",
+          "last_updated": "2027-01-02 13:14 UTC",
           "name": "KEXP - Street Sounds - 2027-01-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Gift Of Gab"
+              ],
+              "image_url": "https://i.scdn.co/image/acb09baa75a27fe823c66e633e87faee8d3d72cd",
+              "name": "Ride On"
+            },
+            {
+              "artists": [
+                "The Roots",
+                "Phonte",
+                "Dice Raw"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735f306aa63a7bb18e7bf9152b",
+              "name": "Now Or Never"
+            },
+            {
+              "artists": [
+                "Choklate"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c7c5898d300b43e7123cc2d1",
+              "name": "Gettin' is Good"
+            },
+            {
+              "artists": [
+                "Goapele"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27351731b7f50158e64be6027a2",
+              "name": "Closer"
+            },
+            {
+              "artists": [
+                "Lil Wayne",
+                "Juelz Santana",
+                "Fabolous"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333ebdffaa447ff19ce9f24bb",
+              "name": "You Ain't Got Nuthin"
+            },
+            {
+              "artists": [
+                "Jake One"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27374a23710a5bd2dc668db1be6",
+              "name": "Gangsta Boy feat M.O.P"
+            },
+            {
+              "artists": [
+                "Lil Fame"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c75bb16b4fde42e6ded3435d",
+              "name": "Bout That Life"
+            },
+            {
+              "artists": [
+                "Lost Boyz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e8ff2a0d62093254e884499",
+              "name": "Music Makes Me High"
+            },
+            {
+              "artists": [
+                "A.D.O.R."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27373913820367a4174b0b6c9b9",
+              "name": "One for the Trouble"
+            },
+            {
+              "artists": [
+                "Rottin Razkals"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734bdf4d8a572ad081b28c6a53",
+              "name": "Oh Yeah"
+            },
+            {
+              "artists": [
+                "Naughty By Nature"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f631e275b1f65ce108977e4e",
+              "name": "Uptown Anthem"
+            },
+            {
+              "artists": [
+                "Rapsody"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730da735cf965e40bed7ee4380",
+              "name": "Stand Tall"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68741/",
+          "station": "KEXP",
+          "track_count": 22,
+          "url": "https://open.spotify.com/playlist/4CeZsQIluZ8eEu2YccDS3j"
         }
       },
       "needs_reconciliation": false
