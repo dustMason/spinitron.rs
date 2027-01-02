@@ -138590,7 +138590,7 @@
           "start_time": "2027-01-01T10:01:09-08:00",
           "end_time": "2027-01-01T13:00:32-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0IyLYgZmOHDNNnDsSZnwC7",
         "desired_uris": [
@@ -138639,8 +138639,102 @@
           "spotify:track:20IFx1mqMdM6DrkQnOuiew"
         ],
         "listing": {
+          "broadcast_end": "2027-01-01T13:00:32-08:00",
+          "broadcast_start": "2027-01-01T10:01:09-08:00",
+          "imported_at": "2027-01-02T13:12:06.582509488+00:00",
+          "last_updated": "2027-01-02 13:12 UTC",
           "name": "KEXP - The Midday Show - 2027-01-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Daniel Johnston"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731816bae1d8082b67c6536546",
+              "name": "True Love Will Find You in the End"
+            },
+            {
+              "artists": [
+                "Patsy Cline",
+                "The Jordanaires"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e573515f350c1cce3b8291b",
+              "name": "Crazy"
+            },
+            {
+              "artists": [
+                "Joy Division"
+              ],
+              "image_url": "https://i.scdn.co/image/ab6742d3000053b7973c70d6b2f8006ad49ffd9f",
+              "name": "Love Will Tear Us Apart"
+            },
+            {
+              "artists": [
+                "Double Virgo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273409f23a2e5f8c36d88e03635",
+              "name": "City Zen"
+            },
+            {
+              "artists": [
+                "Brian Eno"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273da85b0f131c23ccf6b631aad",
+              "name": "Baby's On Fire - Remastered 2004"
+            },
+            {
+              "artists": [
+                "Dabda"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273801c01b84206424da631b607",
+              "name": "Choo-Choo"
+            },
+            {
+              "artists": [
+                "Bloc Party"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27344fbd61375cb34e87ddbf633",
+              "name": "Helicopter"
+            },
+            {
+              "artists": [
+                "Party Dozen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27334671880be8a3e299d95d2f4",
+              "name": "Euro Stomper"
+            },
+            {
+              "artists": [
+                "Built To Spill"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730c8cece24badfb7bfce2f38d",
+              "name": "Carry the Zero"
+            },
+            {
+              "artists": [
+                "Land of Talk"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c2b51197e4173a4ed4e1668",
+              "name": "4:44"
+            },
+            {
+              "artists": [
+                "Best Coast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733c8dd272604a92d4aa1affe2",
+              "name": "Feeling Ok"
+            },
+            {
+              "artists": [
+                "Nada Surf"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731bffc9912e0a0d980ef09aa4",
+              "name": "Inside Of Love"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68737/",
+          "station": "KEXP",
+          "track_count": 43,
+          "url": "https://open.spotify.com/playlist/0IyLYgZmOHDNNnDsSZnwC7"
         }
       },
       "needs_reconciliation": false
