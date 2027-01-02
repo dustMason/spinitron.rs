@@ -99395,7 +99395,7 @@
           "start_time": "2027-01-02T00:00:00-0800",
           "end_time": "2027-01-02T03:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3DoD6DSaJRBeZP0UYY6mML",
         "desired_uris": [
@@ -99469,8 +99469,104 @@
           "33": "USAT20614342"
         },
         "listing": {
+          "broadcast_end": "2027-01-02T03:00:00-0800",
+          "broadcast_start": "2027-01-02T00:00:00-0800",
+          "imported_at": "2027-01-02T13:27:31.975358692+00:00",
+          "last_updated": "2027-01-02 13:27 UTC",
           "name": "KALX - Sound Dusting - 2027-01-02",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Ivan Moravec"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735a9fa48920c9ce2ad59d2ee6",
+              "name": "In The Mist, II. Motto Adagio"
+            },
+            {
+              "artists": [
+                "Cyndi Lauper"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cf1ad42f0a62ae336ed0e68b",
+              "name": "La Vie En Rose"
+            },
+            {
+              "artists": [
+                "Yello"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730961ade26236887fdacdaf0f",
+              "name": "Saturday Morning"
+            },
+            {
+              "artists": [
+                "Tamayo All Stars",
+                "Exciters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273030903755cc1b2af6c6d04ef",
+              "name": "Morning"
+            },
+            {
+              "artists": [
+                "Adrian Younge",
+                "Ali Shaheed Muhammad",
+                "Sam Dew"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273358a0d746d5bf193b2ad6386",
+              "name": "Til It All Falls Down"
+            },
+            {
+              "artists": [
+                "Allah-Las"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27317fbd53c45afa1a90846aa28",
+              "name": "Buffalo Nickel"
+            },
+            {
+              "artists": [
+                "Diana Ross & The Supremes"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a6ed1f91084943664654d5b2",
+              "name": "Stormy"
+            },
+            {
+              "artists": [
+                "Gil Scott-Heron"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c930e4ed835b0fd546c7324f",
+              "name": "I Think I'll Call It Morning"
+            },
+            {
+              "artists": [
+                "Gazing Into Space"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aa2a1c70d1200b36a18d347b",
+              "name": "Stimming Away Holiday Annoyance"
+            },
+            {
+              "artists": [
+                "Soup Activists"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27357f7409cfe71fd8170a40d6d",
+              "name": "Sugarcube"
+            },
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90986196d15b366f05a844",
+              "name": "Meeting Ourselves"
+            },
+            {
+              "artists": [
+                "T. Rex"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5001f2d045a499779701688",
+              "name": "Life Is Strange"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23591073/Sound-Dusting",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/3DoD6DSaJRBeZP0UYY6mML"
         }
       },
       "needs_reconciliation": false
