@@ -138907,7 +138907,7 @@
           "start_time": "2027-01-01T16:00:02-08:00",
           "end_time": "2027-01-01T19:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "556jiTOMbfgA6GyTrnVFvt",
         "desired_uris": [
@@ -138950,8 +138950,102 @@
           "spotify:track:2brz3tNA6yaw9tmBfGnU9b"
         ],
         "listing": {
+          "broadcast_end": "2027-01-01T19:00:00-08:00",
+          "broadcast_start": "2027-01-01T16:00:02-08:00",
+          "imported_at": "2027-01-02T13:13:30.074420892+00:00",
+          "last_updated": "2027-01-02 13:13 UTC",
           "name": "KEXP - Drive Time - 2027-01-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Bilal"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735daf3e1a03e2dce90e1ba103",
+              "name": "All Matter"
+            },
+            {
+              "artists": [
+                "The Bar-Kays"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27331a8565e1521749ed44e8036",
+              "name": "Sang And Dance"
+            },
+            {
+              "artists": [
+                "Grace Jones"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27375a8b4d86fb3a88401b38282",
+              "name": "Pull Up To The Bumper"
+            },
+            {
+              "artists": [
+                "Snoh Aalegra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27376f43fb861247fec28b3d7a9",
+              "name": "Supernova"
+            },
+            {
+              "artists": [
+                "Azymuth"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733ad1208ad9ffa796bb8a36bf",
+              "name": "Fantasy '82"
+            },
+            {
+              "artists": [
+                "Nao"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d1b24b9de54af03f93af5f3d",
+              "name": "Eugene"
+            },
+            {
+              "artists": [
+                "D'Angelo",
+                "Slingbaum"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735c8562730dec22de98fd2478",
+              "name": "Kamikazi"
+            },
+            {
+              "artists": [
+                "The Police"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb1bc65edf4717e75fbc70ab",
+              "name": "When The World Is Running Down, You Make The Best Of What's Still Around"
+            },
+            {
+              "artists": [
+                "U2"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e58384ac2789bb3ff8d6346",
+              "name": "Lemon"
+            },
+            {
+              "artists": [
+                "Kelis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736bf5c95c9e4b705d119226a8",
+              "name": "Jerk Ribs"
+            },
+            {
+              "artists": [
+                "Delvon Lamarr Organ Trio"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736e43f4a8b6faca251d13b51a",
+              "name": "Hole In One"
+            },
+            {
+              "artists": [
+                "Leon Bridges"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb0c51f02a25bef0a34f3dd1",
+              "name": "Watch You Dance"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68739/",
+          "station": "KEXP",
+          "track_count": 37,
+          "url": "https://open.spotify.com/playlist/556jiTOMbfgA6GyTrnVFvt"
         }
       },
       "needs_reconciliation": false
