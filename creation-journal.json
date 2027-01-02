@@ -138296,7 +138296,7 @@
           "start_time": "2027-01-01T05:00:00-08:00",
           "end_time": "2027-01-01T06:59:54-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "67gzIScCdzVzH8WZXczQjh",
         "desired_uris": [
@@ -138322,8 +138322,103 @@
           "spotify:track:01WQr2XhNnZMu4bjkgLN5s"
         ],
         "listing": {
+          "broadcast_end": "2027-01-01T06:59:54-08:00",
+          "broadcast_start": "2027-01-01T05:00:00-08:00",
+          "imported_at": "2027-01-02T13:10:41.068398816+00:00",
+          "last_updated": "2027-01-02 13:10 UTC",
           "name": "KEXP - Early - 2027-01-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Holy Wave"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c8e9b7fe275149981b9b77f0",
+              "name": "I'm Not Living in the Past Anymore"
+            },
+            {
+              "artists": [
+                "Tame Impala"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739e1cfc756886ac782e363d79",
+              "name": "Yes I'm Changing"
+            },
+            {
+              "artists": [
+                "Washed Out"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd0abcd5ef416a6219a7e624",
+              "name": "It All Feels Right"
+            },
+            {
+              "artists": [
+                "Beach House"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb9f22f4b196fa10308d77a7",
+              "name": "New Year"
+            },
+            {
+              "artists": [
+                "Kaitlyn Aurelia Smith"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273668d024bf80ec64b4aece2a7",
+              "name": "An Intention"
+            },
+            {
+              "artists": [
+                "Beverly Glenn-Copeland",
+                "Sam Smith",
+                "Red Hot Org"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733078327577b26f5630483f50",
+              "name": "Ever New - Single Version"
+            },
+            {
+              "artists": [
+                "Sufjan Stevens"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27384121423aa01b530f8a76269",
+              "name": "Love Yourself"
+            },
+            {
+              "artists": [
+                "George Harrison"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b5904a7a66262895ed355cc",
+              "name": "Be Here Now"
+            },
+            {
+              "artists": [
+                "Big Thief"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273608c444310857c06bdc65361",
+              "name": "Change"
+            },
+            {
+              "artists": [
+                "The Incredible String Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27322e50ba8ccbe18d742851fcf",
+              "name": "You Get Brighter - 2010 Remaster"
+            },
+            {
+              "artists": [
+                "The Free Design"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c3a0bb658513b10272f60fe0",
+              "name": "I Like the Sunrise"
+            },
+            {
+              "artists": [
+                "Thee Sacred Souls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fb5ec1359ec0df1e284d7eb9",
+              "name": "Live For You"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68735/",
+          "station": "KEXP",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/67gzIScCdzVzH8WZXczQjh"
         }
       },
       "needs_reconciliation": false
