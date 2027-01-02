@@ -211949,7 +211949,7 @@
           "start_time": "2027-01-01T17:30:00-0800",
           "end_time": "2027-01-01T18:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0hwgxywXXEUgxqr0a94taJ",
         "desired_uris": [
@@ -211967,8 +211967,53 @@
           "5": "USAT20102294"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T18:00:00-0800",
+          "broadcast_start": "2027-01-01T17:30:00-0800",
+          "imported_at": "2027-01-02T13:18:46.042921027+00:00",
+          "last_updated": "2027-01-02 13:18 UTC",
           "name": "KPOO - KPOO Community News - 2027-01-01",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Mariah Carey",
+                "The Clark Sisters"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738923b2fb0074a7a01ce01571",
+              "name": "Jesus I Do (feat. The Clark Sisters)"
+            },
+            {
+              "artists": [
+                "Ricky Dillard & New G"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bf1b22e15863583f4131b71e",
+              "name": "One More Chance - Live"
+            },
+            {
+              "artists": [
+                "Stanley Turrentine"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f27dc359770c63c0abfb3247",
+              "name": "Pieces Of Dreams"
+            },
+            {
+              "artists": [
+                "John Coltrane Quartet"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273051da334fcb7ed4b42b85c4a",
+              "name": "Out Of This World"
+            },
+            {
+              "artists": [
+                "Aretha Franklin"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733443b2f12a45d9a05b0d7c33",
+              "name": "Bridge over Troubled Water"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23589654/KPOO-Community-News",
+          "station": "KPOO",
+          "track_count": 5,
+          "url": "https://open.spotify.com/playlist/0hwgxywXXEUgxqr0a94taJ"
         }
       },
       "needs_reconciliation": false
