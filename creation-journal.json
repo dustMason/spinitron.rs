@@ -98206,7 +98206,7 @@
           "start_time": "2027-01-01T09:00:00-0800",
           "end_time": "2027-01-01T12:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3MAQXQ9deAlewzkIUuJ9eu",
         "desired_uris": [
@@ -98274,8 +98274,104 @@
           "33": "GBZG92100048"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T12:00:00-0800",
+          "broadcast_start": "2027-01-01T09:00:00-0800",
+          "imported_at": "2027-01-02T13:22:41.094463334+00:00",
+          "last_updated": "2027-01-02 13:22 UTC",
           "name": "KALX - All Cats Are Beautiful - 2027-01-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Adrian Rew"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e8c42282f09c547c311ea07c",
+              "name": "1/1/2014 - Greektown Casino, Detroit, MI"
+            },
+            {
+              "artists": [
+                "Dan Plonsey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730cbc6c586ff0f5810d24079e",
+              "name": "New Monsters #26"
+            },
+            {
+              "artists": [
+                "Ergo Phizmiz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a135b6c8d7bd70874d1d90c5",
+              "name": "Paul Potts"
+            },
+            {
+              "artists": [
+                "7FO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27365f9642fcbc51256e2c036e9",
+              "name": "Liquid Moonlight - Bonus Track"
+            },
+            {
+              "artists": [
+                "Hiroshi Yoshimura"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b9d0d885187cf705bdf6ebe9",
+              "name": "Whispering"
+            },
+            {
+              "artists": [
+                "H.Takahashi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735feea7ff1585e9f135156329",
+              "name": "Metabolism"
+            },
+            {
+              "artists": [
+                "Seawind of Battery"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27369853a9f2f85cad6da93980f",
+              "name": "Heavy Eyes"
+            },
+            {
+              "artists": [
+                "John Bischoff",
+                "Jim Horton",
+                "Tim Perkis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a30149ef8ca44777087545b3",
+              "name": "Oakland One"
+            },
+            {
+              "artists": [
+                "Venetian Snares"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734b6048be6481de22f53ca261",
+              "name": "Winnipeg Is Fucking Over - Original Mix"
+            },
+            {
+              "artists": [
+                "Alphabetical Four"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273717e9e0b66db628565d98a02",
+              "name": "Have You Heard About The World Coming To An End"
+            },
+            {
+              "artists": [
+                "Ambient Alchemy"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734ac14cbf7b8afe146a525c6d",
+              "name": "Smooth"
+            },
+            {
+              "artists": [
+                "The Giver Of Illness",
+                "Ak'chamel"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731bf4a9a6d3156bdc1c800164",
+              "name": "Dark Hat"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23587693/All-Cats-Are-Beautiful",
+          "station": "KALX",
+          "track_count": 33,
+          "url": "https://open.spotify.com/playlist/3MAQXQ9deAlewzkIUuJ9eu"
         }
       },
       "needs_reconciliation": false
