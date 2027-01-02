@@ -138749,7 +138749,7 @@
           "start_time": "2027-01-01T13:00:32-08:00",
           "end_time": "2027-01-01T16:00:02-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "2oShkCw0OO8neBMsNsc9ng",
         "desired_uris": [
@@ -138795,8 +138795,104 @@
           "spotify:track:2WSIyYpNWEOFOa1wfxekm6"
         ],
         "listing": {
+          "broadcast_end": "2027-01-01T16:00:02-08:00",
+          "broadcast_start": "2027-01-01T13:00:32-08:00",
+          "imported_at": "2027-01-02T13:12:48.050715166+00:00",
+          "last_updated": "2027-01-02 13:12 UTC",
           "name": "KEXP - The Afternoon Show - 2027-01-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "Beach House"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bb9f22f4b196fa10308d77a7",
+              "name": "New Year"
+            },
+            {
+              "artists": [
+                "The Walkmen"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731b02b94850c4d88b357ccf82",
+              "name": "In the New Year"
+            },
+            {
+              "artists": [
+                "Big Joanie"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738c1d4f620b19b67523816e5a",
+              "name": "New Year"
+            },
+            {
+              "artists": [
+                "Milou Moon"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735becc92a674843019ed35a99",
+              "name": "Time"
+            },
+            {
+              "artists": [
+                "Karen Elson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d5ab25d0879baaeec453d28",
+              "name": "The Ghost Who Walks"
+            },
+            {
+              "artists": [
+                "The Shacks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273af9652377659e3edbbcd5cdc",
+              "name": "This Strange Effect"
+            },
+            {
+              "artists": [
+                "New Constellations"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273debbc97cbabb7e91e224d4db",
+              "name": "Hot Blooded"
+            },
+            {
+              "artists": [
+                "R.E.M."
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fe05afa9ef05c2ba87e0e860",
+              "name": "Pilgrimage"
+            },
+            {
+              "artists": [
+                "Jazzy",
+                "Chris Lorenzo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738eba0e5a026e188714454133",
+              "name": "Invisible"
+            },
+            {
+              "artists": [
+                "Django Django",
+                "Yuuko Sings",
+                "Make A Dance"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c24ba13125fe3e0dabbe21a7",
+              "name": "Don't Touch That Dial (feat. Yuuko Sings) - Make A Dance Remix"
+            },
+            {
+              "artists": [
+                "Catherine Moan"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273840c373c3504e283dd374d1f",
+              "name": "MK Ultra"
+            },
+            {
+              "artists": [
+                "The Gap Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730f56d5f9a850a53371b7c07d",
+              "name": "Baby Baba Boogie"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68738/",
+          "station": "KEXP",
+          "track_count": 40,
+          "url": "https://open.spotify.com/playlist/2oShkCw0OO8neBMsNsc9ng"
         }
       },
       "needs_reconciliation": false
