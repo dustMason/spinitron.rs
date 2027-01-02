@@ -98579,7 +98579,7 @@
           "start_time": "2027-01-01T15:00:00-0800",
           "end_time": "2027-01-01T17:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "0ls8X8wA0nfOzkfDP58sR7",
         "desired_uris": [
@@ -98637,8 +98637,104 @@
           "25": "MXF017800103"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T17:00:00-0800",
+          "broadcast_start": "2027-01-01T15:00:00-0800",
+          "imported_at": "2027-01-02T13:24:04.431902289+00:00",
+          "last_updated": "2027-01-02 13:24 UTC",
           "name": "KALX - All Tomorrow's Parties - 2027-01-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Locust",
+                "Craig Bethell"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735b2f25162bac17eda8c24f37",
+              "name": "Just Like You"
+            },
+            {
+              "artists": [
+                "Stina Nordenstam"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bd6efc551013e8b46c05259d",
+              "name": "Under Your Command"
+            },
+            {
+              "artists": [
+                "Vincent Gallo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f5f2ae746c3c0f54a89d757c",
+              "name": "Was"
+            },
+            {
+              "artists": [
+                "Broadcast"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27368824c32a03189f40a97f499",
+              "name": "Winter Now"
+            },
+            {
+              "artists": [
+                "The Poppy Family",
+                "Terry Jacks",
+                "Susan Jacks"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306773c821c86d02fe0ee8683",
+              "name": "Beyond The Clouds"
+            },
+            {
+              "artists": [
+                "Television Personalities"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273608b06941d8ecf96b7691a50",
+              "name": "Stop and Smell the Roses"
+            },
+            {
+              "artists": [
+                "The Catburgers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737d381bc7e70b4db753b197f5",
+              "name": "The Summer of Love"
+            },
+            {
+              "artists": [
+                "Real Numbers"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273cd4c70d9048e499cddec6c59",
+              "name": "Darling"
+            },
+            {
+              "artists": [
+                "Sunday Mourners"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731fd97b666e535e4ca87ff367",
+              "name": "There's A Garden In You"
+            },
+            {
+              "artists": [
+                "Lois"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fef9d50c9a52b2d636435e9f",
+              "name": "Wet Eyes"
+            },
+            {
+              "artists": [
+                "Railcard"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27313187b3b48cba0fc3ddb1fb7",
+              "name": "Snow Blind"
+            },
+            {
+              "artists": [
+                "The Nerves"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731a58cf9fca7b9ecdc9eeada8",
+              "name": "When You Find Out"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23589094/All-Tomorrow-s-Parties",
+          "station": "KALX",
+          "track_count": 25,
+          "url": "https://open.spotify.com/playlist/0ls8X8wA0nfOzkfDP58sR7"
         }
       },
       "needs_reconciliation": false
