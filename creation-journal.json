@@ -139050,6 +139050,56 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68740": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68740,
+          "title": "The Continent",
+          "url": "https://api.kexp.org/v2/shows/68740/",
+          "start_time": "2027-01-01T19:00:00-08:00",
+          "end_time": "2027-01-01T22:00:00-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:5WTj1jVzufTuSzFMyjy60M",
+          "spotify:track:1nT4QLZLxjW5IQ0FIqUTs0",
+          "spotify:track:3QFhAWy6waNB7igaBsLfoK",
+          "spotify:track:6JVQBlA628faJmvQbeyBHT",
+          "spotify:track:37BTNKEaW6aUvsKH3O2UUt",
+          "spotify:track:2oudSMdj4RbEtQ2Wd5SPbz",
+          "spotify:track:71zVyAO3nkykYTFBfiw1DM",
+          "spotify:track:4H6VZr6Q2LuNDfhfrUmyOt",
+          "spotify:track:4lSSjtNkcROuqNXg09lZVS",
+          "spotify:track:7KeboxD6ciOo8MHlkTgqMH",
+          "spotify:track:7BtDzIiqlSnkXuyrczOcEC",
+          "spotify:track:0EDveqCZ7ExWFkF0SE4NV7",
+          "spotify:track:5EVEYkrTzqm3Q4ZVXXL02n",
+          "spotify:track:2YWxIh0MY2H5UQi94slEfY",
+          "spotify:track:4pKxSb1G8lArMWLqFCSPUz",
+          "spotify:track:1S0vZJHJwfmsnuJmuM80jk",
+          "spotify:track:4Gasn91fsCefnN8zM5GjA8",
+          "spotify:track:6kJBDQLD0YOAyqmo9HWBrR",
+          "spotify:track:7JVUJLsVXysVpSWChbnz9I",
+          "spotify:track:64f7mZuEkeNeKOuzSjrIGm",
+          "spotify:track:0lk5tzmaJWVAv5GBvpm3xu",
+          "spotify:track:7iBiBYaVBw69mmPwPBgM0t",
+          "spotify:track:6WZVnqQ9OZRSGZmXyHHlV3",
+          "spotify:track:1y8bjjDxw81tPUBMB6SRh2",
+          "spotify:track:3iV5GJqN1GVoHcmR0MGCdD",
+          "spotify:track:442DDArcRLNRxEeF75jRVk",
+          "spotify:track:7wbmqIBInLWmuDJGnKVU1i",
+          "spotify:track:1vBqDhQhSlwr8rgIWTpCWT",
+          "spotify:track:1V9rZnEkm3weR6KpW1vyy1"
+        ],
+        "listing": {
+          "name": "KEXP - The Continent - 2027-01-01",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
