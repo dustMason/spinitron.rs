@@ -211555,7 +211555,7 @@
           "start_time": "2027-01-01T12:00:00-0800",
           "end_time": "2027-01-01T15:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "37jUH6hdY8afvVuA4UKmWl",
         "desired_uris": [
@@ -211651,8 +211651,107 @@
           "44": "QZTAW2217088"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T15:00:00-0800",
+          "broadcast_start": "2027-01-01T12:00:00-0800",
+          "imported_at": "2027-01-02T13:17:22.924638291+00:00",
+          "last_updated": "2027-01-02 13:17 UTC",
           "name": "KPOO - La Verdad Musical (The Musical Truth) - 2027-01-01",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Frankie Ruiz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27379935525e314929f4798e40c",
+              "name": "Tú Con Él"
+            },
+            {
+              "artists": [
+                "Oscar D'León",
+                "La Dimensión Latina"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731cf65529bb23eaad3632771c",
+              "name": "Lloraras"
+            },
+            {
+              "artists": [
+                "Christian Alicea",
+                "Rafa Pabón",
+                "Tonny Tun Tun"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273afb21abbc0ef255b6f5eae7a",
+              "name": "Sube Tela - Remix"
+            },
+            {
+              "artists": [
+                "Héctor Lavoe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273373f51cd425bd2594e8f0c6b",
+              "name": "Ella Mintió"
+            },
+            {
+              "artists": [
+                "Moa Rivera"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c26318e38ccf20fe19145199",
+              "name": "Regrésame Mi Corazón"
+            },
+            {
+              "artists": [
+                "Paquito Guzman"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ef5d50182000ad329c4856ac",
+              "name": "Ser Amantes"
+            },
+            {
+              "artists": [
+                "Eddie Santiago"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fca7a732235ea0c7b08fc72b",
+              "name": "De Profesión...Tu Amante"
+            },
+            {
+              "artists": [
+                "Yandel",
+                "Young Miko"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b2aec01b56eeb74610532700",
+              "name": "Cuando Te Toca"
+            },
+            {
+              "artists": [
+                "Maluma",
+                "Marc Anthony"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735e14629726dfaca987cabed8",
+              "name": "La Fórmula"
+            },
+            {
+              "artists": [
+                "Willie Gonzalez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273407f5a69ec7e47239b52acb8",
+              "name": "Quiero Morir En Tu Piel"
+            },
+            {
+              "artists": [
+                "Ovy On The Drums",
+                "Ozuna"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aec4d0188445058e31ebe626",
+              "name": "CHAO BEBE"
+            },
+            {
+              "artists": [
+                "Grupo Niche"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ce4cc106fda249424a3212a4",
+              "name": "Nuestro Sueño"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23588383/La-Verdad-Musical-The-Musical-Truth",
+          "station": "KPOO",
+          "track_count": 44,
+          "url": "https://open.spotify.com/playlist/37jUH6hdY8afvVuA4UKmWl"
         }
       },
       "needs_reconciliation": false
