@@ -98048,7 +98048,7 @@
           "start_time": "2027-01-01T07:00:00-0800",
           "end_time": "2027-01-01T09:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4qmVCoWdoHg6KXuoQpWD56",
         "desired_uris": [
@@ -98096,8 +98096,102 @@
           "20": "QM84B2610901"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T09:00:00-0800",
+          "broadcast_start": "2027-01-01T07:00:00-0800",
+          "imported_at": "2027-01-02T13:21:56.687874447+00:00",
+          "last_updated": "2027-01-02 13:21 UTC",
           "name": "KALX - Maltodextrin's Fantastic Contraption - 2027-01-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Oren Ambarchi"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273588c5c508e7b1a591ff66ca4",
+              "name": "Sleight Of Hand"
+            },
+            {
+              "artists": [
+                "Menahan Street Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733a65a8ef711234cd2a8ca4b4",
+              "name": "El-Onta's Dance"
+            },
+            {
+              "artists": [
+                "Harmonia"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730bab2de9f294799e742079c7",
+              "name": "Walky Talky"
+            },
+            {
+              "artists": [
+                "IROIRO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f023636718d6f3e636136768",
+              "name": "Once - Single Mix"
+            },
+            {
+              "artists": [
+                "Ghost Funk Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2733fdcbe9474fc1887cae1a194",
+              "name": "Leave Me Alone"
+            },
+            {
+              "artists": [
+                "The Flying Hats"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273172798acb57b380de9fc5614",
+              "name": "Pinball"
+            },
+            {
+              "artists": [
+                "Karate Boogaloo"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b0e0e9e7d8eabdc14eccd6f7",
+              "name": "Tremendous Fantastic"
+            },
+            {
+              "artists": [
+                "Keith Mansfield",
+                "The KPM Orchestra"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d5b853a0cb8a0125729b8f05",
+              "name": "Morning Broadway"
+            },
+            {
+              "artists": [
+                "Keith Mansfield"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739746e949ac87d2283fd31496",
+              "name": "Funky Fanfare (Small Group)"
+            },
+            {
+              "artists": [
+                "The Olivia Tremor Control"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739d90986196d15b366f05a844",
+              "name": "We Captured a Frame"
+            },
+            {
+              "artists": [
+                "Conspiracy of Owls"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731fc5c55b2c70589d99cdcbcc",
+              "name": "Ancient Robots"
+            },
+            {
+              "artists": [
+                "Philip Frobos"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d93d91680e48e7d4ff4fab21",
+              "name": "The Handoff"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23587048/Maltodextrin-s-Fantastic-Contraption",
+          "station": "KALX",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/4qmVCoWdoHg6KXuoQpWD56"
         }
       },
       "needs_reconciliation": false
