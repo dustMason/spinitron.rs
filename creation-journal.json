@@ -139060,7 +139060,7 @@
           "start_time": "2027-01-01T19:00:00-08:00",
           "end_time": "2027-01-01T22:00:00-08:00"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "127jG0PN638RKAvkEDbbk5",
         "desired_uris": [
@@ -139095,8 +139095,113 @@
           "spotify:track:1V9rZnEkm3weR6KpW1vyy1"
         ],
         "listing": {
+          "broadcast_end": "2027-01-01T22:00:00-08:00",
+          "broadcast_start": "2027-01-01T19:00:00-08:00",
+          "imported_at": "2027-01-02T13:14:11.456162792+00:00",
+          "last_updated": "2027-01-02 13:14 UTC",
           "name": "KEXP - The Continent - 2027-01-01",
-          "station": "KEXP"
+          "preview": [
+            {
+              "artists": [
+                "BNXN",
+                "Sarz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a088f73affacb2ff9e2ca18",
+              "name": "Back Outside"
+            },
+            {
+              "artists": [
+                "Trinix Remix"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27335e1de5688f9863bd12a783b",
+              "name": "Disfruto"
+            },
+            {
+              "artists": [
+                "Mr Eazi",
+                "MOLIY"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d6b9476b59d286212cdb5e06",
+              "name": "Comfort"
+            },
+            {
+              "artists": [
+                "Blaqbonez",
+                "Asake"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b07b7cd48080a222a8429816",
+              "name": "Chanel (feat. Asake)"
+            },
+            {
+              "artists": [
+                "Davido",
+                "Mayorkun",
+                "FOLA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730e2b0b3bdb38eeddcf7481fe",
+              "name": "B4 B4 (with Mayorkun & FOLA)"
+            },
+            {
+              "artists": [
+                "PapaRaZzle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731e823d65fad00ae977932833",
+              "name": "connection"
+            },
+            {
+              "artists": [
+                "KITSCHKRIEG",
+                "Skepta",
+                "Blumengarten"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273bfe5646af6bf0275f7d0e621",
+              "name": "Gut Genug (with Skepta & Blumengarten)"
+            },
+            {
+              "artists": [
+                "LexMorris"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27358bd3e3256f58ebb18902ffd",
+              "name": "Flow (Afro Soul)"
+            },
+            {
+              "artists": [
+                "Ginton",
+                "ODUMODUBLVCK",
+                "Fela Kuti",
+                "Sholz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273899826e85e65e20f9876a603",
+              "name": "No Nation (Ayakata)"
+            },
+            {
+              "artists": [
+                "Jorja Smith",
+                "Wizkid"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f8e91278eb81c22c1194fc6e",
+              "name": "Alive (feat. Wizkid)"
+            },
+            {
+              "artists": [
+                "Craig Isto"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f4f34ff070dde3ee08fd68ec",
+              "name": "Cant Get Enough"
+            },
+            {
+              "artists": [
+                "JAE5",
+                "BNXN"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736d773488b813abfd0c28176e",
+              "name": "Love Made Me Do It"
+            }
+          ],
+          "source_url": "https://api.kexp.org/v2/shows/68740/",
+          "station": "KEXP",
+          "track_count": 29,
+          "url": "https://open.spotify.com/playlist/127jG0PN638RKAvkEDbbk5"
         }
       },
       "needs_reconciliation": false
