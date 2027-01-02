@@ -97863,7 +97863,7 @@
           "start_time": "2027-01-01T03:00:00-0800",
           "end_time": "2027-01-01T07:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "3TtadfV9dFVaJVQa3DDDgu",
         "desired_uris": [
@@ -97939,8 +97939,101 @@
           "34": "USCGH1170660"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T07:00:00-0800",
+          "broadcast_start": "2027-01-01T03:00:00-0800",
+          "imported_at": "2027-01-02T13:21:14.956595528+00:00",
+          "last_updated": "2027-01-02 13:21 UTC",
           "name": "KALX - OVERNIGHTS - 2027-01-01 3:00am",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "Janine Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739c9cc739accb8d2e29ea6a03",
+              "name": "English Suite No 3 in G Minor - Prelude"
+            },
+            {
+              "artists": [
+                "Sister Irene O'Connor"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2739495817c96ee93e24cd263c7",
+              "name": "Mass - ‘Emmanuel’"
+            },
+            {
+              "artists": [
+                "The Aggrolites"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27320dedbb60b3e54124a0bc99b",
+              "name": "Boots On The Terrace"
+            },
+            {
+              "artists": [
+                "Wesley Willis"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2732aa15b1d3b2ff545a0b61281",
+              "name": "Merry Christmas"
+            },
+            {
+              "artists": [
+                "Celso Solano"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273c6d9d1683fd0becfc5e9318f",
+              "name": "The Holiday Spirit"
+            },
+            {
+              "artists": [
+                "Josh Johnson"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273f20e0c445b6d0e550d11eb35",
+              "name": "Idiofone"
+            },
+            {
+              "artists": [
+                "Dinah Washington"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333a5cd1e1963752951c585d9",
+              "name": "I've Got My Love To Keep Me Warm"
+            },
+            {
+              "artists": [
+                "Qualities"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27356b24d1456844712c6faecf0",
+              "name": "It's Christmas Time"
+            },
+            {
+              "artists": [
+                "Cherushii"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27333fb5db961f7e9e4a6bb919d",
+              "name": "I Dreamed I Saw You by the Lake"
+            },
+            {
+              "artists": [
+                "808 State"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273ab5f002cca7ec2e243a1bc0a",
+              "name": "Donkey Doctor"
+            },
+            {
+              "artists": [
+                "Akasha System"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734aa20644d21e97e6ca79c04f",
+              "name": "Vague Response"
+            },
+            {
+              "artists": [
+                "Palmbomen II"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738ca176a435e1f48a4141c6f9",
+              "name": "Carina Sayles"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23586617/OVERNIGHTS",
+          "station": "KALX",
+          "track_count": 34,
+          "url": "https://open.spotify.com/playlist/3TtadfV9dFVaJVQa3DDDgu"
         }
       },
       "needs_reconciliation": false
