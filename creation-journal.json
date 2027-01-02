@@ -139206,6 +139206,49 @@
       },
       "needs_reconciliation": false
     },
+    "KEXP:68741": {
+      "entry": {
+        "station": "KEXP",
+        "broadcast": {
+          "id": 68741,
+          "title": "Street Sounds",
+          "url": "https://api.kexp.org/v2/shows/68741/",
+          "start_time": "2027-01-01T22:00:00-08:00",
+          "end_time": "2027-01-02T01:00:31-08:00"
+        },
+        "state": "creating",
+        "owner_id": "dustmason",
+        "desired_uris": [
+          "spotify:track:46ykO2vFhcxcsI0f8wxZE8",
+          "spotify:track:1j7WYjy5ZWG6XvayzsEbj4",
+          "spotify:track:08tHlg94GU3VLB5xT7yTzP",
+          "spotify:track:2UXEwIOtNGUUgGdXnds8V7",
+          "spotify:track:7fxzl4qyZBDnLkcsfire2j",
+          "spotify:track:4Ar2mUZ4eelhR8PQnv5nB4",
+          "spotify:track:22gZqwfz58B2XEyM6qF6R7",
+          "spotify:track:7MAUQy99aM2AutCLYPj2Cb",
+          "spotify:track:5rgvpKFzMUwpBx3smbVPAe",
+          "spotify:track:2bfMBD602UmOaHd1clanO8",
+          "spotify:track:6Kt62qyMR3uJ15Sb6XDAn3",
+          "spotify:track:4kia4JAVdfeMtCPrVoC5UH",
+          "spotify:track:6t1xVsCU9Gemiiy6VpkRya",
+          "spotify:track:1OKZqBMP3JK8LkpXVKNEr5",
+          "spotify:track:20BpQdIjcP080SUQHGH4u3",
+          "spotify:track:4sugPgAtKhLfmIryISQUcf",
+          "spotify:track:2TC0f4wRihjpKZOSCKABuD",
+          "spotify:track:67X8m4kUJl8nngrX0nlk92",
+          "spotify:track:1p6XD1u24JQuXkzyUNt2oz",
+          "spotify:track:1p80AptLonBW0VilSi6xFj",
+          "spotify:track:5yyAoXdMEoVzYginARWzn2",
+          "spotify:track:2EW7ClMoM6t26dDnpNJprP"
+        ],
+        "listing": {
+          "name": "KEXP - Street Sounds - 2027-01-01",
+          "station": "KEXP"
+        }
+      },
+      "needs_reconciliation": false
+    },
     "KPOO:23276672": {
       "entry": {
         "station": "KPOO",
