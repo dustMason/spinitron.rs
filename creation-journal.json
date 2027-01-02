@@ -98890,7 +98890,7 @@
           "start_time": "2027-01-01T18:00:00-0800",
           "end_time": "2027-01-01T20:00:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "4CynQSpW7rvMTlde1nKr6f",
         "desired_uris": [
@@ -98938,8 +98938,101 @@
           "20": "USSF16458101"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T20:00:00-0800",
+          "broadcast_start": "2027-01-01T18:00:00-0800",
+          "imported_at": "2027-01-02T13:25:27.239968078+00:00",
+          "last_updated": "2027-01-02 13:25 UTC",
           "name": "KALX - FREEFORM - 2027-01-01",
-          "station": "KALX"
+          "preview": [
+            {
+              "artists": [
+                "OOIOO"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736b9ca705fa87a3fcb793dcd7",
+              "name": "Be Sure To Loop"
+            },
+            {
+              "artists": [
+                "Crash Worship"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2735d2f9d0ef7357af010fc569a",
+              "name": "Catatonic Dance"
+            },
+            {
+              "artists": [
+                "Steve Reich"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273aeb8c32ede01277f0622a295",
+              "name": "Drumming: Pt. III"
+            },
+            {
+              "artists": [
+                "The Style Council"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273751eb073e4ae87d28fc118f3",
+              "name": "My Ever Changing Moods - Long Version"
+            },
+            {
+              "artists": [
+                "Universal Togetherness Band"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b73ff6abc8f522149c524363",
+              "name": "Taken by Love"
+            },
+            {
+              "artists": [
+                "Edgar"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2730dd35fa735bccd352ec6b205",
+              "name": "La Cuca"
+            },
+            {
+              "artists": [
+                "Aminu Dakogu"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273b3272f7e0c805ba73d47b233",
+              "name": "Waa Lebila"
+            },
+            {
+              "artists": [
+                "Tilt"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d69a2a66a521aabf8c07c7fa",
+              "name": "Berkley Pier"
+            },
+            {
+              "artists": [
+                "This Is My Fist"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734c128afd5db7b61e1883b342",
+              "name": "Wooden Bullets"
+            },
+            {
+              "artists": [
+                "Songs for Moms"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273a36a5b781f5d1f54981b26fa",
+              "name": "Expendable"
+            },
+            {
+              "artists": [
+                "Bite Like A Kitty"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2731d9e9dd86a1ace57904ce033",
+              "name": "Excerpt from \"Same Way\""
+            },
+            {
+              "artists": [
+                "Chris & Cosey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2734a6c7d12a4726cb17b2abc9b",
+              "name": "Secret"
+            }
+          ],
+          "source_url": "https://spinitron.com/KALX/pl/23589666/FREEFORM",
+          "station": "KALX",
+          "track_count": 20,
+          "url": "https://open.spotify.com/playlist/4CynQSpW7rvMTlde1nKr6f"
         }
       },
       "needs_reconciliation": false
