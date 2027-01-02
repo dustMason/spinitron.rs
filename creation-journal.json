@@ -211766,7 +211766,7 @@
           "start_time": "2027-01-01T15:00:00-0800",
           "end_time": "2027-01-01T17:30:00-0800"
         },
-        "state": "filling",
+        "state": "ready",
         "owner_id": "dustmason",
         "playlist_id": "381OUxSE7apZw2v2Eb3BxO",
         "desired_uris": [
@@ -211836,8 +211836,105 @@
           "31": "USMP69762114"
         },
         "listing": {
+          "broadcast_end": "2027-01-01T17:30:00-0800",
+          "broadcast_start": "2027-01-01T15:00:00-0800",
+          "imported_at": "2027-01-02T13:18:04.697058491+00:00",
+          "last_updated": "2027-01-02 13:18 UTC",
           "name": "KPOO - Living For the Weekend - 2027-01-01",
-          "station": "KPOO"
+          "preview": [
+            {
+              "artists": [
+                "Tres Dedos",
+                "JOHNTA"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2737ce2bef404fb499c54a52a55",
+              "name": "Tu Foto"
+            },
+            {
+              "artists": [
+                "Víctor Manuelle"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273fddc1f600da8c42d60fed5a4",
+              "name": "Apiádate de Mi"
+            },
+            {
+              "artists": [
+                "Hector Rey"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27315d184c9dc4bce49896aa425",
+              "name": "Te Propongo"
+            },
+            {
+              "artists": [
+                "Lalo Rodriguez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e3ecbbeb384f6aaf07828118",
+              "name": "Pero Llegaste Tú"
+            },
+            {
+              "artists": [
+                "El Gran Combo De Puerto Rico"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27306c7f5ad3a8ecd3ecf68bb59",
+              "name": "Aguacero"
+            },
+            {
+              "artists": [
+                "Willie Colón",
+                "Héctor Lavoe"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d401ded855f7fd747f0de19f",
+              "name": "El Día De Mi Suerte"
+            },
+            {
+              "artists": [
+                "Josimar y Su Yambú"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273e1a94752d5fcd326f0ab1833",
+              "name": "Con la Misma Moneda"
+            },
+            {
+              "artists": [
+                "Xian",
+                "Lunaty"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273531938b75cc53882cea090f1",
+              "name": "Hooka"
+            },
+            {
+              "artists": [
+                "Héctor Lavoe",
+                "Willie Colón"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b27361a1539d84b3671222dea594",
+              "name": "Triste Y Vacía"
+            },
+            {
+              "artists": [
+                "Maelo Ruiz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2736bccd61ccb76645a10625854",
+              "name": "Será Qué SÍ"
+            },
+            {
+              "artists": [
+                "Rey Ruiz"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b273d8eb78c0aa8a1dff08bb5890",
+              "name": "Mi Media Mitad"
+            },
+            {
+              "artists": [
+                "Andy Montañez"
+              ],
+              "image_url": "https://i.scdn.co/image/ab67616d0000b2738898636d079b9c706538449c",
+              "name": "Casi Te Envidio"
+            }
+          ],
+          "source_url": "https://spinitron.com/KPOO/pl/23589147/Living-For-the-Weekend",
+          "station": "KPOO",
+          "track_count": 31,
+          "url": "https://open.spotify.com/playlist/381OUxSE7apZw2v2Eb3BxO"
         }
       },
       "needs_reconciliation": false
